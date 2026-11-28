@@ -1,0 +1,102 @@
+{
+  "dia": "28/11/2026",
+  "apurado_em": "2026-11-28",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-escondido",
+        "redes": [
+          "tiktok"
+        ],
+        "quando": "2026-11-28T19:00:00-03:00",
+        "alt": "Escondido no streaming: 1 série e 2 filmes com mais de 95% da crítica que quase ninguém viu: Black Bird na Apple TV, Calibre e Perdi Meu Corpo na Netflix",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "ESCONDIDO NO STREAMING",
+            "chamada": "1 SÉRIE E 2 FILMES · MAIS DE 95% DA CRÍTICA",
+            "titulo": "Nota altíssima e quase ninguém viu",
+            "caixas": [
+              [
+                "Apple TV",
+                "Black Bird"
+              ],
+              [
+                "Netflix",
+                "Calibre"
+              ]
+            ],
+            "nota": "O 3º é uma animação indicada ao Oscar. Sem spoiler.",
+            "fonte": "Conferido em 28/11 às 10h · Apple TV, Netflix, AdoroCinema, Rotten Tomatoes",
+            "cta": "Arraste →",
+            "alt": "Capa: escondido no streaming, 1 série e 2 filmes com mais de 95% da crítica que quase ninguém viu, como Black Bird na Apple TV e Calibre na Netflix"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "1/3 · APPLE TV",
+            "chamada": "MINISSÉRIE · 6 EPISÓDIOS",
+            "titulo": "Black Bird",
+            "texto": "Um preso ganha a chance de sair da cadeia se arrancar a confissão de um suspeito de assassinatos. Tudo dentro da prisão.",
+            "topicos": [
+              "Baseada em fatos reais",
+              "Taron Egerton e Paul Walter Hauser",
+              "Hauser levou o Emmy pelo papel"
+            ],
+            "fonte": "Conferido em 28/11 às 10h · Apple TV, Emmys, Omelete",
+            "cta": "Arraste →",
+            "alt": "1 de 3: Black Bird, minissérie da Apple TV com 6 episódios, baseada em fatos reais, com Taron Egerton e Paul Walter Hauser, que ganhou o Emmy pelo papel"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "2/3 · NETFLIX",
+            "chamada": "FILME · SUSPENSE · 1H41",
+            "titulo": "Calibre",
+            "texto": "Dois amigos de infância vão caçar nas Terras Altas da Escócia. Um erro em segundos vira um pesadelo numa vila isolada.",
+            "topicos": [
+              "95% da crítica no Rotten Tomatoes",
+              "Prêmio de melhor filme britânico em Edimburgo",
+              "Para quem gosta de tensão do começo ao fim"
+            ],
+            "fonte": "Conferido em 28/11 às 10h · Netflix, Tupi, Rotten Tomatoes",
+            "cta": "Arraste →",
+            "alt": "2 de 3: Calibre, filme de suspense da Netflix com 1 hora e 41 minutos, 95% da crítica no Rotten Tomatoes, prêmio de melhor filme britânico no Festival de Edimburgo"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "3/3 · NETFLIX",
+            "chamada": "ANIMAÇÃO ADULTA · 1H21",
+            "titulo": "Perdi Meu Corpo",
+            "texto": "Uma mão escapa de um laboratório e atravessa Paris em busca do seu dono. Estranho, poético e lindo.",
+            "topicos": [
+              "Indicada ao Oscar de animação",
+              "97% da crítica no Rotten Tomatoes",
+              "Francesa, de Jérémy Clapin"
+            ],
+            "fonte": "Conferido em 28/11 às 10h · Netflix, AdoroCinema, JustWatch",
+            "cta": "Arraste →",
+            "alt": "3 de 3: Perdi Meu Corpo, animação adulta francesa de Jérémy Clapin na Netflix, 1 hora e 21 minutos, indicada ao Oscar de animação, 97% da crítica no Rotten Tomatoes"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "ESCONDIDO NO STREAMING",
+            "chamada": "RESPONDA",
+            "titulo": "Qual você já conhecia?",
+            "opcoes": [
+              "Black Bird",
+              "Calibre",
+              "Perdi Meu Corpo",
+              "Nenhum: vou ver hoje"
+            ],
+            "fonte": "Conferido em 28/11 às 10h",
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual você já conhecia? A) Black Bird, B) Calibre, C) Perdi Meu Corpo, D) Nenhum: vou ver hoje"
+          }
+        ],
+        "legenda": "🤫 Mais de 95% da crítica e quase ninguém viu: 3 achados no seu streaming 👇\n\n🐦 Black Bird · Apple TV · minissérie real, deu Emmy a Paul Walter Hauser\n🎯 Calibre · Netflix · suspense escocês, 95% no Rotten Tomatoes\n✋ Perdi Meu Corpo · Netflix · animação adulta indicada ao Oscar\n🤐 Tudo sem spoiler\n\nQual você já conhecia? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#filmes #series #netflix #appletv #oquever"
+      }
+    ]
+  }
+}
