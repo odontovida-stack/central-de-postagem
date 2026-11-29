@@ -1,0 +1,29 @@
+{
+ "canal": "taf",
+ "formato": "short",
+ "status": "aprovado",
+ "titulo": "A U.S. aircraft just disabled a ship leaving Iran. The Navy fought in these waters in 1988. #shorts",
+ "quando": "2026-12-03T12:00:00-03:00",
+ "tags": [
+  "iran blockade",
+  "strait of hormuz",
+  "gulf of oman",
+  "tanker war",
+  "operation praying mantis",
+  "operation earnest will",
+  "war powers resolution",
+  "us navy history",
+  "the american file",
+  "shorts"
+ ],
+ "categoria": "27",
+ "idioma": "en",
+ "voz": "cCYjmrGZaI86GUJ7F2Nn",
+ "modelo": "eleven_multilingual_v2",
+ "ajustes_voz": {
+  "stability": 0.45,
+  "similarity_boost": 0.8,
+  "style": 0.2
+ },
+ "_como_aprovar": "Short semanal (notícia da semana + paralelo histórico), montado pelo Craudio em 29/11/2026. Alimenta o longo 020 (War Powers, 01/12). Ao fazer merge, o robô narra, monta e agenda para 'quando'."
+}
