@@ -1,0 +1,380 @@
+{
+ "dia": "29/11/2026",
+ "apurado_em": "2026-11-29",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-11-29T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de domingo, 29/11, com horários de Brasília e onde assistir",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Domingo, 29/11",
+      "linhas": [
+       {
+        "hora": "08h00",
+        "esporte": "automobilismo",
+        "competicao": "Moto2 · GP de Valência",
+        "jogo": "Corrida",
+        "canal": "ESPN 4"
+       },
+       {
+        "hora": "09h00",
+        "esporte": "automobilismo",
+        "competicao": "Fórmula 2 · GP do Catar",
+        "jogo": "Corrida principal",
+        "canal": "sportv3"
+       },
+       {
+        "hora": "09h00",
+        "esporte": "automobilismo",
+        "competicao": "NASCAR Brasil · Brasília",
+        "jogo": "Corrida 1",
+        "canal": "SBT · YouTube NASCAR Brasil",
+        "gratis": true
+       },
+       {
+        "hora": "09h00",
+        "esporte": "futebol",
+        "competicao": "Premier League",
+        "jogo": "Everton x Liverpool",
+        "canal": "ESPN"
+       },
+       {
+        "hora": "09h15",
+        "esporte": "automobilismo",
+        "competicao": "MotoGP · GP de Valência",
+        "jogo": "Corrida, última do ano",
+        "canal": "ESPN 4"
+       },
+       {
+        "hora": "11h00",
+        "esporte": "tenis",
+        "competicao": "Copa Davis · Final",
+        "jogo": "Espanha x Itália",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "11h00",
+        "esporte": "tenis",
+        "competicao": "Challenger Florianópolis",
+        "jogo": "Finais",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "12h00",
+        "esporte": "automobilismo",
+        "competicao": "Copa Truck · Brasília",
+        "jogo": "Etapa de Brasília",
+        "canal": "Band · YouTube",
+        "gratis": true
+       },
+       {
+        "hora": "12h00",
+        "esporte": "rugby",
+        "competicao": "Circuito Mundial de Sevens",
+        "jogo": "Etapa de Dubai",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "12h15",
+        "esporte": "futebol",
+        "competicao": "LaLiga",
+        "jogo": "Deportivo x Barcelona",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "13h00",
+        "esporte": "f1",
+        "competicao": "GP do Catar",
+        "jogo": "Corrida",
+        "canal": "sportv3 · Globoplay"
+       }
+      ],
+      "fonte": "Conferido em 29/11 à 1h · Antenados na TV, GF Esporte, Surto Olímpico, O Tempo",
+      "cta": "Arraste →",
+      "alt": "Agenda de domingo, 29/11, parte 1 de 3: Corrida às 08h00 (Moto2 · GP de Valência, ESPN 4); Corrida principal às 09h00 (Fórmula 2 · GP do Catar, sportv3); Corrida 1 às 09h00 (NASCAR Brasil · Brasília, SBT · YouTube NASCAR Brasil, grátis); Everton x Liverpool às 09h00 (Premier League, ESPN); Corrida, última do ano às 09h15 (MotoGP · GP de Valência, ESPN 4); Espanha x Itália às 11h00 (Copa Davis · Final, CazéTV, grátis); Finais às 11h00 (Challenger Florianópolis, Disney+); Etapa de Brasília às 12h00 (Copa Truck · Brasília, Band · YouTube, grátis); Etapa de Dubai às 12h00 (Circuito Mundial de Sevens, Disney+); Deportivo x Barcelona às 12h15 (LaLiga, CazéTV, grátis); Corrida às 13h00 (GP do Catar, sportv3 · Globoplay)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "2/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Domingo, 29/11",
+      "linhas": [
+       {
+        "hora": "13h30",
+        "esporte": "futebol",
+        "competicao": "Premier League",
+        "jogo": "Arsenal x Manchester City",
+        "canal": "ESPN"
+       },
+       {
+        "hora": "13h40",
+        "esporte": "rugby",
+        "competicao": "Nations Championship · Final",
+        "jogo": "França x África do Sul",
+        "canal": "ESPN 3"
+       },
+       {
+        "hora": "14h05",
+        "esporte": "automobilismo",
+        "competicao": "NASCAR Brasil · Brasília",
+        "jogo": "Corridas 2 e 3",
+        "canal": "YouTube NASCAR Brasil",
+        "gratis": true
+       },
+       {
+        "hora": "14h40",
+        "esporte": "outros",
+        "competicao": "Skate · STU Pro Tour Salvador",
+        "jogo": "Finais",
+        "canal": "XSports"
+       },
+       {
+        "hora": "15h00",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Cruzeiro x Unifacisa",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "15h00",
+        "esporte": "nfl",
+        "competicao": "NFL",
+        "jogo": "Saints x Bengals",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "15h00",
+        "esporte": "nfl",
+        "competicao": "NFL",
+        "jogo": "Vikings x Falcons",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "15h30",
+        "esporte": "futebol",
+        "competicao": "Bundesliga",
+        "jogo": "Dortmund x Leverkusen",
+        "canal": "CazéTV · sportv",
+        "gratis": true
+       },
+       {
+        "hora": "16h00",
+        "esporte": "futebol",
+        "competicao": "Brasileirão",
+        "jogo": "Coritiba x Flamengo",
+        "canal": "Globo · Premiere",
+        "gratis": true
+       },
+       {
+        "hora": "16h00",
+        "esporte": "futebol",
+        "competicao": "Brasileirão",
+        "jogo": "Vitória x Santos",
+        "canal": "Globo · ge tv",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 29/11 à 1h · Antenados na TV, GF Esporte, Surto Olímpico, O Tempo",
+      "cta": "Arraste →",
+      "alt": "Agenda de domingo, 29/11, parte 2 de 3: Arsenal x Manchester City às 13h30 (Premier League, ESPN); França x África do Sul às 13h40 (Nations Championship · Final, ESPN 3); Corridas 2 e 3 às 14h05 (NASCAR Brasil · Brasília, YouTube NASCAR Brasil, grátis); Finais às 14h40 (Skate · STU Pro Tour Salvador, XSports); Cruzeiro x Unifacisa às 15h00 (NBB, Disney+); Saints x Bengals às 15h00 (NFL, sportv2); Vikings x Falcons às 15h00 (NFL, ESPN 2); Dortmund x Leverkusen às 15h30 (Bundesliga, CazéTV · sportv, grátis); Coritiba x Flamengo às 16h00 (Brasileirão, Globo · Premiere, grátis); Vitória x Santos às 16h00 (Brasileirão, Globo · ge tv, grátis)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "3/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Domingo, 29/11",
+      "linhas": [
+       {
+        "hora": "18h10",
+        "esporte": "basquete",
+        "competicao": "Eliminatórias da Copa",
+        "jogo": "Argentina x Canadá",
+        "canal": "DAZN"
+       },
+       {
+        "hora": "18h25",
+        "esporte": "nfl",
+        "competicao": "NFL",
+        "jogo": "Commanders x Cardinals",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "18h25",
+        "esporte": "nfl",
+        "competicao": "NFL",
+        "jogo": "49ers x Seahawks",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "18h30",
+        "esporte": "futebol",
+        "competicao": "Brasileirão",
+        "jogo": "Corinthians x Grêmio",
+        "canal": "Prime Video"
+       },
+       {
+        "hora": "18h30",
+        "esporte": "futebol",
+        "competicao": "Brasileirão",
+        "jogo": "Internacional x Bragantino",
+        "canal": "sportv · Premiere"
+       },
+       {
+        "hora": "20h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Hawks x Knicks",
+        "canal": "Prime Video"
+       },
+       {
+        "hora": "20h00",
+        "esporte": "outros",
+        "competicao": "Libertadores de Futebol de Areia",
+        "jogo": "Vasco x Jocay Central",
+        "canal": "sportv3 · Canal GOL"
+       },
+       {
+        "hora": "22h20",
+        "esporte": "nfl",
+        "competicao": "NFL",
+        "jogo": "Raiders x Browns",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "22h30",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Clippers x Trail Blazers",
+        "canal": "Prime Video"
+       },
+       {
+        "hora": "23h00",
+        "esporte": "outros",
+        "competicao": "Tênis de mesa",
+        "jogo": "Copa do Mundo por Equipes",
+        "canal": "sportv3"
+       }
+      ],
+      "fonte": "Conferido em 29/11 à 1h · Antenados na TV, GF Esporte, Surto Olímpico, O Tempo",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de domingo, 29/11, parte 3 de 3: Argentina x Canadá às 18h10 (Eliminatórias da Copa, DAZN); Commanders x Cardinals às 18h25 (NFL, sportv2); 49ers x Seahawks às 18h25 (NFL, ESPN 2); Corinthians x Grêmio às 18h30 (Brasileirão, Prime Video); Internacional x Bragantino às 18h30 (Brasileirão, sportv · Premiere); Hawks x Knicks às 20h00 (NBA, Prime Video); Vasco x Jocay Central às 20h00 (Libertadores de Futebol de Areia, sportv3 · Canal GOL); Raiders x Browns às 22h20 (NFL, sportv2); Clippers x Trail Blazers às 22h30 (NBA, Prime Video); Copa do Mundo por Equipes às 23h00 (Tênis de mesa, sportv3)"
+     }
+    ],
+    "legenda": "📺 Agenda esportiva de domingo, 29/11 (horário de Brasília)\n\n🎾 Espanha x Itália · final da Copa Davis · 11h · CazéTV 🆓\n🏎️ F1: corrida do GP do Catar · 13h · sportv3 e Globoplay\n🏍️ MotoGP: última corrida do ano, em Valência · 9h15 · ESPN 4\n🏉 França x África do Sul · final do Nations Championship · 13h40 · ESPN 3\n🏈 Rodada de domingo da NFL, com 49ers x Seahawks · 18h25 · ESPN 2\n\n🆓 = transmissão grátis (8 eventos hoje)\n📌 Salve para consultar durante o dia\n📤 Mande para quem vê esporte com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para a agenda completa de todos os esportes, todo dia.\n\n#agendaesportiva #ondeassistir #copadavis #f1 #motogp #rugby #nfl #esportesnatela"
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-11-29T07:30:00-03:00",
+    "alt": "Resultados de sábado e jogos de domingo, 29/11, com horários de Brasília e onde assistir",
+    "cards": [
+     {
+      "tipo": "placar",
+      "pilula": "SÁB 28/11",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {
+        "competicao": "Libertadores · Final",
+        "jogos": [
+         {
+          "casa": "Palmeiras",
+          "gc": 1,
+          "fora": "Estudiantes",
+          "gf": 0
+         }
+        ]
+       },
+       {
+        "competicao": "Brasileirão · Série A e playoff da B",
+        "jogos": [
+         {
+          "casa": "Botafogo",
+          "gc": 1,
+          "fora": "Bahia",
+          "gf": 2
+         },
+         {
+          "casa": "Fortaleza",
+          "gc": 2,
+          "fora": "Criciúma",
+          "gf": 0,
+          "avanca": "casa",
+          "avanca_txt": "Fortaleza sobe no agregado (2 × 1)"
+         }
+        ]
+       }
+      ],
+      "destaque": "Palmeiras 1 × 0 Estudiantes: tetra da Libertadores",
+      "destaque_rotulo": "DESTAQUE",
+      "fonte": "Conferido em 29/11 à 1h · SI, Sportradar, Correio Braziliense, VAVEL",
+      "cta": "Arraste →",
+      "alt": "Resultados de sábado, 28/11. Final da Libertadores: Palmeiras 1 x 0 Estudiantes, Palmeiras tetracampeão. Brasileirão: Botafogo 1 x 2 Bahia. Série B, volta do playoff de acesso: Fortaleza 2 x 0 Criciúma, Fortaleza sobe no agregado (2 x 1). Destaque: o Palmeiras venceu o Estudiantes por 1 a 0 e conquistou a quarta Libertadores"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "DOM 29/11",
+      "chamada": "JOGOS DE HOJE · HORÁRIO DE BRASÍLIA",
+      "titulo": "Onde assistir",
+      "itens": [
+       {
+        "data": "29/11",
+        "sub": "DOM · 18h30",
+        "titulo": "Corinthians x Grêmio",
+        "detalhe": "Brasileirão, briga contra o Z4 · Prime Video",
+        "destaque": true
+       },
+       {
+        "data": "29/11",
+        "sub": "DOM · 13h30",
+        "titulo": "Arsenal x Manchester City",
+        "detalhe": "Premier League · ESPN"
+       },
+       {
+        "data": "29/11",
+        "sub": "DOM · 15h30",
+        "titulo": "Dortmund x Leverkusen",
+        "detalhe": "Bundesliga · CazéTV, sportv",
+        "gratis": true
+       },
+       {
+        "data": "29/11",
+        "sub": "DOM · 16h",
+        "titulo": "Coritiba x Flamengo",
+        "detalhe": "Brasileirão · Globo, Premiere",
+        "gratis": true
+       },
+       {
+        "data": "29/11",
+        "sub": "DOM · 16h",
+        "titulo": "Vitória x Santos",
+        "detalhe": "Brasileirão · Globo, ge tv, Premiere",
+        "gratis": true
+       },
+       {
+        "data": "29/11",
+        "sub": "DOM · 18h30",
+        "titulo": "Internacional x Bragantino",
+        "detalhe": "Brasileirão · sportv, Premiere"
+       }
+      ],
+      "fonte": "Conferido em 29/11 à 1h · Antenados na TV, O Povo, Canal GOAT, Terra",
+      "cta": "Salve e compartilhe",
+      "alt": "Jogos de domingo, 29/11: jogo do dia Corinthians x Grêmio às 18h30, pelo Brasileirão, confronto direto contra o rebaixamento, no Prime Video; Arsenal x Manchester City às 13h30, pela Premier League, na ESPN; Dortmund x Leverkusen às 15h30, pela Bundesliga, grátis na CazéTV e também no sportv; Coritiba x Flamengo às 16h, pelo Brasileirão, grátis na Globo e no Premiere; Vitória x Santos às 16h, pelo Brasileirão, grátis na Globo e no ge tv e no Premiere; Internacional x Bragantino às 18h30, pelo Brasileirão, no sportv e no Premiere"
+     }
+    ],
+    "legenda": "🏆 O Palmeiras é tetra da Libertadores, e hoje a briga contra o Z4 pega fogo no Brasileirão!\n\n🟢 Palmeiras 1 x 0 Estudiantes, gol de Ramón Sosa no 2º tempo, em Montevidéu\n🦁 Fortaleza 2 x 0 Criciúma: volta à Série A (2 x 1 no agregado)\n🔵 Botafogo 1 x 2 Bahia, no Nilton Santos\n🇫🇷 PSG 2 x 0 Lorient\n\n★ Jogo do dia: Corinthians x Grêmio, 18h30 · confronto direto contra o rebaixamento · Prime Video\n⚽ Arsenal x Manchester City, 13h30 · ESPN\n⚽ Dortmund x Leverkusen, 15h30 · CazéTV 🆓\n⚽ Coritiba x Flamengo, 16h · Globo 🆓\n⚽ Vitória x Santos, 16h · Globo e ge tv 🆓\n⚽ Internacional x Bragantino, 18h30 · sportv e Premiere\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste futebol com você\n\nQuem escapa do Z4 hoje? 👇\nSiga @jogosnatela para os jogos do dia, todo dia.\n\n#futebol #ondeassistir #libertadores #palmeiras #brasileirao #corinthians #gremio #jogosnatela"
+   }
+  ]
+ }
+}
