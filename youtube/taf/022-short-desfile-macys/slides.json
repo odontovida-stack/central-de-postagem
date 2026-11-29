@@ -1,0 +1,96 @@
+[
+ {
+  "tipo": "capa",
+  "titulo": "For 100 years, it never happened",
+  "sub": "The Macy's parade, postponed by weather",
+  "px": 124,
+  "stamp": "FILE #022",
+  "stamp_top": 150,
+  "file": "022"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "MACY'S THANKSGIVING DAY PARADE · 2026",
+  "valor": "Postponed",
+  "px": 230,
+  "texto": "because of weather, for the first time in its history",
+  "fonte": "CBS New York; ABC7 New York, Nov. 26, 2026",
+  "file": "022"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "THANKSGIVING FORECAST · NEW YORK CITY",
+  "valor": "Gusts ≈ 60 mph",
+  "px": 180,
+  "texto": "with flash flooding possible",
+  "fonte": "NYC mayor's briefing, via ABC7 and CBS New York, Nov. 26, 2026",
+  "file": "022"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "Balloons stay down above",
+  "itens": [
+   [
+    "SUSTAINED WIND",
+    "23 mph",
+    "city rule"
+   ],
+   [
+    "GUSTS",
+    "34 mph",
+    "city rule"
+   ]
+  ],
+  "px": 140,
+  "fonte": "ABC7 New York; Macy's",
+  "file": "022"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "100TH PARADE · SATURDAY, NOV. 28, 2026",
+  "valor": "It marched",
+  "px": 230,
+  "texto": "Two days late. The balloons flew.",
+  "fonte": "ABC7 New York, Nov. 28, 2026",
+  "file": "022"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "IT HAPPENED BEFORE",
+  "titulo": "The Thanksgivings it lost.",
+  "file": "022"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "1942 – 1944",
+  "valor": "No parade",
+  "px": 230,
+  "texto": "World War II. Rubber and helium went to the war effort.",
+  "fonte": "UPI (1988); Fox Weather; CBS New York",
+  "file": "022"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "1971",
+  "valor": "No balloons",
+  "px": 230,
+  "texto": "Gale-force winds kept every balloon on the ground. The parade still marched.",
+  "fonte": "UPI Archives, Oct. 24, 1988",
+  "file": "022"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "1997 · CENTRAL PARK WEST",
+  "valor": "4 hurt",
+  "px": 240,
+  "texto": "High winds pushed the Cat in the Hat balloon into a lamppost. Wind limits followed.",
+  "fonte": "ABC7 New York; CBS New York; The Weather Channel",
+  "file": "022"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "THE AMERICAN FILE",
+  "titulo": "For 100 years, it never happened.",
+  "file": "022"
+ }
+]

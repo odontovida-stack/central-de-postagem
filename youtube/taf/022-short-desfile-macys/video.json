@@ -1,0 +1,29 @@
+{
+ "canal": "taf",
+ "formato": "short",
+ "status": "aprovado",
+ "titulo": "Macy's parade was postponed for the first time in 100 years. What grounded it before? #shorts",
+ "quando": "2026-12-02T12:00:00-03:00",
+ "tags": [
+  "macys thanksgiving day parade",
+  "macys parade postponed",
+  "parade balloons",
+  "wind",
+  "thanksgiving storm",
+  "new york city",
+  "american history",
+  "1971",
+  "the american file",
+  "shorts"
+ ],
+ "categoria": "27",
+ "idioma": "en",
+ "voz": "cCYjmrGZaI86GUJ7F2Nn",
+ "modelo": "eleven_multilingual_v2",
+ "ajustes_voz": {
+  "stability": 0.45,
+  "similarity_boost": 0.8,
+  "style": 0.2
+ },
+ "_como_aprovar": "Short semanal (notícia da semana + paralelo histórico), montado pelo Craudio em 29/11/2026. Sem vídeo longo relacionado: termina em loop. Ao fazer merge, o robô narra, monta e agenda para 'quando'."
+}
