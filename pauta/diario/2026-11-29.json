@@ -1,0 +1,216 @@
+{
+ "dia": "29/11/2026",
+ "apurado_em": "2026-11-29",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-11-29T08:00:00-03:00",
+    "pilula": "DOM 29/11",
+    "chamada": "HOJE TEM · HORÁRIO DE BRASÍLIA",
+    "titulo": "Hoje tem",
+    "itens": [
+     {
+      "data": "29/11",
+      "sub": "DOM · 9h15",
+      "titulo": "Última corrida da MotoGP",
+      "detalhe": "MotoGP · GP de Valência · ESPN 4"
+     },
+     {
+      "data": "29/11",
+      "sub": "DOM · 11h",
+      "titulo": "Espanha x Itália",
+      "detalhe": "Tênis · final da Copa Davis · CazéTV",
+      "gratis": true
+     },
+     {
+      "data": "29/11",
+      "sub": "DOM · 13h",
+      "titulo": "GP do Catar",
+      "detalhe": "F1 · corrida, penúltima etapa · sportv3, Globoplay"
+     },
+     {
+      "data": "29/11",
+      "sub": "DOM · 13h40",
+      "titulo": "França x África do Sul",
+      "detalhe": "Rúgbi · final do Nations Championship · ESPN 3"
+     },
+     {
+      "data": "29/11",
+      "sub": "DOM · 18h25",
+      "titulo": "49ers x Seahawks",
+      "detalhe": "NFL · ESPN 2"
+     }
+    ],
+    "fonte": "Conferido em 29/11 à 1h · Antenados na TV, Surto Olímpico, O Tempo",
+    "cta": "Salve e compartilhe",
+    "alt": "Hoje tem, domingo, 29/11: última corrida da MotoGP do ano, em Valência, às 9h15, na ESPN 4; Espanha x Itália na final da Copa Davis às 11h, grátis na CazéTV; corrida do GP do Catar de Fórmula 1 às 13h, no sportv3 e no Globoplay; França x África do Sul na final do Nations Championship de rúgbi às 13h40, na ESPN 3; 49ers x Seahawks pela NFL às 18h25, na ESPN 2",
+    "legenda": "🏆 Domingo de decisão: final da Copa Davis, última corrida da MotoGP e F1 no Catar!\n\n🏍️ Última corrida da MotoGP no ano, em Valência · 9h15 · ESPN 4\n🎾 Espanha x Itália · final da Copa Davis · 11h · CazéTV 🆓\n🏁 GP do Catar, corrida · 13h · sportv3 e Globoplay (Russell larga na pole)\n🏉 França x África do Sul · final do Nations Championship · 13h40 · ESPN 3\n🏈 49ers x Seahawks · NFL · 18h25 · ESPN 2\n\n🆓 = transmissão grátis\n📌 Salve para não perder o horário\n📤 Mande para quem vê esporte com você\n\nQual você não perde? 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\n#copadavis #motogp #f1 #rugby #nfl #esportesnatela"
+   },
+   {
+    "tipo": "pergunta",
+    "sufixo": "palpite",
+    "quando": "2026-11-29T09:00:00-03:00",
+    "foto": "quadra-tenis",
+    "pilula": "PALPITE",
+    "chamada": "HOJE, 11H · CAZÉTV",
+    "titulo": "Quem leva a Copa Davis?",
+    "contexto": "Final em Bolonha: a Itália busca o 4º título seguido; a Espanha, o 7º",
+    "opcoes": [
+     "Itália",
+     "Espanha"
+    ],
+    "fonte": "Conferido em 29/11 à 1h · ATP Tour, ESPN, Surto Olímpico",
+    "cta": "Responda A ou B",
+    "alt": "Palpite: quem leva a Copa Davis? Final entre Espanha e Itália hoje às 11h, em Bolonha, grátis na CazéTV. A Itália busca o quarto título seguido e a Espanha, o sétimo. A: Itália. B: Espanha",
+    "legenda": "🎾 Final da Copa Davis às 11h: quem leva a taça?\n\n🅰️ Itália\n🅱️ Espanha\n\n🇮🇹 A Itália ganhou 2023, 2024 e 2025 e busca o 4º título seguido, sem Sinner (lesão no joelho)\n🇪🇸 A Espanha de Alcaraz busca o 7º título e passou pela Grã-Bretanha por 2 x 0\n🕚 11h (de Brasília) · Bolonha · CazéTV 🆓\n\n📤 Mande para quem joga tênis com você\n\nResponda A ou B nos comentários 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\n#copadavis #tenis #alcaraz #italia #espanha #esportesnatela"
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "destaque",
+    "sufixo": "noticia",
+    "quando": "2026-11-29T13:00:00-03:00",
+    "foto": "futebol-gramado",
+    "pilula": "CAMPEÃO",
+    "chamada": "LIBERTADORES 2026",
+    "grande": "TETRA",
+    "titulo": "Palmeiras campeão",
+    "caixas": [
+     [
+      "🏆 Final",
+      "Palmeiras 1 x 0 Estudiantes"
+     ],
+     [
+      "⚽ Gol",
+      "Ramón Sosa, no 2º tempo"
+     ],
+     [
+      "📅 Títulos",
+      "1999, 2020, 2021 e 2026"
+     ],
+     [
+      "🇧🇷 Brasil",
+      "8ª Libertadores seguida"
+     ]
+    ],
+    "nota": "Abel Ferreira chega a 3 Libertadores e Gustavo Gómez vira o maior campeão da história do clube",
+    "fonte": "Conferido em 29/11 à 1h · SI, Infobae",
+    "cta": "Mande para quem é palmeirense",
+    "alt": "Campeão: o Palmeiras venceu o Estudiantes por 1 a 0 na final da Libertadores, no Estádio Centenário, em Montevidéu, com gol de Ramón Sosa no segundo tempo, e conquistou o quarto título: 1999, 2020, 2021 e 2026. É a oitava Libertadores seguida de um clube brasileiro. Abel Ferreira chega a três Libertadores e Gustavo Gómez se torna o maior campeão da história do Palmeiras",
+    "legenda": "🏆 O Palmeiras é TETRA da Libertadores, e o Brasil já ganhou as últimas 8!\n\n🟢 Palmeiras 1 x 0 Estudiantes, no Estádio Centenário, em Montevidéu\n⚽ Gol de Ramón Sosa, no 2º tempo\n📅 Títulos: 1999, 2020, 2021 e agora 2026\n👔 Abel Ferreira chega a 3 Libertadores pelo clube\n🥇 Gustavo Gómez: 14 títulos, o maior campeão da história do Palmeiras, e o 1º paraguaio com 3 Libertadores\n🇧🇷 É a 8ª edição seguida com campeão brasileiro\n🌍 O título vale vaga no Mundial de Clubes\n\n📌 Salve para lembrar desse dia\n📤 Mande para quem é palmeirense\n\nQual foi o melhor dos 4 títulos? 👇\nSiga @jogosnatela para os jogos do dia, todo dia.\n\nFontes: SI e Infobae.\n\n#palmeiras #libertadores #tetra #abelferreira #futebol #jogosnatela"
+   },
+   {
+    "tipo": "destaque",
+    "sufixo": "jogo-do-dia",
+    "quando": "2026-11-29T14:30:00-03:00",
+    "foto": "futebol-gramado",
+    "pilula": "DOM 29/11",
+    "chamada": "JOGO DO DIA",
+    "grande": "18h30",
+    "titulo": "Corinthians x Grêmio",
+    "caixas": [
+     [
+      "📺 Onde assistir",
+      "Prime Video"
+     ],
+     [
+      "🏆 Competição",
+      "Brasileirão, 37ª rodada"
+     ]
+    ],
+    "nota": "Na Neo Química Arena · os dois têm 41 pontos e brigam para fugir do Z4",
+    "fonte": "Conferido em 29/11 à 1h · Canal GOAT, Terra, Antenados na TV",
+    "cta": "Comente seu palpite",
+    "alt": "Jogo do dia: Corinthians x Grêmio, hoje, domingo, 29/11, às 18h30, pela 37ª rodada do Brasileirão, na Neo Química Arena, com transmissão do Prime Video. Os dois times têm 41 pontos e brigam para fugir da zona de rebaixamento",
+    "legenda": "🔥 Confronto direto contra o Z4: Corinthians x Grêmio, hoje às 18h30!\n\n🏟️ Neo Química Arena · 37ª rodada (falta só mais uma)\n📺 Prime Video\n⚫ Corinthians: 41 pontos, 15º\n🔵 Grêmio: 41 pontos, 16º\n⚠️ Mirassol também tem 41 e o Inter tem 38: duas vagas do Z4 ainda estão em aberto\n\n📌 Salve para lembrar às 18h30\n📤 Mande para quem vai sofrer junto com você\n\nQuem escapa hoje? 👇\nSiga @jogosnatela para os jogos do dia, todo dia.\n\nFontes: Canal GOAT, Terra e Antenados na TV.\n\n#corinthians #gremio #brasileirao #futebol #ondeassistir #jogosnatela"
+   },
+   {
+    "tipo": "pergunta",
+    "sufixo": "palpite",
+    "quando": "2026-11-29T16:30:00-03:00",
+    "foto": "futebol-gramado",
+    "pilula": "PALPITE",
+    "chamada": "HOJE, 18H30 · PRIME VIDEO",
+    "titulo": "Corinthians x Grêmio: quem vence?",
+    "contexto": "Confronto direto contra o Z4, os dois com 41 pontos",
+    "opcoes": [
+     "Corinthians",
+     "Empate",
+     "Grêmio"
+    ],
+    "fonte": "Conferido em 29/11 à 1h · Canal GOAT, Terra",
+    "cta": "Responda A, B ou C",
+    "alt": "Palpite: Corinthians x Grêmio, hoje às 18h30, no Prime Video, confronto direto contra a zona de rebaixamento, com os dois times com 41 pontos. A: Corinthians. B: empate. C: Grêmio",
+    "legenda": "⚽ Faltam 2 horas para o jogo que pode decidir o Z4: quem vence?\n\n🅰️ Corinthians\n🅱️ Empate\n©️ Grêmio\n\n🕡 18h30 (de Brasília) · Neo Química Arena · Prime Video\n📊 Os dois têm 41 pontos\n\n📤 Mande para quem vai ver o jogo com você\n\nResponda A, B ou C nos comentários 👇\nSiga @jogosnatela para os jogos do dia, todo dia.\n\n#corinthians #gremio #brasileirao #palpite #jogosnatela"
+   }
+  ],
+  "showsconfirmados": [
+   {
+    "tipo": "pergunta",
+    "sufixo": "o-que-achou",
+    "quando": "2026-11-29T12:00:00-03:00",
+    "foto": "show-estadio-noite",
+    "pilula": "O QUE ACHOU?",
+    "chamada": "SHOW DE ONTEM",
+    "titulo": "Foi ao show do Seal? Conta como foi",
+    "contexto": "Seal, com abertura de Seu Jorge, no Nubank Parque, em São Paulo",
+    "opcoes": [
+     "Foi incrível",
+     "Foi bom",
+     "Esperava mais",
+     "Não fui, mas queria"
+    ],
+    "fonte": "Conte nos comentários",
+    "cta": "Responda A, B, C ou D",
+    "alt": "O que achou? Show do Seal ontem, sábado, 28/11, no Nubank Parque, em São Paulo, com abertura de Seu Jorge. A: foi incrível. B: foi bom. C: esperava mais. D: não fui, mas queria",
+    "legenda": "🎶 Teve Seal no Nubank Parque ontem à noite: você foi? Conta como foi!\n\n🅰️ Foi incrível\n🅱️ Foi bom\n©️ Esperava mais\n🇩 Não fui, mas queria\n\n🌹 A abertura em São Paulo foi de Seu Jorge\n📍 A turnê segue: Curitiba (ter 01/12) e Porto Alegre (qua 02/12)\n\n📤 Mande para quem foi com você\n\nResponda A, B, C ou D e conta a melhor música da noite 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Foyer e Eventim.\n\n#seal #seujorge #shows #saopaulo #showsconfirmados"
+   }
+  ],
+  "tudooqueestreia": [
+   {
+    "tipo": "pergunta",
+    "sufixo": "o-que-achou",
+    "quando": "2026-11-29T20:00:00-03:00",
+    "foto": "grupo:estreia",
+    "pilula": "O QUE ACHOU?",
+    "chamada": "ESTREOU NA QUINTA NOS CINEMAS",
+    "titulo": "Já viu Enfeitiçadas? O que achou?",
+    "contexto": "Enfeitiçadas: Bem-Vindos a Hexe, a nova animação da Disney",
+    "opcoes": [
+     "Amei",
+     "Gostei",
+     "Não curti",
+     "Ainda não vi"
+    ],
+    "fonte": "Sem spoiler nos comentários!",
+    "cta": "Responda A, B, C ou D",
+    "alt": "O que achou? Enfeitiçadas: Bem-Vindos a Hexe, animação da Disney que estreou na quinta, 26/11, nos cinemas. A: amei. B: gostei. C: não curti. D: ainda não vi",
+    "legenda": "🍿 Primeiro fim de semana de Enfeitiçadas nos cinemas: já viu? O que achou?\n\n🅰️ Amei\n🅱️ Gostei\n©️ Não curti\n🇩 Ainda não vi\n\n✨ Enfeitiçadas: Bem-Vindos a Hexe · animação da Disney · nos cinemas desde quinta, 26/11\n🚫 Sem spoiler nos comentários!\n\n📤 Mande para quem vai ao cinema com você\n\nResponda A, B, C ou D 👇\nSiga @tudooqueestreia para tudo o que estreia, todo dia.\n\n#enfeiticadas #disney #cinema #animacao #tudooqueestreia"
+   }
+  ],
+  "lancamentosdegames": [
+   {
+    "tipo": "pergunta",
+    "sufixo": "enquete",
+    "quando": "2026-11-29T20:00:00-03:00",
+    "foto": "game-controle",
+    "pilula": "ENQUETE",
+    "chamada": "ENQUETE DE DOMINGO",
+    "titulo": "Qual grátis da semana vale o resgate?",
+    "contexto": "Os jogos que ficaram de graça nesta semana",
+    "opcoes": [
+     "Bread & Fred (Epic)",
+     "Arkheron (fim de semana grátis)",
+     "Peguei os dois",
+     "Não peguei nenhum"
+    ],
+    "fonte": "Grátis conferidos na Epic Games Store e na Steam",
+    "cta": "Responda A, B, C ou D",
+    "alt": "Enquete de domingo: qual grátis da semana vale o resgate? A: Bread & Fred, grátis na Epic até quinta, 03/12. B: Arkheron, grátis no fim de semana de estreia. C: peguei os dois. D: não peguei nenhum",
+    "legenda": "🎮 Enquete de domingo: qual grátis da semana valeu o resgate?\n\n🅰️ Bread & Fred (Epic)\n🅱️ Arkheron (fim de semana grátis)\n©️ Peguei os dois\n🇩 Não peguei nenhum\n\n🐧 Bread & Fred segue grátis na Epic até quinta, 03/12, às 13h\n🗼 O fim de semana grátis do Arkheron acaba hoje\n\n📤 Mande para quem joga com você\n\nResponda A, B, C ou D nos comentários 👇\nSiga @lancamentosdegames para não perder os próximos grátis.\n\n#jogosgratis #epicgames #breadandfred #arkheron #lancamentosdegames"
+   }
+  ]
+ }
+}
