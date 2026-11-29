@@ -1071,5 +1071,13 @@
    "#FFFFFF"
   ],
   "texto": "#FFFFFF"
+ },
+ "Estudiantes": {
+  "sigla": "EST",
+  "cores": [
+   "#E30613",
+   "#FFFFFF"
+  ],
+  "texto": "#FFFFFF"
  }
 }
