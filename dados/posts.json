@@ -1,4 +1,179 @@
 {
+ "ig:17963376144257739": {
+  "rede": "instagram",
+  "id": "17963376144257739",
+  "conta": "showsconfirmados",
+  "pasta": "2026-11-28-showsconfirmados-duelo-duelo",
+  "tipo": "imagem",
+  "publicado_em": "2026-11-28T23:01:09+00:00",
+  "dia_semana": "Sat",
+  "hora": 20,
+  "idioma": "pt",
+  "assunto": "duelo-duelo",
+  "titulo": "🎪 Sábado à noite: você prefere festival ou show solo?"
+ },
+ "fb:122129470143365966": {
+  "rede": "facebook",
+  "id": "122129470143365966",
+  "conta": "showsconfirmados",
+  "pasta": "2026-11-28-showsconfirmados-duelo-duelo",
+  "tipo": "imagem",
+  "publicado_em": "2026-11-28T23:01:09+00:00",
+  "dia_semana": "Sat",
+  "hora": 20,
+  "idioma": "pt",
+  "assunto": "duelo-duelo",
+  "titulo": "🎪 Sábado à noite: você prefere festival ou show solo?"
+ },
+ "ig:18122860555767711": {
+  "rede": "instagram",
+  "id": "18122860555767711",
+  "conta": "tudooqueestreia",
+  "pasta": "2026-11-28-tudooqueestreia-pergunta-enquete",
+  "tipo": "imagem",
+  "publicado_em": "2026-11-28T23:01:09+00:00",
+  "dia_semana": "Sat",
+  "hora": 20,
+  "idioma": "pt",
+  "assunto": "pergunta-enquete",
+  "titulo": "🍿 Sábado à noite: o que você vai assistir neste fim de semana?"
+ },
+ "fb:122143966413378589": {
+  "rede": "facebook",
+  "id": "122143966413378589",
+  "conta": "tudooqueestreia",
+  "pasta": "2026-11-28-tudooqueestreia-pergunta-enquete",
+  "tipo": "imagem",
+  "publicado_em": "2026-11-28T23:01:09+00:00",
+  "dia_semana": "Sat",
+  "hora": 20,
+  "idioma": "pt",
+  "assunto": "pergunta-enquete",
+  "titulo": "🍿 Sábado à noite: o que você vai assistir neste fim de semana?"
+ },
+ "ig:18022205840956141": {
+  "rede": "instagram",
+  "id": "18022205840956141",
+  "conta": "showsconfirmados",
+  "pasta": "2026-11-28-showsconfirmados-agenda-hoje",
+  "tipo": "imagem",
+  "publicado_em": "2026-11-28T19:03:58+00:00",
+  "dia_semana": "Sat",
+  "hora": 16,
+  "idioma": "pt",
+  "assunto": "agenda-hoje",
+  "titulo": "🎤 Sábado lotado de show: Seal, BABYMETAL, samba no Mineirão e Jão!",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-11-29T09:43:29+00:00"
+  }
+ },
+ "fb:122129453991365966": {
+  "rede": "facebook",
+  "id": "122129453991365966",
+  "conta": "showsconfirmados",
+  "pasta": "2026-11-28-showsconfirmados-agenda-hoje",
+  "tipo": "imagem",
+  "publicado_em": "2026-11-28T19:03:58+00:00",
+  "dia_semana": "Sat",
+  "hora": 16,
+  "idioma": "pt",
+  "assunto": "agenda-hoje",
+  "titulo": "🎤 Sábado lotado de show: Seal, BABYMETAL, samba no Mineirão e Jão!",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-11-29T09:43:42+00:00"
+  }
+ },
+ "ig:18101159297449346": {
+  "rede": "instagram",
+  "id": "18101159297449346",
+  "conta": "esportesnatela",
+  "pasta": "2026-11-28-esportesnatela-destaque-noticia",
+  "tipo": "imagem",
+  "publicado_em": "2026-11-28T18:34:17+00:00",
+  "dia_semana": "Sat",
+  "hora": 15,
+  "idioma": "pt",
+  "assunto": "destaque-noticia",
+  "titulo": "🎾 Nem sem Sinner a Itália para: é a 4ª final seguida da Copa Davis!",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-11-29T09:43:29+00:00"
+  }
+ },
+ "fb:122128009143372104": {
+  "rede": "facebook",
+  "id": "122128009143372104",
+  "conta": "esportesnatela",
+  "pasta": "2026-11-28-esportesnatela-destaque-noticia",
+  "tipo": "imagem",
+  "publicado_em": "2026-11-28T18:34:17+00:00",
+  "dia_semana": "Sat",
+  "hora": 15,
+  "idioma": "pt",
+  "assunto": "destaque-noticia",
+  "titulo": "🎾 Nem sem Sinner a Itália para: é a 4ª final seguida da Copa Davis!",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-11-29T09:43:43+00:00"
+  }
+ },
+ "ig:18379595743214668": {
+  "rede": "instagram",
+  "id": "18379595743214668",
+  "conta": "jogosnatela",
+  "pasta": "2026-11-28-jogosnatela-pergunta-palpite",
+  "tipo": "imagem",
+  "publicado_em": "2026-11-28T18:01:52+00:00",
+  "dia_semana": "Sat",
+  "hora": 15,
+  "idioma": "pt",
+  "assunto": "pergunta-palpite",
+  "titulo": "🏆 Faltam 2 horas: quem é o campeão da Libertadores?",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-11-29T09:43:30+00:00"
+  }
+ },
+ "fb:122138288073362772": {
+  "rede": "facebook",
+  "id": "122138288073362772",
+  "conta": "jogosnatela",
+  "pasta": "2026-11-28-jogosnatela-pergunta-palpite",
+  "tipo": "imagem",
+  "publicado_em": "2026-11-28T18:01:52+00:00",
+  "dia_semana": "Sat",
+  "hora": 15,
+  "idioma": "pt",
+  "assunto": "pergunta-palpite",
+  "titulo": "🏆 Faltam 2 horas: quem é o campeão da Libertadores?",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-11-29T09:43:44+00:00"
+  }
+ },
  "ig:18121996672787483": {
   "rede": "instagram",
   "id": "18121996672787483",
@@ -10,7 +185,17 @@
   "hora": 13,
   "idioma": "pt",
   "assunto": "pergunta-palpite",
-  "titulo": "🏁 Classificação da F1 no Catar às 15h: quem crava a pole?"
+  "titulo": "🏁 Classificação da F1 no Catar às 15h: quem crava a pole?",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-11-29T09:43:30+00:00"
+  }
  },
  "fb:122127996297372104": {
   "rede": "facebook",
@@ -23,7 +208,12 @@
   "hora": 13,
   "idioma": "pt",
   "assunto": "pergunta-palpite",
-  "titulo": "🏁 Classificação da F1 no Catar às 15h: quem crava a pole?"
+  "titulo": "🏁 Classificação da F1 no Catar às 15h: quem crava a pole?",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-11-29T09:43:44+00:00"
+  }
  },
  "ig:18133198136306807": {
   "rede": "instagram",
@@ -36,7 +226,17 @@
   "hora": 13,
   "idioma": "pt",
   "assunto": "destaque-jogo-do-dia",
-  "titulo": "🏆 É hoje! Palmeiras x Estudiantes decidem a Libertadores às 17h, de graça na TV aberta."
+  "titulo": "🏆 É hoje! Palmeiras x Estudiantes decidem a Libertadores às 17h, de graça na TV aberta.",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-11-29T09:43:30+00:00"
+  }
  },
  "fb:122138276799362772": {
   "rede": "facebook",
@@ -49,7 +249,12 @@
   "hora": 13,
   "idioma": "pt",
   "assunto": "destaque-jogo-do-dia",
-  "titulo": "🏆 É hoje! Palmeiras x Estudiantes decidem a Libertadores às 17h, de graça na TV aberta."
+  "titulo": "🏆 É hoje! Palmeiras x Estudiantes decidem a Libertadores às 17h, de graça na TV aberta.",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-11-29T09:43:45+00:00"
+  }
  },
  "ig:18111936554524012": {
   "rede": "instagram",
@@ -62,7 +267,17 @@
   "hora": 11,
   "idioma": "pt",
   "assunto": "pergunta",
-  "titulo": "Pergunta da semana: qual destes números mais importa para você?"
+  "titulo": "Pergunta da semana: qual destes números mais importa para você?",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-11-29T09:43:31+00:00"
+  }
  },
  "fb:122114340375521412": {
   "rede": "facebook",
@@ -75,7 +290,12 @@
   "hora": 11,
   "idioma": "pt",
   "assunto": "pergunta",
-  "titulo": "Pergunta da semana: qual destes números mais importa para você?"
+  "titulo": "Pergunta da semana: qual destes números mais importa para você?",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-11-29T09:43:46+00:00"
+  }
  },
  "ig:18172986211415927": {
   "rede": "instagram",
@@ -88,7 +308,17 @@
   "hora": 10,
   "idioma": "pt",
   "assunto": "destaque-noticia",
-  "titulo": "🚨 A final é hoje e os dois times têm desfalque: veja quem está fora de Palmeiras x Estudiantes."
+  "titulo": "🚨 A final é hoje e os dois times têm desfalque: veja quem está fora de Palmeiras x Estudiantes.",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-11-29T09:43:31+00:00"
+  }
  },
  "fb:122138259441362772": {
   "rede": "facebook",
@@ -101,7 +331,12 @@
   "hora": 10,
   "idioma": "pt",
   "assunto": "destaque-noticia",
-  "titulo": "🚨 A final é hoje e os dois times têm desfalque: veja quem está fora de Palmeiras x Estudiantes."
+  "titulo": "🚨 A final é hoje e os dois times têm desfalque: veja quem está fora de Palmeiras x Estudiantes.",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-11-29T09:43:47+00:00"
+  }
  },
  "ig:17908776093354053": {
   "rede": "instagram",
@@ -114,7 +349,17 @@
   "hora": 10,
   "idioma": "pt",
   "assunto": "carrossel-evento-da-semana",
-  "titulo": "🏀 A seleção joga em casa por uma vaga na Copa do Mundo, e a decisão é na segunda."
+  "titulo": "🏀 A seleção joga em casa por uma vaga na Copa do Mundo, e a decisão é na segunda.",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-11-29T09:43:31+00:00"
+  }
  },
  "fb:1208306652358113_122127980913372104": {
   "rede": "facebook",
@@ -140,7 +385,17 @@
   "hora": 10,
   "idioma": "pt",
   "assunto": "destaque-anunciado",
-  "titulo": "🤘 Within Temptation confirmou shows no Brasil em junho de 2027!"
+  "titulo": "🤘 Within Temptation confirmou shows no Brasil em junho de 2027!",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-11-29T09:43:31+00:00"
+  }
  },
  "fb:122129420715365966": {
   "rede": "facebook",
@@ -153,7 +408,12 @@
   "hora": 10,
   "idioma": "pt",
   "assunto": "destaque-anunciado",
-  "titulo": "🤘 Within Temptation confirmou shows no Brasil em junho de 2027!"
+  "titulo": "🤘 Within Temptation confirmou shows no Brasil em junho de 2027!",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-11-29T09:43:48+00:00"
+  }
  },
  "ig:18169723138492160": {
   "rede": "instagram",
@@ -166,7 +426,17 @@
   "hora": 8,
   "idioma": "pt",
   "assunto": "agenda-hoje",
-  "titulo": "🏎️ Sábado de classificação da F1 no Catar, sprint da MotoGP e clássico do rúgbi em Twickenham!"
+  "titulo": "🏎️ Sábado de classificação da F1 no Catar, sprint da MotoGP e clássico do rúgbi em Twickenham!",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-11-29T09:43:32+00:00"
+  }
  },
  "fb:122127970191372104": {
   "rede": "facebook",
@@ -179,7 +449,12 @@
   "hora": 8,
   "idioma": "pt",
   "assunto": "agenda-hoje",
-  "titulo": "🏎️ Sábado de classificação da F1 no Catar, sprint da MotoGP e clássico do rúgbi em Twickenham!"
+  "titulo": "🏎️ Sábado de classificação da F1 no Catar, sprint da MotoGP e clássico do rúgbi em Twickenham!",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-11-29T09:43:48+00:00"
+  }
  },
  "ig:18430063234157982": {
   "rede": "instagram",
@@ -192,7 +467,17 @@
   "hora": 8,
   "idioma": "pt",
   "assunto": "destaque-pre-venda",
-  "titulo": "🐂 Festival de Parintins 2027: a venda de ingressos abre HOJE às 10h (de Brasília)!"
+  "titulo": "🐂 Festival de Parintins 2027: a venda de ingressos abre HOJE às 10h (de Brasília)!",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-11-29T09:43:32+00:00"
+  }
  },
  "fb:122129410239365966": {
   "rede": "facebook",
@@ -205,7 +490,12 @@
   "hora": 8,
   "idioma": "pt",
   "assunto": "destaque-pre-venda",
-  "titulo": "🐂 Festival de Parintins 2027: a venda de ingressos abre HOJE às 10h (de Brasília)!"
+  "titulo": "🐂 Festival de Parintins 2027: a venda de ingressos abre HOJE às 10h (de Brasília)!",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-11-29T09:43:48+00:00"
+  }
  },
  "ig:18111994052634370": {
   "rede": "instagram",
@@ -218,7 +508,17 @@
   "hora": 7,
   "idioma": "pt",
   "assunto": "carrossel-hoje",
-  "titulo": "🏆 Hoje é dia de final da Libertadores, e ontem o Vila Nova garantiu vaga na Série A!"
+  "titulo": "🏆 Hoje é dia de final da Libertadores, e ontem o Vila Nova garantiu vaga na Série A!",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-11-29T09:43:33+00:00"
+  }
  },
  "fb:1142393848963140_122138237673362772": {
   "rede": "facebook",
@@ -244,7 +544,17 @@
   "hora": 7,
   "idioma": "pt",
   "assunto": "carrossel-agenda-completa",
-  "titulo": "📺 Agenda esportiva de sábado, 28/11 (horário de Brasília)"
+  "titulo": "📺 Agenda esportiva de sábado, 28/11 (horário de Brasília)",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-11-29T09:43:33+00:00"
+  }
  },
  "fb:1208306652358113_122127964233372104": {
   "rede": "facebook",
@@ -279,7 +589,19 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-11-28T17:41:07+00:00"
+   "em": "2026-11-29T09:43:33+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-11-29T09:43:33+00:00"
+   }
   }
  },
  "fb:122143775049378589": {
@@ -297,7 +619,14 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-28T17:41:19+00:00"
+   "em": "2026-11-29T09:43:51+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-11-29T09:43:51+00:00"
+   }
   }
  },
  "ig:18128566957925624": {
@@ -320,7 +649,19 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-11-28T17:41:08+00:00"
+   "em": "2026-11-29T09:43:33+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-11-29T09:43:33+00:00"
+   }
   }
  },
  "fb:1142393848963140_122138161767362772": {
@@ -356,7 +697,19 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-11-28T17:41:08+00:00"
+   "em": "2026-11-29T09:43:34+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-11-29T09:43:34+00:00"
+   }
   }
  },
  "fb:122127906153372104": {
@@ -374,7 +727,14 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-28T17:41:22+00:00"
+   "em": "2026-11-29T09:43:51+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-11-29T09:43:51+00:00"
+   }
   }
  },
  "ig:18238955059323179": {
@@ -397,7 +757,19 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-11-28T17:41:09+00:00"
+   "em": "2026-11-29T09:43:34+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-11-29T09:43:34+00:00"
+   }
   }
  },
  "fb:122127533115368510": {
@@ -415,7 +787,14 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-28T17:41:23+00:00"
+   "em": "2026-11-29T09:43:53+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-11-29T09:43:53+00:00"
+   }
   }
  },
  "ig:17975501196189365": {
@@ -438,7 +817,19 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-11-28T17:41:09+00:00"
+   "em": "2026-11-29T09:43:34+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-11-29T09:43:34+00:00"
+   }
   }
  },
  "fb:122138148825362772": {
@@ -456,7 +847,14 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-28T17:41:24+00:00"
+   "em": "2026-11-29T09:43:53+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-11-29T09:43:53+00:00"
+   }
   }
  },
  "ig:18500625595110838": {
@@ -638,10 +1036,10 @@
   "titulo": "New international students in the U.S. are falling again. The last time was after 9/11. #shorts",
   "idioma": "en",
   "ultimo": {
-   "visualizacoes": 36,
-   "curtidas": 0,
+   "visualizacoes": 47,
+   "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d1": {
@@ -663,10 +1061,10 @@
   "titulo": "America's first deep-sea mining auction just happened. In 1974, it was a CIA cover. #shorts",
   "idioma": "en",
   "ultimo": {
-   "visualizacoes": 26,
+   "visualizacoes": 29,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d1": {
@@ -688,10 +1086,10 @@
   "titulo": "The Senate just voted on Iran war powers. The law behind it is from 1973. #shorts",
   "idioma": "en",
   "ultimo": {
-   "visualizacoes": 752,
+   "visualizacoes": 771,
    "curtidas": 12,
    "comentarios": 3,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d1": {
@@ -1316,7 +1714,7 @@
    "visualizacoes": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d1": {
@@ -1503,7 +1901,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-11-27T09:43:31+00:00"
+   "em": "2026-11-29T09:43:36+00:00"
   },
   "fotos": {
    "d1": {
@@ -1515,6 +1913,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-11-27T09:43:31+00:00"
+   },
+   "d3": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-11-29T09:43:36+00:00"
    }
   }
  },
@@ -1533,13 +1941,18 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-27T09:43:51+00:00"
+   "em": "2026-11-29T09:43:58+00:00"
   },
   "fotos": {
    "d1": {
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-11-27T09:43:51+00:00"
+   },
+   "d3": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-11-29T09:43:58+00:00"
    }
   }
  },
@@ -1563,7 +1976,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-11-27T09:43:32+00:00"
+   "em": "2026-11-29T09:43:36+00:00"
   },
   "fotos": {
    "d1": {
@@ -1575,6 +1988,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-11-27T09:43:32+00:00"
+   },
+   "d3": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-11-29T09:43:36+00:00"
    }
   }
  },
@@ -1611,7 +2034,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-11-27T09:43:32+00:00"
+   "em": "2026-11-29T09:43:37+00:00"
   },
   "fotos": {
    "d1": {
@@ -1623,6 +2046,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-11-27T09:43:32+00:00"
+   },
+   "d3": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-11-29T09:43:37+00:00"
    }
   }
  },
@@ -1641,13 +2074,18 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-27T09:43:53+00:00"
+   "em": "2026-11-29T09:43:59+00:00"
   },
   "fotos": {
    "d1": {
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-11-27T09:43:53+00:00"
+   },
+   "d3": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-11-29T09:43:59+00:00"
    }
   }
  },
@@ -1664,14 +2102,14 @@
   "assunto": "destaque-nfl-acao-de-gracas",
   "titulo": "🦃 Feriado nos EUA é dia de NFL: são 4 jogos entre hoje e amanhã (horário de Brasília).",
   "ultimo": {
-   "alcance": 0,
-   "visualizacoes": 0,
+   "alcance": 1,
+   "visualizacoes": 1,
    "curtidas": 0,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-11-27T09:43:33+00:00"
+   "em": "2026-11-29T09:43:39+00:00"
   },
   "fotos": {
    "d1": {
@@ -1683,6 +2121,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-11-27T09:43:33+00:00"
+   },
+   "d3": {
+    "alcance": 1,
+    "visualizacoes": 1,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-11-29T09:43:39+00:00"
    }
   }
  },
@@ -1701,13 +2149,18 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-27T09:43:54+00:00"
+   "em": "2026-11-29T09:44:00+00:00"
   },
   "fotos": {
    "d1": {
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-11-27T09:43:54+00:00"
+   },
+   "d3": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-11-29T09:44:00+00:00"
    }
   }
  },
@@ -1731,7 +2184,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-11-27T09:43:33+00:00"
+   "em": "2026-11-29T09:43:39+00:00"
   },
   "fotos": {
    "d1": {
@@ -1743,6 +2196,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-11-27T09:43:33+00:00"
+   },
+   "d3": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-11-29T09:43:39+00:00"
    }
   }
  },
@@ -1761,13 +2224,18 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-27T09:43:54+00:00"
+   "em": "2026-11-29T09:44:00+00:00"
   },
   "fotos": {
    "d1": {
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-11-27T09:43:54+00:00"
+   },
+   "d3": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-11-29T09:44:00+00:00"
    }
   }
  },
@@ -1791,7 +2259,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-11-27T09:43:34+00:00"
+   "em": "2026-11-29T09:43:40+00:00"
   },
   "fotos": {
    "d1": {
@@ -1803,6 +2271,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-11-27T09:43:34+00:00"
+   },
+   "d3": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-11-29T09:43:40+00:00"
    }
   }
  },
@@ -1821,13 +2299,18 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-27T09:43:55+00:00"
+   "em": "2026-11-29T09:44:01+00:00"
   },
   "fotos": {
    "d1": {
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-11-27T09:43:55+00:00"
+   },
+   "d3": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-11-29T09:44:01+00:00"
    }
   }
  },
@@ -2070,7 +2553,7 @@
    "visualizacoes": 2,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d1": {
@@ -2728,7 +3211,7 @@
    "visualizacoes": 1,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d1": {
@@ -3775,7 +4258,7 @@
    "visualizacoes": 4,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d1": {
@@ -4791,13 +5274,13 @@
   "titulo": "🍿 O que você vai assistir neste fim de semana?",
   "ultimo": {
    "alcance": 0,
-   "visualizacoes": 0,
+   "visualizacoes": 1,
    "curtidas": 0,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-11-25T09:43:42+00:00"
+   "em": "2026-11-29T09:43:40+00:00"
   },
   "fotos": {
    "d1": {
@@ -4819,6 +5302,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-11-25T09:43:42+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 1,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-11-29T09:43:40+00:00"
    }
   }
  },
@@ -4837,7 +5330,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-25T09:43:58+00:00"
+   "em": "2026-11-29T09:44:08+00:00"
   },
   "fotos": {
    "d1": {
@@ -4849,6 +5342,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-11-25T09:43:58+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-11-29T09:44:08+00:00"
    }
   }
  },
@@ -4872,7 +5370,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-11-24T20:16:57+00:00"
+   "em": "2026-11-29T09:43:40+00:00"
   },
   "fotos": {
    "d1": {
@@ -4894,6 +5392,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-11-24T20:16:57+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-11-29T09:43:40+00:00"
    }
   }
  },
@@ -4912,7 +5420,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-24T20:17:22+00:00"
+   "em": "2026-11-29T09:44:09+00:00"
   },
   "fotos": {
    "d1": {
@@ -4924,6 +5432,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-11-24T20:17:22+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-11-29T09:44:09+00:00"
    }
   }
  },
@@ -4947,7 +5460,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-11-24T20:16:58+00:00"
+   "em": "2026-11-29T09:43:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -4969,6 +5482,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-11-24T20:16:58+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-11-29T09:43:41+00:00"
    }
   }
  },
@@ -4987,7 +5510,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-24T20:17:23+00:00"
+   "em": "2026-11-29T09:44:09+00:00"
   },
   "fotos": {
    "d1": {
@@ -4999,6 +5522,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-11-24T20:17:23+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-11-29T09:44:09+00:00"
    }
   }
  },
@@ -5692,7 +6220,7 @@
    "visualizacoes": 8,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d1": {
@@ -7447,7 +7975,7 @@
    "visualizacoes": 2,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d1": {
@@ -7484,7 +8012,7 @@
    "visualizacoes": 50,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d1": {
@@ -8697,7 +9225,7 @@
    "visualizacoes": 17,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d1": {
@@ -9430,10 +9958,10 @@
   "titulo": "Did America Create ISIS? The Two 2003 Orders and What Came Next",
   "idioma": "en",
   "ultimo": {
-   "visualizacoes": 6,
+   "visualizacoes": 7,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d3": {
@@ -9464,7 +9992,7 @@
    "visualizacoes": 63,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d3": {
@@ -10422,7 +10950,7 @@
    "visualizacoes": 13,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d3": {
@@ -10453,7 +10981,7 @@
    "visualizacoes": 44,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d3": {
@@ -10975,7 +11503,7 @@
    "visualizacoes": 414,
    "curtidas": 7,
    "comentarios": 2,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d3": {
@@ -11708,7 +12236,7 @@
    "visualizacoes": 39,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d3": {
@@ -12409,7 +12937,7 @@
    "visualizacoes": 16,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d7": {
@@ -12806,7 +13334,7 @@
    "visualizacoes": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d7": {
@@ -12831,7 +13359,7 @@
    "visualizacoes": 4,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d7": {
@@ -13288,7 +13816,7 @@
    "visualizacoes": 74,
    "curtidas": 5,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d7": {
@@ -13313,7 +13841,7 @@
    "visualizacoes": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d7": {
@@ -13950,7 +14478,7 @@
    "visualizacoes": 7,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d7": {
@@ -13975,7 +14503,7 @@
    "visualizacoes": 43,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d7": {
@@ -14744,7 +15272,7 @@
    "visualizacoes": 5,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d7": {
@@ -14769,7 +15297,7 @@
    "visualizacoes": 40,
    "curtidas": 1,
    "comentarios": 1,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d7": {
@@ -16464,7 +16992,7 @@
    "visualizacoes": 298,
    "curtidas": 10,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d7": {
@@ -17451,7 +17979,7 @@
    "visualizacoes": 9,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d7": {
@@ -18028,7 +18556,7 @@
    "visualizacoes": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d7": {
@@ -18341,7 +18869,7 @@
    "visualizacoes": 10,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d7": {
@@ -18930,7 +19458,7 @@
    "visualizacoes": 149,
    "curtidas": 4,
    "comentarios": 0,
-   "em": "2026-11-28T17:42:49+00:00"
+   "em": "2026-11-29T09:45:12+00:00"
   },
   "fotos": {
    "d7": {
