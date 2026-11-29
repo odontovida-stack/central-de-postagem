@@ -1,0 +1,111 @@
+[
+ {
+  "tipo": "capa",
+  "titulo": "A U.S. aircraft just disabled a ship leaving Iran",
+  "sub": "The Navy has fought in these waters before",
+  "px": 112,
+  "stamp": "FILE #021",
+  "stamp_top": 150,
+  "file": "021"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "GULF OF OMAN · NOV. 26, 2026",
+  "valor": "Pacific Archer",
+  "px": 170,
+  "texto": "Bulk carrier out of Bandar Abbas. Struck at the stern, engines disabled, crew unharmed.",
+  "fonte": "U.S. Central Command, via Maritime Executive, Nov. 27, 2026",
+  "file": "021"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "U.S. blockade of Iranian ports, since July",
+  "itens": [
+   [
+    "DISABLED",
+    "6",
+    "ships that tried to run it"
+   ],
+   [
+    "TURNED BACK",
+    "158",
+    "ships that complied"
+   ]
+  ],
+  "px": 140,
+  "fonte": "U.S. Central Command, via Maritime Executive and Iran International, Nov. 27, 2026",
+  "file": "021"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "IT HAPPENED BEFORE",
+  "titulo": "1987: the Tanker War.",
+  "file": "021"
+ },
+ {
+  "tipo": "linha",
+  "titulo": "The U.S. Navy in the Gulf, 1987–88",
+  "marcos": [
+   [
+    "JUL 1987",
+    "Escorts for Kuwaiti tankers under the U.S. flag"
+   ],
+   [
+    "JUL 24, 1987",
+    "The tanker Bridgeton hits a mine"
+   ],
+   [
+    "APR 14, 1988",
+    "USS Samuel B. Roberts hits a mine"
+   ],
+   [
+    "APR 18, 1988",
+    "Operation Praying Mantis"
+   ]
+  ],
+  "fonte": "Naval History and Heritage Command; Just Security",
+  "file": "021"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "USS SAMUEL B. ROBERTS · APRIL 14, 1988",
+  "valor": "10 sailors",
+  "px": 220,
+  "texto": "injured when a mine tore into the frigate. Four days later, the Navy struck back.",
+  "fonte": "Naval History and Heritage Command, H-Gram 018",
+  "file": "021"
+ },
+ {
+  "tipo": "lista",
+  "titulo": "Operation Praying Mantis, April 18, 1988",
+  "itens": [
+   "Two Iranian surveillance platforms destroyed",
+   "Two Iranian ships sunk, a third badly damaged",
+   "Largest U.S. Navy surface action since World War II"
+  ],
+  "fonte": "Naval History and Heritage Command",
+  "file": "021"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "LOWRY v. REAGAN · 1987",
+  "valor": "110",
+  "px": 260,
+  "texto": "House members sued over the 60-day war clock. The court dismissed the case.",
+  "fonte": "Just Security; Lowry v. Reagan, 676 F. Supp. 333 (D.D.C. 1987)",
+  "file": "021"
+ },
+ {
+  "tipo": "citacao",
+  "texto": "The reports did not specify under which provision of the Resolution it was reporting.",
+  "autor": "Just Security, on the White House's 1987–88 War Powers reports",
+  "px": 58,
+  "file": "021"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "FULL FILE ON THE CHANNEL",
+  "titulo": "Congress, the 60-day clock and Iran.",
+  "file": "021"
+ }
+]
