@@ -358,6 +358,53 @@ def frente(conta, card):
     return moldura(miolo, card)
 
 
+def campeao(conta, card):
+    """Post especial de CAMPEÃO (pedido do Luiz em 29/11/2026): sempre que um time ou atleta for campeão.
+    Sem escudo, logo ou foto: o campeão aparece pelo selo (sigla nas cores de config/times.json) e por faixas nas cores dele.
+    card: {"tipo": "campeao", "pilula": "CAMPEÃO", "chamada": "LIBERTADORES 2026", "time": "Flamengo",
+           "sigla"?: "FLA", "cores"?: ["#C8102E", "#000000"],   # para atleta/seleção fora de config/times.json
+           "titulo": "Flamengo é campeão", "numero"?: "4º", "numero_rotulo"?: "título da Libertadores",
+           "decisao"?: "Final: Flamengo 2 × 1 Palmeiras", "caixas"?: [["Campanha", "9V 3E 1D"], ...] (até 4),
+           "nota"?, "fonte", "cta"}"""
+    cor = PAGINAS[conta]["cor"]
+    times = json.loads(TIMES_ARQ.read_text(encoding="utf-8")) if TIMES_ARQ.exists() else {}
+    t = times.get(card.get("time", ""), {}) if isinstance(times, dict) else {}
+    cores = card.get("cores") or t.get("cores") or [cor, FG]
+    c1, c2 = (cores + [FG])[:2]
+    if card.get("cores") or card.get("sigla"):
+        sig = card.get("sigla") or "".join(ch for ch in card.get("time", "").upper() if ch.isalpha())[:3]
+        selo_html = (f'<span style="flex-shrink: 0; width: 230px; height: 230px; border-radius: 50%; background: {c1}; border: 16px solid {c2}; box-shadow: 0 0 0 6px {LINE}; '
+                     f'display: flex; align-items: center; justify-content: center; font-family: \'Barlow Condensed\', sans-serif; font-weight: 800; font-size: 84px; color: {card.get("texto", "#FFFFFF")}">{e(sig)}</span>')
+    else:
+        selo_html = selo(card.get("time", ""), cor, 230)
+    faixas = (f'<div style="display: flex; height: 14px; border-radius: 7px; overflow: hidden"><span style="flex: 2; background: {c1}"></span>'
+              f'<span style="flex: 2; background: {cor}"></span></div>')
+    num = ""
+    if card.get("numero"):
+        num = (f'<div style="display: flex; align-items: baseline; gap: 18px"><span style="font-family: \'Barlow Condensed\', sans-serif; font-weight: 800; font-size: 150px; line-height: .85; color: {cor}">{e(card["numero"])}</span>'
+               f'<span style="font-family: \'Barlow Condensed\', sans-serif; font-weight: 700; font-size: 46px; line-height: 1; text-transform: uppercase">{e(card.get("numero_rotulo", ""))}</span></div>')
+    tam = card.get("titulo_px") or (118 if len(card["titulo"]) <= 22 else 96 if len(card["titulo"]) <= 32 else 80)
+    dec = (f'<div style="background: {cor}; color: {BG}; border-radius: 18px; padding: 16px 26px; font-family: \'Barlow Condensed\', sans-serif; font-weight: 800; font-size: 46px; text-align: center">'
+           f'{e(card["decisao"])}</div>') if card.get("decisao") else ""
+    caixas = ""
+    if card.get("caixas"):
+        cx = "".join(f'<div style="background: {CARD}; border-radius: 18px; padding: 18px 24px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 26px; color: {MUTED}">{e(a)}</span><span style="font-family: \'Barlow Condensed\', sans-serif; font-weight: 700; font-size: 42px; line-height: 1.05">{e(b)}</span></div>' for a, b in card["caixas"][:4])
+        caixas = f'<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">{cx}</div>'
+    nota = f'<span style="font-size: 26px; color: {MUTED}; line-height: 1.3">{e(card["nota"])}</span>' if card.get("nota") else ""
+    miolo = f'''{topo(conta, cor, card["pilula"], True)}
+<div style="flex-grow: 1; display: flex; flex-direction: column; justify-content: center; gap: 24px">
+<span style="font-weight: 700; font-size: 34px; letter-spacing: 0.14em; color: {cor}">🏆 {e(card["chamada"])}</span>
+<div style="display: flex; align-items: center; gap: 34px">{selo_html}
+<div style="display: flex; flex-direction: column; gap: 14px; min-width: 0"><h1 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: {tam}px; line-height: 0.9; text-transform: uppercase">{e(card["titulo"])}</h1>{num}</div></div>
+{faixas}
+{dec}
+{caixas}
+{nota}
+</div>
+{rodape(card["fonte"], card["cta"])}'''
+    return moldura(miolo, card)
+
+
 def duelo(conta, card):
     """Formato "Duelo" (pedido do Luiz em 23/11/2026): A vs B, um de cada lado, e o público escolhe nos comentários.
     Sem foto, marca, logo ou pôster: só os nomes em texto e uma cor por lado.
@@ -521,7 +568,7 @@ def main():
                     usadas_conta.add(sub["foto"])
                     fotos_post.append(sub["foto"])
             for i, sub in enumerate(subcards, 1):
-                htm = {"agenda": agenda, "placar": placar, "destaque": destaque, "pergunta": pergunta, "texto": texto, "seguir": seguir, "grade": grade, "frente": frente, "duelo": duelo}[sub["tipo"]](conta, sub)
+                htm = {"agenda": agenda, "placar": placar, "destaque": destaque, "pergunta": pergunta, "texto": texto, "seguir": seguir, "grade": grade, "frente": frente, "duelo": duelo, "campeao": campeao}[sub["tipo"]](conta, sub)
                 arq = f"{i:02d}.jpg"
                 img = pasta / (f"{nome}-{arq}" if previa else arq)
                 trabalhos.append((htm, img))

@@ -161,6 +161,19 @@ Para resultados, o card `placar` agrupa os jogos por competição e mostra o sel
 - Cabem até 8 jogos por card. O vencedor fica em branco e o perdedor em cinza.
 - **Mata-mata (corrigido em 09/11/2026, pedido do Luiz):** quando o jogo foi para os pênaltis ou decidiu uma vaga no agregado, acrescente `"pc"` e `"pf"` (gols nos pênaltis da casa e de fora) e `"avanca": "casa"` ou `"fora"` (quem se classificou). Quem avança fica em branco, mesmo que tenha perdido o jogo, e o card mostra embaixo, na cor da página, "Pênaltis: 4 × 5 · Palmeiras avança". Exemplo: `{"casa": "Vasco", "gc": 2, "fora": "Palmeiras", "gf": 1, "pc": 4, "pf": 5, "avanca": "fora"}`. Sem pênaltis mas com classificação no agregado, use só `"avanca"` (e, se quiser, `"avanca_txt": "Palmeiras avança no agregado (3 × 2)"`). Nunca deixe quem se classificou em cinza.
 
+### Post especial de CAMPEÃO (tipo `campeao`, pedido do Luiz em 29/11/2026)
+
+**Regra:** sempre que um time, seleção ou atleta for campeão de uma competição que a página cobre, sai um post especial de CAMPEÃO. Isso vale para final de campeonato, título matemático, cinturão, GP que decide o título, 500 Milhas, prova de 24 horas, final de tênis e medalha de ouro de brasileiro em Mundial ou Olimpíada. Futebol de clubes vai no @jogosnatela; os outros esportes, no @esportesnatela.
+- **Prioridade:** o post de CAMPEÃO substitui a "NOTÍCIA DO DIA" do tipo CAMPEÃO e **não conta** no limite de 4 posts por página por dia. Nunca deixe um título grande sem post.
+- **Quando:** até 2 horas depois do fim da decisão. Se a decisão terminar depois das 23h, o post sai às 08:00 do dia seguinte. A tarefa "Posts do dia" faz os títulos decididos no dia anterior. Para títulos grandes (Brasileirão, Libertadores, Copa do Brasil, Champions, Seleção, F1, NBA, NFL, UFC com brasileiro), o horário é 08:00 do dia seguinte, se ainda não houver post.
+- **Formato:** carrossel com sufixo `campeao`:
+  1. card `campeao`: pílula "CAMPEÃO", chamada "<COMPETIÇÃO ANO>", `time` (nome igual ao de `config/times.json`; para atleta ou seleção fora da lista, informe `sigla` e `cores`), título "<Time> é campeão", `numero` + `numero_rotulo` ("4º" + "título da Libertadores"), `decisao` ("Final: A 2 × 1 B") e até 4 `caixas` (campanha, artilheiro ou destaque, técnico, jejum ou recorde);
+  2. card `texto` "COMO FOI A CAMPANHA", com 3 ou 4 tópicos de fatos confirmados;
+  3. card `pergunta`: "Quem foi o melhor do título?" (2 a 4 opções).
+- **Legenda:** 1ª linha "🏆 <TIME> É CAMPEÃO <da competição>!", o placar ou resultado, o número de títulos, 2 ou 3 linhas da campanha, "💬 Comente 🏆 se você torceu", "📤 Mande para quem torce com você", "Siga @<página>…" e 4 a 6 hashtags.
+- **Regras:** todo número (títulos, campanha, artilharia) é conferido em 2 fontes (site oficial da liga ou federação + grande veículo). Nada de escudo, logo, troféu com marca ou foto de atleta: o campeão aparece só pelo selo e pelas cores. Tom de parabéns, sem provocar o rival.
+- **Aprovação:** como os outros posts PARA APROVAR. No modo férias, sai sozinho.
+
 ## Fotos e engajamento (combinado em 29/10/2026)
 
 **Rodízio de fotos (15/11/2026):** para o fundo não ficar repetido, o gerador troca sozinho a foto quando ela é de um grupo de `config/fotos_grupos.json` (estreia, games, shows) e apareceu nos últimos 6 posts da página. No card dá para pedir `"foto": "grupo:estreia"` para ele escolher a foto do grupo usada há mais tempo. A foto `streaming-sofa` (pessoa identificável) não é mais usada: é sempre trocada por uma do grupo estreia. Cada post.json guarda em `"fotos"` as fotos usadas.
