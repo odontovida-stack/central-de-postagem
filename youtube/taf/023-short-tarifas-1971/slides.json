@@ -1,0 +1,130 @@
+[
+ {
+  "tipo": "capa",
+  "titulo": "14 economies. One tariff proposal.",
+  "sub": "America tried something like it in 1971",
+  "px": 124,
+  "stamp": "FILE #023",
+  "stamp_top": 150,
+  "file": "023"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "PROPOSED SECTION 301 TARIFFS · NOV. 25, 2026",
+  "valor": "14 economies",
+  "px": 200,
+  "texto": "Japan, the EU, China, India, Vietnam, Korea, Taiwan and seven more",
+  "fonte": "USTR, via Holland & Knight and KPMG, Nov. 2026",
+  "file": "023"
+ },
+ {
+  "tipo": "barras",
+  "titulo": "Proposed top rates, selected economies",
+  "barras": [
+   [
+    "Vietnam",
+    35,
+    "up to 35%"
+   ],
+   [
+    "India",
+    25,
+    "up to 25%"
+   ],
+   [
+    "China",
+    20,
+    "up to 20%"
+   ],
+   [
+    "Singapore",
+    20,
+    "up to 20%"
+   ],
+   [
+    "Indonesia",
+    18,
+    "up to 18%"
+   ],
+   [
+    "EU, Japan",
+    15,
+    "up to 15%"
+   ]
+  ],
+  "fonte": "USTR proposal, via Holland & Knight, Nov. 2026",
+  "file": "023"
+ },
+ {
+  "tipo": "linha",
+  "titulo": "Where the proposal stands",
+  "marcos": [
+   [
+    "MAR 11",
+    "Investigations open"
+   ],
+   [
+    "NOV 25",
+    "Tariffs proposed"
+   ],
+   [
+    "JAN 5, 2027",
+    "Comments due"
+   ],
+   [
+    "JAN 25, 2027",
+    "Public hearings begin"
+   ]
+  ],
+  "fonte": "Holland & Knight, Nov. 2026",
+  "file": "023"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "SUPREME COURT · FEBRUARY 2026",
+  "valor": "Struck down",
+  "px": 220,
+  "texto": "the earlier emergency-law tariffs. The new ones would largely replace them.",
+  "fonte": "Holland & Knight, Nov. 2026",
+  "file": "023"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "IT HAPPENED BEFORE",
+  "titulo": "August 15, 1971.",
+  "file": "023"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "NIXON'S IMPORT SURCHARGE · AUG. 15, 1971",
+  "valor": "+10%",
+  "px": 280,
+  "texto": "on all dutiable imports, to push trading partners to revalue",
+  "fonte": "U.S. State Department, Office of the Historian",
+  "file": "023"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "SMITHSONIAN AGREEMENT · DEC. 1971",
+  "valor": "4 months",
+  "px": 240,
+  "texto": "New exchange rates, and the surcharge was lifted",
+  "fonte": "Douglas Irwin, NBER Working Paper 17749; Nixon remarks, Dec. 18, 1971",
+  "file": "023"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "TRADE ACT OF 1974 · SIGNED JAN. 3, 1975",
+  "valor": "Section 301",
+  "px": 220,
+  "texto": "Authority to retaliate against unfair trading practices",
+  "fonte": "FRUS 1969–1976, Vol. XXXI, Doc. 223; Ford remarks, Jan. 3, 1975",
+  "file": "023"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "THE AMERICAN FILE",
+  "titulo": "14 economies. One tariff proposal.",
+  "file": "023"
+ }
+]
