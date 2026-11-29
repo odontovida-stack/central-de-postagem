@@ -1,29 +1,32 @@
 {
- "canal": "taf",
- "formato": "short",
- "status": "aprovado",
- "titulo": "The U.S. just proposed tariffs on 14 economies. Nixon tried something like it in 1971. #shorts",
- "quando": "2026-12-04T12:00:00-03:00",
- "tags": [
-  "tariffs",
-  "section 301",
-  "trade act of 1974",
-  "nixon shock",
-  "import surcharge",
-  "trade policy",
-  "economy",
-  "1971",
-  "the american file",
-  "shorts"
- ],
- "categoria": "27",
- "idioma": "en",
- "voz": "cCYjmrGZaI86GUJ7F2Nn",
- "modelo": "eleven_multilingual_v2",
- "ajustes_voz": {
-  "stability": 0.45,
-  "similarity_boost": 0.8,
-  "style": 0.2
- },
- "_como_aprovar": "Short semanal (notícia da semana + paralelo histórico), montado pelo Craudio em 29/11/2026. Sem vídeo longo relacionado: termina em loop. Ao fazer merge, o robô narra, monta e agenda para 'quando'."
+  "canal": "taf",
+  "formato": "short",
+  "status": "agendado",
+  "titulo": "The U.S. just proposed tariffs on 14 economies. Nixon tried something like it in 1971. #shorts",
+  "quando": "2026-12-04T12:00:00-03:00",
+  "tags": [
+    "tariffs",
+    "section 301",
+    "trade act of 1974",
+    "nixon shock",
+    "import surcharge",
+    "trade policy",
+    "economy",
+    "1971",
+    "the american file",
+    "shorts"
+  ],
+  "categoria": "27",
+  "idioma": "en",
+  "voz": "cCYjmrGZaI86GUJ7F2Nn",
+  "modelo": "eleven_multilingual_v2",
+  "ajustes_voz": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.2
+  },
+  "_como_aprovar": "Short semanal (notícia da semana + paralelo histórico), montado pelo Craudio em 29/11/2026. Sem vídeo longo relacionado: termina em loop. Ao fazer merge, o robô narra, monta e agenda para 'quando'.",
+  "video_id": "bOnnTEP_SK8",
+  "short_id": "bOnnTEP_SK8",
+  "meta_hash": "1309b6401f394fd8"
 }
