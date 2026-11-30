@@ -1,0 +1,377 @@
+{
+ "dia": "30/11/2026",
+ "apurado_em": "2026-11-30",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-11-30T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de segunda-feira, 30/11, com horários de Brasília e onde assistir",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Segunda-feira, 30/11",
+      "linhas": [
+       {
+        "hora": "10h00",
+        "esporte": "futebol",
+        "competicao": "Copa do Mundo Sub-17 · 16 avos",
+        "jogo": "Brasil x Moçambique",
+        "canal": "CazéTV · sportv2",
+        "gratis": true
+       },
+       {
+        "hora": "10h00",
+        "esporte": "outros",
+        "competicao": "Libertadores de Areia",
+        "jogo": "C.A. Argentino x Juventus",
+        "canal": "sportv3 · UOL"
+       },
+       {
+        "hora": "13h30",
+        "esporte": "volei",
+        "competicao": "Campeonato Polonês",
+        "jogo": "Resovia x GKS Katowice",
+        "canal": "VBTV"
+       },
+       {
+        "hora": "14h20",
+        "esporte": "tenis",
+        "competicao": "Challenger de Temuco",
+        "jogo": "Breno Braga x Maxime Janvier",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "14h20",
+        "esporte": "tenis",
+        "competicao": "WTA 125 de Quito",
+        "jogo": "Carol Meligeni x Teixidó",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "14h30",
+        "esporte": "futebol",
+        "competicao": "Serie A (Itália)",
+        "jogo": "Lecce x Atalanta",
+        "canal": "YouTube ESPN · Disney+",
+        "gratis": true
+       },
+       {
+        "hora": "15h00",
+        "esporte": "futebol",
+        "competicao": "Campeonato Turco",
+        "jogo": "Beşiktaş x Galatasaray",
+        "canal": "ESPN 4 · Disney+"
+       },
+       {
+        "hora": "16h30",
+        "esporte": "volei",
+        "competicao": "Campeonato Polonês",
+        "jogo": "Projekt Warszawa x Trefl",
+        "canal": "VBTV"
+       },
+       {
+        "hora": "16h45",
+        "esporte": "futebol",
+        "competicao": "Serie A (Itália)",
+        "jogo": "Cagliari x Milan",
+        "canal": "CazéTV · Disney+",
+        "gratis": true
+       },
+       {
+        "hora": "17h00",
+        "esporte": "outros",
+        "competicao": "Pan-Americano de Tiro",
+        "jogo": "Final da fossa olímpica mista",
+        "canal": "a confirmar"
+       }
+      ],
+      "fonte": "Conferido em 30/11 à 1h · Antenados na TV, Olimpíada Todo Dia, WebVôlei, Mantos do Futebol",
+      "cta": "Arraste →",
+      "alt": "Agenda de segunda-feira, 30/11, parte 1 de 3: Brasil x Moçambique às 10h00 (Copa do Mundo Sub-17 · 16 avos, CazéTV · sportv2, grátis); C.A. Argentino x Juventus às 10h00 (Libertadores de Areia, sportv3 · UOL); Resovia x GKS Katowice às 13h30 (Campeonato Polonês, VBTV); Breno Braga x Maxime Janvier às 14h20 (Challenger de Temuco, a confirmar); Carol Meligeni x Teixidó às 14h20 (WTA 125 de Quito, a confirmar); Lecce x Atalanta às 14h30 (Serie A (Itália), YouTube ESPN · Disney+, grátis); Beşiktaş x Galatasaray às 15h00 (Campeonato Turco, ESPN 4 · Disney+); Projekt Warszawa x Trefl às 16h30 (Campeonato Polonês, VBTV); Cagliari x Milan às 16h45 (Serie A (Itália), CazéTV · Disney+, grátis); Final da fossa olímpica mista às 17h00 (Pan-Americano de Tiro, a confirmar)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "2/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Segunda-feira, 30/11",
+      "linhas": [
+       {
+        "hora": "17h15",
+        "esporte": "futebol",
+        "competicao": "Liga Portugal",
+        "jogo": "Benfica x Famalicão",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "18h30",
+        "esporte": "volei",
+        "competicao": "Superliga Feminina",
+        "jogo": "Fluminense x Pinheiros",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "19h40",
+        "esporte": "basquete",
+        "competicao": "Eliminatórias da Copa",
+        "jogo": "Chile x Rep. Dominicana",
+        "canal": "DAZN"
+       },
+       {
+        "hora": "20h00",
+        "esporte": "futebol",
+        "competicao": "Paulista Sub-20 · Final",
+        "jogo": "Palmeiras x Corinthians",
+        "canal": "TNT · YouTube TNT Sports",
+        "gratis": true
+       },
+       {
+        "hora": "20h00",
+        "esporte": "outros",
+        "competicao": "Paulista de Futsal · Final",
+        "jogo": "Corinthians x Magnus",
+        "canal": "FPFS TV no YouTube",
+        "gratis": true
+       },
+       {
+        "hora": "20h00",
+        "esporte": "outros",
+        "competicao": "Libertadores de Areia",
+        "jogo": "Hamacas x Vasco",
+        "canal": "sportv · UOL"
+       },
+       {
+        "hora": "20h10",
+        "esporte": "basquete",
+        "competicao": "Eliminatórias da Copa",
+        "jogo": "Brasil x México",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "21h00",
+        "esporte": "futebol",
+        "competicao": "Copinha Feminina",
+        "jogo": "Palmeiras x Flamengo",
+        "canal": "TV Brasil · YouTube Paulistão",
+        "gratis": true
+       },
+       {
+        "hora": "21h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Wizards x Hornets",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Nuggets x Pistons",
+        "canal": "NBA League Pass"
+       }
+      ],
+      "fonte": "Conferido em 30/11 à 1h · Antenados na TV, Olimpíada Todo Dia, WebVôlei, Mantos do Futebol",
+      "cta": "Arraste →",
+      "alt": "Agenda de segunda-feira, 30/11, parte 2 de 3: Benfica x Famalicão às 17h15 (Liga Portugal, ESPN · Disney+); Fluminense x Pinheiros às 18h30 (Superliga Feminina, sportv2); Chile x Rep. Dominicana às 19h40 (Eliminatórias da Copa, DAZN); Palmeiras x Corinthians às 20h00 (Paulista Sub-20 · Final, TNT · YouTube TNT Sports, grátis); Corinthians x Magnus às 20h00 (Paulista de Futsal · Final, FPFS TV no YouTube, grátis); Hamacas x Vasco às 20h00 (Libertadores de Areia, sportv · UOL); Brasil x México às 20h10 (Eliminatórias da Copa, CazéTV, grátis); Palmeiras x Flamengo às 21h00 (Copinha Feminina, TV Brasil · YouTube Paulistão, grátis); Wizards x Hornets às 21h00 (NBA, NBA League Pass); Nuggets x Pistons às 21h00 (NBA, NBA League Pass)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "3/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Segunda-feira, 30/11",
+      "linhas": [
+       {
+        "hora": "21h30",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Lakers x Rockets",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "21h30",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Thunder x Nets",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "22h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Celtics x Mavericks",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "22h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Spurs x Bucks",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "22h10",
+        "esporte": "basquete",
+        "competicao": "Eliminatórias da Copa",
+        "jogo": "Colômbia x Estados Unidos",
+        "canal": "DAZN"
+       },
+       {
+        "hora": "22h15",
+        "esporte": "nfl",
+        "competicao": "Monday Night Football",
+        "jogo": "Buccaneers x Panthers",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "23h21",
+        "esporte": "natacao",
+        "competicao": "Mundial de Piscina Curta",
+        "jogo": "Eliminatórias com brasileiros",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "01h00",
+        "esporte": "outros",
+        "competicao": "Copa Mundial Mista Tênis de Mesa",
+        "jogo": "Brasil x Croácia",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "01h00",
+        "esporte": "outros",
+        "competicao": "Mundial Juvenil de Goalball",
+        "jogo": "Brasil x EUA (feminino)",
+        "canal": "a confirmar"
+       }
+      ],
+      "fonte": "Conferido em 30/11 à 1h · Antenados na TV, Olimpíada Todo Dia, WebVôlei, Mantos do Futebol",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de segunda-feira, 30/11, parte 3 de 3: Lakers x Rockets às 21h30 (NBA, ESPN · Disney+); Thunder x Nets às 21h30 (NBA, NBA League Pass); Celtics x Mavericks às 22h00 (NBA, NBA League Pass); Spurs x Bucks às 22h00 (NBA, NBA League Pass); Colômbia x Estados Unidos às 22h10 (Eliminatórias da Copa, DAZN); Buccaneers x Panthers às 22h15 (Monday Night Football, ESPN 2); Eliminatórias com brasileiros às 23h21 (Mundial de Piscina Curta, a confirmar); Brasil x Croácia às 01h00 (Copa Mundial Mista Tênis de Mesa, a confirmar); Brasil x EUA (feminino) às 01h00 (Mundial Juvenil de Goalball, a confirmar)"
+     }
+    ],
+    "legenda": "📺 Agenda esportiva de segunda-feira, 30/11 (horário de Brasília)\n\n🏀 Brasil x México · Eliminatórias da Copa de basquete, no Ibirapuera · 20h10 · CazéTV 🆓\n⚽ Brasil x Moçambique · 16 avos da Copa do Mundo Sub-17 · 10h · CazéTV 🆓\n🏐 Fluminense x Pinheiros · Superliga Feminina · 18h30 · sportv2\n🏈 Buccaneers x Panthers · Monday Night Football · 22h15 · ESPN 2\n🏀 Lakers x Rockets · NBA · 21h30 · ESPN e Disney+\n\n🆓 = transmissão grátis (7 eventos hoje)\n📌 Salve para consultar durante o dia\n📤 Mande para quem vê esporte com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para a agenda completa de todos os esportes, todo dia.\n\n#agendaesportiva #ondeassistir #basquete #nba #nfl #superliga #esportesnatela"
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-11-30T07:30:00-03:00",
+    "alt": "Resultados de domingo e jogos de segunda-feira, 30/11, com horários de Brasília e onde assistir",
+    "cards": [
+     {
+      "tipo": "placar",
+      "pilula": "DOM 29/11",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {
+        "competicao": "Brasileirão · 37ª rodada",
+        "jogos": [
+         {
+          "casa": "Coritiba",
+          "gc": 2,
+          "fora": "Flamengo",
+          "gf": 2
+         },
+         {
+          "casa": "Vitória",
+          "gc": 2,
+          "fora": "Santos",
+          "gf": 3
+         },
+         {
+          "casa": "Corinthians",
+          "gc": 3,
+          "fora": "Grêmio",
+          "gf": 1
+         },
+         {
+          "casa": "Mirassol",
+          "gc": 3,
+          "fora": "Athletico-PR",
+          "gf": 0
+         },
+         {
+          "casa": "Internacional",
+          "gc": 1,
+          "fora": "Bragantino",
+          "gf": 0
+         },
+         {
+          "casa": "Atlético-MG",
+          "gc": 0,
+          "fora": "Vasco",
+          "gf": 2
+         }
+        ]
+       }
+      ],
+      "destaque": "Corinthians 3 × 1 Grêmio, que segue no Z4",
+      "destaque_rotulo": "DESTAQUE",
+      "fonte": "Conferido em 30/11 à 1h · Terra, Gazeta Esportiva, Metrópoles, VAVEL, Sky Sports",
+      "cta": "Arraste →",
+      "alt": "Resultados de domingo, 29/11. Brasileirão, 37ª rodada: Coritiba 2 x 2 Flamengo; Vitória 2 x 3 Santos; Corinthians 3 x 1 Grêmio; Mirassol 3 x 0 Athletico-PR; Internacional 1 x 0 Bragantino; Atlético-MG 0 x 2 Vasco. Destaque: o Corinthians venceu o Grêmio por 3 a 1, e o Grêmio segue na zona de rebaixamento a uma rodada do fim"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "SEG 30/11",
+      "chamada": "JOGOS DE HOJE · HORÁRIO DE BRASÍLIA",
+      "titulo": "Onde assistir",
+      "itens": [
+       {
+        "data": "30/11",
+        "sub": "SEG · 10h",
+        "titulo": "Brasil x Moçambique",
+        "detalhe": "Copa do Mundo Sub-17, 16 avos · CazéTV, sportv2",
+        "destaque": true,
+        "gratis": true
+       },
+       {
+        "data": "30/11",
+        "sub": "SEG · 14h30",
+        "titulo": "Lecce x Atalanta",
+        "detalhe": "Serie A · ESPN no YouTube, Disney+",
+        "gratis": true
+       },
+       {
+        "data": "30/11",
+        "sub": "SEG · 15h",
+        "titulo": "Beşiktaş x Galatasaray",
+        "detalhe": "Turco, clássico · ESPN 4, Disney+"
+       },
+       {
+        "data": "30/11",
+        "sub": "SEG · 16h45",
+        "titulo": "Cagliari x Milan",
+        "detalhe": "Serie A · CazéTV, Disney+",
+        "gratis": true
+       },
+       {
+        "data": "30/11",
+        "sub": "SEG · 17h15",
+        "titulo": "Benfica x Famalicão",
+        "detalhe": "Liga Portugal · ESPN, Disney+"
+       },
+       {
+        "data": "30/11",
+        "sub": "SEG · 20h",
+        "titulo": "Palmeiras x Corinthians",
+        "detalhe": "Final do Paulista Sub-20 · TNT, YouTube",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 30/11 à 1h · Antenados na TV, Mantos do Futebol, Olimpíada Todo Dia",
+      "cta": "Salve e compartilhe",
+      "alt": "Jogos de segunda-feira, 30/11: jogo do dia Brasil x Moçambique às 10h, pelos 16 avos da Copa do Mundo Sub-17, grátis na CazéTV e também no sportv2; Lecce x Atalanta às 14h30, pela Serie A, grátis no YouTube da ESPN e no Disney+; Beşiktaş x Galatasaray às 15h, clássico do Campeonato Turco, na ESPN 4 e no Disney+; Cagliari x Milan às 16h45, pela Serie A, grátis na CazéTV e no Disney+; Benfica x Famalicão às 17h15, pela Liga Portugal, na ESPN e no Disney+; Palmeiras x Corinthians às 20h, final do Paulista Sub-20, na TNT e grátis no YouTube"
+     }
+    ],
+    "legenda": "🔥 Corinthians 3 x 1 Grêmio e o Z4 fica para a última rodada, com Grêmio e Inter dentro!\n\n⚫ Corinthians 3 x 1 Grêmio, na Neo Química Arena\n🐯 Mirassol 3 x 0 Athletico-PR, no Maião\n🔴 Internacional 1 x 0 Bragantino, no Beira-Rio\n⚪ Vitória 2 x 3 Santos: Neymar fez 2 no Barradão\n💢 Coritiba 2 x 2 Flamengo · Atlético-MG 0 x 2 Vasco\n🏴 Arsenal 2 x 2 Manchester City\n\n★ Jogo do dia: Brasil x Moçambique, 10h · Copa do Mundo Sub-17 · CazéTV 🆓\n⚽ Lecce x Atalanta, 14h30 · ESPN no YouTube 🆓\n⚽ Beşiktaş x Galatasaray, 15h · ESPN 4\n⚽ Cagliari x Milan, 16h45 · CazéTV 🆓\n⚽ Benfica x Famalicão, 17h15 · ESPN\n⚽ Palmeiras x Corinthians, 20h · final do Paulista Sub-20 · TNT e YouTube 🆓\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste futebol com você\n\nQual jogo você vai ver? 👇\nSiga @jogosnatela para os jogos do dia, todo dia.\n\n#brasileirao #futebol #ondeassistir #corinthians #gremio #seriea #jogosnatela"
+   }
+  ]
+ }
+}
