@@ -1,0 +1,359 @@
+{
+ "dia": "30/11/2026",
+ "apurado_em": "2026-11-30",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "campeao",
+    "quando": "2026-11-30T08:00:00-03:00",
+    "alt": "Campeão: a Itália venceu a Espanha por 2 a 1 na final da Copa Davis, em Bolonha, e conquistou o quinto título, o quarto seguido",
+    "cards": [
+     {
+      "tipo": "campeao",
+      "pilula": "CAMPEÃO",
+      "chamada": "COPA DAVIS 2026",
+      "time": "Itália",
+      "titulo": "Itália é campeã",
+      "numero": "5º",
+      "numero_rotulo": "título da Copa Davis",
+      "decisao": "Final: Itália 2 × 1 Espanha",
+      "caixas": [
+       [
+        "🔁 Sequência",
+        "4º título seguido"
+       ],
+       [
+        "🎾 Destaque",
+        "Musetti venceu 2 jogos"
+       ],
+       [
+        "📍 Final",
+        "Bolonha, Itália"
+       ],
+       [
+        "🏆 Títulos",
+        "1976, 2023, 24, 25 e 26"
+       ]
+      ],
+      "fonte": "Conferido em 30/11 à 1h · Gazeta Esportiva, A Bola",
+      "cta": "Arraste →",
+      "alt": "Itália campeã da Copa Davis 2026: venceu a Espanha por 2 a 1 na final, em Bolonha. É o quinto título, o quarto seguido: 1976, 2023, 2024, 2025 e 2026. Lorenzo Musetti venceu a simples e a dupla"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "CAMPEÃO",
+      "chamada": "COMO FOI A FINAL",
+      "titulo": "Decidida na dupla",
+      "topicos": [
+       "Musetti venceu Rafael Jodar: 6-7, 6-2 e 6-1",
+       "Alcaraz empatou contra Cobolli: 6-2 e 7-6",
+       "Na dupla, Musetti e Vavassori bateram Alcaraz e Granollers: 6-2 e 7-5"
+      ],
+      "fonte": "Conferido em 30/11 à 1h · Gazeta Esportiva, A Bola",
+      "cta": "Arraste →",
+      "alt": "Como foi a final: Musetti venceu Rafael Jodar por 6-7, 6-2 e 6-1; Alcaraz empatou ao vencer Cobolli por 6-2 e 7-6; na dupla decisiva, Musetti e Vavassori venceram Alcaraz e Granollers por 6-2 e 7-5"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "quadra-tenis",
+      "pilula": "SUA VEZ",
+      "chamada": "COPA DAVIS 2026",
+      "titulo": "Quem foi o melhor do título?",
+      "contexto": "Itália 2 × 1 Espanha, em Bolonha",
+      "opcoes": [
+       "Musetti",
+       "Vavassori",
+       "Cobolli",
+       "O time todo"
+      ],
+      "fonte": "Responda nos comentários",
+      "cta": "Responda A, B, C ou D",
+      "alt": "Pergunta: quem foi o melhor do título da Itália na Copa Davis? A: Musetti. B: Vavassori. C: Cobolli. D: o time todo"
+     }
+    ],
+    "legenda": "🏆 A ITÁLIA É CAMPEÃ DA COPA DAVIS, pelo 4º ano seguido!\n\n🇮🇹 Itália 2 x 1 Espanha, na final em Bolonha\n🎾 Musetti venceu Jodar (6-7, 6-2 e 6-1); Alcaraz empatou contra Cobolli (6-2 e 7-6)\n🤝 Na dupla decisiva, Musetti e Vavassori bateram Alcaraz e Granollers: 6-2 e 7-5\n🏆 5º título: 1976, 2023, 2024, 2025 e 2026\n\n💬 Comente 🏆 se você torceu\n📤 Mande para quem joga tênis com você\n\nQuem foi o melhor do título? A, B, C ou D 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: Gazeta Esportiva e A Bola.\n\n#copadavis #tenis #italia #musetti #esportesnatela"
+   },
+   {
+    "tipo": "carrossel",
+    "sufixo": "campeao-rugby",
+    "quando": "2026-11-30T09:00:00-03:00",
+    "alt": "Campeã: a França venceu a África do Sul por 40 a 34 em Twickenham e é a primeira campeã do Nations Championship de rúgbi",
+    "cards": [
+     {
+      "tipo": "campeao",
+      "pilula": "CAMPEÃO",
+      "chamada": "NATIONS CHAMPIONSHIP 2026",
+      "time": "França",
+      "titulo": "França é campeã",
+      "numero": "1ª",
+      "numero_rotulo": "campeã da história do torneio",
+      "decisao": "Final: França 40 × 34 África do Sul",
+      "caixas": [
+       [
+        "📍 Final",
+        "Twickenham, Londres"
+       ],
+       [
+        "🏉 Try do título",
+        "Attissogbe, no fim"
+       ],
+       [
+        "🥉 3º lugar",
+        "Nova Zelândia"
+       ],
+       [
+        "🆕 Torneio",
+        "1ª edição"
+       ]
+      ],
+      "fonte": "Conferido em 30/11 à 1h · All Blacks (site oficial), ESPN",
+      "cta": "Arraste →",
+      "alt": "França campeã do Nations Championship de rúgbi: venceu a África do Sul por 40 a 34 na final, em Twickenham, com try de Theo Attissogbe no fim. É a primeira campeã da história do torneio. A Nova Zelândia ficou em terceiro"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "CAMPEÃO",
+      "chamada": "COMO FOI A FINAL",
+      "titulo": "74 pontos em Twickenham",
+      "topicos": [
+       "França e África do Sul fizeram a 1ª final do torneio",
+       "Theo Attissogbe marcou o try do título no fim",
+       "Nova Zelândia 26 × 8 Inglaterra na disputa do 3º lugar"
+      ],
+      "fonte": "Conferido em 30/11 à 1h · All Blacks (site oficial), ESPN",
+      "cta": "Arraste →",
+      "alt": "Como foi a final: França e África do Sul fizeram a primeira final do Nations Championship; Theo Attissogbe marcou o try do título no fim; na disputa do terceiro lugar, a Nova Zelândia venceu a Inglaterra por 26 a 8"
+     },
+     {
+      "tipo": "pergunta",
+      "pilula": "SUA VEZ",
+      "chamada": "NATIONS CHAMPIONSHIP",
+      "titulo": "A França mereceu o título?",
+      "contexto": "França 40 × 34 África do Sul, em Twickenham",
+      "opcoes": [
+       "Sim, com sobra",
+       "Sim, no sufoco",
+       "Não, era dos Springboks"
+      ],
+      "fonte": "Responda nos comentários",
+      "cta": "Responda A, B ou C",
+      "alt": "Pergunta: a França mereceu o título do Nations Championship? A: sim, com sobra. B: sim, no sufoco. C: não, era da África do Sul"
+     }
+    ],
+    "legenda": "🏆 A FRANÇA É CAMPEÃ DO NATIONS CHAMPIONSHIP, o novo torneio do rúgbi mundial!\n\n🇫🇷 França 40 x 34 África do Sul, na final em Twickenham, Londres\n🏉 Theo Attissogbe marcou o try do título no fim\n🥇 É a primeira campeã da história do torneio\n🥉 A Nova Zelândia ficou em 3º: 26 x 8 na Inglaterra\n\n💬 Comente 🏆 se você viu a final\n📤 Mande para quem curte rúgbi com você\n\nA França mereceu? A, B ou C 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: All Blacks (site oficial) e ESPN.\n\n#rugby #franca #nationschampionship #springboks #esportesnatela"
+   },
+   {
+    "tipo": "carrossel",
+    "sufixo": "campeao-nascar",
+    "quando": "2026-11-30T09:30:00-03:00",
+    "alt": "Campeão: Arthur Gama, da Cavaleiro Sports, é o campeão da NASCAR Brasil 2026, decidida em Brasília",
+    "cards": [
+     {
+      "tipo": "campeao",
+      "pilula": "CAMPEÃO",
+      "chamada": "NASCAR BRASIL 2026",
+      "time": "Arthur Gama",
+      "sigla": "AG",
+      "titulo": "Arthur Gama é campeão",
+      "numero": "336",
+      "numero_rotulo": "pontos na temporada",
+      "decisao": "Vice: Gabriel Casagrande, com 330",
+      "caixas": [
+       [
+        "🏁 Equipe",
+        "Cavaleiro Sports"
+       ],
+       [
+        "📍 Decisão",
+        "Brasília"
+       ],
+       [
+        "🥇 Corridas 1 e 2",
+        "Cacá Bueno"
+       ],
+       [
+        "🥇 Corrida 3",
+        "Gabriel Casagrande"
+       ]
+      ],
+      "fonte": "Conferido em 30/11 à 1h · Grande Prêmio, F1Mania",
+      "cta": "Arraste →",
+      "alt": "Arthur Gama, da Cavaleiro Sports, é o campeão da NASCAR Brasil 2026, com 336 pontos, 6 à frente do vice Gabriel Casagrande. Na etapa final, em Brasília, Cacá Bueno venceu as corridas 1 e 2 e Casagrande venceu a corrida 3"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "CAMPEÃO",
+      "chamada": "COMO FOI A DECISÃO",
+      "titulo": "Título por 6 pontos",
+      "topicos": [
+       "A final teve 3 corridas no Autódromo Nelson Piquet, em Brasília",
+       "Cacá Bueno venceu as corridas 1 e 2",
+       "Casagrande venceu a última, mas Gama segurou o título: 336 a 330"
+      ],
+      "fonte": "Conferido em 30/11 à 1h · Grande Prêmio, F1Mania",
+      "cta": "Arraste →",
+      "alt": "Como foi a decisão: três corridas no Autódromo Nelson Piquet, em Brasília; Cacá Bueno venceu as corridas 1 e 2; Gabriel Casagrande venceu a última, mas Arthur Gama ficou com o título por 336 a 330 pontos"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "formula1-pista",
+      "pilula": "SUA VEZ",
+      "chamada": "NASCAR BRASIL 2026",
+      "titulo": "Quem foi o melhor do ano?",
+      "contexto": "Gama foi campeão por 6 pontos",
+      "opcoes": [
+       "Arthur Gama",
+       "Gabriel Casagrande",
+       "Cacá Bueno"
+      ],
+      "fonte": "Responda nos comentários",
+      "cta": "Responda A, B ou C",
+      "alt": "Pergunta: quem foi o melhor da NASCAR Brasil em 2026? A: Arthur Gama. B: Gabriel Casagrande. C: Cacá Bueno"
+     }
+    ],
+    "legenda": "🏆 ARTHUR GAMA É CAMPEÃO DA NASCAR BRASIL 2026, por só 6 pontos!\n\n🏁 Gama (Cavaleiro Sports) fechou o ano com 336 pontos\n🥈 Gabriel Casagrande foi vice, com 330, e venceu a última corrida\n🥇 Cacá Bueno venceu as corridas 1 e 2 da final, em Brasília\n\n💬 Comente 🏆 se você acompanhou\n📤 Mande para quem curte automobilismo com você\n\nQuem foi o melhor do ano? A, B ou C 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: Grande Prêmio e F1Mania.\n\n#nascarbrasil #automobilismo #brasilia #esportesnatela"
+   },
+   {
+    "tipo": "destaque",
+    "sufixo": "hoje",
+    "quando": "2026-11-30T11:00:00-03:00",
+    "foto": "basquete-quadra",
+    "pilula": "SEG 30/11",
+    "chamada": "HOJE TEM · HORÁRIO DE BRASÍLIA",
+    "grande": "20h10",
+    "titulo": "Brasil x México",
+    "caixas": [
+     [
+      "📺 Onde assistir",
+      "CazéTV (grátis)"
+     ],
+     [
+      "🏀 Competição",
+      "Eliminatórias da Copa"
+     ]
+    ],
+    "nota": "No Ginásio do Ibirapuera, em SP · último jogo do Brasil nesta janela",
+    "fonte": "Conferido em 30/11 à 1h · Olimpíada Todo Dia, Surto Olímpico, Jornal da Franca",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Hoje tem: Brasil x México, às 20h10, no Ginásio do Ibirapuera, em São Paulo, pelas Eliminatórias da Copa do Mundo de basquete, com transmissão grátis da CazéTV. É o último jogo do Brasil nesta janela",
+    "legenda": "🏀 Depois de virar sobre os EUA, a seleção encara o México hoje às 20h10, no Ibirapuera!\n\n📺 CazéTV 🆓 (grátis no YouTube)\n🏆 Eliminatórias da Copa do Mundo de basquete\n📊 O Brasil tem 7 vitórias e 2 derrotas no grupo\n🔥 Na sexta, Brasil 92 x 88 EUA, com 24 pontos de Lucas Dias\n⚠️ O México venceu o último duelo: 79 x 74\n\n📌 Salve para lembrar às 20h10\n📤 Mande para quem vai ver o jogo com você\n\nVai assistir? 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: Olimpíada Todo Dia, Surto Olímpico e Jornal da Franca.\n\n#basquete #selecaobrasileira #brasilxmexico #cazetv #esportesnatela"
+   },
+   {
+    "tipo": "pergunta",
+    "sufixo": "palpite",
+    "quando": "2026-11-30T18:10:00-03:00",
+    "foto": "quadra-basquete",
+    "pilula": "PALPITE",
+    "chamada": "HOJE, 20H10 · CAZÉTV",
+    "titulo": "Brasil x México: quem vence?",
+    "contexto": "Eliminatórias da Copa de basquete, no Ibirapuera",
+    "opcoes": [
+     "Brasil",
+     "México"
+    ],
+    "fonte": "Conferido em 30/11 à 1h · Olimpíada Todo Dia, Surto Olímpico, Jornal da Franca",
+    "cta": "Responda A ou B",
+    "alt": "Palpite: Brasil x México, hoje às 20h10, no Ginásio do Ibirapuera, pelas Eliminatórias da Copa do Mundo de basquete, grátis na CazéTV. A: Brasil. B: México",
+    "legenda": "🏀 Faltam 2 horas: Brasil x México, quem vence?\n\n🅰️ Brasil\n🅱️ México\n\n🕗 20h10 (de Brasília) · Ibirapuera, SP · CazéTV 🆓\n🇧🇷 O Brasil vem de vitória sobre os EUA: 92 x 88\n🇲🇽 O México ganhou o último jogo entre os dois: 79 x 74\n\n📤 Mande para quem vai torcer com você\n\nResponda A ou B nos comentários 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\n#basquete #selecaobrasileira #brasilxmexico #palpite #esportesnatela"
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "pergunta",
+    "sufixo": "enquete",
+    "quando": "2026-11-30T20:00:00-03:00",
+    "foto": "futebol-gramado",
+    "pilula": "ENQUETE",
+    "chamada": "37ª RODADA DO BRASILEIRÃO",
+    "titulo": "Quem foi o melhor time da rodada?",
+    "contexto": "A última rodada é quarta, 02/12, às 21h30",
+    "opcoes": [
+     "Corinthians (3 × 1 Grêmio)",
+     "Mirassol (3 × 0 Athletico)",
+     "Santos (3 × 2 no Barradão)",
+     "Vasco (2 × 0 no Atlético)"
+    ],
+    "fonte": "Conferido em 30/11 à 1h · Terra, Gazeta Esportiva, Metrópoles, VAVEL",
+    "cta": "Responda A, B, C ou D",
+    "alt": "Enquete: quem foi o melhor time da 37ª rodada do Brasileirão? A: Corinthians, 3 a 1 no Grêmio. B: Mirassol, 3 a 0 no Athletico-PR. C: Santos, 3 a 2 no Vitória, no Barradão. D: Vasco, 2 a 0 no Atlético-MG, na Arena MRV",
+    "legenda": "⚽ Enquete de segunda: quem foi o melhor time da 37ª rodada?\n\n🅰️ Corinthians: 3 x 1 no Grêmio\n🅱️ Mirassol: 3 x 0 no Athletico-PR\n©️ Santos: 3 x 2 no Vitória, com 2 gols de Neymar\n🇩 Vasco: 2 x 0 no Atlético-MG, na Arena MRV\n\n⏱️ A última rodada é quarta, 02/12, às 21h30, com os 10 jogos ao mesmo tempo\n\n📤 Mande para quem torce com você\n\nResponda A, B, C ou D nos comentários 👇\nSiga @jogosnatela para os jogos do dia, todo dia.\n\n#brasileirao #futebol #corinthians #santos #vasco #jogosnatela"
+   }
+  ],
+  "lancamentosdegames": [
+   {
+    "tipo": "duelo",
+    "sufixo": "duelo",
+    "quando": "2026-11-30T20:00:00-03:00",
+    "pilula": "DUELO",
+    "chamada": "VOCÊ ESCOLHE",
+    "pergunta": "Sozinho ou online?",
+    "a": {
+     "nome": "Sozinho",
+     "detalhe": "Campanha no seu ritmo"
+    },
+    "b": {
+     "nome": "Online",
+     "detalhe": "Partida com os amigos"
+    },
+    "fonte": "Responda nos comentários",
+    "cta": "Comente A ou B",
+    "alt": "Duelo: você prefere jogar sozinho ou online? A: sozinho, campanha no seu ritmo. B: online, partida com os amigos",
+    "legenda": "🎮 Sozinho ou online: como você prefere jogar?\n\n🅰️ Sozinho\n🅱️ Online\n\n💬 Comente A ou B: amanhã sai o resultado\nSiga @lancamentosdegames para os lançamentos e os jogos grátis.\n\n#games #gamer #videogame #lancamentosdegames"
+   }
+  ],
+  "tudooqueestreia": [
+   {
+    "tipo": "pergunta",
+    "sufixo": "o-que-achou",
+    "quando": "2026-11-30T20:00:00-03:00",
+    "foto": "grupo:estreia",
+    "pilula": "O QUE ACHOU?",
+    "chamada": "ESTREOU NA SEXTA NA HBO MAX",
+    "titulo": "Já viu o novo Homem-Aranha? O que achou?",
+    "contexto": "Homem-Aranha: Um Novo Dia, na HBO Max desde 27/11",
+    "opcoes": [
+     "Amei",
+     "Gostei",
+     "Não curti",
+     "Ainda não vi"
+    ],
+    "fonte": "Sem spoiler nos comentários!",
+    "cta": "Responda A, B, C ou D",
+    "alt": "O que achou? Homem-Aranha: Um Novo Dia, que chegou à HBO Max na sexta, 27/11. A: amei. B: gostei. C: não curti. D: ainda não vi",
+    "legenda": "🕷️ Homem-Aranha: Um Novo Dia chegou à HBO Max na sexta: já viu? O que achou?\n\n🅰️ Amei\n🅱️ Gostei\n©️ Não curti\n🇩 Ainda não vi\n\n📺 Na HBO Max desde sexta, 27/11\n🚫 Sem spoiler nos comentários!\n\n📤 Mande para quem vê filme de herói com você\n\nResponda A, B, C ou D 👇\nSiga @tudooqueestreia para tudo o que estreia, todo dia.\n\nFontes: Foyer e Legião dos Heróis.\n\n#homemaranha #hbomax #filmes #estreia #tudooqueestreia"
+   }
+  ],
+  "showsconfirmados": [
+   {
+    "tipo": "destaque",
+    "sufixo": "venda-amanha",
+    "quando": "2026-11-30T19:00:00-03:00",
+    "foto": "grupo:shows",
+    "pilula": "SEG 30/11",
+    "chamada": "VENDA ABRE AMANHÃ",
+    "grande": "10h",
+    "titulo": "Sandy & Junior",
+    "caixas": [
+     [
+      "🎟️ Pré-venda",
+      "Ter 01/12 e qua 02/12 às 10h · cartão Elo"
+     ],
+     [
+      "🎟️ Venda geral",
+      "Qui 03/12 às 10h"
+     ],
+     [
+      "📍 Cidades",
+      "São Paulo · Nubank Parque · 6 shows em julho/2027"
+     ]
+    ],
+    "nota": "Só compre no site oficial: Ticketmaster (ou na bilheteria oficial)",
+    "fonte": "Conferido em 30/11 à 1h · Billboard Brasil, Exame",
+    "cta": "Mande para quem vai com você",
+    "alt": "Venda abre amanhã: Sandy & Junior. Pré-venda para clientes Elo na terça, 01/12, e na quarta, 02/12, a partir das 10h, na Ticketmaster e na bilheteria oficial. Venda geral na quinta, 03/12, às 10h. Seis shows no Nubank Parque, em São Paulo, em 1º, 3, 9, 11, 23 e 25 de julho de 2027. Ingressos a partir de R$ 175 (meia)",
+    "legenda": "⏰ Amanhã às 10h: abre a pré-venda de Sandy & Junior\n\n🎟️ Pré-venda: ter 01/12 e qua 02/12, a partir das 10h · clientes Elo\n🎟️ Venda geral: qui 03/12, às 10h\n📍 Cidades: São Paulo · Nubank Parque · 1º, 3, 9, 11, 23 e 25/07/2027\n\n💰 A partir de R$ 175 (meia, cadeira superior) + taxas online\n🔔 Salve este post e deixe a conta da tiqueteira pronta (login e cartão cadastrados)\n⚠️ Cuidado com golpe: só o link oficial (Ticketmaster) ou a bilheteria oficial\n\n📤 Mande para quem vai com você\n\nVai tentar? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Billboard Brasil e Exame.\n\n#sandyejunior #ingressos #shows #nubankparque #showsconfirmados"
+   }
+  ]
+ }
+}
