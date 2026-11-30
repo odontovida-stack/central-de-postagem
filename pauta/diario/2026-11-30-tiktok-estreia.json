@@ -1,0 +1,80 @@
+{
+  "dia": "30/11/2026",
+  "apurado_em": "2026-11-30",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-top10",
+        "redes": ["tiktok"],
+        "quando": "2026-11-30T19:00:00-03:00",
+        "alt": "Top 10 de séries da Netflix no Brasil na semana de 16 a 22 de novembro: O Corpo lidera, com A Lei dos Monstros, A Imperatriz e a brasileira Os 12 Signos de Valentina na lista",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "AS 10 SÉRIES MAIS VISTAS DA SEMANA",
+            "titulo": "O que o Brasil maratonou",
+            "caixas": [
+              ["Nº 1", "O Corpo"],
+              ["Brasileira no top", "Os 12 Signos de Valentina"]
+            ],
+            "nota": "Ranking oficial da Netflix, semana de 16 a 22/11. Sem spoiler.",
+            "fonte": "Conferido em 30/11 às 10h · Netflix Top 10 (Tudum)",
+            "cta": "Arraste →",
+            "alt": "Capa: top 10 da Netflix no Brasil, as 10 séries mais vistas da semana de 16 a 22/11, com O Corpo em 1º e a brasileira Os 12 Signos de Valentina no top"
+          },
+          {
+            "tipo": "agenda",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "SEMANA DE 16 A 22/11",
+            "titulo": "Do 1º ao 5º",
+            "itens": [
+              {"data": "1º", "sub": "T1", "titulo": "O Corpo (The Body)", "detalhe": "Terror teen: um trote de Halloween dá errado"},
+              {"data": "2º", "sub": "MINI", "titulo": "A Lei dos Monstros", "detalhe": "Polonesa, baseada em um caso real"},
+              {"data": "3º", "sub": "T3", "titulo": "A Imperatriz", "detalhe": "Drama de época: Sissi na corte de Viena"},
+              {"data": "4º", "sub": "T1", "titulo": "Os 12 Signos de Valentina", "detalhe": "Brasileira: um date com cada signo"},
+              {"data": "5º", "sub": "MINI", "titulo": "O Crime de Pazos", "detalhe": "Espanhola: crime real na Galícia"}
+            ],
+            "fonte": "Conferido em 30/11 às 10h · Netflix Top 10 (Tudum), Gazeta Web, AdoroCinema",
+            "cta": "Arraste →",
+            "alt": "Do 1º ao 5º: O Corpo, a minissérie polonesa A Lei dos Monstros, A Imperatriz temporada 3, a brasileira Os 12 Signos de Valentina e a espanhola O Crime de Pazos"
+          },
+          {
+            "tipo": "agenda",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "SEMANA DE 16 A 22/11",
+            "titulo": "Do 6º ao 10º",
+            "itens": [
+              {"data": "6º", "sub": "PARTE 4", "titulo": "Lupin", "detalhe": "5ª semana seguida no top 10"},
+              {"data": "7º", "sub": "T1", "titulo": "A Lei de Alicia", "detalhe": "Mexicana: advogada volta à ativa após escândalo"},
+              {"data": "8º", "sub": "T1", "titulo": "ChiaroScuro", "detalhe": "Italiana: crimes nos museus de Roma"},
+              {"data": "9º", "sub": "T1", "titulo": "Doozie's Doghouse", "detalhe": "Infantil: a Doozie e seus amigos cães"},
+              {"data": "10º", "sub": "T2", "titulo": "Galinha Pintadinha", "detalhe": "A turminha infantil segue firme no top"}
+            ],
+            "fonte": "Conferido em 30/11 às 10h · Netflix Top 10 (Tudum), Critical Hits, Ei Nerd",
+            "cta": "Arraste →",
+            "alt": "Do 6º ao 10º: Lupin parte 4, a mexicana A Lei de Alicia, a italiana ChiaroScuro, Doozie's Doghouse e Galinha Pintadinha temporada 2"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "RESPONDA",
+            "titulo": "Qual desse top 10 você já viu?",
+            "opcoes": [
+              "O Corpo",
+              "A Lei dos Monstros",
+              "Os 12 Signos de Valentina",
+              "Nenhuma (conta o que você vê!)"
+            ],
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual desse top 10 você já viu? A) O Corpo, B) A Lei dos Monstros, C) Os 12 Signos de Valentina, D) Nenhuma"
+          }
+        ],
+        "legenda": "📺 As 10 séries que o Brasil mais viu na Netflix na última semana 👇\n\n👻 1º O Corpo · terror teen no topo\n⚖️ 2º A Lei dos Monstros · minissérie polonesa de caso real\n♈ 4º Os 12 Signos de Valentina · a brasileira da lista\n🎩 Lupin: 5 semanas seguidas no top\n🍿 Ranking oficial da Netflix, semana de 16 a 22/11\n\nQual você já viu? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#series #netflix #top10 #oquever #maratona"
+      }
+    ]
+  }
+}
