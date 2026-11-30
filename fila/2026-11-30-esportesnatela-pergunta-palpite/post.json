@@ -6,7 +6,7 @@
     "facebook"
   ],
   "quando": "2026-11-30T18:10:00-03:00",
-  "status": "aprovado",
+  "status": "erro",
   "midias": [
     "01.jpg"
   ],
@@ -16,5 +16,8 @@
   "legenda": "🏀 Faltam 2 horas: Brasil x México, quem vence?\n\n🅰️ Brasil\n🅱️ México\n\n🕗 20h10 (de Brasília) · Ibirapuera, SP · CazéTV 🆓\n🇧🇷 O Brasil vem de vitória sobre os EUA: 92 x 88\n🇲🇽 O México ganhou o último jogo entre os dois: 79 x 74\n\n📤 Mande para quem vai torcer com você\n\nResponda A ou B nos comentários 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\n#basquete #selecaobrasileira #brasilxmexico #palpite #esportesnatela\n\n📷 Foto: Bob Mical · CC BY 2.0, Wikimedia Commons",
   "fotos": [
     "quadra-basquete"
-  ]
+  ],
+  "resultado": {},
+  "erro": "POST 17841434766378429/media_publish: Media ID is not available (código 9007)",
+  "tentativas": 1
 }
