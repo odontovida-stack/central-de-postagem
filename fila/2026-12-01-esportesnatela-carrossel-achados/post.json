@@ -1,0 +1,44 @@
+{
+  "conta": "esportesnatela",
+  "tipo": "carrossel",
+  "redes": [
+    "instagram",
+    "facebook"
+  ],
+  "quando": "2026-12-01T12:20:00-03:00",
+  "status": "aprovado",
+  "midias": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "textos_alternativos": [
+    "Capa: 4 achados para quem joga futsal. Links na bio ou comente LINK",
+    "Os achados: Bola de futsal Penalty, a mesma da quadra oficial; Tênis de futsal Umbro: aderência no piso de quadra; Garrafa térmica Stanley: água gelada o jogo inteiro; Smart band Xiaomi: passos, batimento e treino no pulso",
+    "Como pegar o link: comente LINK que a gente manda no direct, ou toque no link da bio. Como Associado da Amazon, ganho com compras qualificadas.",
+    "Siga @esportesnatela e ative as notificações para não perder os próximos posts"
+  ],
+  "legenda": "⚽ Sábado começa a final da Liga Nacional de Futsal: 4 achados para quem também joga.\n\n⚽ Bola de futsal Penalty\n👟 Tênis de futsal Umbro\n🥤 Garrafa térmica Stanley\n⌚ Smart band Xiaomi\n\n🔗 Comente LINK que a gente te manda no direct (ou toque no link da bio)\nComo Associado da Amazon, ganho com compras qualificadas.\n\nSiga @esportesnatela para os achados toda semana.\n\n#futsal #lnf #esportes #achadosamazon #achados\n\n📷 Foto: Globetrotter19 · CC BY-SA 4.0, Wikimedia Commons",
+  "links": [
+    {
+      "titulo": "Bola de futsal Penalty",
+      "url": "https://www.amazon.com.br/s?k=bola+futsal+penalty+max&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Tênis de futsal Umbro",
+      "url": "https://www.amazon.com.br/s?k=tenis+futsal+umbro+indoor&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Garrafa térmica Stanley",
+      "url": "https://www.amazon.com.br/s?k=garrafa+termica+stanley+go&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Smart band Xiaomi",
+      "url": "https://www.amazon.com.br/s?k=xiaomi+smart+band+9&tag=llshop0d-20"
+    }
+  ],
+  "fotos": [
+    "quadra-futsal"
+  ]
+}
