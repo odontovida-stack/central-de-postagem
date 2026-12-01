@@ -6,12 +6,17 @@
     "facebook"
   ],
   "quando": "2026-12-01T20:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "midias": [
     "01.jpg"
   ],
   "textos_alternativos": [
     "Duelo: você prefere show em estádio ou em arena? A: estádio, multidão e clima de festa. B: arena, mais perto do palco"
   ],
-  "legenda": "🏟️ Estádio ou arena: onde o show fica melhor?\n\n🅰️ Estádio\n🅱️ Arena\n\n💬 Comente A ou B: amanhã sai o resultado\nSiga @showsconfirmados para saber de todo show confirmado.\n\n#shows #musica #aovivo #showsconfirmados"
+  "legenda": "🏟️ Estádio ou arena: onde o show fica melhor?\n\n🅰️ Estádio\n🅱️ Arena\n\n💬 Comente A ou B: amanhã sai o resultado\nSiga @showsconfirmados para saber de todo show confirmado.\n\n#shows #musica #aovivo #showsconfirmados",
+  "publicado_em": "2026-12-01T23:03:32+00:00",
+  "resultado": {
+    "instagram": "17956596504342481",
+    "facebook": "122129857797365966"
+  }
 }
