@@ -1,0 +1,69 @@
+{
+ "dia": "02/12/2026",
+ "apurado_em": "2026-12-01",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "frente-a-frente-russell-hamilton",
+    "quando": "2026-12-02T19:30:00-03:00",
+    "cards": [
+     {
+      "tipo": "frente",
+      "pilula": "FRENTE A FRENTE",
+      "chamada": "F1 2026 · BRIGA PELO 3º LUGAR",
+      "titulo": "Russell x Hamilton",
+      "lados": [
+       {
+        "nome": "Russell",
+        "periodo": "Mercedes",
+        "cor": "#2EE6C9",
+        "grande": "282",
+        "grande_rotulo": "pontos em 22 GPs",
+        "chips_rotulo": "VITÓRIAS EM 2026",
+        "chips": ["Austrália", "Áustria", "Azerbaijão"]
+       },
+       {
+        "nome": "Hamilton",
+        "periodo": "Ferrari",
+        "cor": "#FF5A5F",
+        "grande": "275",
+        "grande_rotulo": "pontos em 22 GPs",
+        "chips_rotulo": "VITÓRIAS EM 2026",
+        "chips": ["Barcelona"]
+       }
+      ],
+      "linhas": [
+       ["Pontos", "282", "275", "a"],
+       ["Vitórias em GP", "3", "1", "a"],
+       ["GP do Catar (29/11)", "2º", "6º", "a"],
+       ["Para ficar em 3º", "1º ou 2º basta", "+8 pts que ele", ""],
+       ["Pontos em jogo", "25", "25", ""]
+      ],
+      "nota": "Abu Dhabi, domingo (6/12), decide. Norris (274) também está na briga.",
+      "fonte": "Até 01/12/2026, após o GP do Catar · ESPN, RaceFans, PlanetF1, The National e Grande Prêmio",
+      "cta": "Arraste →",
+      "alt": "Frente a frente na briga pelo 3º lugar da F1 2026: George Russell, da Mercedes, tem 282 pontos e 3 vitórias (Austrália, Áustria e Azerbaijão); Lewis Hamilton, da Ferrari, tem 275 pontos e 1 vitória (Barcelona). No GP do Catar, Russell foi 2º e Hamilton, 6º. Em Abu Dhabi, Russell fica em 3º se terminar em 1º ou 2º; Hamilton precisa fazer 8 pontos a mais que ele. Norris, com 274, também está na briga."
+     },
+     {
+      "tipo": "pergunta",
+      "pilula": "SUA VEZ",
+      "chamada": "FRENTE A FRENTE",
+      "titulo": "Quem termina em 3º?",
+      "contexto": "Russell 282, Hamilton 275, Norris 274. Abu Dhabi, domingo (6/12), vale até 25 pontos.",
+      "opcoes": [
+       "Russell segura",
+       "Hamilton passa",
+       "Norris passa os dois",
+       "Só na última volta"
+      ],
+      "fonte": "Até 01/12/2026",
+      "cta": "Responda A, B, C ou D",
+      "alt": "Pergunta: quem termina em 3º no Mundial de F1? A, Russell segura; B, Hamilton passa; C, Norris passa os dois; D, só na última volta"
+     }
+    ],
+    "legenda": "⚖️ 7 pontos e 1 corrida: Russell e Hamilton decidem o 3º lugar da F1 em Abu Dhabi.\n\n🟢 George Russell (Mercedes)\n282 pontos · 3 vitórias (Austrália, Áustria e Azerbaijão)\n2º no GP do Catar\n\n🔴 Lewis Hamilton (Ferrari)\n275 pontos · 1 vitória (Barcelona)\n6º no GP do Catar\n\n🧮 A conta: Russell fica em 3º se terminar em 1º ou 2º. Hamilton precisa fazer 8 pontos a mais que ele. E Norris, com 274, corre por fora.\n\n🏁 Antonelli já é campeão e Verstappen garantiu o vice. A última corrida do ano é domingo, 6/12, e vale até 25 pontos.\n\n📌 Salve para conferir depois da corrida\n📤 Mande para quem acompanha F1 com você\n\nQuem termina em 3º? Responda A, B, C ou D 👇\n\nNúmeros até 01/12/2026, depois do GP do Catar (22ª de 23 etapas). Fontes: ESPN, RaceFans, PlanetF1, The National e Grande Prêmio.\n\nToda semana tem um novo Frente a Frente. Siga @esportesnatela.\n\n#f1 #formula1 #russell #hamilton #abudhabigp #frenteafrente"
+   }
+  ]
+ }
+}
