@@ -1,0 +1,187 @@
+{
+ "dia": "01/12/2026",
+ "apurado_em": "2026-12-01",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "destaque",
+    "sufixo": "hoje",
+    "quando": "2026-12-01T11:00:00-03:00",
+    "foto": "quadra-volei",
+    "pilula": "TER 01/12",
+    "chamada": "HOJE TEM · HORÁRIO DE BRASÍLIA",
+    "grande": "21h",
+    "titulo": "Sada Cruzeiro x Sesi Bauru",
+    "caixas": [
+     [
+      "📺 Onde assistir",
+      "sportv2"
+     ],
+     [
+      "🏐 Competição",
+      "Superliga Masculina"
+     ]
+    ],
+    "nota": "E às 18h30 tem Campinas x Suzano, grátis no YouTube da GETV",
+    "fonte": "Conferido em 01/12 à 1h · Antenados na TV, Auvaro Maia (OndeAssistir)",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Hoje tem: Sada Cruzeiro x Sesi Bauru, às 21h, pela Superliga Masculina de vôlei, no sportv2. E às 18h30 tem Campinas x Suzano, grátis no YouTube da GETV",
+    "legenda": "🏐 Clássico da Superliga hoje: Sada Cruzeiro x Sesi Bauru, às 21h!\n\n📺 sportv2\n🏆 Superliga Masculina de vôlei\n🆓 Antes, às 18h30, Campinas x Suzano, grátis no YouTube da GETV\n\n📌 Salve para lembrar às 21h\n📤 Mande para quem vê vôlei com você\n\nQuem leva: Cruzeiro ou Bauru? 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: Antenados na TV e OndeAssistir.\n\n#volei #superliga #sadacruzeiro #sesibauru #voleibrasil #esportesnatela"
+   },
+   {
+    "tipo": "destaque",
+    "sufixo": "noticia",
+    "quando": "2026-12-01T13:00:00-03:00",
+    "foto": "quadra-basquete",
+    "pilula": "NOTÍCIA",
+    "chamada": "BASQUETE · ELIMINATÓRIAS",
+    "grande": "85 × 71",
+    "titulo": "Brasil garantido na Copa do Mundo",
+    "caixas": [
+     [
+      "🏀 Placar",
+      "Brasil 85 × 71 México, no Ibirapuera"
+     ],
+     [
+      "🌍 Copa do Mundo",
+      "Catar · 27/08 a 12/09/2027"
+     ]
+    ],
+    "nota": "Cestinhas: Lucas Dias (20 pontos) e JJ Avila, do México (26)",
+    "fonte": "Conferido em 01/12 à 1h · CNN Brasil, Olimpíada Todo Dia",
+    "cta": "Mande para quem torce com você",
+    "alt": "Notícia: o Brasil venceu o México por 85 a 71, no Ginásio do Ibirapuera, em São Paulo, e garantiu vaga na Copa do Mundo de basquete de 2027, no Catar, de 27 de agosto a 12 de setembro. Lucas Dias fez 20 pontos para o Brasil; JJ Avila fez 26 para o México",
+    "legenda": "🇧🇷 É oficial: a seleção brasileira está na Copa do Mundo de basquete de 2027!\n\n🏀 Brasil 85 x 71 México, ontem, no Ginásio do Ibirapuera\n🔥 Lucas Dias foi o cestinha do Brasil, com 20 pontos\n🌍 A Copa será no Catar, de 27/08 a 12/09/2027\n🎟️ E o Mundial também vale vaga para os Jogos de Los Angeles 2028\n🌎 Das Américas, já estão garantidos Brasil, Canadá, Argentina e Uruguai\n\n📌 Salve para acompanhar a seleção\n📤 Mande para quem torce com você\n\nAté onde o Brasil vai no Catar? 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: CNN Brasil e Olimpíada Todo Dia.\n\n#basquete #selecaobrasileira #copadomundo #fiba #lucasdias #esportesnatela"
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "destaque",
+    "sufixo": "noticia",
+    "quando": "2026-12-01T13:00:00-03:00",
+    "foto": "futebol-gramado",
+    "pilula": "CAMPEÃO",
+    "chamada": "PAULISTA SUB-20",
+    "grande": "14º",
+    "titulo": "Palmeiras é campeão",
+    "caixas": [
+     [
+      "⚽ Final",
+      "Palmeiras 2 × 1 Corinthians (ida: 3 × 1)"
+     ],
+     [
+      "🏆 Títulos",
+      "14 no Sub-20 · 7 nas últimas 10 edições"
+     ]
+    ],
+    "nota": "Erick Belé fez o gol do título aos 40 do 2º tempo, em Barueri · 18 jogos sem perder para o Corinthians no Sub-20",
+    "fonte": "Conferido em 01/12 à 1h · Palmeiras, Portal do Palestra, Gazeta Esportiva",
+    "cta": "Mande para quem torce com você",
+    "alt": "Campeão: o Palmeiras venceu o Corinthians por 2 a 1 na final do Paulista Sub-20, na Arena Barueri, depois de 3 a 1 na ida, e conquistou o 14º título da categoria, o 7º nas últimas 10 edições. Erick Belé fez o gol do título aos 40 do segundo tempo. O Palmeiras está há 18 jogos sem perder para o Corinthians no Sub-20",
+    "legenda": "🏆 O Palmeiras é campeão paulista Sub-20 pela 14ª vez, e em cima do Corinthians!\n\n⚽ Final: Palmeiras 2 x 1 Corinthians, ontem, na Arena Barueri (ida: 3 x 1)\n🎯 Vinicius (pênalti) e Erick Belé, aos 40 do 2º tempo; Joãozinho descontou\n📊 7 títulos nas últimas 10 edições\n🔥 18 jogos sem perder para o Corinthians no Sub-20 (14 vitórias e 4 empates)\n\n📌 Salve e acompanhe a base\n📤 Mande para quem torce com você\n\nQual garoto você quer ver no profissional? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: site oficial do Palmeiras, Portal do Palestra e Gazeta Esportiva.\n\n#palmeiras #corinthians #paulistasub20 #base #futebol #jogosnatela"
+   }
+  ],
+  "showsconfirmados": [
+   {
+    "tipo": "destaque",
+    "sufixo": "pre-venda",
+    "quando": "2026-12-01T08:00:00-03:00",
+    "foto": "grupo:shows",
+    "pilula": "TER 01/12",
+    "chamada": "PRÉ-VENDA HOJE",
+    "grande": "10h",
+    "titulo": "Sandy & Junior",
+    "caixas": [
+     [
+      "🎟️ Pré-venda",
+      "Hoje às 10h, até qua 02/12 · cartão Elo"
+     ],
+     [
+      "🎟️ Venda geral",
+      "Qui 03/12 às 10h"
+     ],
+     [
+      "📍 Cidades",
+      "São Paulo · Nubank Parque · 6 shows em julho/2027"
+     ]
+    ],
+    "nota": "Só compre no site oficial: Ticketmaster (ou na bilheteria oficial)",
+    "fonte": "Conferido em 01/12 à 1h · Exame, Billboard Brasil",
+    "cta": "Mande para quem vai com você",
+    "alt": "Pré-venda hoje: Sandy & Junior. Pré-venda para clientes Elo hoje, terça, 01/12, às 10h, até quarta, 02/12, na Ticketmaster e na bilheteria oficial. Venda geral na quinta, 03/12, às 10h. Seis shows no Nubank Parque, em São Paulo, em julho de 2027",
+    "legenda": "💛 Sandy & Junior: a pré-venda abre HOJE às 10h!\n\n🎟️ Pré-venda: hoje, ter 01/12, às 10h, até qua 02/12 (23h50 no site) · clientes Elo\n🎟️ Venda geral: qui 03/12, às 10h\n📍 Cidades: São Paulo · Nubank Parque · 1º, 3, 9, 11, 23 e 25/07/2027\n\n💰 Na bilheteria, de R$ 175 (meia, cadeira superior) a R$ 690; no site, de R$ 210 a R$ 828, já com a taxa\n🧾 Limite: 6 ingressos por CPF por data, até 2 meias\n⚠️ Cuidado com golpe: só o link oficial (Ticketmaster) ou a bilheteria oficial\n\n📌 Salve para não perder a hora\n📤 Mande para quem vai com você\n\nVai tentar? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Exame e Billboard Brasil.\n\n#sandyejunior #ingressos #shows #nubankparque #showsconfirmados"
+   },
+   {
+    "tipo": "destaque",
+    "sufixo": "anunciado",
+    "quando": "2026-12-01T11:00:00-03:00",
+    "foto": "grupo:shows",
+    "pilula": "TER 01/12",
+    "chamada": "SHOW ANUNCIADO",
+    "grande": "NOV/27",
+    "titulo": "Andrea Bocelli",
+    "caixas": [
+     [
+      "📅 Datas",
+      "07, 09, 11 e 13/11/2027"
+     ],
+     [
+      "📍 Cidades",
+      "Fortaleza, Recife, Curitiba e São Paulo"
+     ],
+     [
+      "🎟️ Vendas",
+      "Fã-clube 08/12, 12h · geral 15/12, 12h"
+     ]
+    ],
+    "nota": "Fonte oficial: Fever (fila de espera aberta) · Castelão, Classic Hall, Arena da Baixada e Nubank Parque",
+    "fonte": "Conferido em 01/12 à 1h · Todo Dia um Rock, Top Ingressos, Diário do Nordeste",
+    "cta": "Mande para quem vai com você",
+    "alt": "Show anunciado: Andrea Bocelli traz a turnê Romanza ao Brasil em novembro de 2027: Fortaleza, na Arena Castelão, em 07/11; Recife, no Classic Hall, em 09/11; Curitiba, na Arena da Baixada, em 11/11; e São Paulo, no Nubank Parque, em 13/11. Pré-venda do fã-clube em 08/12, às 12h, e venda geral em 15/12, às 12h, pela Fever",
+    "legenda": "🎶 É oficial: Andrea Bocelli traz a turnê Romanza ao Brasil em 2027, e pela 1ª vez ao Nordeste!\n\n📅 Datas: 07/11 (Fortaleza), 09/11 (Recife), 11/11 (Curitiba) e 13/11/2027 (São Paulo)\n📍 Cidades: Arena Castelão, Classic Hall, Arena da Baixada e Nubank Parque\n🎟️ Vendas: pré-venda do fã-clube em 08/12, às 12h; acesso da fila de espera em 10/12, às 12h; venda geral em 15/12, às 12h, na Fever\n\n🔔 Siga e ative as notificações: a gente avisa na véspera e no dia da venda\n⚠️ Cuidado com golpe: só o link oficial (Fever)\n\nVai? 👇\nSiga @showsconfirmados para saber de todo show confirmado.\n\nFontes: Todo Dia um Rock, Top Ingressos e Diário do Nordeste.\n\n#andreabocelli #shows #ingressos #fortaleza #recife #showsconfirmados"
+   },
+   {
+    "tipo": "duelo",
+    "sufixo": "duelo",
+    "quando": "2026-12-01T20:00:00-03:00",
+    "pilula": "DUELO",
+    "chamada": "VOCÊ ESCOLHE",
+    "pergunta": "Estádio ou arena?",
+    "a": {
+     "nome": "Estádio",
+     "detalhe": "Multidão e clima de festa"
+    },
+    "b": {
+     "nome": "Arena",
+     "detalhe": "Mais perto do palco"
+    },
+    "fonte": "Responda nos comentários",
+    "cta": "Comente A ou B",
+    "alt": "Duelo: você prefere show em estádio ou em arena? A: estádio, multidão e clima de festa. B: arena, mais perto do palco",
+    "legenda": "🏟️ Estádio ou arena: onde o show fica melhor?\n\n🅰️ Estádio\n🅱️ Arena\n\n💬 Comente A ou B: amanhã sai o resultado\nSiga @showsconfirmados para saber de todo show confirmado.\n\n#shows #musica #aovivo #showsconfirmados"
+   }
+  ],
+  "tudooqueestreia": [
+   {
+    "tipo": "duelo",
+    "sufixo": "duelo",
+    "quando": "2026-12-01T20:00:00-03:00",
+    "pilula": "DUELO",
+    "chamada": "VOCÊ ESCOLHE",
+    "pergunta": "Livro ou série?",
+    "a": {
+     "nome": "Livro",
+     "detalhe": "Cada cena na sua cabeça"
+    },
+    "b": {
+     "nome": "Série",
+     "detalhe": "Elenco, trilha e cenário"
+    },
+    "fonte": "Responda nos comentários",
+    "cta": "Comente A ou B",
+    "alt": "Duelo: a mesma história, você prefere o livro ou a série? A: livro, cada cena na sua cabeça. B: série, com elenco, trilha e cenário",
+    "legenda": "📚 Livro ou série: a mesma história, qual versão ganha?\n\n🅰️ Livro\n🅱️ Série\n\n💬 Comente A ou B: amanhã sai o resultado\nSiga @tudooqueestreia para tudo o que estreia no streaming e no cinema.\n\n#series #livros #streaming #tudooqueestreia"
+   }
+  ]
+ }
+}
