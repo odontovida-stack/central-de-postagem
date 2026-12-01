@@ -1,0 +1,364 @@
+{
+ "dia": "01/12/2026",
+ "apurado_em": "2026-12-01",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-12-01T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de terça-feira, 01/12, com horários de Brasília e onde assistir",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Terça-feira, 01/12",
+      "linhas": [
+       {
+        "hora": "07h45",
+        "esporte": "natacao",
+        "competicao": "Mundial de Piscina Curta",
+        "jogo": "Competições na China",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "10h00",
+        "esporte": "outros",
+        "competicao": "Libertadores de Areia",
+        "jogo": "Juventus-SC x Bullers",
+        "canal": "XSports · sportv3 · UOL Play"
+       },
+       {
+        "hora": "10h20",
+        "esporte": "automobilismo",
+        "competicao": "MotoGP",
+        "jogo": "Testes em Valência",
+        "canal": "ESPN 4"
+       },
+       {
+        "hora": "12h30",
+        "esporte": "futebol",
+        "competicao": "Copa do Mundo Sub-17 · 16 avos",
+        "jogo": "França x Uganda",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "12h30",
+        "esporte": "basquete",
+        "competicao": "EuroCup Feminina",
+        "jogo": "Universitatea Cluj x Elitzur Ramle",
+        "canal": "FIBA no YouTube",
+        "gratis": true
+       },
+       {
+        "hora": "14h00",
+        "esporte": "futebol",
+        "competicao": "Copa da Alemanha",
+        "jogo": "Stuttgart x Dynamo Dresden",
+        "canal": "ESPN 4"
+       },
+       {
+        "hora": "14h00",
+        "esporte": "volei",
+        "competicao": "Copa Europeia Feminina",
+        "jogo": "ZOK Ub x Porto",
+        "canal": "XSports (TV e YouTube)",
+        "gratis": true
+       },
+       {
+        "hora": "14h30",
+        "esporte": "basquete",
+        "competicao": "EuroCup Feminina",
+        "jogo": "BC Montana x SBS Ostrava",
+        "canal": "FIBA no YouTube",
+        "gratis": true
+       },
+       {
+        "hora": "15h00",
+        "esporte": "futebol",
+        "competicao": "Copinha Feminina",
+        "jogo": "Corinthians x Bragantino",
+        "canal": "CazéTV",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 01/12 à 1h · Antenados na TV, Auvaro Maia (OndeAssistir)",
+      "cta": "Arraste →",
+      "alt": "Agenda de terça-feira, 01/12, parte 1 de 3: Competições na China às 07h45 (Mundial de Piscina Curta, sportv2); Juventus-SC x Bullers às 10h00 (Libertadores de Areia, XSports · sportv3 · UOL Play); Testes em Valência às 10h20 (MotoGP, ESPN 4); França x Uganda às 12h30 (Copa do Mundo Sub-17 · 16 avos, CazéTV, grátis); Universitatea Cluj x Elitzur Ramle às 12h30 (EuroCup Feminina, FIBA no YouTube, grátis); Stuttgart x Dynamo Dresden às 14h00 (Copa da Alemanha, ESPN 4); ZOK Ub x Porto às 14h00 (Copa Europeia Feminina, XSports (TV e YouTube), grátis); BC Montana x SBS Ostrava às 14h30 (EuroCup Feminina, FIBA no YouTube, grátis); Corinthians x Bragantino às 15h00 (Copinha Feminina, CazéTV, grátis)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "2/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Terça-feira, 01/12",
+      "linhas": [
+       {
+        "hora": "15h00",
+        "esporte": "volei",
+        "competicao": "Champions League Feminina",
+        "jogo": "Mulhouse x VakifBank",
+        "canal": "European Volleyball no YouTube",
+        "gratis": true
+       },
+       {
+        "hora": "16h00",
+        "esporte": "outros",
+        "competicao": "Libertadores de Areia",
+        "jogo": "América-RN x Guaicamacuto",
+        "canal": "XSports · sportv · UOL Play"
+       },
+       {
+        "hora": "16h45",
+        "esporte": "futebol",
+        "competicao": "Copa da Alemanha",
+        "jogo": "Bayern de Munique x Hertha",
+        "canal": "ESPN"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Copa da Itália",
+        "jogo": "Inter de Milão x Genoa",
+        "canal": "SportyNet no YouTube",
+        "gratis": true
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Copa do Rei",
+        "jogo": "Extremadura x Betis",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Premier League",
+        "jogo": "Coventry x Ipswich",
+        "canal": "ESPN 4"
+       },
+       {
+        "hora": "18h30",
+        "esporte": "volei",
+        "competicao": "Superliga Feminina",
+        "jogo": "Brusque x Londrina",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "18h30",
+        "esporte": "volei",
+        "competicao": "Superliga Masculina",
+        "jogo": "Campinas x Suzano",
+        "canal": "GETV no YouTube",
+        "gratis": true
+       },
+       {
+        "hora": "19h15",
+        "esporte": "outros",
+        "competicao": "Brasileiro de Futsal · Semifinal",
+        "jogo": "Atlético-PI x Chapecoense",
+        "canal": "BandSports · CBFS TV"
+       }
+      ],
+      "fonte": "Conferido em 01/12 à 1h · Antenados na TV, Auvaro Maia (OndeAssistir)",
+      "cta": "Arraste →",
+      "alt": "Agenda de terça-feira, 01/12, parte 2 de 3: Mulhouse x VakifBank às 15h00 (Champions League Feminina, European Volleyball no YouTube, grátis); América-RN x Guaicamacuto às 16h00 (Libertadores de Areia, XSports · sportv · UOL Play); Bayern de Munique x Hertha às 16h45 (Copa da Alemanha, ESPN); Inter de Milão x Genoa às 17h00 (Copa da Itália, SportyNet no YouTube, grátis); Extremadura x Betis às 17h00 (Copa do Rei, ESPN 2); Coventry x Ipswich às 17h00 (Premier League, ESPN 4); Brusque x Londrina às 18h30 (Superliga Feminina, sportv2); Campinas x Suzano às 18h30 (Superliga Masculina, GETV no YouTube, grátis); Atlético-PI x Chapecoense às 19h15 (Brasileiro de Futsal · Semifinal, BandSports · CBFS TV)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "3/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Terça-feira, 01/12",
+      "linhas": [
+       {
+        "hora": "20h00",
+        "esporte": "outros",
+        "competicao": "Libertadores de Areia",
+        "jogo": "Vasco x Sportivo Cerrito",
+        "canal": "XSports · sportv · UOL Play"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "futebol",
+        "competicao": "Copinha Feminina",
+        "jogo": "Santos x Botafogo",
+        "canal": "TV Brasil · YouTube Paulistão",
+        "gratis": true
+       },
+       {
+        "hora": "21h00",
+        "esporte": "outros",
+        "competicao": "Brasileiro de Futsal · Semifinal",
+        "jogo": "Traipu x Fazenda-PR",
+        "canal": "BandSports · CBFS TV"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "volei",
+        "competicao": "Superliga Masculina",
+        "jogo": "Sada Cruzeiro x Sesi Bauru",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "21h30",
+        "esporte": "basquete",
+        "competicao": "NCAA",
+        "jogo": "North Carolina x Arkansas",
+        "canal": "ESPN 3"
+       },
+       {
+        "hora": "21h30",
+        "esporte": "outros",
+        "competicao": "NHL (hóquei no gelo)",
+        "jogo": "Devils x Sharks",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "22h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Knicks x Bulls",
+        "canal": "Prime Video"
+       },
+       {
+        "hora": "23h00",
+        "esporte": "outros",
+        "competicao": "Copa do Mundo de Tênis de Mesa",
+        "jogo": "Competições por equipes",
+        "canal": "sportv3"
+       },
+       {
+        "hora": "23h30",
+        "esporte": "basquete",
+        "competicao": "NCAA",
+        "jogo": "Florida x Duke",
+        "canal": "ESPN 3"
+       }
+      ],
+      "fonte": "Conferido em 01/12 à 1h · Antenados na TV, Auvaro Maia (OndeAssistir)",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de terça-feira, 01/12, parte 3 de 3: Vasco x Sportivo Cerrito às 20h00 (Libertadores de Areia, XSports · sportv · UOL Play); Santos x Botafogo às 21h00 (Copinha Feminina, TV Brasil · YouTube Paulistão, grátis); Traipu x Fazenda-PR às 21h00 (Brasileiro de Futsal · Semifinal, BandSports · CBFS TV); Sada Cruzeiro x Sesi Bauru às 21h00 (Superliga Masculina, sportv2); North Carolina x Arkansas às 21h30 (NCAA, ESPN 3); Devils x Sharks às 21h30 (NHL (hóquei no gelo), ESPN 2); Knicks x Bulls às 22h00 (NBA, Prime Video); Competições por equipes às 23h00 (Copa do Mundo de Tênis de Mesa, sportv3); Florida x Duke às 23h30 (NCAA, ESPN 3)"
+     }
+    ],
+    "legenda": "📺 Agenda esportiva de terça-feira, 01/12 (horário de Brasília)\n\n🏐 Sada Cruzeiro x Sesi Bauru · Superliga Masculina · 21h · sportv2\n🏀 Knicks x Bulls · NBA · 22h · Prime Video\n⚽ Bayern x Hertha · Copa da Alemanha · 16h45 · ESPN\n🏊 Mundial de Piscina Curta, na China · 7h45 · sportv2\n🏁 Testes da MotoGP em Valência · 10h20 · ESPN 4\n\n🆓 = transmissão grátis (9 eventos hoje)\n📌 Salve para consultar durante o dia\n📤 Mande para quem vê esporte com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para a agenda completa de todos os esportes, todo dia.\n\n#agendaesportiva #ondeassistir #superliga #volei #nba #basquete #esportesnatela"
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-12-01T07:30:00-03:00",
+    "alt": "Resultados de segunda-feira e jogos de terça-feira, 01/12, com horários de Brasília e onde assistir",
+    "cards": [
+     {
+      "tipo": "placar",
+      "pilula": "SEG 30/11",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {
+        "competicao": "Base · Mundial Sub-17 e Paulista Sub-20",
+        "jogos": [
+         {
+          "casa": "Brasil",
+          "gc": 5,
+          "fora": "Moçambique",
+          "gf": 0
+         },
+         {
+          "casa": "Palmeiras",
+          "gc": 2,
+          "fora": "Corinthians",
+          "gf": 1
+         }
+        ]
+       },
+       {
+        "competicao": "Europa · Itália, Turquia e Portugal",
+        "jogos": [
+         {
+          "casa": "Cagliari",
+          "gc": 0,
+          "fora": "Milan",
+          "gf": 1
+         },
+         {
+          "casa": "Beşiktaş",
+          "gc": 1,
+          "fora": "Galatasaray",
+          "gf": 1
+         },
+         {
+          "casa": "Benfica",
+          "gc": 4,
+          "fora": "Famalicão",
+          "gf": 0
+         }
+        ]
+       }
+      ],
+      "destaque": "Palmeiras campeão Paulista Sub-20 (5 × 2 no agregado)",
+      "destaque_rotulo": "DESTAQUE",
+      "fonte": "Conferido em 01/12 à 1h · Gazeta Esportiva, Palmeiras, ESPN, VAVEL, ANSA, Fanatik, CBF",
+      "cta": "Arraste →",
+      "alt": "Resultados de segunda-feira, 30/11. Copa do Mundo Sub-17, 16 avos: Brasil 5 x 0 Moçambique. Final do Paulista Sub-20: Palmeiras 2 x 1 Corinthians. Itália: Cagliari 0 x 1 Milan. Turquia: Beşiktaş 1 x 1 Galatasaray. Portugal: Benfica 4 x 0 Famalicão. Destaque: o Palmeiras é campeão paulista sub-20, com 5 a 2 no agregado"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "TER 01/12",
+      "chamada": "JOGOS DE HOJE · HORÁRIO DE BRASÍLIA",
+      "titulo": "Onde assistir",
+      "itens": [
+       {
+        "data": "01/12",
+        "sub": "TER · 16h45",
+        "titulo": "Bayern de Munique x Hertha",
+        "detalhe": "Copa da Alemanha · ESPN",
+        "destaque": true
+       },
+       {
+        "data": "01/12",
+        "sub": "TER · 12h30",
+        "titulo": "França x Uganda",
+        "detalhe": "Copa do Mundo Sub-17 · CazéTV",
+        "gratis": true
+       },
+       {
+        "data": "01/12",
+        "sub": "TER · 15h",
+        "titulo": "Corinthians x Bragantino",
+        "detalhe": "Copinha Feminina · CazéTV",
+        "gratis": true
+       },
+       {
+        "data": "01/12",
+        "sub": "TER · 17h",
+        "titulo": "Inter de Milão x Genoa",
+        "detalhe": "Copa da Itália · SportyNet no YouTube",
+        "gratis": true
+       },
+       {
+        "data": "01/12",
+        "sub": "TER · 17h",
+        "titulo": "Extremadura x Betis",
+        "detalhe": "Copa do Rei · ESPN 2"
+       },
+       {
+        "data": "01/12",
+        "sub": "TER · 21h",
+        "titulo": "Santos x Botafogo",
+        "detalhe": "Copinha Feminina · TV Brasil, YouTube",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 01/12 à 1h · Antenados na TV, Auvaro Maia (OndeAssistir)",
+      "cta": "Salve e compartilhe",
+      "alt": "Jogos de terça-feira, 01/12: jogo do dia Bayern de Munique x Hertha às 16h45, pela Copa da Alemanha, na ESPN; França x Uganda às 12h30, pela Copa do Mundo Sub-17, grátis na CazéTV; Corinthians x Bragantino às 15h, pela Copinha Feminina, grátis na CazéTV; Inter de Milão x Genoa às 17h, pela Copa da Itália, grátis no YouTube da SportyNet; Extremadura x Betis às 17h, pela Copa do Rei, na ESPN 2; Santos x Botafogo às 21h, pela Copinha Feminina, grátis na TV Brasil e no YouTube do Paulistão"
+     }
+    ],
+    "legenda": "🇧🇷 Goleada da seleção Sub-17 e título do Palmeiras no Sub-20: o resumo de ontem e os jogos de hoje!\n\n🇧🇷 Brasil 5 x 0 Moçambique · Copa do Mundo Sub-17, e Marrocos nas oitavas\n🏆 Palmeiras 2 x 1 Corinthians · campeão Paulista Sub-20\n🔴 Cagliari 0 x 1 Milan · Lecce 1 x 2 Atalanta\n🦅 Beşiktaş 1 x 1 Galatasaray · Benfica 4 x 0 Famalicão\n\n★ Jogo do dia: Bayern x Hertha, 16h45 · Copa da Alemanha · ESPN\n⚽ França x Uganda, 12h30 · Sub-17 · CazéTV 🆓\n⚽ Corinthians x Bragantino, 15h · Copinha Feminina · CazéTV 🆓\n⚽ Inter x Genoa, 17h · Copa da Itália · YouTube SportyNet 🆓\n⚽ Extremadura x Betis, 17h · Copa do Rei · ESPN 2\n⚽ Santos x Botafogo, 21h · Copinha Feminina · TV Brasil 🆓\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste futebol com você\n\nQual jogo você vai ver? 👇\nSiga @jogosnatela para os jogos do dia, todo dia.\n\n#futebol #ondeassistir #selecaobrasileira #palmeiras #copinhafeminina #jogosnatela"
+   }
+  ]
+ }
+}

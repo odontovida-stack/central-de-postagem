@@ -1079,5 +1079,13 @@
    "#FFFFFF"
   ],
   "texto": "#FFFFFF"
+ },
+ "Beşiktaş": {
+  "sigla": "BJK",
+  "cores": [
+   "#000000",
+   "#FFFFFF"
+  ],
+  "texto": "#FFFFFF"
  }
 }
