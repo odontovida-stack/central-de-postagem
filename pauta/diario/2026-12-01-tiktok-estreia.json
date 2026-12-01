@@ -1,0 +1,94 @@
+{
+  "dia": "01/12/2026",
+  "apurado_em": "2026-12-01",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-vale-a-pena",
+        "redes": ["tiktok"],
+        "quando": "2026-12-01T19:00:00-03:00",
+        "alt": "Vale a pena? Trinity, série da Netflix que estreou hoje, 01/12, com Gugu Mbatha-Raw e Richard Madden: do que se trata, o que a crítica diz e para quem é",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "VALE A PENA?",
+            "chamada": "ESTREOU HOJE NA NETFLIX · SÉRIE",
+            "titulo": "Trinity já levou 2 de 5 da crítica",
+            "caixas": [
+              ["Estreia", "Hoje, 01/12"],
+              ["Criador", "Jed Mercurio (Bodyguard)"]
+            ],
+            "nota": "Com Gugu Mbatha-Raw e Richard Madden. Sem spoiler.",
+            "fonte": "Conferido em 01/12 às 10h · Netflix (via Olhar Digital), Rotten Tomatoes",
+            "cta": "Arraste →",
+            "alt": "Capa: vale a pena? Trinity estreou hoje, 01/12, na Netflix e já levou 2 de 5 da crítica. Criada por Jed Mercurio, de Bodyguard, com Gugu Mbatha-Raw e Richard Madden"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "1/3 · DO QUE SE TRATA",
+            "chamada": "THRILLER MILITAR E POLÍTICO",
+            "titulo": "Submarino, IA e conspiração",
+            "texto": "Uma comandante da Marinha dos EUA se aproxima do secretário de Defesa e acaba no meio de uma possível conspiração, ligada a um sistema de defesa com inteligência artificial.",
+            "topicos": [
+              "Gugu Mbatha-Raw é a comandante Decker",
+              "Richard Madden é o secretário de Defesa",
+              "Marcia Gay Harden e Bruce Greenwood no elenco"
+            ],
+            "fonte": "Conferido em 01/12 às 10h · Rotten Tomatoes, Collider, Olhar Digital",
+            "cta": "Arraste →",
+            "alt": "1 de 3, do que se trata: uma comandante da Marinha dos EUA se aproxima do secretário de Defesa e acaba numa possível conspiração ligada a um sistema de defesa com inteligência artificial"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "2/3 · O QUE A CRÍTICA DIZ",
+            "chamada": "PRIMEIRAS CRÍTICAS",
+            "titulo": "Começo morno",
+            "texto": "O jornal britânico The Telegraph deu 2 de 5 estrelas. O site Collider chamou a série de imitação de Homeland e 24 Horas.",
+            "topicos": [
+              "👍 Cenas de ação no submarino tensas",
+              "👎 Diálogos explicativos e repetitivos",
+              "👎 Pouca química entre os protagonistas",
+              "Rotten Tomatoes ainda sem nota fechada"
+            ],
+            "fonte": "Conferido em 01/12 às 10h · Rotten Tomatoes, The Telegraph, Collider",
+            "cta": "Arraste →",
+            "alt": "2 de 3, o que a crítica diz: The Telegraph deu 2 de 5 estrelas e o Collider chamou de imitação de Homeland e 24 Horas. Elogio para a ação no submarino, críticas aos diálogos e à falta de química. Rotten Tomatoes ainda sem nota fechada"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "3/3 · PARA QUEM É",
+            "chamada": "VEREDITO",
+            "titulo": "Dê o play se você...",
+            "texto": "Pule se quer uma trama original ou um casal com química. Para o resto, vale testar o 1º episódio.",
+            "topicos": [
+              "Curte thriller no estilo 24 Horas",
+              "Gosta de ação militar e de submarino",
+              "É fã de Richard Madden desde Bodyguard"
+            ],
+            "fonte": "Conferido em 01/12 às 10h · Rotten Tomatoes, Collider",
+            "cta": "Arraste →",
+            "alt": "3 de 3, para quem é: vale para quem curte thriller no estilo 24 Horas, ação militar e de submarino, e é fã de Richard Madden desde Bodyguard. Pule se quer uma trama original"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "VALE A PENA?",
+            "chamada": "RESPONDA",
+            "titulo": "Você vai dar o play em Trinity?",
+            "opcoes": [
+              "Já estou vendo",
+              "Vou testar o 1º episódio",
+              "Depois dessas críticas, não",
+              "Vou esperar mais opiniões"
+            ],
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: você vai dar o play em Trinity? A) Já estou vendo, B) Vou testar o 1º episódio, C) Depois dessas críticas, não, D) Vou esperar mais opiniões"
+          }
+        ],
+        "legenda": "🎬 Trinity estreou hoje na Netflix e a crítica já deu 2 de 5. Vale a pena? 👇\n\n🚢 Thriller de submarino, IA e conspiração, do criador de Bodyguard\n⭐ Gugu Mbatha-Raw e Richard Madden nos papéis principais\n👎 The Telegraph: 2 de 5 · Collider: imitação de Homeland\n👍 Mas as cenas de ação no submarino seguram\n🤐 Tudo sem spoiler\n\nVocê vai dar o play? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#series #netflix #trinity #oquever #valeapena"
+      }
+    ]
+  }
+}
