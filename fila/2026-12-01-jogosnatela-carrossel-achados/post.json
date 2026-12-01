@@ -1,0 +1,45 @@
+{
+  "conta": "jogosnatela",
+  "tipo": "carrossel",
+  "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+  ],
+  "quando": "2026-12-01T12:15:00-03:00",
+  "status": "aprovado",
+  "midias": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "textos_alternativos": [
+    "Capa: 4 achados para a final da Copa do Brasil. Links na bio ou comente LINK",
+    "Os achados: Camisa do Grêmio, para a final de domingo em Brasília; Camisa do Palmeiras, para torcer pelo título; Bola de campo Adidas, para a pelada de fim de ano; Chuteira de campo Nike: tração no gramado natural",
+    "Como pegar o link: comente LINK que a gente manda no direct, ou toque no link da bio. Como Associado da Amazon, ganho com compras qualificadas.",
+    "Siga @jogosnatela e ative as notificações para não perder os próximos posts"
+  ],
+  "legenda": "🏆 Última rodada na quarta e final da Copa do Brasil no domingo: 4 achados para a semana.\n\n💙 Camisa oficial do Grêmio\n💚 Camisa oficial do Palmeiras\n⚽ Bola de campo Adidas\n👟 Chuteira de campo Nike\n\n🔗 Comente LINK que a gente te manda no direct (ou toque no link da bio)\nComo Associado da Amazon, ganho com compras qualificadas.\n\nSiga @jogosnatela para os achados toda semana.\n\n#copadobrasil #gremio #palmeiras #brasileirao #achadosamazon\n\n📷 Foto: Leandro Neumann Ciuffo · CC BY 2.0, Wikimedia Commons",
+  "links": [
+    {
+      "titulo": "Camisa oficial do Grêmio",
+      "url": "https://www.amazon.com.br/s?k=camisa+gremio+2026+oficial+torcedor&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Camisa oficial do Palmeiras",
+      "url": "https://www.amazon.com.br/s?k=camisa+palmeiras+puma+2026+torcedor&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Bola de campo Adidas",
+      "url": "https://www.amazon.com.br/s?k=bola+de+futebol+campo+adidas&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Chuteira de campo Nike",
+      "url": "https://www.amazon.com.br/s?k=chuteira+campo+nike+phantom&tag=llshop0d-20"
+    }
+  ],
+  "fotos": [
+    "estadio-maracana"
+  ]
+}

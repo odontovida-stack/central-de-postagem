@@ -1,0 +1,44 @@
+{
+  "conta": "showsconfirmados",
+  "tipo": "carrossel",
+  "redes": [
+    "instagram",
+    "facebook"
+  ],
+  "quando": "2026-12-01T12:35:00-03:00",
+  "status": "aprovado",
+  "midias": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "textos_alternativos": [
+    "Capa: 4 achados para o show de Ed Sheeran. Links na bio ou comente LINK",
+    "Os achados: Play, o disco de Ed Sheeran que dá nome à turnê; Protetor auricular Loop: abaixa o volume, não a música; Power bank Anker: celular com bateria até o bis; Pochete antifurto: celular e documento seguros",
+    "Como pegar o link: comente LINK que a gente manda no direct, ou toque no link da bio. Como Associado da Amazon, ganho com compras qualificadas.",
+    "Siga @showsconfirmados e ative as notificações para não perder os próximos posts"
+  ],
+  "legenda": "🎸 Fim de semana de Ed Sheeran no estádio e Primavera Sound: 4 achados para curtir o show.\n\n💿 Disco Play, de Ed Sheeran\n👂 Protetor auricular Loop\n🔋 Power bank Anker\n👝 Pochete antifurto\n\n🔗 Comente LINK que a gente te manda no direct (ou toque no link da bio)\nComo Associado da Amazon, ganho com compras qualificadas.\n\nSiga @showsconfirmados para os achados toda semana.\n\n#edsheeran #primaverasound #shows #showsnobrasil #achadosamazon\n\n📷 Foto: Josh Sorenson · CC0, Wikimedia Commons",
+  "links": [
+    {
+      "titulo": "Disco Play, de Ed Sheeran",
+      "url": "https://www.amazon.com.br/s?k=ed+sheeran+play+vinil&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Protetor auricular Loop",
+      "url": "https://www.amazon.com.br/s?k=protetor+auricular+loop+experience&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Power bank Anker",
+      "url": "https://www.amazon.com.br/s?k=power+bank+anker+10000mah&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Pochete antifurto",
+      "url": "https://www.amazon.com.br/s?k=pochete+antifurto+impermeavel&tag=llshop0d-20"
+    }
+  ],
+  "fotos": [
+    "show-estadio-noite"
+  ]
+}

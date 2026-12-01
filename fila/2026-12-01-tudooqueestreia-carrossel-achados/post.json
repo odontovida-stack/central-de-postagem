@@ -1,0 +1,45 @@
+{
+  "conta": "tudooqueestreia",
+  "tipo": "carrossel",
+  "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+  ],
+  "quando": "2026-12-01T12:25:00-03:00",
+  "status": "aprovado",
+  "midias": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "textos_alternativos": [
+    "Capa: 4 achados para a semana de Orgulho e Preconceito. Links na bio ou comente LINK",
+    "Os achados: O livro de Jane Austen que inspira a nova série da Netflix; Soundbar JBL: diálogo claro e som de cinema na sala; Pipoqueira elétrica: pipoca em 3 minutos, sem óleo; Xiaomi TV Box S: Netflix e Prime Video em qualquer TV",
+    "Como pegar o link: comente LINK que a gente manda no direct, ou toque no link da bio. Como Associado da Amazon, ganho com compras qualificadas.",
+    "Siga @tudooqueestreia e ative as notificações para não perder os próximos posts"
+  ],
+  "legenda": "💌 Orgulho e Preconceito chega na Netflix na quinta: 4 achados para a maratona em casa.\n\n📖 Livro Orgulho e Preconceito\n🔊 Soundbar JBL\n🍿 Pipoqueira elétrica sem óleo\n📺 Xiaomi TV Box S\n\n🔗 Comente LINK que a gente te manda no direct (ou toque no link da bio)\nComo Associado da Amazon, ganho com compras qualificadas.\n\nSiga @tudooqueestreia para os achados toda semana.\n\n#orgulhoepreconceito #janeausten #netflix #maratona #achadosamazon\n\n📷 Foto: Cindy Funk · CC BY 2.0, Wikimedia Commons",
+  "links": [
+    {
+      "titulo": "Livro Orgulho e Preconceito",
+      "url": "https://www.amazon.com.br/s?k=orgulho+e+preconceito+jane+austen+livro&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Soundbar JBL",
+      "url": "https://www.amazon.com.br/s?k=soundbar+jbl+cinema&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Pipoqueira elétrica sem óleo",
+      "url": "https://www.amazon.com.br/s?k=pipoqueira+eletrica+sem+oleo&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Xiaomi TV Box S",
+      "url": "https://www.amazon.com.br/s?k=xiaomi+tv+box+s+2a+geracao&tag=llshop0d-20"
+    }
+  ],
+  "fotos": [
+    "cinema-drive-in"
+  ]
+}
