@@ -7,7 +7,7 @@
     "tiktok"
   ],
   "quando": "2026-12-01T12:25:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "midias": [
     "01.jpg",
     "02.jpg",
@@ -41,5 +41,11 @@
   ],
   "fotos": [
     "cinema-drive-in"
-  ]
+  ],
+  "publicado_em": "2026-12-01T21:10:31+00:00",
+  "resultado": {
+    "instagram": "18123044887975326",
+    "facebook": "1126954220509063_122144497923378589",
+    "tiktok": "RASCUNHO no TikTok (p_inbox_url~v2.7714446887729760276): abra o app, confira e toque em Publicar"
+  }
 }

@@ -7,7 +7,7 @@
     "tiktok"
   ],
   "quando": "2026-12-01T12:15:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "midias": [
     "01.jpg",
     "02.jpg",
@@ -41,5 +41,11 @@
   ],
   "fotos": [
     "estadio-maracana"
-  ]
+  ],
+  "publicado_em": "2026-12-01T21:10:31+00:00",
+  "resultado": {
+    "instagram": "18124041212282758",
+    "facebook": "1142393848963140_122138831643362772",
+    "tiktok": "RASCUNHO no TikTok (p_inbox_url~v2.7714446118381389876): abra o app, confira e toque em Publicar"
+  }
 }
