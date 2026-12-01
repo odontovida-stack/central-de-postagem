@@ -1,4 +1,82 @@
 {
+ "ig:17994419846867103": {
+  "rede": "instagram",
+  "id": "17994419846867103",
+  "conta": "jogosnatela",
+  "pasta": "2026-11-30-jogosnatela-pergunta-enquete",
+  "tipo": "imagem",
+  "publicado_em": "2026-11-30T23:00:31+00:00",
+  "dia_semana": "Mon",
+  "hora": 20,
+  "idioma": "pt",
+  "assunto": "pergunta-enquete",
+  "titulo": "⚽ Enquete de segunda: quem foi o melhor time da 37ª rodada?"
+ },
+ "fb:122138682807362772": {
+  "rede": "facebook",
+  "id": "122138682807362772",
+  "conta": "jogosnatela",
+  "pasta": "2026-11-30-jogosnatela-pergunta-enquete",
+  "tipo": "imagem",
+  "publicado_em": "2026-11-30T23:00:31+00:00",
+  "dia_semana": "Mon",
+  "hora": 20,
+  "idioma": "pt",
+  "assunto": "pergunta-enquete",
+  "titulo": "⚽ Enquete de segunda: quem foi o melhor time da 37ª rodada?"
+ },
+ "ig:17932108491186397": {
+  "rede": "instagram",
+  "id": "17932108491186397",
+  "conta": "lancamentosdegames",
+  "pasta": "2026-11-30-lancamentosdegames-duelo-duelo",
+  "tipo": "imagem",
+  "publicado_em": "2026-11-30T23:00:31+00:00",
+  "dia_semana": "Mon",
+  "hora": 20,
+  "idioma": "pt",
+  "assunto": "duelo-duelo",
+  "titulo": "🎮 Sozinho ou online: como você prefere jogar?"
+ },
+ "fb:122127882501368510": {
+  "rede": "facebook",
+  "id": "122127882501368510",
+  "conta": "lancamentosdegames",
+  "pasta": "2026-11-30-lancamentosdegames-duelo-duelo",
+  "tipo": "imagem",
+  "publicado_em": "2026-11-30T23:00:31+00:00",
+  "dia_semana": "Mon",
+  "hora": 20,
+  "idioma": "pt",
+  "assunto": "duelo-duelo",
+  "titulo": "🎮 Sozinho ou online: como você prefere jogar?"
+ },
+ "ig:18003651753029395": {
+  "rede": "instagram",
+  "id": "18003651753029395",
+  "conta": "tudooqueestreia",
+  "pasta": "2026-11-30-tudooqueestreia-pergunta-o-que-achou",
+  "tipo": "imagem",
+  "publicado_em": "2026-11-30T23:00:31+00:00",
+  "dia_semana": "Mon",
+  "hora": 20,
+  "idioma": "pt",
+  "assunto": "pergunta-o-que-achou",
+  "titulo": "🕷️ Homem-Aranha: Um Novo Dia chegou à HBO Max na sexta: já viu? O que achou?"
+ },
+ "fb:122144336535378589": {
+  "rede": "facebook",
+  "id": "122144336535378589",
+  "conta": "tudooqueestreia",
+  "pasta": "2026-11-30-tudooqueestreia-pergunta-o-que-achou",
+  "tipo": "imagem",
+  "publicado_em": "2026-11-30T23:00:31+00:00",
+  "dia_semana": "Mon",
+  "hora": 20,
+  "idioma": "pt",
+  "assunto": "pergunta-o-que-achou",
+  "titulo": "🕷️ Homem-Aranha: Um Novo Dia chegou à HBO Max na sexta: já viu? O que achou?"
+ },
  "ig:18082033511750129": {
   "rede": "instagram",
   "id": "18082033511750129",
@@ -88,7 +166,17 @@
   "hora": 18,
   "idioma": "en",
   "assunto": "bonito",
-  "titulo": "Bonito, Brazil: the cheapest river day costs US$ 13, the famous snorkel US$ 85+ 🐠"
+  "titulo": "Bonito, Brazil: the cheapest river day costs US$ 13, the famous snorkel US$ 85+ 🐠",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-12-01T09:43:48+00:00"
+  }
  },
  "fb:1539525865901774_122115248181536722": {
   "rede": "facebook",
@@ -114,7 +202,17 @@
   "hora": 12,
   "idioma": "pt",
   "assunto": "agenda-semana",
-  "titulo": "🏆 6 esportes e 3 de graça: a semana tem seleção no Ibirapuera, final de futsal e o último GP do ano (horário de Brasília"
+  "titulo": "🏆 6 esportes e 3 de graça: a semana tem seleção no Ibirapuera, final de futsal e o último GP do ano (horário de Brasília",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-12-01T09:43:49+00:00"
+  }
  },
  "fb:122128231101372104": {
   "rede": "facebook",
@@ -127,7 +225,12 @@
   "hora": 12,
   "idioma": "pt",
   "assunto": "agenda-semana",
-  "titulo": "🏆 6 esportes e 3 de graça: a semana tem seleção no Ibirapuera, final de futsal e o último GP do ano (horário de Brasília"
+  "titulo": "🏆 6 esportes e 3 de graça: a semana tem seleção no Ibirapuera, final de futsal e o último GP do ano (horário de Brasília",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-12-01T09:43:56+00:00"
+  }
  },
  "ig:18112105298096116": {
   "rede": "instagram",
@@ -140,7 +243,17 @@
   "hora": 12,
   "idioma": "pt",
   "assunto": "agenda-semana",
-  "titulo": "🏆 6 jogos, 2 vagas na Série B e 1 taça: a semana que fecha o futebol brasileiro em 2026 (horário de Brasília)."
+  "titulo": "🏆 6 jogos, 2 vagas na Série B e 1 taça: a semana que fecha o futebol brasileiro em 2026 (horário de Brasília).",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-12-01T09:43:49+00:00"
+  }
  },
  "fb:122138632899362772": {
   "rede": "facebook",
@@ -153,7 +266,12 @@
   "hora": 12,
   "idioma": "pt",
   "assunto": "agenda-semana",
-  "titulo": "🏆 6 jogos, 2 vagas na Série B e 1 taça: a semana que fecha o futebol brasileiro em 2026 (horário de Brasília)."
+  "titulo": "🏆 6 jogos, 2 vagas na Série B e 1 taça: a semana que fecha o futebol brasileiro em 2026 (horário de Brasília).",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-12-01T09:43:58+00:00"
+  }
  },
  "ig:17917236594490826": {
   "rede": "instagram",
@@ -166,7 +284,17 @@
   "hora": 12,
   "idioma": "pt",
   "assunto": "agenda-vendas-semana",
-  "titulo": "🎟️ 3 vendas de ingresso abrem nesta semana (30/11 a 06/12)"
+  "titulo": "🎟️ 3 vendas de ingresso abrem nesta semana (30/11 a 06/12)",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-12-01T09:43:49+00:00"
+  }
  },
  "fb:122129707653365966": {
   "rede": "facebook",
@@ -179,7 +307,12 @@
   "hora": 12,
   "idioma": "pt",
   "assunto": "agenda-vendas-semana",
-  "titulo": "🎟️ 3 vendas de ingresso abrem nesta semana (30/11 a 06/12)"
+  "titulo": "🎟️ 3 vendas de ingresso abrem nesta semana (30/11 a 06/12)",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-12-01T09:44:00+00:00"
+  }
  },
  "ig:18658308799033032": {
   "rede": "instagram",
@@ -192,7 +325,17 @@
   "hora": 11,
   "idioma": "pt",
   "assunto": "destaque-hoje",
-  "titulo": "🏀 Depois de virar sobre os EUA, a seleção encara o México hoje às 20h10, no Ibirapuera!"
+  "titulo": "🏀 Depois de virar sobre os EUA, a seleção encara o México hoje às 20h10, no Ibirapuera!",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-12-01T09:43:50+00:00"
+  }
  },
  "fb:122128220271372104": {
   "rede": "facebook",
@@ -205,7 +348,12 @@
   "hora": 11,
   "idioma": "pt",
   "assunto": "destaque-hoje",
-  "titulo": "🏀 Depois de virar sobre os EUA, a seleção encara o México hoje às 20h10, no Ibirapuera!"
+  "titulo": "🏀 Depois de virar sobre os EUA, a seleção encara o México hoje às 20h10, no Ibirapuera!",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-12-01T09:44:00+00:00"
+  }
  },
  "ig:17902389147397509": {
   "rede": "instagram",
@@ -218,7 +366,17 @@
   "hora": 9,
   "idioma": "pt",
   "assunto": "carrossel-campeao-nascar",
-  "titulo": "🏆 ARTHUR GAMA É CAMPEÃO DA NASCAR BRASIL 2026, por só 6 pontos!"
+  "titulo": "🏆 ARTHUR GAMA É CAMPEÃO DA NASCAR BRASIL 2026, por só 6 pontos!",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-12-01T09:43:50+00:00"
+  }
  },
  "fb:1208306652358113_122128211361372104": {
   "rede": "facebook",
@@ -244,7 +402,17 @@
   "hora": 9,
   "idioma": "pt",
   "assunto": "carrossel-campeao-rugby",
-  "titulo": "🏆 A FRANÇA É CAMPEÃ DO NATIONS CHAMPIONSHIP, o novo torneio do rúgbi mundial!"
+  "titulo": "🏆 A FRANÇA É CAMPEÃ DO NATIONS CHAMPIONSHIP, o novo torneio do rúgbi mundial!",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-12-01T09:43:50+00:00"
+  }
  },
  "fb:1208306652358113_122128205421372104": {
   "rede": "facebook",
@@ -270,7 +438,17 @@
   "hora": 9,
   "idioma": "pt",
   "assunto": "agenda-semana",
-  "titulo": "🎮 6 lançamentos na semana, e 4 deles caem no mesmo dia: quinta, 03/12! Os jogos, com preço em real (conferido em 26/11):"
+  "titulo": "🎮 6 lançamentos na semana, e 4 deles caem no mesmo dia: quinta, 03/12! Os jogos, com preço em real (conferido em 26/11):",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-12-01T09:43:51+00:00"
+  }
  },
  "fb:122127826767368510": {
   "rede": "facebook",
@@ -283,7 +461,12 @@
   "hora": 9,
   "idioma": "pt",
   "assunto": "agenda-semana",
-  "titulo": "🎮 6 lançamentos na semana, e 4 deles caem no mesmo dia: quinta, 03/12! Os jogos, com preço em real (conferido em 26/11):"
+  "titulo": "🎮 6 lançamentos na semana, e 4 deles caem no mesmo dia: quinta, 03/12! Os jogos, com preço em real (conferido em 26/11):",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-12-01T09:44:03+00:00"
+  }
  },
  "yo:V9YJ_C9SNHc": {
   "rede": "youtube",
@@ -296,10 +479,10 @@
   "titulo": "A 1973 law gives presidents 60 days of war. Then what? #shorts",
   "idioma": "en",
   "ultimo": {
-   "visualizacoes": 8,
+   "visualizacoes": 20,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   }
  },
  "ig:17980649016154928": {
@@ -313,7 +496,17 @@
   "hora": 8,
   "idioma": "pt",
   "assunto": "carrossel-campeao",
-  "titulo": "🏆 A ITÁLIA É CAMPEÃ DA COPA DAVIS, pelo 4º ano seguido!"
+  "titulo": "🏆 A ITÁLIA É CAMPEÃ DA COPA DAVIS, pelo 4º ano seguido!",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-12-01T09:43:51+00:00"
+  }
  },
  "fb:1208306652358113_122128198725372104": {
   "rede": "facebook",
@@ -348,7 +541,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-11-30T22:45:36+00:00"
+   "em": "2026-12-01T09:43:52+00:00"
   }
  },
  "fb:1142393848963140_122138588061362772": {
@@ -384,7 +577,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-11-30T22:45:36+00:00"
+   "em": "2026-12-01T09:43:52+00:00"
   }
  },
  "fb:1208306652358113_122128190595372104": {
@@ -420,7 +613,19 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-11-30T22:45:37+00:00"
+   "em": "2026-12-01T09:43:52+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-01T09:43:52+00:00"
+   }
   }
  },
  "fb:122127766953368510": {
@@ -438,7 +643,14 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-30T22:45:56+00:00"
+   "em": "2026-12-01T09:44:05+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-01T09:44:05+00:00"
+   }
   }
  },
  "ig:18130792799484841": {
@@ -461,7 +673,19 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-11-30T22:45:37+00:00"
+   "em": "2026-12-01T09:43:52+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-01T09:43:52+00:00"
+   }
   }
  },
  "fb:122144123631378589": {
@@ -479,7 +703,14 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-30T22:45:58+00:00"
+   "em": "2026-12-01T09:44:06+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-01T09:44:06+00:00"
+   }
   }
  },
  "ig:18118592642015671": {
@@ -1918,7 +2149,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-11-29T09:43:33+00:00"
+   "em": "2026-12-01T09:43:53+00:00"
   },
   "fotos": {
    "d1": {
@@ -1930,6 +2161,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-11-29T09:43:33+00:00"
+   },
+   "d3": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-01T09:43:53+00:00"
    }
   }
  },
@@ -1948,13 +2189,18 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-29T09:43:51+00:00"
+   "em": "2026-12-01T09:44:11+00:00"
   },
   "fotos": {
    "d1": {
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-11-29T09:43:51+00:00"
+   },
+   "d3": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-01T09:44:11+00:00"
    }
   }
  },
@@ -2463,7 +2709,7 @@
    "visualizacoes": 48,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d1": {
@@ -2494,7 +2740,7 @@
    "visualizacoes": 30,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d1": {
@@ -2525,7 +2771,7 @@
    "visualizacoes": 773,
    "curtidas": 12,
    "comentarios": 3,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d1": {
@@ -3296,7 +3542,7 @@
    "visualizacoes": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d1": {
@@ -4176,7 +4422,7 @@
    "visualizacoes": 2,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d1": {
@@ -4834,7 +5080,7 @@
    "visualizacoes": 1,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d1": {
@@ -5062,7 +5308,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-11-27T09:43:34+00:00"
+   "em": "2026-12-01T09:43:53+00:00"
   },
   "fotos": {
    "d1": {
@@ -5084,6 +5330,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-11-27T09:43:34+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-01T09:43:53+00:00"
    }
   }
  },
@@ -5102,7 +5358,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-27T09:44:02+00:00"
+   "em": "2026-12-01T09:44:21+00:00"
   },
   "fotos": {
    "d1": {
@@ -5114,6 +5370,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-11-27T09:44:02+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-01T09:44:21+00:00"
    }
   }
  },
@@ -5137,7 +5398,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-11-27T09:43:35+00:00"
+   "em": "2026-12-01T09:43:53+00:00"
   },
   "fotos": {
    "d1": {
@@ -5159,6 +5420,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-11-27T09:43:35+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-01T09:43:53+00:00"
    }
   }
  },
@@ -5177,7 +5448,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-27T09:44:02+00:00"
+   "em": "2026-12-01T09:44:22+00:00"
   },
   "fotos": {
    "d1": {
@@ -5189,6 +5460,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-11-27T09:44:02+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-01T09:44:22+00:00"
    }
   }
  },
@@ -6016,7 +6292,7 @@
    "visualizacoes": 4,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d1": {
@@ -8175,7 +8451,7 @@
    "visualizacoes": 8,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d1": {
@@ -9930,7 +10206,7 @@
    "visualizacoes": 2,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d1": {
@@ -9964,10 +10240,10 @@
   "titulo": "Churchill vs. Halifax: The 3 Days Britain Debated Asking for Hitler's Terms (May 1940)",
   "idioma": "en",
   "ultimo": {
-   "visualizacoes": 50,
+   "visualizacoes": 52,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d1": {
@@ -11180,7 +11456,7 @@
    "visualizacoes": 17,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d1": {
@@ -11916,7 +12192,7 @@
    "visualizacoes": 9,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d3": {
@@ -11947,7 +12223,7 @@
    "visualizacoes": 63,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d3": {
@@ -12905,7 +13181,7 @@
    "visualizacoes": 13,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d3": {
@@ -12936,7 +13212,7 @@
    "visualizacoes": 44,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d3": {
@@ -13458,7 +13734,7 @@
    "visualizacoes": 414,
    "curtidas": 7,
    "comentarios": 2,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d3": {
@@ -14191,7 +14467,7 @@
    "visualizacoes": 39,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d3": {
@@ -14892,7 +15168,7 @@
    "visualizacoes": 16,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d7": {
@@ -15289,7 +15565,7 @@
    "visualizacoes": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d7": {
@@ -15314,7 +15590,7 @@
    "visualizacoes": 4,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d7": {
@@ -15771,7 +16047,7 @@
    "visualizacoes": 74,
    "curtidas": 5,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d7": {
@@ -15796,7 +16072,7 @@
    "visualizacoes": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d7": {
@@ -16433,7 +16709,7 @@
    "visualizacoes": 7,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d7": {
@@ -16458,7 +16734,7 @@
    "visualizacoes": 43,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d7": {
@@ -17227,7 +17503,7 @@
    "visualizacoes": 5,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d7": {
@@ -17252,7 +17528,7 @@
    "visualizacoes": 40,
    "curtidas": 1,
    "comentarios": 1,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d7": {
@@ -18947,7 +19223,7 @@
    "visualizacoes": 298,
    "curtidas": 10,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d7": {
@@ -19934,7 +20210,7 @@
    "visualizacoes": 10,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d7": {
@@ -20511,7 +20787,7 @@
    "visualizacoes": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d7": {
@@ -20824,7 +21100,7 @@
    "visualizacoes": 10,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d7": {
@@ -21413,7 +21689,7 @@
    "visualizacoes": 149,
    "curtidas": 4,
    "comentarios": 0,
-   "em": "2026-11-30T22:48:07+00:00"
+   "em": "2026-12-01T09:45:14+00:00"
   },
   "fotos": {
    "d7": {
