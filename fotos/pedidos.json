@@ -717,5 +717,35 @@
   {
     "nome": "show-estadio-noite",
     "busca": "stadium concert crowd night lights"
+  },
+  {
+    "nome": "yt-taf024-custom-house",
+    "busca": "Alexander Hamilton U.S. Custom House New York",
+    "formato": "paisagem",
+    "opcao": 1
+  },
+  {
+    "nome": "yt-taf024-treasury",
+    "busca": "Treasury Building Washington D.C.",
+    "formato": "paisagem",
+    "opcao": 1
+  },
+  {
+    "nome": "yt-taf024-port",
+    "busca": "container port cranes ship",
+    "formato": "paisagem",
+    "opcao": 1
+  },
+  {
+    "nome": "yt-taf024-steel",
+    "busca": "steel mill molten steel",
+    "formato": "paisagem",
+    "opcao": 1
+  },
+  {
+    "nome": "yt-taf024-boston-custom-house",
+    "busca": "Custom House Tower Boston",
+    "formato": "paisagem",
+    "opcao": 1
   }
 ]
