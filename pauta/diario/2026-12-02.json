@@ -1,0 +1,257 @@
+{
+ "dia": "02/12/2026",
+ "apurado_em": "2026-12-02",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-02T11:00:00-03:00",
+    "pilula": "QUA 02/12",
+    "chamada": "HOJE TEM · HORÁRIO DE BRASÍLIA",
+    "titulo": "Vôlei e basquete hoje",
+    "itens": [
+     {
+      "data": "02/12",
+      "sub": "QUA · 15h00",
+      "titulo": "Dresdner SC x Conegliano",
+      "detalhe": "Vôlei · Champions Feminina, com Gabi · XSports",
+      "gratis": true,
+      "destaque": true
+     },
+     {
+      "data": "02/12",
+      "sub": "QUA · 18h30",
+      "titulo": "Praia Clube x Minas",
+      "detalhe": "Vôlei · Superliga Masculina · sportv2"
+     },
+     {
+      "data": "02/12",
+      "sub": "QUA · 19h30",
+      "titulo": "Sesi Franca x Bauru",
+      "detalhe": "Basquete · NBB · YouTube NBB",
+      "gratis": true
+     },
+     {
+      "data": "02/12",
+      "sub": "QUA · 21h00",
+      "titulo": "Nuggets x 76ers",
+      "detalhe": "Basquete · NBA · ESPN 2"
+     }
+    ],
+    "fonte": "Conferido em 02/12 à 1h · Antenados na TV, Olimpíada Todo Dia",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Hoje tem: Dresdner SC x Conegliano, com Gabi, às 15h, pela Champions League feminina de vôlei, na XSports, grátis; Praia Clube x Minas às 18h30, pela Superliga Masculina, no sportv2; Sesi Franca x Bauru às 19h30, pelo NBB, no YouTube do NBB, grátis; Nuggets x 76ers às 21h, pela NBA, na ESPN 2",
+    "legenda": "🏐 Gabi na Champions, clássico mineiro na Superliga e clássico paulista no NBB: hoje tem!\n\n🏐 15h00 · Dresdner SC x Conegliano, com Gabi · Champions Feminina · XSports 🆓\n🏐 18h30 · Praia Clube x Minas · Superliga Masculina · sportv2\n🏀 19h30 · Sesi Franca x Bauru · NBB · YouTube do NBB 🆓\n🏀 21h00 · Nuggets x 76ers · NBA · ESPN 2\n\n🆓 = transmissão grátis\n📌 Salve para não perder\n📤 Mande para quem vai ver com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: Antenados na TV e Olimpíada Todo Dia.\n\n#volei #nbb #nba #superliga #gabi #esportesnatela"
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "destaque",
+    "sufixo": "jogo-do-dia",
+    "quando": "2026-12-02T17:00:00-03:00",
+    "foto": "futebol-gramado",
+    "pilula": "QUA 02/12",
+    "chamada": "JOGO DO DIA · HORÁRIO DE BRASÍLIA",
+    "grande": "21h30",
+    "titulo": "Grêmio x Mirassol",
+    "caixas": [
+     [
+      "📺 Onde assistir",
+      "Premiere"
+     ],
+     [
+      "🏆 Competição",
+      "Brasileirão · 38ª e última rodada"
+     ]
+    ],
+    "nota": "Confronto direto contra a queda: Grêmio tem 41 pontos e Mirassol, 44",
+    "fonte": "Conferido em 02/12 à 1h · Antenados na TV, CBF, 365Scores",
+    "cta": "Mande para quem torce com você",
+    "alt": "Jogo do dia: Grêmio x Mirassol, hoje às 21h30, pela 38ª e última rodada do Brasileirão, no Premiere. Confronto direto contra a queda: o Grêmio tem 41 pontos e o Mirassol, 44",
+    "legenda": "🔥 Última rodada e confronto direto contra a queda: Grêmio x Mirassol, hoje às 21h30!\n\n📺 Premiere\n🏆 Brasileirão, 38ª e última rodada, com os 10 jogos no mesmo horário\n📊 Grêmio 41 pontos x Mirassol 44\n⬇️ Remo e Chapecoense já caíram; faltam 2 rebaixados\n🏆 E no domingo o Grêmio ainda decide a Copa do Brasil contra o Palmeiras\n\n📌 Salve para lembrar às 21h30\n📤 Mande para quem torce com você\n\nQuem fica na Série A? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: Antenados na TV, CBF e 365Scores.\n\n#gremio #mirassol #brasileirao #rebaixamento #futebol #jogosnatela"
+   },
+   {
+    "tipo": "pergunta",
+    "sufixo": "palpite",
+    "quando": "2026-12-02T18:30:00-03:00",
+    "foto": "estadio-maracana",
+    "pilula": "PALPITE",
+    "chamada": "HOJE · 21H30 · PREMIERE",
+    "titulo": "Grêmio x Mirassol: quem vence?",
+    "contexto": "Última rodada do Brasileirão: confronto direto contra a queda",
+    "opcoes": [
+     "Grêmio",
+     "Empate",
+     "Mirassol"
+    ],
+    "fonte": "Conferido em 02/12 à 1h · Antenados na TV, CBF",
+    "cta": "Responda A, B ou C",
+    "alt": "Palpite: Grêmio x Mirassol, hoje às 21h30, no Premiere, na última rodada do Brasileirão. Quem vence? A: Grêmio. B: Empate. C: Mirassol",
+    "legenda": "🤔 Grêmio x Mirassol, hoje às 21h30: quem vence?\n\nA) Grêmio\nB) Empate\nC) Mirassol\n\n📺 Premiere · última rodada do Brasileirão, confronto direto contra a queda\n\n💬 Responda A, B ou C nos comentários\n📤 Mande para quem torce com você\n\nSiga @jogosnatela para não perder nenhum jogo grande.\n\n#gremio #mirassol #brasileirao #palpite #jogosnatela"
+   }
+  ],
+  "showsconfirmados": [
+   {
+    "tipo": "destaque",
+    "sufixo": "pre-venda",
+    "quando": "2026-12-02T08:00:00-03:00",
+    "foto": "grupo:shows",
+    "pilula": "QUA 02/12",
+    "chamada": "PRÉ-VENDA HOJE",
+    "grande": "10h",
+    "titulo": "Lionel Richie",
+    "caixas": [
+     [
+      "🎟️ Pré-venda",
+      "Hoje às 10h · Itaú Private e Personnalité"
+     ],
+     [
+      "🎟️ Venda geral",
+      "Sex 04/12 às 12h"
+     ],
+     [
+      "📍 Cidades",
+      "São Paulo · Sala São Paulo · 20/12"
+     ]
+    ],
+    "nota": "Só compre no site oficial: Eventim",
+    "fonte": "Conferido em 02/12 à 1h · Billboard Brasil, Terra",
+    "cta": "Mande para quem vai com você",
+    "alt": "Pré-venda hoje: Lionel Richie na Sala São Paulo, em 20 de dezembro. Pré-venda hoje às 10h para clientes Itaú Private e Personnalité. Venda geral na sexta, 04/12, às 12h. Só compre no site oficial: Eventim",
+    "legenda": "🎹 Lionel Richie num show especial na Sala São Paulo: a pré-venda abre HOJE às 10h!\n\n🎟️ Pré-venda: hoje, qua 02/12, às 10h · clientes Itaú Private e Personnalité (demais clientes Itaú: qui 03/12, às 10h)\n🎟️ Venda geral: sex 04/12, às 12h\n📍 Cidades: São Paulo · Sala São Paulo · dom 20/12\n\n💰 De R$ 997,50 (meia) a R$ 3.995 (inteira)\n🎤 É um dia depois do show no Nubank Parque (19/12)\n⚠️ Cuidado com golpe: só o link oficial (Eventim)\n\n📌 Salve para não perder a hora\n📤 Mande para quem vai com você\n\nVai tentar? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Billboard Brasil e Terra.\n\n#lionelrichie #salasaopaulo #ingressos #shows #showsconfirmados"
+   },
+   {
+    "tipo": "destaque",
+    "sufixo": "anunciado",
+    "quando": "2026-12-02T10:00:00-03:00",
+    "foto": "show-festival-noite",
+    "pilula": "NOVO",
+    "chamada": "SHOW ANUNCIADO",
+    "grande": "05/09",
+    "titulo": "Bon Jovi",
+    "caixas": [
+     [
+      "📅 Datas",
+      "Dom 05/09/2027 · show único no Brasil"
+     ],
+     [
+      "📍 Cidades",
+      "São Paulo · The Town · Cidade da Música (Interlagos)"
+     ],
+     [
+      "🎟️ Vendas",
+      "Pré-venda The Town Card 10 a 14/12 · geral 15/12, 12h"
+     ]
+    ],
+    "nota": "Fonte oficial: The Town · venda na Ticketmaster",
+    "fonte": "Conferido em 02/12 à 1h · Omelete, Terra, Igor Miranda",
+    "cta": "Mande para quem vai com você",
+    "alt": "Show anunciado: Bon Jovi é atração do The Town 2027, em show único no Brasil, no domingo, 5 de setembro de 2027, na Cidade da Música, no Autódromo de Interlagos, em São Paulo. Pré-venda do The Town Card de 10 a 14 de dezembro para associados do The Town Club; venda geral em 15 de dezembro, às 12h, na Ticketmaster",
+    "legenda": "🎸 Bon Jovi confirmado no Brasil: show único no The Town 2027!\n\n📅 Datas: dom 05/09/2027 (o festival vai de 4 a 6 e de 11 a 12/09)\n📍 Cidades: São Paulo · Cidade da Música, no Autódromo de Interlagos\n🎟️ Vendas: The Town Card em pré-venda de 10 a 14/12, ao meio-dia, para o The Town Club; venda geral em 15/12, às 12h, na Ticketmaster\n\n🔔 Siga e ative as notificações: a gente avisa na véspera e no dia da venda\n⚠️ Cuidado com golpe: só o link oficial (Ticketmaster)\n\n📌 Salve para não esquecer\n📤 Mande para quem canta Livin' on a Prayer com você\n\nVai? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Omelete, Terra e Igor Miranda.\n\n#bonjovi #thetown #thetown2027 #shows #showsconfirmados"
+   },
+   {
+    "tipo": "agenda",
+    "sufixo": "venda-amanha",
+    "quando": "2026-12-02T19:00:00-03:00",
+    "pilula": "QUI 03/12",
+    "chamada": "VENDAS DE AMANHÃ",
+    "titulo": "Prepare o alarme",
+    "itens": [
+     {
+      "data": "03/12",
+      "sub": "QUI · 10h",
+      "titulo": "Sandy & Junior",
+      "detalhe": "venda geral · 10h · Ticketmaster"
+     },
+     {
+      "data": "03/12",
+      "sub": "QUI · 10h",
+      "titulo": "Lionel Richie",
+      "detalhe": "pré-venda clientes Itaú · 10h · Eventim"
+     }
+    ],
+    "fonte": "Conferido em 02/12 à 1h · O Tempo, Mix Vale, Billboard Brasil",
+    "cta": "Salve e deixe a conta pronta",
+    "alt": "Vendas de amanhã, quinta-feira, 03/12: Sandy & Junior, venda geral às 10h na Ticketmaster; Lionel Richie na Sala São Paulo, pré-venda para clientes Itaú às 10h na Eventim",
+    "legenda": "⏰ Amanhã às 10h: abre a venda geral de Sandy & Junior e a pré-venda Itaú de Lionel Richie\n\n💛 Sandy & Junior\n🎟️ Pré-venda: esgotou no 1º dia (clientes Elo)\n🎟️ Venda geral: qui 03/12, às 10h · Ticketmaster (site e bilheteria oficial)\n📍 Cidades: São Paulo · Nubank Parque · 1º, 3, 9, 11, 23 e 25/07/2027\n\n🎹 Lionel Richie\n🎟️ Pré-venda: qui 03/12, às 10h · todos os clientes Itaú\n🎟️ Venda geral: sex 04/12, às 12h · Eventim\n📍 Cidades: São Paulo · Sala São Paulo · 20/12\n\n🔔 Salve este post e deixe a conta da tiqueteira pronta (login e cartão cadastrados)\n⚠️ Cuidado com golpe: só o link oficial\n\n📤 Mande para quem vai com você\nQual você vai tentar? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: O Tempo, Mix Vale e Billboard Brasil.\n\n#sandyejunior #lionelrichie #ingressos #shows #showsconfirmados"
+   },
+   {
+    "tipo": "pergunta",
+    "sufixo": "enquete",
+    "quando": "2026-12-02T20:00:00-03:00",
+    "foto": "show-plateia",
+    "pilula": "ENQUETE",
+    "chamada": "VOCÊ ESCOLHE",
+    "titulo": "Qual destes shows você mais quer ver?",
+    "contexto": "Todos anunciados ou com venda aberta nesta semana",
+    "opcoes": [
+     "Bon Jovi (The Town 2027)",
+     "Sandy & Junior",
+     "Andrea Bocelli",
+     "Lionel Richie"
+    ],
+    "fonte": "Responda nos comentários",
+    "cta": "Responda A, B, C ou D",
+    "alt": "Enquete: qual destes shows você mais quer ver? A: Bon Jovi, no The Town 2027. B: Sandy & Junior. C: Andrea Bocelli. D: Lionel Richie",
+    "legenda": "🎤 Qual destes shows você mais quer ver?\n\nA) Bon Jovi (The Town 2027)\nB) Sandy & Junior\nC) Andrea Bocelli\nD) Lionel Richie\n\n💬 Responda A, B, C ou D nos comentários\n📤 Mande para quem vai com você\n\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\n#shows #ingressos #bonjovi #sandyejunior #showsconfirmados"
+   }
+  ],
+  "tudooqueestreia": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-02T12:00:00-03:00",
+    "pilula": "QUA 02/12",
+    "chamada": "ESTREIA HOJE",
+    "titulo": "Para ver hoje",
+    "itens": [
+     {
+      "data": "02/12",
+      "sub": "QUA",
+      "titulo": "Missão Resgate de Natal",
+      "detalhe": "Filme · Prime Video · com Arnold Schwarzenegger"
+     },
+     {
+      "data": "02/12",
+      "sub": "QUA",
+      "titulo": "Um Sonho de Férias",
+      "detalhe": "Filme de Natal · Netflix"
+     },
+     {
+      "data": "02/12",
+      "sub": "QUA",
+      "titulo": "Tudo é Justo",
+      "detalhe": "Final da 2ª temporada · Disney+"
+     }
+    ],
+    "fonte": "Conferido em 02/12 à 1h · Netflix (Tudum), Olhar Digital",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Estreia hoje, quarta-feira, 02/12: o filme Missão Resgate de Natal, com Arnold Schwarzenegger, no Prime Video; o filme de Natal Um Sonho de Férias, na Netflix; e o final da 2ª temporada de Tudo é Justo, no Disney+",
+    "legenda": "🎄 Hoje tem Schwarzenegger salvando o Natal: as estreias de quarta, 02/12!\n\n🎅 Missão Resgate de Natal · Prime Video · filme com Arnold Schwarzenegger, Alan Ritchson e Awkwafina\n❄️ Um Sonho de Férias · Netflix · filme de Natal com Maddie Ziegler\n⚖️ Tudo é Justo · Disney+ · final da 2ª temporada\n\n⏰ Hora de liberação: não divulgada\n📌 Salve para escolher o filme de hoje\n📤 Mande para quem vai ver com você\n\nQual vai ser o de hoje? 👇\nSiga @tudooqueestreia para saber tudo o que estreia.\n\nFontes: Netflix (Tudum) e Olhar Digital.\n\n#estreias #primevideo #netflix #disneyplus #filmedenatal #tudooqueestreia"
+   }
+  ],
+  "lancamentosdegames": [
+   {
+    "tipo": "pergunta",
+    "sufixo": "vai-comprar",
+    "quando": "2026-12-02T20:00:00-03:00",
+    "foto": "game-controle",
+    "pilula": "SAI AMANHÃ",
+    "chamada": "QUI 03/12 · LANÇAMENTOS",
+    "titulo": "Vai comprar no lançamento?",
+    "contexto": "Dragon Quest Monsters: The Withered World e Rayman Legends Retold saem amanhã",
+    "opcoes": [
+     "Dragon Quest Monsters",
+     "Rayman Legends Retold",
+     "Os dois",
+     "Vou esperar promoção"
+    ],
+    "fonte": "Conferido em 02/12 à 1h · PlayStation Store, Steam, Ubisoft",
+    "cta": "Responda A, B, C ou D",
+    "alt": "Pergunta: vai comprar no lançamento? Dragon Quest Monsters: The Withered World e Rayman Legends Retold saem amanhã, quinta, 03/12. A: Dragon Quest Monsters. B: Rayman Legends Retold. C: Os dois. D: Vou esperar promoção",
+    "legenda": "🎮 Dois lançamentos amanhã, quinta (03/12): vai comprar no dia 1?\n\nA) Dragon Quest Monsters: The Withered World\nB) Rayman Legends Retold\nC) Os dois\nD) Vou esperar promoção\n\n🐉 Dragon Quest Monsters · PS5, Xbox Series, Switch, Switch 2 e PC · R$ 339,90 na PS Store (preço em 02/12)\n🏃 Rayman Legends Retold · PS5, Xbox Series, Switch 2 e PC · R$ 199,90 na PS Store e R$ 199,99 na Steam (preço em 02/12)\n\n💬 Responda A, B, C ou D nos comentários\n📤 Mande para quem joga com você\n\nSiga @lancamentosdegames para não perder nenhum lançamento.\n\nFontes: PlayStation Store, Steam e Ubisoft.\n\n#dragonquest #rayman #lancamentos #games #lancamentosdegames"
+   }
+  ]
+ }
+}
