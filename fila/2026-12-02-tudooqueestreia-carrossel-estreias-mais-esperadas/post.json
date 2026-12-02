@@ -7,7 +7,7 @@
     "tiktok"
   ],
   "quando": "2026-12-02T20:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "midias": [
     "01.jpg",
     "02.jpg",
@@ -32,5 +32,11 @@
   "fotos": [
     "tv-controle",
     "cinema-claquete"
-  ]
+  ],
+  "publicado_em": "2026-12-02T23:03:25+00:00",
+  "resultado": {
+    "instagram": "18420179206094446",
+    "facebook": "1126954220509063_122144725593378589",
+    "tiktok": "RASCUNHO no TikTok (p_inbox_url~v2.7714846651197769736): abra o app, confira e toque em Publicar"
+  }
 }
