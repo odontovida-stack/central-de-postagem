@@ -1,0 +1,412 @@
+{
+ "dia": "02/12/2026",
+ "apurado_em": "2026-12-02",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-12-02T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de quarta-feira, 02/12, com horários de Brasília e onde assistir",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Quarta-feira, 02/12",
+      "linhas": [
+       {
+        "hora": "08h00",
+        "esporte": "natacao",
+        "competicao": "Mundial de Piscina Curta",
+        "jogo": "Sessão de finais em Pequim",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "09h00",
+        "esporte": "rugby",
+        "competicao": "Mundial de Rúgbi em Cadeira de Rodas (fem.)",
+        "jogo": "Brasil x Canadá",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "09h08",
+        "esporte": "natacao",
+        "competicao": "Mundial de Piscina Curta",
+        "jogo": "Final 50m borboleta · Giulia Carvalho",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "09h45",
+        "esporte": "outros",
+        "competicao": "Mundial Juvenil de Goalball",
+        "jogo": "Brasil x Cazaquistão (fem.)",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "13h00",
+        "esporte": "basquete",
+        "competicao": "Euroliga Feminina",
+        "jogo": "Rodada com 8 jogos",
+        "canal": "YouTube Euroliga",
+        "gratis": true
+       },
+       {
+        "hora": "13h00",
+        "esporte": "tenis",
+        "competicao": "Challenger de Bogotá · oitavas",
+        "jogo": "Felipe Meligeni x Alan Magadán",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "14h00",
+        "esporte": "tenis",
+        "competicao": "WTA 125 de Quito · oitavas",
+        "jogo": "Laura Pigossi x Tatjana Maria",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "14h00",
+        "esporte": "tenis",
+        "competicao": "WTA 125 de Quito · oitavas",
+        "jogo": "Carol Meligeni x Julia Riera",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "14h45",
+        "esporte": "outros",
+        "competicao": "Champions de Handebol",
+        "jogo": "Veszprém x Melsungen",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "15h00",
+        "esporte": "volei",
+        "competicao": "Champions League Feminina",
+        "jogo": "Dresdner SC x Conegliano",
+        "canal": "XSports",
+        "gratis": true
+       },
+       {
+        "hora": "15h00",
+        "esporte": "volei",
+        "competicao": "Champions League Feminina",
+        "jogo": "Asterix Avo x Opole",
+        "canal": "YouTube EuroVolley",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 02/12 à 1h · Antenados na TV, Olimpíada Todo Dia, O Povo, Terra",
+      "cta": "Arraste →",
+      "alt": "Agenda de quarta-feira, 02/12, parte 1 de 3: Sessão de finais em Pequim às 08h00 (Mundial de Piscina Curta, a confirmar); Brasil x Canadá às 09h00 (Mundial de Rúgbi em Cadeira de Rodas (fem.), a confirmar); Final 50m borboleta · Giulia Carvalho às 09h08 (Mundial de Piscina Curta, a confirmar); Brasil x Cazaquistão (fem.) às 09h45 (Mundial Juvenil de Goalball, a confirmar); Rodada com 8 jogos às 13h00 (Euroliga Feminina, YouTube Euroliga, grátis); Felipe Meligeni x Alan Magadán às 13h00 (Challenger de Bogotá · oitavas, a confirmar); Laura Pigossi x Tatjana Maria às 14h00 (WTA 125 de Quito · oitavas, a confirmar); Carol Meligeni x Julia Riera às 14h00 (WTA 125 de Quito · oitavas, a confirmar); Veszprém x Melsungen às 14h45 (Champions de Handebol, a confirmar); Dresdner SC x Conegliano às 15h00 (Champions League Feminina, XSports, grátis); Asterix Avo x Opole às 15h00 (Champions League Feminina, YouTube EuroVolley, grátis)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "2/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Quarta-feira, 02/12",
+      "linhas": [
+       {
+        "hora": "15h00",
+        "esporte": "futebol",
+        "competicao": "Campeonato Espanhol",
+        "jogo": "Real Sociedad x Real Madrid",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "16h00",
+        "esporte": "basquete",
+        "competicao": "FIBA Europe Cup",
+        "jogo": "Manchester x Bashkimi",
+        "canal": "FIBA no YouTube",
+        "gratis": true
+       },
+       {
+        "hora": "16h30",
+        "esporte": "volei",
+        "competicao": "Champions League Feminina",
+        "jogo": "Novara x Rzeszów",
+        "canal": "YouTube EuroVolley",
+        "gratis": true
+       },
+       {
+        "hora": "16h30",
+        "esporte": "basquete",
+        "competicao": "EuroCup Feminina",
+        "jogo": "Avenida x Namur",
+        "canal": "FIBA no YouTube",
+        "gratis": true
+       },
+       {
+        "hora": "16h30",
+        "esporte": "volei",
+        "competicao": "Italiano Masculino",
+        "jogo": "Trentino x Padova",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "16h30",
+        "esporte": "futebol",
+        "competicao": "Premier League",
+        "jogo": "Manchester City x Leeds",
+        "canal": "CazéTV · Disney+",
+        "gratis": true
+       },
+       {
+        "hora": "16h45",
+        "esporte": "outros",
+        "competicao": "Champions de Handebol",
+        "jogo": "Magdeburg x Dinamo Bucareste",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "lutas",
+        "competicao": "Sul-Americano de Wrestling",
+        "jogo": "Finais livre e greco-romana",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "17h15",
+        "esporte": "futebol",
+        "competicao": "Premier League",
+        "jogo": "Brentford x Arsenal",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "17h30",
+        "esporte": "futebol",
+        "competicao": "Campeonato Espanhol",
+        "jogo": "Barcelona x Atlético de Madrid",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "18h30",
+        "esporte": "volei",
+        "competicao": "Superliga Masculina",
+        "jogo": "Praia Clube x Minas",
+        "canal": "sportv2"
+       }
+      ],
+      "fonte": "Conferido em 02/12 à 1h · Antenados na TV, Olimpíada Todo Dia, O Povo, Terra",
+      "cta": "Arraste →",
+      "alt": "Agenda de quarta-feira, 02/12, parte 2 de 3: Real Sociedad x Real Madrid às 15h00 (Campeonato Espanhol, CazéTV, grátis); Manchester x Bashkimi às 16h00 (FIBA Europe Cup, FIBA no YouTube, grátis); Novara x Rzeszów às 16h30 (Champions League Feminina, YouTube EuroVolley, grátis); Avenida x Namur às 16h30 (EuroCup Feminina, FIBA no YouTube, grátis); Trentino x Padova às 16h30 (Italiano Masculino, a confirmar); Manchester City x Leeds às 16h30 (Premier League, CazéTV · Disney+, grátis); Magdeburg x Dinamo Bucareste às 16h45 (Champions de Handebol, a confirmar); Finais às 17h00 (Sul-Americano de Wrestling, a confirmar); Brentford x Arsenal às 17h15 (Premier League, ESPN · Disney+); Barcelona x Atlético de Madrid às 17h30 (Campeonato Espanhol, CazéTV, grátis); Praia Clube x Minas às 18h30 (Superliga Masculina, sportv2)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "3/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Quarta-feira, 02/12",
+      "linhas": [
+       {
+        "hora": "18h30",
+        "esporte": "volei",
+        "competicao": "Superliga Masculina",
+        "jogo": "Monte Carmelo x Norde",
+        "canal": "ge tv"
+       },
+       {
+        "hora": "19h30",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Sesi Franca x Bauru",
+        "canal": "YouTube NBB",
+        "gratis": true
+       },
+       {
+        "hora": "19h30",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "São José x Botafogo",
+        "canal": "YouTube NBB",
+        "gratis": true
+       },
+       {
+        "hora": "19h30",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Pato x Pinheiros",
+        "canal": "YouTube NBB",
+        "gratis": true
+       },
+       {
+        "hora": "20h00",
+        "esporte": "futebol",
+        "competicao": "Copa Argentina · final",
+        "jogo": "Boca Juniors x Platense",
+        "canal": "XSports · BandSports",
+        "gratis": true
+       },
+       {
+        "hora": "21h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Nuggets x 76ers",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "volei",
+        "competicao": "Superliga Masculina",
+        "jogo": "Goiás x Vôlei São José",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "21h30",
+        "esporte": "futebol",
+        "competicao": "Brasileirão · 38ª rodada",
+        "jogo": "Santos x Botafogo",
+        "canal": "Globo · ge tv",
+        "gratis": true
+       },
+       {
+        "hora": "21h30",
+        "esporte": "futebol",
+        "competicao": "Brasileirão · 38ª rodada",
+        "jogo": "Grêmio x Mirassol",
+        "canal": "Premiere"
+       },
+       {
+        "hora": "21h30",
+        "esporte": "futebol",
+        "competicao": "Brasileirão · 38ª rodada",
+        "jogo": "Athletico-PR x São Paulo",
+        "canal": "Record · CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "23h30",
+        "esporte": "outros",
+        "competicao": "Golfe · Australian Open",
+        "jogo": "1ª rodada",
+        "canal": "Disney+"
+       }
+      ],
+      "fonte": "Conferido em 02/12 à 1h · Antenados na TV, Olimpíada Todo Dia, O Povo, Terra",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de quarta-feira, 02/12, parte 3 de 3: Monte Carmelo x Norde às 18h30 (Superliga Masculina, ge tv); Sesi Franca x Bauru às 19h30 (NBB, YouTube NBB, grátis); São José x Botafogo às 19h30 (NBB, YouTube NBB, grátis); Pato x Pinheiros às 19h30 (NBB, YouTube NBB, grátis); Boca Juniors x Platense às 20h00 (Copa Argentina · final, XSports · BandSports, grátis); Nuggets x 76ers às 21h00 (NBA, ESPN 2); Goiás x Vôlei São José às 21h00 (Superliga Masculina, sportv2); Santos x Botafogo às 21h30 (Brasileirão · 38ª rodada, Globo · ge tv, grátis); Grêmio x Mirassol às 21h30 (Brasileirão · 38ª rodada, Premiere); Athletico-PR x São Paulo às 21h30 (Brasileirão · 38ª rodada, Record · CazéTV, grátis); 1ª rodada às 23h30 (Golfe · Australian Open, Disney+)"
+     }
+    ],
+    "legenda": "📺 Agenda esportiva de quarta-feira, 02/12 (horário de Brasília)\n\n🏊 09h08 · Giulia Carvalho na final dos 50m borboleta do Mundial de Piscina Curta\n🏐 15h00 · Dresdner SC x Conegliano, de Gabi, na Champions de vôlei 🆓\n⚽ 17h30 · Barcelona x Atlético de Madrid, 1º contra 2º da Espanha 🆓\n🏀 19h30 · Sesi Franca x Bauru no NBB 🆓\n⚽ 21h30 · última rodada do Brasileirão, com 10 jogos ao mesmo tempo\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Antenados na TV, Olimpíada Todo Dia, O Povo e Terra.\n\n#agendaesportiva #ondeassistir #esportesnatela #volei #nbb #natacao #brasileirao"
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-12-02T07:30:00-03:00",
+    "alt": "Resultados de ontem e jogos de hoje, quarta-feira, 02/12",
+    "cards": [
+     {
+      "tipo": "placar",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {
+        "competicao": "Copa da Alemanha · oitavas",
+        "jogos": [
+         {
+          "casa": "Bayern",
+          "gc": 6,
+          "fora": "Hertha",
+          "gf": 1
+         },
+         {
+          "casa": "Stuttgart",
+          "gc": 2,
+          "fora": "Dynamo Dresden",
+          "gf": 1
+         },
+         {
+          "casa": "Holstein Kiel",
+          "gc": 5,
+          "fora": "Colônia",
+          "gf": 2
+         },
+         {
+          "casa": "Gladbach",
+          "gc": 1,
+          "fora": "Darmstadt",
+          "gf": 2
+         }
+        ]
+       },
+       {
+        "competicao": "Copa da Itália · oitavas",
+        "jogos": [
+         {
+          "casa": "Inter",
+          "gc": 1,
+          "fora": "Genoa",
+          "gf": 0
+         }
+        ]
+       }
+      ],
+      "destaque": "Bayern 6 × 1, com 3 gols de Pavlovic",
+      "fonte": "Conferido em 02/12 à 1h · beIN Sports, Kicker, ANSA, Infobae",
+      "cta": "Arraste →",
+      "alt": "Resultados de ontem: Copa da Alemanha: Bayern 6 x 1 Hertha, Stuttgart 2 x 1 Dynamo Dresden, Holstein Kiel 5 x 2 Colônia, Gladbach 1 x 2 Darmstadt. Copa da Itália: Inter 1 x 0 Genoa. Destaque: Bayern 6 x 1 Hertha, com 3 gols de Pavlovic",
+      "pilula": "TER 01/12"
+     },
+     {
+      "tipo": "agenda",
+      "chamada": "JOGOS DE HOJE · HORÁRIO DE BRASÍLIA",
+      "titulo": "Onde assistir",
+      "itens": [
+       {
+        "data": "02/12",
+        "sub": "QUA · 21h30",
+        "titulo": "Grêmio x Mirassol",
+        "detalhe": "Brasileirão · Premiere",
+        "destaque": true
+       },
+       {
+        "data": "02/12",
+        "sub": "QUA · 21h30",
+        "titulo": "Santos x Botafogo",
+        "detalhe": "Brasileirão · Globo · ge tv",
+        "gratis": true
+       },
+       {
+        "data": "02/12",
+        "sub": "QUA · 21h30",
+        "titulo": "Athletico-PR x São Paulo",
+        "detalhe": "Brasileirão · Record · CazéTV",
+        "gratis": true
+       },
+       {
+        "data": "02/12",
+        "sub": "QUA · 16h30",
+        "titulo": "Manchester City x Leeds",
+        "detalhe": "Premier League · CazéTV · Disney+",
+        "gratis": true
+       },
+       {
+        "data": "02/12",
+        "sub": "QUA · 17h30",
+        "titulo": "Barcelona x Atlético de Madrid",
+        "detalhe": "Espanhol · CazéTV",
+        "gratis": true
+       },
+       {
+        "data": "02/12",
+        "sub": "QUA · 20h00",
+        "titulo": "Boca Juniors x Platense",
+        "detalhe": "Final da Copa Argentina · XSports · BandSports",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 02/12 à 1h · Antenados na TV, O Povo, Terra, CBF",
+      "cta": "Salve e compartilhe",
+      "alt": "Jogos de hoje, quarta-feira, 02/12, horário de Brasília: jogo do dia Grêmio x Mirassol às 21h30, pelo Brasileirão, no Premiere; Santos x Botafogo às 21h30, na Globo, ge tv e Premiere, grátis; Athletico-PR x São Paulo às 21h30, na Record, CazéTV e Premiere, grátis; Manchester City x Leeds às 16h30, na CazéTV e Disney+, grátis; Barcelona x Atlético de Madrid às 17h30, na CazéTV, grátis; Boca Juniors x Platense às 20h, final da Copa Argentina, na XSports e BandSports, grátis",
+      "pilula": "QUA 02/12"
+     }
+    ],
+    "legenda": "⚽ Última rodada do Brasileirão hoje: 10 jogos às 21h30, e 2 vagas na Série B em jogo!\n\n📊 Ontem: Bayern 6 x 1 Hertha (3 gols de Pavlovic) e o Cartagena, da 3ª divisão, virou um 0 x 3 para 4 x 3 no Elche na prorrogação\n\n📺 Hoje (horário de Brasília):\n★ 21h30 · Grêmio x Mirassol · Premiere\n🆓 21h30 · Santos x Botafogo · Globo\n🆓 21h30 · Athletico-PR x São Paulo · Record e CazéTV\n🆓 16h30 · Manchester City x Leeds · CazéTV\n🆓 17h30 · Barcelona x Atlético de Madrid · CazéTV\n🆓 20h00 · Boca x Platense, final da Copa Argentina · XSports\n\n📌 Salve para ver mais tarde\n📤 Mande para quem torce com você\n\nQual jogo você vai ver? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: Antenados na TV, O Povo, Terra, CBF, beIN Sports, Kicker, ANSA e Infobae.\n\n#brasileirao #futebol #ondeassistir #gremio #santos #jogosnatela"
+   }
+  ]
+ }
+}
