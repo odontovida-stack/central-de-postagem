@@ -1,0 +1,113 @@
+{
+  "dia": "02/12/2026",
+  "apurado_em": "2026-12-02",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-chega-amanha",
+        "redes": ["tiktok"],
+        "quando": "2026-12-02T19:00:00-03:00",
+        "alt": "Chega amanhã nos cinemas: estreias de quinta, 03/12, com o Papai Noel brutal de Noite Ainda Mais Infeliz, terror de época, ação, filme bíblico, One Piece e drama nacional",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "CHEGA AMANHÃ NOS CINEMAS",
+            "chamada": "QUINTA-FEIRA, 03/12",
+            "titulo": "O Papai Noel brutal volta amanhã",
+            "caixas": [
+              ["Estreia", "Qui, 03/12"],
+              ["Neste post", "6 filmes"]
+            ],
+            "nota": "Tem ação de Natal, terror, anime e drama nacional. Sem spoiler.",
+            "fonte": "Conferido em 02/12 às 11h · Ingresso.com, AdoroCinema, Omelete, Oficina da Net",
+            "cta": "Arraste →",
+            "alt": "Capa: chega amanhã nos cinemas, quinta-feira 03/12: o Papai Noel brutal volta amanhã, e o post traz 6 filmes, com ação de Natal, terror, anime e drama nacional"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "AÇÃO E COMÉDIA",
+            "chamada": "SÓ NOS CINEMAS A PARTIR DE 03/12",
+            "titulo": "Noite Ainda Mais Infeliz",
+            "texto": "O Papai Noel de David Harbour fica preso num shopping de Nova Jersey e tem que enfrentar um chefão do crime e sua gangue, do jeito dele.",
+            "topicos": [
+              "Continuação de Noite Infeliz (2022)",
+              "Direção de Tommy Wirkola",
+              "Com David Harbour, Kristen Bell e Jared Harris"
+            ],
+            "fonte": "Conferido em 02/12 às 11h · Ingresso.com, Omelete",
+            "cta": "Tem terror no próximo →",
+            "alt": "Noite Ainda Mais Infeliz, ação e comédia só nos cinemas a partir de 03/12: o Papai Noel de David Harbour fica preso num shopping de Nova Jersey e enfrenta um chefão do crime. Direção de Tommy Wirkola, com Kristen Bell e Jared Harris"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "TERROR DE ÉPOCA",
+            "chamada": "NOS CINEMAS A PARTIR DE 03/12",
+            "titulo": "Psicopata Vitoriana",
+            "texto": "Inglaterra, 1858: uma governanta chega a uma mansão para disciplinar as crianças, e os moradores começam a sumir um por um.",
+            "topicos": [
+              "Direção de Zachary Wigon",
+              "Com Maika Monroe e Thomasin McKenzie",
+              "Jason Isaacs no elenco"
+            ],
+            "fonte": "Conferido em 02/12 às 11h · Ingresso.com, AdoroCinema",
+            "cta": "Arraste →",
+            "alt": "Psicopata Vitoriana, terror de época nos cinemas a partir de 03/12: na Inglaterra de 1858, uma governanta chega a uma mansão e os moradores começam a sumir. Direção de Zachary Wigon, com Maika Monroe, Thomasin McKenzie e Jason Isaacs"
+          },
+          {
+            "tipo": "agenda",
+            "pilula": "QUI 03/12",
+            "chamada": "TAMBÉM ESTREIAM AMANHÃ",
+            "titulo": "Mais 4 estreias",
+            "itens": [
+              {
+                "data": "03/12",
+                "sub": "AÇÃO",
+                "titulo": "A Última Entrega",
+                "detalhe": "Dennis Quaid é florista e matador"
+              },
+              {
+                "data": "03/12",
+                "sub": "DRAMA",
+                "titulo": "O Nascimento de Cristo: Zero D.C.",
+                "detalhe": "Com Ben Mendelsohn e Sam Worthington"
+              },
+              {
+                "data": "03/12",
+                "sub": "ANIME",
+                "titulo": "One Piece: O Reino de Chopper",
+                "detalhe": "Chopper vira rei de uma ilha"
+              },
+              {
+                "data": "03/12",
+                "sub": "NACIONAL",
+                "titulo": "Fiz um Foguete Imaginando que Você Vinha",
+                "detalhe": "Drama de Janaína Marques Ribeiro"
+              }
+            ],
+            "fonte": "Conferido em 02/12 às 11h · Ingresso.com, AdoroCinema, Oficina da Net",
+            "cta": "Salve para ver depois",
+            "alt": "Também estreiam em 03/12: A Última Entrega, ação com Dennis Quaid como florista e matador; O Nascimento de Cristo: Zero D.C., com Ben Mendelsohn e Sam Worthington; One Piece: O Reino de Chopper na Ilha dos Animais Estranhos; e Fiz um Foguete Imaginando que Você Vinha, drama nacional de Janaína Marques Ribeiro"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "CHEGA AMANHÃ",
+            "chamada": "RESPONDA",
+            "titulo": "Qual você vai ver no cinema?",
+            "opcoes": [
+              "Noite Ainda Mais Infeliz",
+              "Psicopata Vitoriana",
+              "One Piece: O Reino de Chopper",
+              "Vou esperar o streaming"
+            ],
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual você vai ver no cinema? A) Noite Ainda Mais Infeliz, B) Psicopata Vitoriana, C) One Piece: O Reino de Chopper, D) Vou esperar o streaming"
+          }
+        ],
+        "legenda": "🎅 O Papai Noel mais violento do cinema volta amanhã! 👇\n\n💥 Noite Ainda Mais Infeliz · David Harbour e Kristen Bell, só nos cinemas\n🕯️ Psicopata Vitoriana · terror numa mansão de 1858\n🏴‍☠️ One Piece: O Reino de Chopper · anime na tela grande\n🎬 E mais: A Última Entrega, Zero D.C. e o nacional Fiz um Foguete\n\nQual você vai ver? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#filmes #cinema #estreias #oquever #onepiece"
+      }
+    ]
+  }
+}
