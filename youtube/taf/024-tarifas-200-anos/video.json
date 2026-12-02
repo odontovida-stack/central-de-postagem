@@ -1,6 +1,6 @@
 {
   "canal": "taf",
-  "status": "aprovado",
+  "status": "agendado",
   "titulo": "Tariffs Once Paid for 90% of the U.S. Government. Here's What Happened.",
   "quando": "2026-12-08T16:00:00-03:00",
   "short_antes_horas": 24,
@@ -74,5 +74,9 @@
     32,
     33,
     34
-  ]
+  ],
+  "video_id": "cqRodGf1z7o",
+  "thumbnail": true,
+  "short_id": "Q8qccSjNSAU",
+  "meta_hash": "c9f766b2d680e7ab"
 }
