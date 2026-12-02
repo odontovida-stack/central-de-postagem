@@ -1,0 +1,438 @@
+[
+  {
+    "tipo": "capa",
+    "foto": "yt-taf024-custom-house",
+    "titulo": "Tariffs Paid for America",
+    "sub": "237 years of the tax at the docks, in five numbers.",
+    "linha_riscada": "Tariff Act of 1789 · 90% → 3%",
+    "px": 128,
+    "stamp": "FILE #024",
+    "file": "024"
+  },
+  {
+    "tipo": "numero",
+    "rotulo": "SHARE OF FEDERAL REVENUE FROM CUSTOMS DUTIES · BEFORE 1812",
+    "valor": "90%",
+    "px": 300,
+    "texto": "No income tax. The government ran on tariffs.",
+    "fonte": "Congressional Research Service, RL33665",
+    "file": "024"
+  },
+  {
+    "tipo": "numero",
+    "rotulo": "FISCAL YEAR 2026",
+    "valor": "ABOUT 3%",
+    "px": 260,
+    "texto": "$173 billion in customs duties, out of $5.4 trillion in federal revenue",
+    "fonte": "Congressional Budget Office, Monthly Budget Review, Nov. 2026",
+    "file": "024"
+  },
+  {
+    "tipo": "numero",
+    "rotulo": "REFUNDED TO IMPORTERS IN 2026, WITH INTEREST",
+    "valor": "$126 BILLION",
+    "px": 200,
+    "texto": "after a Supreme Court ruling",
+    "fonte": "CBO, citing U.S. Customs and Border Protection",
+    "file": "024"
+  },
+  {
+    "tipo": "lista",
+    "titulo": "The file in five numbers",
+    "itens": [
+      "90% · a government built on the docks",
+      "1913 · the tax that replaced them",
+      "3,300 · the tariff everyone remembers",
+      "50% · Congress hands over the pen",
+      "16% · the highest since 1936"
+    ],
+    "file": "024"
+  },
+  {
+    "tipo": "capitulo",
+    "numero": "NUMBER 1",
+    "titulo": "A government built on the docks",
+    "foto": "yt-taf024-boston-custom-house",
+    "parte": "PART 1",
+    "file": "024"
+  },
+  {
+    "tipo": "citacao",
+    "texto": "The Congress shall have Power To lay and collect Taxes, Duties, Imposts and Excises…",
+    "autor": "U.S. Constitution, Article I, Section 8",
+    "px": 68,
+    "parte": "PART 1",
+    "file": "024"
+  },
+  {
+    "tipo": "numero",
+    "rotulo": "JULY 4, 1789",
+    "valor": "ACT NO. 2",
+    "px": 240,
+    "texto": "The second law of the First Congress was a tariff, to pay the new government's debts",
+    "fonte": "U.S. Customs and Border Protection, History",
+    "parte": "PART 1",
+    "file": "024"
+  },
+  {
+    "tipo": "duplo",
+    "titulo": "Where Washington's money came from",
+    "itens": [
+      [
+        "BEFORE 1812",
+        "~90%",
+        "of federal revenue from customs"
+      ],
+      [
+        "1820–1862",
+        "85%",
+        "from customs duties"
+      ],
+      [
+        "1863–1913",
+        "49%",
+        "from customs duties"
+      ]
+    ],
+    "px": 110,
+    "fonte": "Congressional Research Service, RL33665",
+    "parte": "PART 1",
+    "file": "024"
+  },
+  {
+    "tipo": "numero",
+    "foto": "yt-taf024-port",
+    "rotulo": "NORTH vs. SOUTH",
+    "valor": "THE FAULT LINE",
+    "px": 190,
+    "texto": "Factories wanted high duties. Cotton exporters wanted low ones.",
+    "parte": "PART 1",
+    "file": "024"
+  },
+  {
+    "tipo": "capitulo",
+    "numero": "NUMBER 2",
+    "titulo": "The tax that replaced the docks",
+    "foto": "yt-taf024-treasury",
+    "parte": "PART 2",
+    "file": "024"
+  },
+  {
+    "tipo": "linha",
+    "titulo": "The long road to an income tax",
+    "marcos": [
+      [
+        "1862",
+        "Civil War income tax"
+      ],
+      [
+        "1872",
+        "Repealed"
+      ],
+      [
+        "1894",
+        "A new income tax"
+      ],
+      [
+        "1895",
+        "Struck down by the Court"
+      ],
+      [
+        "1913",
+        "16th Amendment"
+      ]
+    ],
+    "fonte": "National Archives; CRS RL33665",
+    "parte": "PART 2",
+    "file": "024"
+  },
+  {
+    "tipo": "numero",
+    "rotulo": "FEBRUARY 3, 1913",
+    "valor": "16TH AMENDMENT",
+    "px": 180,
+    "texto": "Congress may tax incomes “from whatever source derived”",
+    "fonte": "National Archives, 16th Amendment",
+    "parte": "PART 2",
+    "file": "024"
+  },
+  {
+    "tipo": "duplo",
+    "titulo": "Customs duties' share of federal revenue",
+    "itens": [
+      [
+        "1863–1913",
+        "49%",
+        "about half"
+      ],
+      [
+        "1914–2005",
+        "4.8%",
+        "less than one dollar in twenty"
+      ]
+    ],
+    "px": 150,
+    "fonte": "Congressional Research Service, RL33665",
+    "parte": "PART 2",
+    "file": "024"
+  },
+  {
+    "tipo": "numero",
+    "foto": "yt-taf016-law-library",
+    "rotulo": "THE HIGHEST TARIFF IN U.S. HISTORY",
+    "valor": "?",
+    "px": 320,
+    "texto": "Most people would name the next one.",
+    "parte": "PART 2",
+    "file": "024"
+  },
+  {
+    "tipo": "capitulo",
+    "numero": "NUMBER 3",
+    "titulo": "The tariff everyone remembers",
+    "foto": "yt-taf001-capitol",
+    "parte": "PART 3",
+    "file": "024"
+  },
+  {
+    "tipo": "numero",
+    "rotulo": "JUNE 17, 1930 · THE TARIFF ACT OF 1930",
+    "valor": "3,300",
+    "px": 280,
+    "texto": "items with duties set by “Smoot-Hawley”, in nearly 200 pages",
+    "fonte": "U.S. International Trade Commission; CFR",
+    "parte": "PART 3",
+    "file": "024"
+  },
+  {
+    "tipo": "numero",
+    "rotulo": "MAY 1930",
+    "valor": "1,000+",
+    "px": 280,
+    "texto": "economists signed a letter urging President Hoover to veto it",
+    "fonte": "Council on Foreign Relations",
+    "parte": "PART 3",
+    "file": "024"
+  },
+  {
+    "tipo": "barras",
+    "titulo": "U.S. exports, before and after",
+    "barras": [
+      [
+        "1929",
+        5.4,
+        "$5.4 billion"
+      ],
+      [
+        "1933",
+        2.1,
+        "$2.1 billion"
+      ]
+    ],
+    "fonte": "Council on Foreign Relations; Office of the Historian",
+    "parte": "PART 3",
+    "file": "024"
+  },
+  {
+    "tipo": "numero",
+    "foto": "yt-taf024-custom-house",
+    "rotulo": "1830 · AVERAGE TARIFF ON DUTIABLE IMPORTS",
+    "valor": "OVER 60%",
+    "px": 240,
+    "texto": "higher than under Smoot-Hawley, after the “Tariff of Abominations” of 1828",
+    "fonte": "Douglas A. Irwin, NBER Reporter, 2006",
+    "parte": "PART 3",
+    "file": "024"
+  },
+  {
+    "tipo": "linha",
+    "titulo": "The tariff that nearly broke the Union",
+    "marcos": [
+      [
+        "1828",
+        "“Tariff of Abominations”"
+      ],
+      [
+        "1830",
+        "Average peaks above 60%"
+      ],
+      [
+        "1832",
+        "South Carolina nullifies"
+      ],
+      [
+        "1833",
+        "Compromise Tariff"
+      ]
+    ],
+    "fonte": "USITC; Douglas A. Irwin, NBER",
+    "parte": "PART 3",
+    "file": "024"
+  },
+  {
+    "tipo": "capitulo",
+    "numero": "NUMBER 4",
+    "titulo": "Congress hands over the pen",
+    "foto": "yt-taf001-white-house",
+    "parte": "PART 4",
+    "file": "024"
+  },
+  {
+    "tipo": "numero",
+    "rotulo": "JUNE 12, 1934 · RECIPROCAL TRADE AGREEMENTS ACT",
+    "valor": "50%",
+    "px": 300,
+    "texto": "how far the president could cut tariffs in trade deals, without a new vote on each one",
+    "fonte": "Franklin D. Roosevelt, message to Congress, 1945",
+    "parte": "PART 4",
+    "file": "024"
+  },
+  {
+    "tipo": "linha",
+    "titulo": "The tools Congress handed over",
+    "marcos": [
+      [
+        "1934",
+        "Trade deals"
+      ],
+      [
+        "1947",
+        "GATT"
+      ],
+      [
+        "1962",
+        "Sec. 232: security"
+      ],
+      [
+        "1974",
+        "Sec. 122 and 301"
+      ],
+      [
+        "1977",
+        "IEEPA: emergencies"
+      ]
+    ],
+    "fonte": "USITC; Congressional Research Service",
+    "parte": "PART 4",
+    "file": "024"
+  },
+  {
+    "tipo": "numero",
+    "foto": "yt-taf020-nixon-library",
+    "rotulo": "AUGUST 15, 1971",
+    "valor": "+10%",
+    "px": 300,
+    "texto": "an extra tariff on all dutiable imports, gone four months later",
+    "fonte": "Office of the Historian, U.S. Department of State",
+    "parte": "PART 4",
+    "file": "024"
+  },
+  {
+    "tipo": "broll",
+    "commons": "File:USS Nimitz Suez Canal Transit II.webm",
+    "inicio": 20,
+    "duracao": 8,
+    "legenda": "Ships got bigger. Tariffs got lower.",
+    "parte": "PART 4",
+    "file": "024"
+  },
+  {
+    "tipo": "numero",
+    "foto": "yt-taf024-steel",
+    "rotulo": "MARCH 2018 · SECTION 232",
+    "valor": "25%",
+    "px": 300,
+    "texto": "tariff on imported steel (10% on aluminum)",
+    "fonte": "Proclamations 9704 and 9705, Federal Register",
+    "parte": "PART 4",
+    "file": "024"
+  },
+  {
+    "tipo": "capitulo",
+    "numero": "NUMBER 5",
+    "titulo": "The highest since 1936",
+    "foto": "yt-taf024-port",
+    "parte": "PART 5",
+    "file": "024"
+  },
+  {
+    "tipo": "numero",
+    "rotulo": "AVERAGE EFFECTIVE TARIFF RATE · FEBRUARY 2026",
+    "valor": "16%",
+    "px": 300,
+    "texto": "the highest since 1936",
+    "fonte": "Yale Budget Lab, Feb. 21, 2026",
+    "parte": "PART 5",
+    "file": "024"
+  },
+  {
+    "tipo": "citacao",
+    "texto": "…we hold that IEEPA does not authorize the President to impose tariffs.",
+    "autor": "Chief Justice John Roberts, Learning Resources v. Trump, Feb. 20, 2026",
+    "px": 70,
+    "parte": "PART 5",
+    "file": "024"
+  },
+  {
+    "tipo": "linha",
+    "titulo": "2026, one law at a time",
+    "marcos": [
+      [
+        "FEB 20",
+        "Court: 6–3"
+      ],
+      [
+        "FEB 24",
+        "Sec. 122: 10%, 150 days"
+      ],
+      [
+        "JUL 24",
+        "122 expires; new Sec. 301"
+      ],
+      [
+        "NOV 25",
+        "Proposed: 14 economies"
+      ]
+    ],
+    "fonte": "SCOTUSblog; American Bar Association; Holland & Knight",
+    "parte": "PART 5",
+    "file": "024"
+  },
+  {
+    "tipo": "duplo",
+    "titulo": "Fiscal year 2026, the bottom line",
+    "itens": [
+      [
+        "COLLECTED",
+        "$173B",
+        "about 3% of federal revenue"
+      ],
+      [
+        "REFUNDED",
+        "$126B",
+        "tariffs plus interest"
+      ]
+    ],
+    "px": 130,
+    "fonte": "Congressional Budget Office, Nov. 2026",
+    "parte": "PART 5",
+    "file": "024"
+  },
+  {
+    "tipo": "broll",
+    "commons": "File:Washington Monument flags 2022-03-28 18-48-12 1.webm",
+    "inicio": 0,
+    "duracao": 8,
+    "legenda": "237 years, five numbers",
+    "parte": "PART 6",
+    "file": "024"
+  },
+  {
+    "tipo": "capitulo",
+    "numero": "THE AMERICAN FILE",
+    "titulo": "Who holds the pen? The file is still open.",
+    "foto": "yt-taf020-capitol-dome",
+    "parte": "PART 6",
+    "file": "024"
+  }
+]
