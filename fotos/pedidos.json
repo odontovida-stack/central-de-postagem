@@ -747,5 +747,9 @@
     "busca": "Custom House Tower Boston",
     "formato": "paisagem",
     "opcao": 1
+  },
+  {
+    "nome": "luta-tatame",
+    "busca": "judo tatami mat empty"
   }
 ]

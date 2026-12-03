@@ -1,0 +1,1201 @@
+{
+ "semana": "07/12 a 13/12/2026 (estreias: 04/12 a 10/12)",
+ "apurado_em": "2026-12-03",
+ "contas": {
+  "tudooqueestreia": [
+   {
+    "tipo": "carrossel",
+    "quando": "2026-12-04T09:00:00-03:00",
+    "sufixo": "estreias-da-semana",
+    "alt": "Estreias da semana de 4 a 10 de dezembro: 18 estreias, 9 filmes e 9 séries, por plataforma",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "grupo:estreia",
+      "pilula": "04/12–10/12",
+      "chamada": "ESTREIAS DA SEMANA · 04 a 10/12",
+      "grande": "18",
+      "titulo": "estreias esta semana",
+      "caixas": [
+       [
+        "Filmes",
+        "9"
+       ],
+       [
+        "Séries",
+        "9"
+       ]
+      ],
+      "nota": "Netflix, Prime Video, Disney+, HBO Max, Apple TV e cinema",
+      "fonte": "Fontes: Omelete · Oficina da Net · Showmetech · Ingresso.com",
+      "cta": "Arraste →",
+      "alt": "Capa: 18 estreias esta semana, de 4 a 10 de dezembro: 9 filmes e 9 séries"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "04/12–10/12",
+      "chamada": "OS 4 DESTAQUES",
+      "titulo": "Londres, periferia e um caso real",
+      "itens": [
+       {
+        "data": "08/12",
+        "sub": "TER",
+        "titulo": "Only Murders in the Building T6",
+        "detalhe": "Disney+ · o trio investiga em Londres"
+       },
+       {
+        "data": "09/12",
+        "sub": "QUA",
+        "titulo": "Rauls",
+        "detalhe": "Netflix · série brasileira da KondZilla"
+       },
+       {
+        "data": "09/12",
+        "sub": "QUA",
+        "titulo": "Maxton Hall T3",
+        "detalhe": "Prime Video · a temporada final"
+       },
+       {
+        "data": "10/12",
+        "sub": "QUI",
+        "titulo": "O Assassinato de JonBenét Ramsey",
+        "detalhe": "Netflix · minissérie com Melissa McCarthy"
+       }
+      ],
+      "fonte": "Fontes: Einerd · Omelete · Netflix Tudum",
+      "cta": "Arraste →",
+      "alt": "Os 4 destaques: Only Murders in the Building, 6ª temporada (Disney+, 08/12), Rauls (Netflix, 09/12), Maxton Hall, 3ª temporada (Prime Video, 09/12) e O Assassinato de JonBenét Ramsey (Netflix, 10/12)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "04/12–10/12",
+      "chamada": "NETFLIX",
+      "titulo": "Na Netflix",
+      "itens": [
+       {
+        "data": "04/12",
+        "sub": "SEX",
+        "titulo": "Em Dezembro Chegavam as Brisas",
+        "detalhe": "série · colombiana, 8 episódios"
+       },
+       {
+        "data": "04/12",
+        "sub": "SEX",
+        "titulo": "A 14ª Emenda",
+        "detalhe": "doc · de Ava DuVernay"
+       },
+       {
+        "data": "07/12",
+        "sub": "SEG",
+        "titulo": "The Chosen T6",
+        "detalhe": "série · temporada nova"
+       },
+       {
+        "data": "09/12",
+        "sub": "QUA",
+        "titulo": "Rauls",
+        "detalhe": "série · brasileira"
+       },
+       {
+        "data": "09/12",
+        "sub": "QUA",
+        "titulo": "A Casa Mágica da Gabby: Um Natal Gatástico",
+        "detalhe": "série · especial infantil"
+       },
+       {
+        "data": "10/12",
+        "sub": "QUI",
+        "titulo": "O Assassinato de JonBenét Ramsey",
+        "detalhe": "série · minissérie"
+       }
+      ],
+      "fonte": "Fontes: Oficina da Net · Showmetech · Omelete",
+      "cta": "Arraste →",
+      "alt": "Netflix: Em Dezembro Chegavam as Brisas e o documentário A 14ª Emenda (04/12), The Chosen 6ª temporada (07/12), Rauls e o especial A Casa Mágica da Gabby: Um Natal Gatástico (09/12) e O Assassinato de JonBenét Ramsey (10/12)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "04/12–10/12",
+      "chamada": "PRIME VIDEO",
+      "titulo": "No Prime Video",
+      "itens": [
+       {
+        "data": "04/12",
+        "sub": "SEX",
+        "titulo": "Sequestro 1971",
+        "detalhe": "filme"
+       },
+       {
+        "data": "08/12",
+        "sub": "TER",
+        "titulo": "Sua Mãe, Sua Mãe, Sua Mãe",
+        "detalhe": "filme · com Mahershala Ali · canal MGM+"
+       },
+       {
+        "data": "09/12",
+        "sub": "QUA",
+        "titulo": "Maxton Hall: O Mundo Entre Nós T3",
+        "detalhe": "série · temporada final"
+       }
+      ],
+      "fonte": "Fonte: Omelete",
+      "cta": "Arraste →",
+      "alt": "Prime Video: Sequestro 1971 (04/12), Sua Mãe, Sua Mãe, Sua Mãe, pelo canal MGM+ (08/12), e Maxton Hall: O Mundo Entre Nós, 3ª temporada (09/12)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "04/12–10/12",
+      "chamada": "DISNEY+ · HBO MAX · APPLE TV",
+      "titulo": "Mais streaming",
+      "itens": [
+       {
+        "data": "04/12",
+        "sub": "SEX",
+        "titulo": "Diário de um Banana: Natal",
+        "detalhe": "Disney+ · filme · animação"
+       },
+       {
+        "data": "04/12",
+        "sub": "SEX",
+        "titulo": "Fraggle Rock: A Holiday Gift",
+        "detalhe": "Apple TV · série · especial de Natal"
+       },
+       {
+        "data": "07/12",
+        "sub": "SEG",
+        "titulo": "C.B. Strike T5",
+        "detalhe": "HBO Max · série · 2 episódios"
+       },
+       {
+        "data": "08/12",
+        "sub": "TER",
+        "titulo": "Only Murders in the Building T6",
+        "detalhe": "Disney+ · série · 1 episódio por semana"
+       }
+      ],
+      "fonte": "Fontes: GameOverdrive · Tom's Guide",
+      "cta": "Arraste →",
+      "alt": "Disney+, HBO Max e Apple TV: Diário de um Banana: Natal (Disney+, 04/12), Fraggle Rock: A Holiday Gift (Apple TV, 04/12), C.B. Strike 5ª temporada (HBO Max, 07/12) e Only Murders in the Building 6ª temporada (Disney+, 08/12)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "04/12–10/12",
+      "chamada": "CINEMA · QUINTA, 10/12",
+      "titulo": "Nos cinemas",
+      "itens": [
+       {
+        "data": "10/12",
+        "sub": "QUI",
+        "titulo": "Talismã",
+        "detalhe": "filme · brasileiro, prêmio no Festival do Rio"
+       },
+       {
+        "data": "10/12",
+        "sub": "QUI",
+        "titulo": "A Última Praia",
+        "detalhe": "filme · comédia italiana"
+       },
+       {
+        "data": "10/12",
+        "sub": "QUI",
+        "titulo": "O Sertão das Nossas Memórias",
+        "detalhe": "doc · de Lucia Murat"
+       },
+       {
+        "data": "10/12",
+        "sub": "QUI",
+        "titulo": "Paraíso Prometido",
+        "detalhe": "filme · drama"
+       },
+       {
+        "data": "10/12",
+        "sub": "QUI",
+        "titulo": "One Piece: Aventura em Dobro",
+        "detalhe": "filme · sessão especial de anime"
+       }
+      ],
+      "fonte": "Fonte: Ingresso.com",
+      "cta": "Arraste →",
+      "alt": "Cinema na quinta, 10/12: Talismã, A Última Praia, o documentário O Sertão das Nossas Memórias, Paraíso Prometido e a sessão especial One Piece: Aventura em Dobro"
+     }
+    ],
+    "legenda": "🎬 18 estreias esta semana (04 a 10/12): 9 filmes e 9 séries\n\n🔎 Ter 08/12 · Only Murders in the Building T6 · Disney+ · o trio vai a Londres\n🇧🇷 Qua 09/12 · Rauls · Netflix · série brasileira da KondZilla\n💔 Qua 09/12 · Maxton Hall T3, a temporada final · Prime Video\n🕵️ Qui 10/12 · O Assassinato de JonBenét Ramsey · Netflix · com Melissa McCarthy e Clive Owen\n✝️ Seg 07/12 · The Chosen T6 · Netflix\n📚 Seg 07/12 · C.B. Strike T5 · HBO Max\n🍿 Qui 10/12 · Talismã, A Última Praia e mais 3 nos cinemas\n➡️ A lista completa, por plataforma, está nos slides\n\n📌 Salve para montar a sua semana\n📤 Mande para quem maratona com você\n\nQual você vê primeiro? Comenta aí 👇\nSiga @tudooqueestreia para saber tudo o que estreia.\n\nFontes: Omelete, Oficina da Net, Showmetech, Einerd, Netflix Tudum, GameOverdrive, Tom's Guide e Ingresso.com.\n\n#estreias #netflix #disneyplus #primevideo #hbomax #onlymurdersinthebuilding #cinema"
+   },
+   {
+    "tipo": "destaque",
+    "quando": "2026-12-04T15:30:00-03:00",
+    "sufixo": "quinzenal",
+    "foto": "grupo:estreia",
+    "pilula": "04/12 A 18/12",
+    "chamada": "AS ESTREIAS DA QUINZENA",
+    "titulo": "4 estreias para não perder",
+    "linhas": [
+     [
+      "08/12",
+      "Only Murders T6",
+      "Disney+ · 1 episódio por terça"
+     ],
+     [
+      "11/12",
+      "TIMBERLAKE",
+      "Apple TV · docussérie em 4 partes"
+     ],
+     [
+      "17/12",
+      "Vingadores: Doutor Destino",
+      "Cinema · dos irmãos Russo"
+     ],
+     [
+      "17/12",
+      "Duna: Parte Três",
+      "Cinema · de Denis Villeneuve"
+     ]
+    ],
+    "fonte": "Fontes: Einerd · Tom's Guide · AdoroCinema · Critical Hits",
+    "cta": "Salve para lembrar",
+    "alt": "As estreias da quinzena: Only Murders in the Building 6ª temporada (Disney+, 08/12), a docussérie TIMBERLAKE (Apple TV, 11/12), Vingadores: Doutor Destino e Duna: Parte Três (cinema, 17/12)",
+    "legenda": "🗓️ Em 13 dias, dois gigantes chegam aos cinemas no MESMO dia. A sua quinzena já está montada:\n\n🔎 Ter 08/12 · Only Murders in the Building T6 · Disney+ (10 episódios, 1 por terça)\n🎤 Sex 11/12 · TIMBERLAKE · Apple TV · docussérie em 4 partes\n🦸 Qui 17/12 · Vingadores: Doutor Destino · cinema · já passou de 1 milhão de ingressos na pré-venda no Brasil\n🏜️ Qui 17/12 · Duna: Parte Três · cinema · de Denis Villeneuve, com Timothée Chalamet e Zendaya\n\n📌 Salve para lembrar\n📤 Mande para quem vai ao cinema com você\n\nVingadores ou Duna: qual você vê primeiro? 👇\nSiga @tudooqueestreia para saber tudo o que estreia.\n\nFontes: Einerd, Tom's Guide, AdoroCinema e Critical Hits.\n\n#estreias #vingadores #duna #cinema #disneyplus #appletv"
+   },
+   {
+    "tipo": "destaque",
+    "quando": "2026-12-04T19:30:00-03:00",
+    "sufixo": "mensal",
+    "foto": "grupo:estreia",
+    "pilula": "O MAIS ESPERADO DE DEZEMBRO",
+    "chamada": "SÉRIE NOVA NO STREAMING",
+    "grande": "25/12",
+    "titulo": "Harry Potter, a série",
+    "caixas": [
+     [
+      "Onde",
+      "HBO Max"
+     ],
+     [
+      "Episódios",
+      "8 · o 1º no Natal"
+     ]
+    ],
+    "nota": "Adapta A Pedra Filosofal. Os outros 7 episódios saem aos domingos, de 03/01 a 14/02.",
+    "fonte": "Fontes: GameOverdrive · Legião dos Heróis",
+    "cta": "Salve a data",
+    "alt": "A série Harry Potter e a Pedra Filosofal estreia em 25 de dezembro na HBO Max; são 8 episódios, o primeiro no Natal e os outros aos domingos, de 3 de janeiro a 14 de fevereiro",
+    "legenda": "⚡ O presente de Natal da HBO Max: a série de Harry Potter estreia dia 25/12!\n\n📺 Harry Potter e a Pedra Filosofal · série\n📅 Sexta, 25/12, na HBO Max\n🎬 8 episódios: o 1º no Natal e os outros 7 aos domingos, de 03/01 a 14/02\n🧙 Com Dominic McLaughlin (Harry), Arabella Stanton (Hermione), Alastair Stout (Rony) e John Lithgow (Dumbledore)\n\n📌 Salve para não esquecer a data\n📤 Mande para quem leu os livros com você\n\nVai assistir no dia 25? Sim ou não 👇\nSiga @tudooqueestreia para saber tudo o que estreia.\n\nFontes: GameOverdrive e Legião dos Heróis.\n\n#harrypotter #hbomax #series #estreias #natal"
+   },
+   {
+    "tipo": "carrossel",
+    "quando": "2026-12-09T20:00:00-03:00",
+    "sufixo": "estreias-mais-esperadas",
+    "alt": "As estreias mais esperadas da semana: Only Murders in the Building, 6ª temporada, no Disney+ desde 08/12, e o filme brasileiro Talismã, nos cinemas em 10/12",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "grupo:estreia",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "STREAMING E CINEMA · 08 E 10/12",
+      "titulo": "Meryl Streep no elenco e um prêmio no Rio",
+      "caixas": [
+       [
+        "No streaming",
+        "Only Murders T6"
+       ],
+       [
+        "No cinema",
+        "Talismã"
+       ]
+      ],
+      "nota": "As 2 estreias da semana que a página escolheu. Arraste.",
+      "fonte": "Fontes: Einerd · Ingresso.com",
+      "cta": "Arraste →",
+      "alt": "Capa: as estreias mais esperadas da semana, Only Murders in the Building 6ª temporada, com Meryl Streep no elenco, e Talismã, premiado no Festival do Rio"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "1 · NO STREAMING",
+      "titulo": "Only Murders vai a Londres",
+      "topicos": [
+       "6ª temporada no Disney+, desde terça, 08/12",
+       "10 episódios: 1 novo toda terça, até 26/01",
+       "Charles, Oliver e Mabel saem do prédio Arconia",
+       "Uma podcaster os chama para um crime em Londres"
+      ],
+      "fonte": "Fontes: Einerd · GameOverdrive",
+      "alt": "Only Murders in the Building, 6ª temporada: no Disney+ desde 08/12, 10 episódios semanais até 26/01; Charles, Oliver e Mabel vão a Londres investigar um assassinato a convite de uma podcaster"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "2 · O ELENCO",
+      "titulo": "O trio e um time de peso",
+      "topicos": [
+       "Steve Martin, Martin Short e Selena Gomez",
+       "Chegam Meryl Streep, Olivia Colman e Tina Fey",
+       "Também David Tennant, Nicola Coughlan e Martin Freeman",
+       "Criação de Steve Martin e John Hoffman"
+      ],
+      "fonte": "Fonte: Einerd",
+      "alt": "Elenco: Steve Martin, Martin Short e Selena Gomez, com Meryl Streep, Olivia Colman, Tina Fey, David Tennant, Nicola Coughlan e Martin Freeman; criação de Steve Martin e John Hoffman"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "3 · NO CINEMA",
+      "titulo": "Talismã, quinta, 10/12",
+      "texto": "Uma dançarina sem reconhecimento se muda do Rio para o Rio Grande do Sul com a filha de 6 anos. Quando a menina se destaca num concurso de talentos, as frustrações da mãe vêm à tona.",
+      "fonte": "Fonte: Ingresso.com",
+      "alt": "Talismã, nos cinemas em 10/12: uma dançarina se muda do Rio para o Rio Grande do Sul com a filha de 6 anos, e o sucesso da menina num concurso de talentos traz à tona as frustrações da mãe"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "4 · POR QUE VER",
+      "titulo": "Direção premiada",
+      "topicos": [
+       "Thais Fujinaga levou Melhor Direção no Festival do Rio 2026",
+       "Com Fernanda Chicolet e Stepan Nercessian",
+       "Classificação indicativa dos dois: a confirmar",
+       "Na nossa visão: Only Murders para maratonar, Talismã para o cinema"
+      ],
+      "fonte": "Fontes: Ingresso.com · opinião da página",
+      "alt": "Talismã tem direção de Thais Fujinaga, Melhor Direção no Festival do Rio 2026, com Fernanda Chicolet e Stepan Nercessian; classificação indicativa a confirmar; na visão da página, Only Murders é para maratonar e Talismã para ver no cinema"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "grupo:estreia",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "RESPONDA",
+      "titulo": "Qual você vai ver primeiro?",
+      "opcoes": [
+       "Only Murders T6",
+       "Talismã",
+       "Os dois",
+       "Nenhum"
+      ],
+      "cta": "Responda A, B, C ou D",
+      "alt": "Pergunta: qual você vai ver primeiro? A) Only Murders in the Building 6ª temporada, B) Talismã, C) os dois, D) nenhum"
+     }
+    ],
+    "legenda": "🔎 Meryl Streep entrou para Only Murders, e o cinema brasileiro tem um filme premiado na quinta. As 2 estreias da semana:\n\n📺 Only Murders in the Building T6 · Disney+, desde 08/12 · 1 episódio por terça, até 26/01\n🇬🇧 O trio vai a Londres · chegam Meryl Streep, Olivia Colman, Tina Fey, David Tennant e Martin Freeman\n🎬 Talismã · nos cinemas na quinta, 10/12 · Melhor Direção no Festival do Rio 2026, para Thais Fujinaga\n👩‍👧 Uma dançarina e a filha de 6 anos num concurso de talentos\n🔞 Classificação indicativa dos dois: a confirmar\n\nA análise nos slides é a visão da página.\n\n📌 Salve para não esquecer\n📤 Mande para quem assiste com você\n\nQual você vai ver primeiro: A, B, C ou D? 👇\nSiga @tudooqueestreia para saber tudo o que estreia.\n\nFontes: Einerd, GameOverdrive e Ingresso.com.\n\n#onlymurdersinthebuilding #disneyplus #talisma #cinemabrasileiro #estreias #series"
+   }
+  ],
+  "lancamentosdegames": [
+   {
+    "tipo": "agenda",
+    "quando": "2026-12-07T09:00:00-03:00",
+    "sufixo": "semana",
+    "pilula": "7–13 DEZ",
+    "chamada": "LANÇAMENTOS DA SEMANA",
+    "titulo": "Titãs, Layton e 1 grátis",
+    "itens": [
+     {
+      "data": "07/12",
+      "sub": "SEG",
+      "titulo": "Coral Island no Switch 2",
+      "detalhe": "Fazenda numa ilha tropical · preço a confirmar"
+     },
+     {
+      "data": "08/12",
+      "sub": "TER",
+      "titulo": "Guns of Eschaton",
+      "detalhe": "PS5 · Xbox Series · PC · preço a confirmar"
+     },
+     {
+      "data": "09/12",
+      "sub": "QUA",
+      "titulo": "Professor Layton and the New World of Steam",
+      "detalhe": "PC (Steam) · 10/12 no PS5 e no Switch"
+     },
+     {
+      "data": "10/12",
+      "sub": "QUI",
+      "titulo": "Attack on Titan 3",
+      "detalhe": "PS5 · Xbox Series · Switch 2 · PC"
+     },
+     {
+      "data": "11/12",
+      "sub": "SEX",
+      "titulo": "Path of Exile 2 (versão 1.0)",
+      "detalhe": "PS5 · Xbox Series · PC · grátis para jogar",
+      "gratis": true
+     }
+    ],
+    "fonte": "Fontes: Gematsu · Koei Tecmo · Push Square · Olhar Digital",
+    "cta": "Qual você vai jogar?",
+    "alt": "Lançamentos de games de 7 a 13 de dezembro: Coral Island no Switch 2 (07/12), Guns of Eschaton (08/12), Professor Layton and the New World of Steam no PC (09/12) e no PS5 e Switch (10/12), Attack on Titan 3 (10/12) e Path of Exile 2 versão 1.0, grátis para jogar (11/12)",
+    "legenda": "🎮 5 lançamentos e 1 deles é de graça: a semana dos games (07 a 13/12)\n\n🏝️ Seg 07/12 · Coral Island chega ao Switch 2 · preço a confirmar\n🤠 Ter 08/12 · Guns of Eschaton · tiro num faroeste apocalíptico · PS5, Xbox Series e PC · tem demo grátis na Steam\n🎩 Qua 09/12 · Professor Layton and the New World of Steam no PC · qui 10/12 no PS5, Switch 2 e Switch · R$ 296,50 na pré-venda da PS Store\n🧱 Qui 10/12 · Attack on Titan 3 · a história inteira do anime · PS5, Xbox Series, Switch 2 e PC · R$ 399,90 na pré-venda da PS Store\n🆓 Sex 11/12 · Path of Exile 2 sai do acesso antecipado e fica grátis para jogar · PS5, Xbox Series e PC\n🏆 E na quinta, 10/12, às 21h30, tem The Game Awards, de graça no YouTube\n\n📌 Salve para não perder as datas\n📤 Mande para quem joga com você\n\nQual você vai jogar primeiro? 👇\nSiga @lancamentosdegames para os lançamentos e preços toda semana.\n\nFontes: Gematsu, Koei Tecmo, Push Square, Critical Hits, Olhar Digital e GameOverdrive. Preços de pré-venda informados pela Critical Hits.\n\n#games #lancamentos #attackontitan #professorlayton #pathofexile2 #ps5 #nintendoswitch2"
+   },
+   {
+    "tipo": "carrossel",
+    "quando": "2026-12-08T19:00:00-03:00",
+    "sufixo": "game-da-semana",
+    "alt": "O game da semana: Attack on Titan 3 sai na quinta, 10/12, no PS5, Xbox Series, Switch 2 e PC; R$ 399,90 na pré-venda da PS Store e R$ 349 na Steam",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "grupo:games",
+      "pilula": "O GAME DA SEMANA",
+      "chamada": "PS5 · XBOX · SWITCH 2 · PC · QUINTA, 10/12",
+      "titulo": "Attack on Titan 3: 5 coisas antes de comprar",
+      "caixas": [
+       [
+        "Pré-venda no PS5",
+        "R$ 399,90"
+       ],
+       [
+        "Sai em",
+        "Qui 10/12"
+       ]
+      ],
+      "nota": "Preço da edição padrão na pré-venda da PS Store. Arraste.",
+      "fonte": "Fontes: Koei Tecmo · Critical Hits",
+      "cta": "Arraste →",
+      "alt": "Capa: Attack on Titan 3, 5 coisas para saber antes de comprar; R$ 399,90 na pré-venda do PS5 e lançamento na quinta, 10/12"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O GAME DA SEMANA",
+      "chamada": "1 · O ESSENCIAL",
+      "titulo": "O anime inteiro, do início ao fim",
+      "topicos": [
+       "Ação da Omega Force e da Koei Tecmo",
+       "Conta a história da 1ª à última temporada do anime",
+       "O jogo anterior, Final Battle, só ia até a 3ª",
+       "Sai quinta, 10/12, no PS5, Xbox Series, Switch 2 e PC"
+      ],
+      "fonte": "Fontes: Koei Tecmo · Critical Hits",
+      "alt": "Attack on Titan 3, da Omega Force e da Koei Tecmo, conta a história do anime da primeira à última temporada; o jogo anterior ia só até a 3ª; sai em 10/12 no PS5, Xbox Series, Switch 2 e PC"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O GAME DA SEMANA",
+      "chamada": "2 · O QUE TEM DE NOVO",
+      "titulo": "Os Nove Titãs jogáveis",
+      "topicos": [
+       "Pela 1ª vez dá para jogar com os Nove Titãs",
+       "Equipamento de manobra 3D melhorado",
+       "Moral do esquadrão: ferimentos e mortes permanentes",
+       "Save de AoT 2 ou Final Battle dá bônus"
+      ],
+      "fonte": "Fonte: Gematsu",
+      "alt": "Novidades: os Nove Titãs jogáveis pela primeira vez, equipamento de manobra 3D melhorado, moral do esquadrão com ferimentos e mortes permanentes e bônus para quem tem save de AoT 2 ou Final Battle"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O GAME DA SEMANA",
+      "chamada": "3 · QUANTO CUSTA",
+      "titulo": "As edições",
+      "topicos": [
+       "Padrão: R$ 399,90 no PS5 e no Xbox, R$ 349 na Steam",
+       "Deluxe: R$ 512,90 nos consoles e R$ 449 na Steam",
+       "A Deluxe libera 72h antes (menos no Switch 2)",
+       "Preço no Switch 2: a confirmar"
+      ],
+      "fonte": "Fontes: Critical Hits (preços da pré-venda) · Gematsu",
+      "alt": "Edições: padrão por R$ 399,90 no PS5 e no Xbox e R$ 349 na Steam; Digital Deluxe por R$ 512,90 nos consoles e R$ 449 na Steam, com 72 horas de acesso antecipado, menos no Switch 2; preço no Switch 2 a confirmar"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O GAME DA SEMANA",
+      "chamada": "4 · TESTE ANTES",
+      "titulo": "Tem demo grátis",
+      "grande": "125 GB",
+      "texto": "A demo saiu em 01/12, e a aparência do seu personagem passa para o jogo completo. No PC, ele pede 125 GB de SSD e 16 GB de RAM.",
+      "fonte": "Fonte: Gematsu",
+      "alt": "Tem demo grátis desde 01/12, e a aparência do personagem passa para o jogo completo; no PC o jogo pede 125 GB de SSD e 16 GB de RAM"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O GAME DA SEMANA",
+      "chamada": "5 · A VISÃO DA PÁGINA",
+      "titulo": "E as notas?",
+      "texto": "Até 03/12 não havia análises no OpenCritic nem no Metacritic, e o português ainda não está confirmado. Na nossa visão, jogue a demo e espere as notas antes de pagar a Deluxe.",
+      "fonte": "Fontes: OpenCritic · Metacritic · opinião da página",
+      "alt": "Até 03/12 não havia notas no OpenCritic nem no Metacritic e o português não estava confirmado; na visão da página, vale jogar a demo e esperar as notas antes de comprar a Deluxe"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "grupo:games",
+      "pilula": "O GAME DA SEMANA",
+      "chamada": "RESPONDA",
+      "titulo": "Vai comprar?",
+      "opcoes": [
+       "Já comprei a Deluxe",
+       "Vou comprar a padrão",
+       "Vou testar a demo antes",
+       "Não vou jogar"
+      ],
+      "cta": "Responda A, B, C ou D",
+      "alt": "Pergunta: vai comprar Attack on Titan 3? A) já comprei a Deluxe, B) vou comprar a padrão, C) vou testar a demo antes, D) não vou jogar"
+     }
+    ],
+    "legenda": "🧱 O anime inteiro num jogo só: o que saber antes de comprar Attack on Titan 3, que sai na quinta (10/12)\n\n🎮 PS5, Xbox Series, Switch 2 e PC · da Omega Force e da Koei Tecmo\n📖 Da 1ª à última temporada do anime, e os Nove Titãs jogáveis pela 1ª vez\n⚔️ Moral do esquadrão com ferimentos e mortes permanentes\n💰 Padrão: R$ 399,90 no PS5 e no Xbox, R$ 349 na Steam · Deluxe: R$ 512,90 nos consoles, com 72h de acesso antecipado (preços da pré-venda)\n🆓 Demo grátis desde 01/12\n⭐ Até 03/12, sem notas no OpenCritic e no Metacritic. Na nossa visão, jogue a demo antes de decidir.\n\n📌 Salve para lembrar de testar a demo\n📤 Mande para quem assistiu o anime com você\n\nVai comprar? Responda A, B, C ou D 👇\nSiga @lancamentosdegames para os lançamentos e preços toda semana.\n\nFontes: Koei Tecmo, Gematsu, Critical Hits, OpenCritic e Metacritic.\n\n#attackontitan #shingekinokyojin #koeitecmo #ps5 #nintendoswitch2 #games #gamedasemana"
+   },
+   {
+    "tipo": "destaque",
+    "quando": "2026-12-09T18:00:00-03:00",
+    "sufixo": "the-game-awards",
+    "foto": "grupo:games",
+    "pilula": "THE GAME AWARDS 2026",
+    "chamada": "AMANHÃ · QUINTA, 10/12 · 21H30",
+    "grande": "6",
+    "titulo": "jogos brigam pelo GOTY",
+    "caixas": [
+     [
+      "Onde ver",
+      "YouTube (grátis)"
+     ],
+     [
+      "Brasileiros",
+      "Cellbit e LOUD"
+     ]
+    ],
+    "nota": "GTA VI, 007 First Light, Control Resonant, Phantom Blade Zero, RE Requiem e Zelda: Ocarina of Time.",
+    "fonte": "Fontes: Gematsu · GameOverdrive · Playnews",
+    "cta": "Quem leva?",
+    "alt": "The Game Awards 2026 é amanhã, quinta, 10/12, às 21h30 de Brasília: 6 jogos disputam o Jogo do Ano, GTA VI, 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem e Zelda: Ocarina of Time; os brasileiros Cellbit e LOUD também estão indicados",
+    "legenda": "🏆 GTA VI chega com 8 indicações, mas leva o Jogo do Ano? O Game Awards é amanhã, quinta (10/12), às 21h30.\n\n🎮 Os 6 indicados a Jogo do Ano: 007 First Light, Control Resonant, GTA VI, Phantom Blade Zero, Resident Evil Requiem e The Legend of Zelda: Ocarina of Time\n🇧🇷 Tem Brasil: Cellbit (Criador de Conteúdo) e LOUD (Time de Esports)\n📺 Grátis no YouTube, na Twitch e na Steam · também no Prime Video e, pela 1ª vez, no Disney+\n🗳️ O júri vale 90% e o voto do público, 10%\n\n📌 Salve para lembrar do horário\n📤 Mande para quem vai assistir com você\n\nQuem leva o GOTY? Comenta aí 👇\nSiga @lancamentosdegames para os lançamentos e preços toda semana.\n\nFontes: Gematsu, GameOverdrive e Playnews.\n\n#thegameawards #tga2026 #goty #gtavi #games #cellbit #loud"
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "agenda",
+    "quando": "2026-12-07T12:00:00-03:00",
+    "sufixo": "semana",
+    "pilula": "7–13 DEZ",
+    "chamada": "JOGOS DA SEMANA · HORÁRIO DE BRASÍLIA",
+    "titulo": "Palmeiras no Catar",
+    "itens": [
+     {
+      "data": "08/12",
+      "sub": "TER · 17h",
+      "titulo": "Barcelona x Manchester City",
+      "detalhe": "Champions · TNT · HBO Max"
+     },
+     {
+      "data": "08/12",
+      "sub": "TER · 17h",
+      "titulo": "Aston Villa x PSG",
+      "detalhe": "Champions · TNT · HBO Max"
+     },
+     {
+      "data": "09/12",
+      "sub": "QUA · 14h",
+      "titulo": "Palmeiras x Toluca",
+      "detalhe": "Copa Intercontinental · Globo · CazéTV",
+      "gratis": true,
+      "destaque": true
+     },
+     {
+      "data": "09/12",
+      "sub": "QUA · 17h",
+      "titulo": "Arsenal x Real Madrid",
+      "detalhe": "Champions · TNT · HBO Max"
+     },
+     {
+      "data": "12/12",
+      "sub": "SÁB · 14h30",
+      "titulo": "Manchester City x Chelsea",
+      "detalhe": "Premier League · Disney+"
+     },
+     {
+      "data": "13/12",
+      "sub": "DOM · 17h",
+      "titulo": "Real Madrid x Osasuna",
+      "detalhe": "La Liga · canal a confirmar"
+     }
+    ],
+    "fonte": "Fontes: UEFA · FIFA/Máquina do Esporte · Revista Oeste · LaLiga · Olhar Digital",
+    "cta": "Salve a agenda",
+    "alt": "Jogos de 7 a 13 de dezembro, horário de Brasília: Barcelona x Manchester City e Aston Villa x PSG pela Champions (08/12, 17h, TNT e HBO Max); Palmeiras x Toluca pela Copa Intercontinental (09/12, 14h, Globo e CazéTV); Arsenal x Real Madrid pela Champions (09/12, 17h, TNT e HBO Max); Manchester City x Chelsea pela Premier League (12/12, 14h30, Disney+); e Real Madrid x Osasuna pela La Liga (13/12, 17h, canal a confirmar)",
+    "legenda": "🌍 Sem Brasileirão, o Palmeiras joga no Catar e a Champions tem 3 jogões: a semana (horário de Brasília)\n\n⭐ Qua 09/12, 14h · Palmeiras x Toluca · Copa Intercontinental, em Doha · Globo e CazéTV (grátis), SporTV e Globoplay\n➡️ Se vencer, o Palmeiras pega o Mamelodi Sundowns no sáb 12/12, 14h, e quem passar enfrenta o PSG em 16/12\n🔵 Ter 08/12, 17h · Barcelona x Manchester City · Champions · TNT e HBO Max\n🔴 Ter 08/12, 17h · Aston Villa x PSG · Champions · TNT e HBO Max\n⚪ Qua 09/12, 17h · Arsenal x Real Madrid · Champions · TNT e HBO Max\n🏴 Sáb 12/12, 14h30 · Manchester City x Chelsea · Premier League · Disney+\n🇪🇸 Dom 13/12, 17h · Real Madrid x Osasuna · La Liga · canal a confirmar\n\n📌 Salve para não perder o horário\n📤 Mande para quem torce com você\n\nQual jogo você não perde: A) Palmeiras, B) Champions ou C) City x Chelsea? 👇\nSiga @jogosnatela para a agenda de futebol toda semana.\n\nFontes: UEFA, FIFA, Máquina do Esporte, Revista Oeste, Gazeta Esportiva, LaLiga e Olhar Digital.\n\n#futebol #ondeassistir #palmeiras #championsleague #copaintercontinental #premierleague #agendadefutebol"
+   },
+   {
+    "tipo": "destaque",
+    "quando": "2026-12-08T18:00:00-03:00",
+    "sufixo": "palmeiras-catar",
+    "foto": "futebol-gramado",
+    "pilula": "COPA INTERCONTINENTAL",
+    "chamada": "O CAMINHO DO PALMEIRAS NO CATAR",
+    "titulo": "3 jogos até o PSG",
+    "linhas": [
+     [
+      "09/12",
+      "Palmeiras x Toluca · 14h",
+      "Doha · Globo e CazéTV"
+     ],
+     [
+      "12/12",
+      "x Mamelodi Sundowns · 14h",
+      "Copa Challenger · se vencer"
+     ],
+     [
+      "16/12",
+      "Final x PSG · 13h",
+      "Al Rayyan · se vencer de novo"
+     ]
+    ],
+    "fonte": "Fontes: Revista Oeste · Gazeta Esportiva · Máquina do Esporte",
+    "cta": "Salve as datas",
+    "alt": "O caminho do Palmeiras na Copa Intercontinental, horário de Brasília: Palmeiras x Toluca em 09/12, às 14h, em Doha, na Globo e na CazéTV; se vencer, Mamelodi Sundowns em 12/12, às 14h; e, se vencer de novo, a final contra o PSG em 16/12, às 13h, em Al Rayyan",
+    "legenda": "🏆 Tetra da América, agora o mundo: o Palmeiras precisa de 2 vitórias para enfrentar o PSG (horário de Brasília)\n\n⚽ Qua 09/12, 14h · Palmeiras x Toluca (México) · o Dérbi das Américas · Estádio Jassim bin Hamad, Doha\n📺 Globo e CazéTV no YouTube (grátis), SporTV, GeTV e Globoplay\n🌍 Sáb 12/12, 14h · Copa Challenger contra o Mamelodi Sundowns (África do Sul), se passar pelo Toluca\n🏆 Qua 16/12, 13h · final contra o PSG, em Al Rayyan\n\n📌 Salve para não perder o horário\n📤 Mande para o palmeirense da sua vida\n\nO Palmeiras chega à final? Sim ou não 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: Revista Oeste, Gazeta Esportiva e Máquina do Esporte.\n\n#palmeiras #copaintercontinental #mundialdeclubes #toluca #psg #futebol"
+   },
+   {
+    "tipo": "carrossel",
+    "quando": "2026-12-11T19:00:00-03:00",
+    "sufixo": "jogo-da-semana",
+    "alt": "O jogo da semana: Manchester City x Chelsea, sábado 12/12, às 14h30 de Brasília, no Etihad Stadium, pela Premier League, no Disney+",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "futebol-gramado",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "PREMIER LEAGUE · SÁBADO, 12/12 · 14H30",
+      "titulo": "City x Chelsea: o reencontro com Maresca",
+      "caixas": [
+       [
+        "Onde ver",
+        "Disney+"
+       ],
+       [
+        "Estádio",
+        "Etihad, Manchester"
+       ]
+      ],
+      "nota": "Horário de Brasília. 4 coisas para saber antes do jogo. Arraste.",
+      "fonte": "Fontes: Premier League · Diario de Pernambuco",
+      "cta": "Arraste →",
+      "alt": "Capa: Manchester City x Chelsea, o reencontro com Enzo Maresca, sábado 12/12, às 14h30 de Brasília, no Etihad, no Disney+"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "1 · O QUE ESTÁ EM JOGO",
+      "titulo": "Maresca contra o ex-clube",
+      "texto": "Enzo Maresca saiu do Chelsea em janeiro e foi anunciado pelo City em junho. O Chelsea soltou uma nota dura sobre a saída dele. Agora o técnico do City encara o antigo time, que é treinado por Xabi Alonso.",
+      "fonte": "Fontes: Lance · Chelsea FC",
+      "alt": "Enzo Maresca saiu do Chelsea em janeiro e foi anunciado pelo City em junho, com uma nota dura do Chelsea; agora enfrenta o ex-clube, treinado por Xabi Alonso"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "2 · A TABELA",
+      "titulo": "Briga pelo título x briga pelo G4",
+      "topicos": [
+       "Até 29/11: Arsenal 1º com 30 pontos",
+       "City 2º com 26 (8 vitórias, 2 empates, 3 derrotas)",
+       "Chelsea 8º com 19 (6 vitórias, 1 empate, 6 derrotas)",
+       "Contando 13 jogos de cada"
+      ],
+      "fonte": "Fonte: Sportschau (tabela após Arsenal 2 x 2 City)",
+      "alt": "Tabela até 29/11, com 13 jogos: Arsenal em 1º com 30 pontos, City em 2º com 26 (8 vitórias, 2 empates e 3 derrotas) e Chelsea em 8º com 19 (6 vitórias, 1 empate e 6 derrotas)"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "3 · FIQUE DE OLHO",
+      "titulo": "Quem pode decidir",
+      "topicos": [
+       "Haaland: o artilheiro do City",
+       "Rayan Cherki: a criação do meio-campo",
+       "João Pedro: o brasileiro que faz gols no Chelsea"
+      ],
+      "fonte": "Fonte: Premier League (artilharia 2026/27)",
+      "alt": "Fique de olho: Erling Haaland e Rayan Cherki pelo City e o brasileiro João Pedro pelo Chelsea"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "4 · O RETROSPECTO",
+      "titulo": "City invicto em 2026",
+      "topicos": [
+       "04/01 · City 1 x 1 Chelsea · Premier League",
+       "12/04 · Chelsea 0 x 3 City · Premier League",
+       "16/05 · Chelsea 0 x 1 City · final da Copa da Inglaterra",
+       "Na nossa visão, o City chega favorito, mas clássico não tem dono"
+      ],
+      "fonte": "Fontes: Premier League · ESPN · opinião da página",
+      "alt": "Retrospecto em 2026: City 1 x 1 Chelsea (04/01), Chelsea 0 x 3 City (12/04) e Chelsea 0 x 1 City na final da Copa da Inglaterra (16/05); na visão da página, o City chega favorito"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "futebol-gramado",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "SEU PALPITE",
+      "titulo": "Quem vence?",
+      "opcoes": [
+       "Manchester City",
+       "Empate",
+       "Chelsea"
+      ],
+      "cta": "Responda A, B ou C",
+      "alt": "Pergunta: quem vence Manchester City x Chelsea? A) Manchester City, B) empate, C) Chelsea"
+     }
+    ],
+    "legenda": "🔥 O técnico contra o ex-clube: Manchester City x Chelsea é o jogo da semana!\n\n⚽ Manchester City x Chelsea · Premier League\n📅 Sábado, 12/12, às 14h30 (Brasília)\n📍 Etihad Stadium, Manchester\n📺 Disney+\n🧠 Enzo Maresca saiu do Chelsea em janeiro e hoje treina o City · do outro lado, Xabi Alonso\n📊 Até 29/11: City 2º com 26 pontos, 4 atrás do líder Arsenal · Chelsea 8º com 19\n👀 Fique de olho: Haaland e Cherki de um lado, o brasileiro João Pedro do outro\n🔙 Em 2026, o City não perdeu para o Chelsea: 1 x 1, 3 x 0 e 1 x 0 na final da Copa da Inglaterra\n\nA análise nos slides é a visão da página.\n\n📌 Salve para não perder o horário\n📤 Mande para quem acompanha a Premier League com você\n\nO palpite é seu: A, B ou C? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: Premier League, Lance, Chelsea FC, ESPN, Sportschau e Diario de Pernambuco.\n\n#premierleague #manchestercity #chelsea #maresca #futebol #ondeassistir"
+   }
+  ],
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "quando": "2026-12-07T12:30:00-03:00",
+    "sufixo": "semana",
+    "pilula": "7–13 DEZ",
+    "chamada": "ESPORTES DA SEMANA · HORÁRIO DE BRASÍLIA",
+    "titulo": "Mundial em SP e 2 decisões",
+    "itens": [
+     {
+      "data": "08/12",
+      "sub": "TER · 20h30",
+      "titulo": "Osasco x Alianza Lima",
+      "detalhe": "Vôlei · Mundial de Clubes, em SP · GE TV",
+      "gratis": true
+     },
+     {
+      "data": "11/12",
+      "sub": "SEX",
+      "titulo": "Final da Copa NBA",
+      "detalhe": "Basquete · em Indianápolis · horário e canal a confirmar"
+     },
+     {
+      "data": "12/12",
+      "sub": "SÁB · 18h30",
+      "titulo": "Joinville x Magnus",
+      "detalhe": "Futsal · final da LNF, jogo 2 · Xsports · LNFTV",
+      "gratis": true
+     },
+     {
+      "data": "12/12",
+      "sub": "SÁB · 23h",
+      "titulo": "UFC 335: Charles x Lopes",
+      "detalhe": "Lutas · cinturão BMF · Paramount+"
+     },
+     {
+      "data": "13/12",
+      "sub": "DOM",
+      "titulo": "Stock Car: Super Final",
+      "detalhe": "Automobilismo · Interlagos · Band · horário a confirmar",
+      "gratis": true
+     },
+     {
+      "data": "13/12",
+      "sub": "DOM · 20h",
+      "titulo": "Final do Mundial de Clubes",
+      "detalhe": "Vôlei · São Paulo · SporTV 2"
+     }
+    ],
+    "fonte": "Fontes: Volleyball World · Web Vôlei · NBA · LNF · UFC · Stock Car",
+    "cta": "Salve a agenda",
+    "alt": "Esportes de 7 a 13 de dezembro, horário de Brasília: Osasco x Alianza Lima na estreia do Mundial de Clubes de vôlei, em São Paulo (08/12, 20h30, GE TV grátis); final da Copa NBA em Indianápolis (11/12, horário e canal a confirmar); Joinville x Magnus no jogo 2 da final da LNF de futsal (12/12, 18h30, Xsports e LNFTV grátis); UFC 335 com Charles do Bronx x Diego Lopes pelo cinturão BMF (12/12, 23h, Paramount+); Super Final da Stock Car em Interlagos (13/12, Band grátis, horário a confirmar); e a final do Mundial de Clubes de vôlei (13/12, 20h, SporTV 2)",
+    "legenda": "🏆 Mundial de vôlei em São Paulo, 2 títulos decididos e 2 brasileiros valendo cinturão: a semana (horário de Brasília)\n\n🏐 Ter 08/12, 20h30 · Osasco x Alianza Lima · estreia no Mundial de Clubes feminino, no Tatuapé (SP) · GE TV no YouTube (grátis) e SporTV 2 · o Sesi Bauru estreia às 17h, contra o Al Ahly\n🏀 Sex 11/12 · final da Copa NBA, em Indianápolis · horário e canal a confirmar\n⚽ Sáb 12/12, 18h30 · Joinville x Magnus · jogo 2 da final da Liga Nacional de Futsal · Xsports e LNFTV (grátis)\n🥊 Sáb 12/12, 23h · UFC 335 · Charles do Bronx x Diego Lopes pelo cinturão BMF · Poatan também luta · Paramount+\n🏁 Dom 13/12 · Super Final da Stock Car, em Interlagos · Felipe Fraga chega na frente · Band e YouTube (grátis) · horário a confirmar\n🏐 Dom 13/12, 20h · final do Mundial de Clubes de vôlei · SporTV 2\n\n📌 Salve para não perder nada\n📤 Mande para quem torce com você\n\nQual você vai assistir: A, B, C, D, E ou F? 👇\nSiga @esportesnatela para todos os esportes.\n\nFontes: Volleyball World, Web Vôlei, NBA, LNF, UFC, Atleta Pro e A Crítica.\n\n#esportes #ondeassistir #volei #mundialdeclubes #ufc335 #stockcar #futsal"
+   },
+   {
+    "tipo": "destaque",
+    "quando": "2026-12-08T18:00:00-03:00",
+    "sufixo": "mundial-volei",
+    "foto": "quadra-volei",
+    "pilula": "VÔLEI · MUNDIAL DE CLUBES FEMININO",
+    "chamada": "COMEÇA HOJE EM SÃO PAULO",
+    "titulo": "Osasco e Sesi Bauru contra as gigantes",
+    "linhas": [
+     [
+      "08/12",
+      "Sesi Bauru x Al Ahly · 17h",
+      "Ginásio Wlamir Marques, SP"
+     ],
+     [
+      "08/12",
+      "Osasco x Alianza Lima · 20h30",
+      "Ginásio Wlamir Marques, SP"
+     ],
+     [
+      "12/12",
+      "Semifinais · 16h e 20h",
+      "GE TV no YouTube nos jogos dos brasileiros"
+     ],
+     [
+      "13/12",
+      "Final · 20h",
+      "SporTV 2 e VBTV"
+     ]
+    ],
+    "fonte": "Fontes: Volleyball World · Web Vôlei",
+    "cta": "Quem leva?",
+    "alt": "O Mundial de Clubes de vôlei feminino começa hoje em São Paulo, no Ginásio Wlamir Marques: Sesi Bauru x Al Ahly às 17h e Osasco x Alianza Lima às 20h30; semifinais no sábado 12/12, às 16h e 20h, e final no domingo 13/12, às 20h; jogos dos brasileiros grátis na GE TV, no YouTube",
+    "legenda": "🏐 O Mundial de Clubes de vôlei é em São Paulo, e começa hoje! 8 times, 2 brasileiros e as gigantes da Turquia.\n\n🇧🇷 Osasco (Grupo A) · hoje, 20h30, x Alianza Lima · qua 09/12 x Eczacıbaşı · qui 10/12 x NEC\n🇧🇷 Sesi Bauru (Grupo B) · hoje, 17h, x Al Ahly · qua 09/12 x Zhetysu · qui 10/12 x VakıfBank\n🏆 Semifinais no sáb 12/12 (16h e 20h) · final no dom 13/12, às 20h\n📍 Ginásio Wlamir Marques, no Tatuapé (SP)\n📺 GE TV no YouTube, grátis, nos jogos dos brasileiros · SporTV 2 em todos\n\n📌 Salve a tabela\n📤 Mande para quem joga vôlei com você\n\nAlgum brasileiro chega à final? Sim ou não 👇\nSiga @esportesnatela para todos os esportes.\n\nFontes: Volleyball World e Web Vôlei.\n\n#volei #mundialdeclubes #osasco #sesibauru #voleifeminino #esportes"
+   },
+   {
+    "tipo": "carrossel",
+    "quando": "2026-12-12T10:00:00-03:00",
+    "sufixo": "evento-da-semana",
+    "alt": "O evento da semana: UFC 335, hoje, sábado 12/12, em Las Vegas, com Charles do Bronx x Diego Lopes pelo cinturão BMF e Alex Poatan x Sergei Pavlovich; card principal às 23h de Brasília, no Paramount+",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "UFC 335 · HOJE · CARD PRINCIPAL ÀS 23H",
+      "titulo": "Brasileiro x brasileiro valendo cinturão",
+      "caixas": [
+       [
+        "Luta principal",
+        "Charles x Lopes"
+       ],
+       [
+        "Onde ver",
+        "Paramount+"
+       ]
+      ],
+      "nota": "Horário de Brasília. Las Vegas, T-Mobile Arena. Arraste.",
+      "fonte": "Fonte: UFC",
+      "cta": "Arraste →",
+      "alt": "Capa: UFC 335, hoje, com Charles do Bronx x Diego Lopes, brasileiro contra brasileiro, valendo o cinturão BMF; card principal às 23h de Brasília no Paramount+"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "1 · O ESSENCIAL",
+      "titulo": "Os horários de hoje",
+      "topicos": [
+       "19h: preliminares do início",
+       "21h: preliminares",
+       "23h: card principal",
+       "Paramount+ (pago) e UFC Fight Pass"
+      ],
+      "fonte": "Fonte: UFC (horário de Brasília)",
+      "alt": "Horários de Brasília do UFC 335: preliminares do início às 19h, preliminares às 21h e card principal às 23h, no Paramount+ e no UFC Fight Pass"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "2 · O QUE ESTÁ EM JOGO",
+      "titulo": "A 1ª defesa do BMF",
+      "texto": "Charles ganhou o cinturão BMF em março, no UFC 326, ao vencer Max Holloway por 50-45 nos três cartões. Foi o 1º brasileiro com esse título. Hoje é a primeira defesa.",
+      "fonte": "Fontes: Lance · Metrópoles · AgentMMA",
+      "alt": "Charles do Bronx ganhou o cinturão BMF em março, no UFC 326, ao vencer Max Holloway por 50-45 nos três cartões; foi o primeiro brasileiro com esse título, e hoje faz a primeira defesa"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "3 · O DESAFIANTE",
+      "titulo": "Diego Lopes sobe de peso",
+      "topicos": [
+       "Disputou 2 vezes o cinturão dos penas com Volkanovski",
+       "Voltou a vencer em junho: nocaute em Steve Garcia",
+       "Agora estreia no peso-leve (70,3 kg)",
+       "Só 4 lutadores já tiveram o BMF"
+      ],
+      "fonte": "Fontes: Cageside Press · AgentMMA · UFC",
+      "alt": "Diego Lopes disputou duas vezes o cinturão dos penas com Volkanovski, nocauteou Steve Garcia em junho e estreia no peso-leve; só quatro lutadores tiveram o cinturão BMF"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "4 · A OUTRA LUTA",
+      "titulo": "Poatan contra um nocauteador",
+      "topicos": [
+       "Alex Poatan enfrenta Sergei Pavlovich nos pesados",
+       "Poatan perdeu para Ciryl Gane na estreia na categoria",
+       "Pavlovich tem 16 nocautes em 21 lutas",
+       "Na nossa visão, é a luta mais perigosa da noite"
+      ],
+      "fonte": "Fontes: Sportsnaut · UFC · opinião da página",
+      "alt": "Alex Poatan enfrenta Sergei Pavlovich nos pesados; Poatan perdeu para Ciryl Gane na estreia na categoria, e Pavlovich tem 16 nocautes em 21 lutas; na visão da página, é a luta mais perigosa da noite"
+     },
+     {
+      "tipo": "pergunta",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "SEU PALPITE",
+      "titulo": "Quem leva o BMF?",
+      "opcoes": [
+       "Charles por finalização",
+       "Charles por nocaute ou pontos",
+       "Lopes por nocaute",
+       "Lopes por finalização ou pontos"
+      ],
+      "cta": "Responda A, B, C ou D",
+      "alt": "Pergunta: quem leva o cinturão BMF? A) Charles por finalização, B) Charles por nocaute ou pontos, C) Lopes por nocaute, D) Lopes por finalização ou pontos"
+     }
+    ],
+    "legenda": "🥊 Brasileiro contra brasileiro valendo cinturão: hoje tem UFC 335!\n\n🏆 Charles do Bronx x Diego Lopes · cinturão BMF\n📅 Hoje, sábado 12/12 · card principal às 23h (Brasília)\n📍 T-Mobile Arena, Las Vegas\n📺 Paramount+ (preliminares às 19h e 21h)\n🇧🇷 Charles faz a 1ª defesa do título que ganhou de Holloway em março (50-45 nos três cartões)\n⬆️ Lopes, que disputou 2 vezes o cinturão dos penas, estreia no peso-leve\n💥 Na co-principal, Alex Poatan x Sergei Pavlovich, que tem 16 nocautes em 21 lutas\n🇧🇷 Também lutam Roque Conceição e Jacqueline Cavalcanti\n\nA análise nos slides é a visão da página.\n\n📌 Salve para não perder o horário\n📤 Mande para quem assiste UFC com você\n\nQuem leva? Responda A, B, C ou D 👇\nSiga @esportesnatela para todos os esportes.\n\nFontes: UFC, Lance, Metrópoles, AgentMMA, Cageside Press e Sportsnaut.\n\n#ufc #ufc335 #charlesdobronx #diegolopes #poatan #mma #esportes"
+   }
+  ],
+  "showsconfirmados": [
+   {
+    "tipo": "carrossel",
+    "quando": "2026-12-07T12:00:00-03:00",
+    "sufixo": "vendas-semana",
+    "alt": "Vendas da semana, de 07 a 13/12: 9 aberturas de venda de ingressos, da turnê Entretempos, de Andrea Bocelli, de BABYMONSTER e do The Town 2027",
+    "cards": [
+     {
+      "tipo": "agenda",
+      "pilula": "07/12–13/12",
+      "chamada": "VENDAS DA SEMANA · 07 a 13/12",
+      "titulo": "Anote: abre a venda",
+      "itens": [
+       {
+        "data": "07/12",
+        "sub": "SEG · 12h00",
+        "titulo": "Entretempos: SP, Belém e Brasília",
+        "detalhe": "Venda geral · aberta a todos · Q2 Ingressos"
+       },
+       {
+        "data": "08/12",
+        "sub": "TER · 12h00",
+        "titulo": "Entretempos: Uberlândia, Cuiabá e Goiânia",
+        "detalhe": "Venda geral · aberta a todos · Q2 Ingressos"
+       },
+       {
+        "data": "08/12",
+        "sub": "TER · 12h00",
+        "titulo": "Andrea Bocelli",
+        "detalhe": "Pré-venda · fã-clube oficial · Fever"
+       },
+       {
+        "data": "09/12",
+        "sub": "QUA · 10h00",
+        "titulo": "BABYMONSTER",
+        "detalhe": "Pré-venda · MONSTIEZ Membership · Ticketmaster"
+       },
+       {
+        "data": "09/12",
+        "sub": "QUA · 12h00",
+        "titulo": "Entretempos: 4 cidades do Sul e ES",
+        "detalhe": "Venda geral · Maringá, POA, Curitiba e Cariacica · Q2"
+       }
+      ],
+      "fonte": "Fontes: Q2 Ingressos (site oficial da turnê) · O Tempo · NC News",
+      "cta": "Arraste →",
+      "alt": "Vendas da semana, parte 1: Entretempos em São Paulo, Belém e Brasília (seg 07/12, 12h) e em Uberlândia, Cuiabá e Goiânia (ter 08/12, 12h), venda geral na Q2 Ingressos; Andrea Bocelli, pré-venda do fã-clube na Fever (ter 08/12, 12h); BABYMONSTER, pré-venda MONSTIEZ na Ticketmaster (qua 09/12, 10h); Entretempos em Maringá, Porto Alegre, Curitiba e Cariacica (qua 09/12, 12h)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "07/12–13/12",
+      "chamada": "VENDAS DA SEMANA · 07 a 13/12",
+      "titulo": "Anote: abre a venda",
+      "itens": [
+       {
+        "data": "09/12",
+        "sub": "QUA · 15h00",
+        "titulo": "BABYMONSTER",
+        "detalhe": "Venda geral · aberta a todos · Ticketmaster"
+       },
+       {
+        "data": "10/12",
+        "sub": "QUI · 12h00",
+        "titulo": "Entretempos: 6 cidades",
+        "detalhe": "Venda geral · Rio, Salvador, Ribeirão e mais 3 · Q2"
+       },
+       {
+        "data": "10/12",
+        "sub": "QUI · 12h00",
+        "titulo": "Andrea Bocelli",
+        "detalhe": "Pré-venda · lista de espera · Fever"
+       },
+       {
+        "data": "10/12",
+        "sub": "QUI · 12h00",
+        "titulo": "The Town 2027",
+        "detalhe": "Pré-venda · The Town Card (The Town Club) · Ticketmaster"
+       }
+      ],
+      "fonte": "Fontes: Q2 Ingressos · O Tempo · NC News · Terra",
+      "cta": "Salve e deixe o login pronto",
+      "alt": "Vendas da semana, parte 2: BABYMONSTER, venda geral na Ticketmaster (qua 09/12, 15h); Entretempos no Rio, em Salvador, Ribeirão Preto, Rio Preto, Campo Grande e Londrina (qui 10/12, 12h), venda geral na Q2; Andrea Bocelli, pré-venda da lista de espera na Fever (qui 10/12, 12h); The Town 2027, pré-venda do The Town Card na Ticketmaster (qui 10/12, 12h)"
+     }
+    ],
+    "legenda": "🎟️ 9 vendas de ingresso abrem nesta semana (07 a 13/12)\n\n🤠 Entretempos (Jorge & Mateus e Chitãozinho & Xororó) · venda geral na Q2 Ingressos, sempre às 12h:\n· Seg 07/12 · São Paulo, Belém e Brasília\n· Ter 08/12 · Uberlândia, Cuiabá e Goiânia\n· Qua 09/12 · Maringá, Porto Alegre, Curitiba e Cariacica\n· Qui 10/12 · Rio Preto, Campo Grande, Salvador, Londrina, Rio e Ribeirão Preto\n🎻 Andrea Bocelli · Fever, 12h · ter 08/12 pré-venda do fã-clube · qui 10/12 pré-venda da lista de espera · shows em novembro de 2027 em Fortaleza, Recife, Curitiba e SP\n💗 BABYMONSTER · Ticketmaster · qua 09/12, 10h, pré-venda MONSTIEZ · 15h, venda geral · Suhai Music Hall, SP, 18/03/2027 · de R$ 260 (meia) a R$ 920\n🎡 The Town 2027 · qui 10/12, 12h · pré-venda do The Town Card · Ticketmaster · pista a R$ 940 (meia R$ 470)\n\n🔔 A gente avisa de novo na véspera e no dia\n⚠️ Cuidado com golpe: só compre no site oficial\n\n📌 Salve para não perder a hora\n📤 Mande para quem vai com você\n\nQual dessas você vai tentar? Comenta aí 👇\nSiga @showsconfirmados para saber de todo show confirmado.\n\nFontes: site oficial da turnê Entretempos (Q2 Ingressos), O Tempo, NC News e Terra.\n\n#ingressos #entretempos #andreabocelli #babymonster #thetown #showsconfirmados"
+   },
+   {
+    "tipo": "agenda",
+    "quando": "2026-12-07T19:00:00-03:00",
+    "sufixo": "mes",
+    "pilula": "DEZEMBRO",
+    "chamada": "SHOWS DO MÊS",
+    "titulo": "O dezembro dos shows",
+    "itens": [
+     {
+      "data": "12–13",
+      "sub": "DEZ",
+      "titulo": "Djavan",
+      "detalhe": "Pacaembu, SP · 12 esgotado · 13 Ticketmaster"
+     },
+     {
+      "data": "17/12",
+      "sub": "QUI",
+      "titulo": "Slayer",
+      "detalhe": "Nubank Parque, SP · show único · Livepass"
+     },
+     {
+      "data": "19–20",
+      "sub": "DEZ",
+      "titulo": "Lionel Richie",
+      "detalhe": "Nubank Parque (19) e Sala São Paulo (20) · Eventim"
+     },
+     {
+      "data": "20/12",
+      "sub": "DOM",
+      "titulo": "Xuxa e Ivete",
+      "detalhe": "Maracanã, Rio · esgotado"
+     },
+     {
+      "data": "31/12",
+      "sub": "QUI",
+      "titulo": "Shakira",
+      "detalhe": "Balneário Camboriú · área grátis na orla · Fever"
+     },
+     {
+      "data": "31/12",
+      "sub": "QUI",
+      "titulo": "Réveillon de Copacabana",
+      "detalhe": "Rio · Djavan, Simone Mendes e mais",
+      "gratis": true
+     }
+    ],
+    "fonte": "Fontes: CNN Brasil · Rolling Stone Brasil · DGABC · Diário do Rio · SBT News",
+    "cta": "Marque quem vai",
+    "alt": "Shows de dezembro: Djavan no Pacaembu, em São Paulo (12/12 esgotado e 13/12 na Ticketmaster); Slayer no Nubank Parque (17/12, Livepass); Lionel Richie no Nubank Parque (19/12) e na Sala São Paulo (20/12), na Eventim; Xuxa com Ivete no Maracanã (20/12, esgotado); Shakira no réveillon de Balneário Camboriú (31/12, área grátis na orla e setores na Fever); e o Réveillon de Copacabana, grátis, com Djavan, Simone Mendes e outros (31/12)",
+    "legenda": "🎤 O dezembro dos shows: Djavan, Slayer, Lionel Richie, Xuxa no Maracanã e Shakira na virada\n\n🌊 Djavan · 12 e 13/12 · Mercado Livre Arena Pacaembu, SP · 12 esgotado · 13 na Ticketmaster\n🤘 Slayer · qui 17/12 · Nubank Parque, SP · show único, com Reign in Blood na íntegra · Livepass\n🎹 Lionel Richie · sáb 19/12 no Nubank Parque e dom 20/12 na Sala São Paulo · Eventim\n🚀 Xuxa, com Ivete Sangalo · dom 20/12 · Maracanã · ESGOTADO (data extra em 13/11/2027)\n💃 Shakira · qui 31/12 · réveillon de Balneário Camboriú · área grátis na orla e setores pagos na Fever\n🎆 Réveillon de Copacabana · 31/12 · grátis · Djavan, Simone Mendes, Xande de Pilares com Revelação, Pedro Sampaio e mais\n➕ E tem festival: Psica em Belém (11 a 13/12) e Saravá em Florianópolis (12 e 13/12, com Caetano Veloso e Seu Jorge)\n\n⚠️ Compre só na vendedora oficial. Desconfie de revenda e de Pix para desconhecidos.\n\n📌 Salve para não esquecer\n📤 Mande para quem vai com você\n\nVai em qual? Comenta aí 👇\nSiga @showsconfirmados para saber de todo show confirmado.\n\nFontes: CNN Brasil, Rolling Stone Brasil, DGABC, Diário do Rio, SBT News e Terra.\n\n#shows #showsnobrasil #djavan #slayer #lionelrichie #shakira #reveillon"
+   },
+   {
+    "tipo": "destaque",
+    "quando": "2026-12-09T18:00:00-03:00",
+    "sufixo": "interior-sp",
+    "foto": "grupo:shows",
+    "pilula": "INTERIOR DE SP",
+    "chamada": "SHOWS CONFIRMADOS FORA DA CAPITAL",
+    "titulo": "Grandes shows no interior",
+    "linhas": [
+     [
+      "27/02",
+      "Pitty · São José dos Campos",
+      "Arena Farma Conde"
+     ],
+     [
+      "06/03",
+      "Pitty · Campinas",
+      "Expo Dom Pedro"
+     ],
+     [
+      "30/04",
+      "Tomorrowland · Itu",
+      "Parque Maeda · até 02/05"
+     ],
+     [
+      "11/12",
+      "Entretempos · Ribeirão Preto",
+      "Arena Nicnet · em 2027 · venda amanhã"
+     ]
+    ],
+    "fonte": "Fontes: Billboard Brasil · Q2 Ingressos",
+    "cta": "Salve e marque quem vai",
+    "alt": "Grandes shows confirmados no interior de São Paulo: Pitty em São José dos Campos (27/02) e em Campinas (06/03), Tomorrowland Brasil em Itu (30/04 a 02/05) e a turnê Entretempos em Ribeirão Preto (11/12/2027), com venda a partir de amanhã",
+    "legenda": "📍 Não precisa ir à capital: os grandes shows confirmados no interior de SP\n\n🎸 Pitty · sáb 27/02 em São José dos Campos (Arena Farma Conde) · sáb 06/03 em Campinas (Expo Dom Pedro) · 17/04 em Jundiaí (Clube Uirapuru)\n🎧 Tomorrowland Brasil · 30/04 a 02/05/2027 · Parque Maeda, Itu · site oficial do festival · Day Pass a R$ 1.270 (meia R$ 635)\n🤠 Entretempos (Jorge & Mateus e Chitãozinho & Xororó) · Ribeirão Preto (11/12/2027) e São José do Rio Preto (23/10/2027) · venda geral amanhã, qui 10/12, às 12h, na Q2 Ingressos\n➕ Campinas (10/07/2027) abre na qui 17/12, às 12h\n\n⚠️ Compre só na vendedora oficial\n\n📌 Salve para não esquecer\n📤 Mande para quem mora no interior\n\nQual cidade do interior merecia um show grande? 👇\nSiga @showsconfirmados para saber de todo show confirmado.\n\nFontes: Billboard Brasil e site oficial da turnê Entretempos (Q2 Ingressos).\n\n#interiorsp #shows #pitty #tomorrowland #entretempos #showsconfirmados"
+   },
+   {
+    "tipo": "carrossel",
+    "quando": "2026-12-10T19:00:00-03:00",
+    "sufixo": "show-da-semana",
+    "alt": "O show da semana: Djavan encerra em São Paulo a turnê de 50 anos, Djavanear, na Mercado Livre Arena Pacaembu, no sábado 12/12 (esgotado) e no domingo 13/12",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "grupo:shows",
+      "pilula": "O SHOW DA SEMANA",
+      "chamada": "DJAVANEAR 50 ANOS · PACAEMBU, SP",
+      "grande": "50",
+      "titulo": "anos de Djavan em 2 noites",
+      "caixas": [
+       [
+        "Sáb 12/12",
+        "ESGOTADO"
+       ],
+       [
+        "Dom 13/12",
+        "a partir de R$ 130"
+       ]
+      ],
+      "nota": "Portões às 16h e show às 20h. Arraste.",
+      "fonte": "Fontes: CNN Brasil · Boomerang Music",
+      "cta": "Arraste →",
+      "alt": "Capa: 50 anos de Djavan em 2 noites na Mercado Livre Arena Pacaembu; sábado 12/12 esgotado e domingo 13/12 a partir de R$ 130"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O SHOW DA SEMANA",
+      "chamada": "1 · O ESSENCIAL",
+      "titulo": "O fim da turnê em SP",
+      "topicos": [
+       "Mercado Livre Arena Pacaembu, São Paulo",
+       "Sáb 12/12 esgotado · dom 13/12 é a data extra",
+       "Portões às 16h, show às 20h",
+       "Ingressos só na Ticketmaster"
+      ],
+      "fonte": "Fontes: CNN Brasil · Boomerang Music",
+      "alt": "Djavan na Mercado Livre Arena Pacaembu: sábado 12/12 esgotado e domingo 13/12 como data extra; portões às 16h, show às 20h, ingressos só na Ticketmaster"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O SHOW DA SEMANA",
+      "chamada": "2 · A TURNÊ",
+      "titulo": "50 anos desde o 1º disco",
+      "texto": "A turnê celebra os 50 anos do disco de estreia, de 1976. Esgotou duas noites no Allianz Parque em maio e passou por 12 capitais.",
+      "fonte": "Fonte: Boomerang Music",
+      "alt": "A turnê Djavanear celebra os 50 anos do disco de estreia de Djavan, de 1976; esgotou duas noites no Allianz Parque em maio e passou por 12 capitais"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O SHOW DA SEMANA",
+      "chamada": "3 · O SETLIST",
+      "titulo": "27 músicas na estreia",
+      "topicos": [
+       "Sina, Oceano, Flor de Lis e Samurai",
+       "Meu Bem Querer, Lilás, Açaí e Azul",
+       "Se..., Cigano, Pétala e Seduzir",
+       "No bis: Um Amor Puro e Sina de novo"
+      ],
+      "fonte": "Fontes: Billboard Brasil · setlist.fm",
+      "alt": "O setlist da estreia teve 27 músicas, entre elas Sina, Oceano, Flor de Lis, Samurai, Meu Bem Querer, Lilás, Açaí, Azul, Se..., Cigano, Pétala e Seduzir; no bis, Um Amor Puro e Sina de novo"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O SHOW DA SEMANA",
+      "chamada": "4 · OS SETORES DO DIA 13",
+      "titulo": "Quanto custa (meia)",
+      "topicos": [
+       "Arquibancada Norte: R$ 130 (inteira R$ 260)",
+       "Pista: R$ 210 (inteira R$ 420)",
+       "Cadeiras Leste e Oeste: R$ 245 (inteira R$ 490)",
+       "Cadeira Oeste Coberta: R$ 280 · Pista Premium: R$ 297,50"
+      ],
+      "fonte": "Fonte: Boomerang Music (preços do anúncio da data)",
+      "alt": "Setores do dia 13/12, meia e inteira: Arquibancada Norte R$ 130 e R$ 260, Pista R$ 210 e R$ 420, Cadeiras Leste e Oeste R$ 245 e R$ 490, Cadeira Oeste Coberta R$ 280 de meia e Pista Premium R$ 297,50 de meia"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O SHOW DA SEMANA",
+      "chamada": "5 · ALERTA DE GOLPE",
+      "titulo": "Só no link oficial",
+      "texto": "Com o sábado esgotado, aparecem revendas falsas. Compre só na Ticketmaster e nunca pague por Pix a desconhecidos. Na nossa visão, é um show para ver pelo menos uma vez na vida.",
+      "fonte": "Fontes: Ticketmaster · opinião da página",
+      "alt": "Alerta de golpe: com o sábado esgotado, aparecem revendas falsas; compre só na Ticketmaster e nunca pague por Pix a desconhecidos; na visão da página, é um show para ver pelo menos uma vez na vida"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "grupo:shows",
+      "pilula": "O SHOW DA SEMANA",
+      "chamada": "RESPONDA",
+      "titulo": "Você vai?",
+      "opcoes": [
+       "Vou no sábado",
+       "Vou no domingo",
+       "Queria, mas não vou",
+       "Já vi a turnê"
+      ],
+      "cta": "Responda A, B, C ou D",
+      "alt": "Pergunta: você vai ao show de Djavan? A) vou no sábado, B) vou no domingo, C) queria, mas não vou, D) já vi a turnê"
+     }
+    ],
+    "legenda": "🌊 50 anos de Djavan em 2 noites no Pacaembu, e o sábado já esgotou\n\n🎤 Djavanear 50 anos · o fim da turnê em São Paulo\n📅 Sáb 12/12 (esgotado) e dom 13/12 · portões às 16h, show às 20h\n📍 Mercado Livre Arena Pacaembu, SP\n🎟️ Só na Ticketmaster · no dia 13, de R$ 130 (meia na arquibancada norte) a R$ 595 (inteira na pista premium)\n🎶 Na estreia foram 27 músicas: Sina, Oceano, Flor de Lis, Samurai, Meu Bem Querer, Lilás…\n⚠️ Cuidado com golpe: nada de revenda nem Pix para desconhecidos\n\nA análise nos slides é a visão da página.\n\n📌 Salve para não esquecer\n📤 Mande para quem canta Djavan com você\n\nVocê vai? Responda A, B, C ou D 👇\nSiga @showsconfirmados para saber de todo show confirmado.\n\nFontes: CNN Brasil, Boomerang Music, Billboard Brasil e setlist.fm.\n\n#djavan #djavanear #pacaembu #shows #showsconfirmados #mpb"
+   }
+  ]
+ }
+}
