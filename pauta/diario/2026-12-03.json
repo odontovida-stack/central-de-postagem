@@ -1,0 +1,271 @@
+{
+ "dia": "03/12/2026",
+ "apurado_em": "2026-12-03",
+ "contas": {
+  "showsconfirmados": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "pre-venda",
+    "quando": "2026-12-03T08:00:00-03:00",
+    "alt": "Vendas que abrem hoje: Sandy & Junior e Lionel Richie",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "grupo:shows",
+      "pilula": "QUI 03/12",
+      "chamada": "PRÉ-VENDA HOJE",
+      "grande": "10h",
+      "titulo": "Sandy & Junior",
+      "caixas": [
+       [
+        "🎟️ Pré-venda",
+        "Esgotou no 1º dia (clientes Elo)"
+       ],
+       [
+        "🎟️ Venda geral",
+        "Hoje às 10h · Ticketmaster"
+       ],
+       [
+        "📍 Cidades",
+        "São Paulo · Nubank Parque · julho de 2027"
+       ]
+      ],
+      "nota": "Só compre no site oficial: Ticketmaster",
+      "fonte": "Conferido em 03/12 à 1h · Exame, Ticketmaster",
+      "cta": "Arraste →",
+      "alt": "Venda hoje: Sandy & Junior no Nubank Parque, em São Paulo, em julho de 2027. A pré-venda para clientes Elo esgotou. Venda geral hoje às 10h na Ticketmaster. Só compre no site oficial: Ticketmaster"
+     },
+     {
+      "tipo": "destaque",
+      "foto": "grupo:shows",
+      "pilula": "QUI 03/12",
+      "chamada": "PRÉ-VENDA HOJE",
+      "grande": "10h",
+      "titulo": "Lionel Richie",
+      "caixas": [
+       [
+        "🎟️ Pré-venda",
+        "Hoje às 10h · todos os clientes Itaú"
+       ],
+       [
+        "🎟️ Venda geral",
+        "Sex 04/12 às 12h"
+       ],
+       [
+        "📍 Cidades",
+        "São Paulo · Sala São Paulo · 20/12"
+       ]
+      ],
+      "nota": "Só compre no site oficial: Eventim",
+      "fonte": "Conferido em 03/12 à 1h · Billboard Brasil, Estadão Conteúdo",
+      "cta": "Mande para quem vai com você",
+      "alt": "Pré-venda hoje: Lionel Richie na Sala São Paulo, em 20 de dezembro. Pré-venda hoje às 10h para todos os clientes Itaú. Venda geral na sexta, 04/12, às 12h. Só compre no site oficial: Eventim"
+     }
+    ],
+    "legenda": "🎟️ Dois shows abrem venda HOJE às 10h: Sandy & Junior e Lionel Richie!\n\n💛 Sandy & Junior\n🎟️ Pré-venda: esgotou no 1º dia (clientes Elo)\n🎟️ Venda geral: hoje, qui 03/12, às 10h · Ticketmaster (site e bilheteria oficial do Shopping Ibirapuera)\n📍 Cidades: São Paulo · Nubank Parque · 1º, 3, 9, 11, 23 e 25/07/2027\n\n🎹 Lionel Richie\n🎟️ Pré-venda: hoje, qui 03/12, às 10h, até sex 04/12, às 9h59 · todos os clientes Itaú\n🎟️ Venda geral: sex 04/12, às 12h · Eventim\n📍 Cidades: São Paulo · Sala São Paulo · dom 20/12\n\n🧾 Sandy & Junior: até 6 ingressos por CPF por data, no máximo 2 meias\n⚠️ Cuidado com golpe: só o link oficial (Ticketmaster e Eventim)\n\n📌 Salve para não perder a hora\n📤 Mande para quem vai com você\n\nQual você vai tentar? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Exame, Ticketmaster, Billboard Brasil e Estadão Conteúdo.\n\n#sandyejunior #lionelrichie #ingressos #shows #showsconfirmados"
+   },
+   {
+    "tipo": "destaque",
+    "sufixo": "hoje",
+    "quando": "2026-12-03T16:00:00-03:00",
+    "foto": "grupo:shows",
+    "pilula": "QUI 03/12",
+    "chamada": "HOJE TEM SHOW",
+    "grande": "20h",
+    "titulo": "Chris Martin em Belém",
+    "caixas": [
+     [
+      "📍 Local",
+      "Theatro da Paz · Belém (PA)"
+     ],
+     [
+      "🎹 Show",
+      "Voz e piano · beneficente"
+     ],
+     [
+      "🎟️ Ingressos",
+      "Esgotados"
+     ]
+    ],
+    "nota": "A renda vai para uma instituição que atua com povos indígenas da Amazônia",
+    "fonte": "Conferido em 03/12 à 1h · O Povo, O Liberal",
+    "cta": "Mande para quem é fã",
+    "alt": "Hoje tem show: Chris Martin, do Coldplay, faz um show beneficente de voz e piano às 20h no Theatro da Paz, em Belém. Ingressos esgotados. A renda vai para uma instituição que atua com povos indígenas da Amazônia",
+    "legenda": "🎹 Hoje tem Chris Martin, do Coldplay, só voz e piano, num teatro em Belém!\n\n📍 Theatro da Paz · Belém (PA)\n⏰ 20h\n🎟️ Esgotado: os ingressos acabaram minutos depois de abrir a venda, na quarta\n💚 Show beneficente: a renda vai para uma instituição que atua com povos indígenas da Amazônia\n\n📌 Salve e acompanhe pelos perfis oficiais\n📤 Mande para quem é fã de Coldplay\n\nQual música não pode faltar? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: O Povo e O Liberal.\n\n#chrismartin #coldplay #belem #shows #showsconfirmados"
+   },
+   {
+    "tipo": "agenda",
+    "sufixo": "venda-amanha",
+    "quando": "2026-12-03T19:00:00-03:00",
+    "pilula": "SEX 04/12",
+    "chamada": "VENDAS DE AMANHÃ",
+    "titulo": "Prepare o alarme",
+    "itens": [
+     {
+      "data": "04/12",
+      "sub": "SEX · 10h",
+      "titulo": "Queens of the Stone Age",
+      "detalhe": "venda geral · 10h · Ticketmaster"
+     },
+     {
+      "data": "04/12",
+      "sub": "SEX · 12h",
+      "titulo": "Lionel Richie",
+      "detalhe": "venda geral · 12h · Eventim"
+     }
+    ],
+    "fonte": "Conferido em 03/12 à 1h · Rolling Stone Brasil, Estadão Conteúdo",
+    "cta": "Salve e deixe a conta pronta",
+    "alt": "Vendas de amanhã, sexta-feira, 04/12: Queens of the Stone Age em Curitiba, venda geral às 10h na Ticketmaster; Lionel Richie na Sala São Paulo, venda geral às 12h na Eventim",
+    "legenda": "⏰ Amanhã às 10h: abre a venda geral de Queens of the Stone Age em Curitiba, e às 12h a de Lionel Richie\n\n🎸 Queens of the Stone Age\n🎟️ Pré-venda: Live Nation, até hoje às 17h (código por e-mail)\n🎟️ Venda geral: sex 04/12, às 10h · Ticketmaster (bilheteria do Couto Pereira às 11h, sem taxa)\n📍 Cidades: Curitiba · Pedreira Paulo Leminski · dom 21/03/2027\n\n🎹 Lionel Richie\n🎟️ Pré-venda: clientes Itaú, até sex 04/12, às 9h59\n🎟️ Venda geral: sex 04/12, às 12h · Eventim\n📍 Cidades: São Paulo · Sala São Paulo · dom 20/12\n\n🔔 Salve este post e deixe a conta da tiqueteira pronta (login e cartão cadastrados)\n⚠️ Cuidado com golpe: só o link oficial\n\n📤 Mande para quem vai com você\nQual você vai tentar? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Rolling Stone Brasil e Estadão Conteúdo.\n\n#queensofthestoneage #lionelrichie #ingressos #shows #showsconfirmados"
+   }
+  ],
+  "lancamentosdegames": [
+   {
+    "tipo": "agenda",
+    "sufixo": "sai-hoje",
+    "quando": "2026-12-03T10:00:00-03:00",
+    "pilula": "QUI 03/12",
+    "chamada": "SAI HOJE",
+    "titulo": "Lançamentos de hoje",
+    "itens": [
+     {
+      "data": "03/12",
+      "sub": "QUI",
+      "titulo": "Dragon Quest Monsters: The Withered World",
+      "detalhe": "PS5, Xbox, Switch, Switch 2 e PC · R$ 339,90 na PS Store"
+     },
+     {
+      "data": "03/12",
+      "sub": "QUI",
+      "titulo": "Rayman Legends Retold",
+      "detalhe": "PS5, Xbox, Switch 2 e PC · R$ 199,90 (PS Store) e R$ 199,99 (Steam)"
+     }
+    ],
+    "fonte": "Conferido em 03/12 à 1h · PlayStation Store, Steam, Gematsu, Ubisoft · preço em 03/12",
+    "cta": "Mande para quem vai jogar",
+    "alt": "Sai hoje, quinta-feira, 03/12: Dragon Quest Monsters: The Withered World, para PS5, Xbox Series, Switch, Switch 2 e PC, por R$ 339,90 na PlayStation Store; Rayman Legends Retold, para PS5, Xbox Series, Switch 2 e PC, por R$ 199,90 na PlayStation Store e R$ 199,99 na Steam",
+    "legenda": "🎮 Saiu hoje: Dragon Quest Monsters novo e o Rayman Legends refeito!\n\n🐉 Dragon Quest Monsters: The Withered World · PS5, Xbox Series, Switch, Switch 2 e PC · R$ 339,90 na PS Store\n🏃 Rayman Legends Retold · PS5, Xbox Series, Switch 2 e PC · R$ 199,90 na PS Store e R$ 199,99 na Steam (vem com Rayman Origins: Enhanced Edition)\n\n💰 Preços em 03/12, nas lojas oficiais\n📌 Salve para comparar depois\n📤 Mande para quem vai jogar com você\n\nQual você vai jogar primeiro? 👇\nSiga @lancamentosdegames para não perder nenhum lançamento.\n\nFontes: PlayStation Store, Steam, Gematsu e Ubisoft.\n\n#dragonquest #rayman #lancamentos #games #ps5 #nintendoswitch2 #lancamentosdegames"
+   },
+   {
+    "tipo": "duelo",
+    "sufixo": "duelo",
+    "quando": "2026-12-03T20:00:00-03:00",
+    "pilula": "DUELO",
+    "chamada": "VOCÊ ESCOLHE",
+    "pergunta": "Remake ou jogo inédito?",
+    "a": {
+     "nome": "Remake",
+     "detalhe": "Clássico refeito e bonito"
+    },
+    "b": {
+     "nome": "Inédito",
+     "detalhe": "História e mundo novos"
+    },
+    "fonte": "Responda nos comentários",
+    "cta": "Comente A ou B",
+    "alt": "Duelo: você prefere remake ou jogo inédito? A: remake, o clássico refeito e bonito. B: inédito, história e mundo novos",
+    "legenda": "🎮 Remake ou jogo inédito: o que te faz comprar no lançamento?\n\n🅰️ Remake\n🅱️ Inédito\n\n💬 Comente A ou B: amanhã sai o resultado\nSiga @lancamentosdegames para os lançamentos e os jogos grátis.\n\n#games #gamer #remake #videogame #lancamentosdegames"
+   }
+  ],
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-03T11:00:00-03:00",
+    "pilula": "QUI 03/12",
+    "chamada": "HOJE TEM · HORÁRIO DE BRASÍLIA",
+    "titulo": "Clássico, Superliga e NFL",
+    "itens": [
+     {
+      "data": "03/12",
+      "sub": "QUI · 22h15",
+      "titulo": "Rams x Chiefs",
+      "detalhe": "NFL · Thursday Night Football · ge tv · sportv3",
+      "gratis": true,
+      "destaque": true
+     },
+     {
+      "data": "03/12",
+      "sub": "QUI · 16h45",
+      "titulo": "Real Madrid x Barcelona",
+      "detalhe": "Basquete · Euroliga · XSports",
+      "gratis": true
+     },
+     {
+      "data": "03/12",
+      "sub": "QUI · 18h30",
+      "titulo": "Sesc RJ Flamengo x Pinheiros",
+      "detalhe": "Vôlei · Superliga Feminina · sportv2"
+     }
+    ],
+    "fonte": "Conferido em 03/12 à 1h · Antenados na TV, site oficial dos Rams",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Hoje tem: Rams x Chiefs às 22h15, no Thursday Night Football da NFL, no ge tv e no sportv3, grátis; Real Madrid x Barcelona às 16h45, clássico da Euroliga de basquete, na XSports, grátis; Sesc RJ Flamengo x Pinheiros às 18h30, pela Superliga Feminina de vôlei, no sportv2",
+    "legenda": "🏈 Rams x Chiefs na NFL e o clássico Real Madrid x Barcelona no basquete: hoje tem!\n\n🏈 22h15 · Rams x Chiefs · Thursday Night Football · ge tv e sportv3 🆓\n🏀 16h45 · Real Madrid x Barcelona · Euroliga · XSports 🆓\n🏐 18h30 · Sesc RJ Flamengo x Pinheiros · Superliga Feminina · sportv2\n\n🆓 = transmissão grátis\n📌 Salve para não perder\n📤 Mande para quem vai ver com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: Antenados na TV e site oficial dos Rams.\n\n#nfl #chiefs #rams #euroliga #superliga #volei #esportesnatela"
+   }
+  ],
+  "tudooqueestreia": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-03T12:00:00-03:00",
+    "pilula": "QUI 03/12",
+    "chamada": "ESTREIA HOJE",
+    "titulo": "Para ver hoje",
+    "itens": [
+     {
+      "data": "03/12",
+      "sub": "QUI",
+      "titulo": "Orgulho e Preconceito",
+      "detalhe": "Minissérie · Netflix · com Emma Corrin e Olivia Colman"
+     },
+     {
+      "data": "03/12",
+      "sub": "QUI",
+      "titulo": "Noite Ainda Mais Infeliz",
+      "detalhe": "Filme · Cinemas · David Harbour como Papai Noel"
+     },
+     {
+      "data": "03/12",
+      "sub": "QUI",
+      "titulo": "Verão da Lata",
+      "detalhe": "Filme nacional · Cinemas · com Babu Santana"
+     },
+     {
+      "data": "03/12",
+      "sub": "QUI",
+      "titulo": "Abbott Elementary",
+      "detalhe": "6ª temporada · Disney+"
+     }
+    ],
+    "fonte": "Conferido em 03/12 à 1h · O Tempo, Terra, Critical Hits",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Estreia hoje, quinta-feira, 03/12: a minissérie Orgulho e Preconceito, com Emma Corrin e Olivia Colman, na Netflix; o filme Noite Ainda Mais Infeliz, com David Harbour como Papai Noel, nos cinemas; o filme nacional Verão da Lata, com Babu Santana, nos cinemas; e a 6ª temporada de Abbott Elementary, no Disney+",
+    "legenda": "📚 Orgulho e Preconceito ganha minissérie nova hoje, e o Papai Noel de David Harbour chega aos cinemas!\n\n💌 Orgulho e Preconceito · Netflix · minissérie de 6 episódios com Emma Corrin, Jack Lowden e Olivia Colman\n🎅 Noite Ainda Mais Infeliz · cinemas · David Harbour volta como Papai Noel, com Kristen Bell\n☀️ Verão da Lata · cinemas · comédia nacional com Babu Santana e Samantha Schmütz\n🏫 Abbott Elementary · Disney+ · 6ª temporada\n\n⏰ Hora de liberação no streaming: não divulgada\n📌 Salve para escolher o de hoje\n📤 Mande para quem vai ver com você\n\nQual vai ser o de hoje? 👇\nSiga @tudooqueestreia para saber tudo o que estreia.\n\nFontes: O Tempo, Terra e Critical Hits.\n\n#estreias #netflix #orgulhoepreconceito #cinema #disneyplus #tudooqueestreia"
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "pergunta",
+    "sufixo": "o-que-achou",
+    "quando": "2026-12-03T12:00:00-03:00",
+    "foto": "futebol-gramado",
+    "pilula": "O QUE ACHOU?",
+    "chamada": "ÚLTIMA RODADA DO BRASILEIRÃO",
+    "titulo": "Qual foi o fato da última rodada?",
+    "contexto": "Botafogo e Inter caíram; o Grêmio venceu e escapou",
+    "opcoes": [
+     "Grêmio se salvando",
+     "Botafogo rebaixado",
+     "Inter rebaixado",
+     "3 gols de Cebolinha"
+    ],
+    "fonte": "Conferido em 03/12 à 1h · O Tempo, Metrópoles, Gazeta Esportiva",
+    "cta": "Responda A, B, C ou D",
+    "alt": "Pergunta: qual foi o fato da última rodada do Brasileirão? A: o Grêmio se salvando. B: o Botafogo rebaixado. C: o Inter rebaixado. D: os 3 gols de Cebolinha no Santos 4 x 0 Botafogo",
+    "legenda": "⚽ A última rodada do Brasileirão teve de tudo. Qual foi o fato da noite?\n\nA) Grêmio se salvando: 1 x 0 no Mirassol, na Arena\nB) Botafogo rebaixado: 4 x 0 para o Santos, a 4ª queda da história\nC) Inter rebaixado: 3 x 2 para o Cruzeiro\nD) Os 3 gols de Cebolinha no Santos 4 x 0 Botafogo\n\n💬 Responda A, B, C ou D nos comentários\n📤 Mande para quem torce com você\n\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: O Tempo, Metrópoles e Gazeta Esportiva.\n\n#brasileirao #futebol #gremio #botafogo #internacional #santos #jogosnatela"
+   }
+  ]
+ }
+}
