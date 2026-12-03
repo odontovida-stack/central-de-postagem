@@ -1,0 +1,430 @@
+{
+ "dia": "03/12/2026",
+ "apurado_em": "2026-12-03",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-12-03T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de quinta-feira, 03/12, com horários de Brasília e onde assistir",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Quinta-feira, 03/12",
+      "linhas": [
+       {
+        "hora": "08h00",
+        "esporte": "natacao",
+        "competicao": "Mundial de Piscina Curta",
+        "jogo": "Sessão de finais em Pequim",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "08h30",
+        "esporte": "outros",
+        "competicao": "Copa do Mundo de Tênis de Mesa",
+        "jogo": "Brasil x Coreia do Sul",
+        "canal": "CazéTV · sportv3",
+        "gratis": true
+       },
+       {
+        "hora": "11h00",
+        "esporte": "rugby",
+        "competicao": "Mundial de Rúgbi em Cadeira de Rodas",
+        "jogo": "Brasil x Grã-Bretanha",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "11h00",
+        "esporte": "tenis",
+        "competicao": "ITF W50 de Punta Cana",
+        "jogo": "Gabriela Cé x A. C. Zamburek",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "11h40",
+        "esporte": "futebol",
+        "competicao": "Campeonato Saudita",
+        "jogo": "Al Shabab x Al Ettifaq",
+        "canal": "Canal GOAT",
+        "gratis": true
+       },
+       {
+        "hora": "12h00",
+        "esporte": "tenis",
+        "competicao": "Challenger de Temuco · duplas",
+        "jogo": "W. Leite/Loureiro x Arias/Carou",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "13h30",
+        "esporte": "tenis",
+        "competicao": "WTA 125 de Quito · oitavas",
+        "jogo": "Laura Pigossi x Tatjana Maria",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "13h30",
+        "esporte": "tenis",
+        "competicao": "ITF W35 de Boca Raton",
+        "jogo": "Carol Bohrer x Drenser-Hagmann",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "13h30",
+        "esporte": "outros",
+        "competicao": "Ciclismo · Vuelta al Biobío",
+        "jogo": "2ª etapa · Rodrigo do Nascimento",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "14h30",
+        "esporte": "futebol",
+        "competicao": "Campeonato Saudita",
+        "jogo": "Al Hilal x Al Diriyah",
+        "canal": "Band · GOAT",
+        "gratis": true
+       },
+       {
+        "hora": "15h45",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Hapoel Tel Aviv x Milano",
+        "canal": "a confirmar"
+       }
+      ],
+      "fonte": "Conferido em 03/12 à 1h · Antenados na TV, Olimpíada Todo Dia, Rams",
+      "cta": "Arraste →",
+      "alt": "Agenda de quinta-feira, 03/12, parte 1 de 3: Sessão de finais em Pequim às 08h00 (Mundial de Piscina Curta, sportv2); Brasil x Coreia do Sul às 08h30 (Copa do Mundo de Tênis de Mesa, CazéTV · sportv3, grátis); Brasil x Grã-Bretanha às 11h00 (Mundial de Rúgbi em Cadeira de Rodas, a confirmar); Gabriela Cé x A. C. Zamburek às 11h00 (ITF W50 de Punta Cana, a confirmar); Al Shabab x Al Ettifaq às 11h40 (Campeonato Saudita, Canal GOAT, grátis); W. Leite/Loureiro x Arias/Carou às 12h00 (Challenger de Temuco · duplas, a confirmar); Laura Pigossi x Tatjana Maria às 13h30 (WTA 125 de Quito · oitavas, a confirmar); Carol Bohrer x Drenser-Hagmann às 13h30 (ITF W35 de Boca Raton, a confirmar); 2ª etapa · Rodrigo do Nascimento às 13h30 (Ciclismo · Vuelta al Biobío, a confirmar); Al Hilal x Al Diriyah às 14h30 (Campeonato Saudita, Band · GOAT, grátis); Hapoel Tel Aviv x Milano às 15h45 (Euroliga, a confirmar)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "2/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Quinta-feira, 03/12",
+      "linhas": [
+       {
+        "hora": "16h00",
+        "esporte": "volei",
+        "competicao": "Champions League Feminina",
+        "jogo": "Levallois x Fenerbahçe",
+        "canal": "YouTube EuroVolley",
+        "gratis": true
+       },
+       {
+        "hora": "16h00",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Bayern x Paris",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "16h45",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Real Madrid x Barcelona",
+        "canal": "XSports",
+        "gratis": true
+       },
+       {
+        "hora": "16h45",
+        "esporte": "outros",
+        "competicao": "Champions de Handebol",
+        "jogo": "Sporting x Barcelona",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "16h55",
+        "esporte": "outros",
+        "competicao": "Badminton · Challenge do Canadá",
+        "jogo": "Juliana Viana x Yu-Hsuan Lee",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Premier League",
+        "jogo": "Tottenham x Fulham",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Copa da Itália · oitavas",
+        "jogo": "Juventus x Sassuolo",
+        "canal": "SportyNet"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Copa do Rei",
+        "jogo": "Real Jaén x Valencia",
+        "canal": "ESPN 4"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Baskonia x Maccabi",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "18h30",
+        "esporte": "volei",
+        "competicao": "Superliga Feminina",
+        "jogo": "Sesc RJ Flamengo x Pinheiros",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "19h00",
+        "esporte": "outros",
+        "competicao": "Futsal · Catarinense Fem. · final",
+        "jogo": "Barateiro x Leoas da Serra",
+        "canal": "YouTube FCF",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 03/12 à 1h · Antenados na TV, Olimpíada Todo Dia, Rams",
+      "cta": "Arraste →",
+      "alt": "Agenda de quinta-feira, 03/12, parte 2 de 3: Levallois x Fenerbahçe às 16h00 (Champions League Feminina, YouTube EuroVolley, grátis); Bayern x Paris às 16h00 (Euroliga, a confirmar); Real Madrid x Barcelona às 16h45 (Euroliga, XSports, grátis); Sporting x Barcelona às 16h45 (Champions de Handebol, a confirmar); Juliana Viana x Yu-Hsuan Lee às 16h55 (Badminton · Challenge do Canadá, a confirmar); Tottenham x Fulham às 17h00 (Premier League, ESPN · Disney+); Juventus x Sassuolo às 17h00 (Copa da Itália · oitavas, SportyNet); Real Jaén x Valencia às 17h00 (Copa do Rei, ESPN 4); Baskonia x Maccabi às 17h00 (Euroliga, a confirmar); Sesc RJ Flamengo x Pinheiros às 18h30 (Superliga Feminina, sportv2); Barateiro x Leoas da Serra às 19h00 (Futsal · Catarinense Fem. · final, YouTube FCF, grátis)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "3/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Quinta-feira, 03/12",
+      "linhas": [
+       {
+        "hora": "19h30",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Paulistano x Osasco",
+        "canal": "YouTube NBB",
+        "gratis": true
+       },
+       {
+        "hora": "19h30",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Minas x Cruzeiro",
+        "canal": "sportv3"
+       },
+       {
+        "hora": "19h30",
+        "esporte": "tenis",
+        "competicao": "Challenger de Temuco · duplas",
+        "jogo": "Marcondes/Zormann x Peña/Pérez",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "20h00",
+        "esporte": "futebol",
+        "competicao": "Uruguaio · final (ida)",
+        "jogo": "Liverpool-URU x Peñarol",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "volei",
+        "competicao": "Superliga Masculina",
+        "jogo": "Montes Claros x Guarulhos",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "natacao",
+        "competicao": "US Open de Natação · finais",
+        "jogo": "Finais com brasileiros",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "basquete",
+        "competicao": "NCAA",
+        "jogo": "Duke x South Carolina",
+        "canal": "ESPN 3"
+       },
+       {
+        "hora": "21h30",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Wizards x Heat",
+        "canal": "Prime Video"
+       },
+       {
+        "hora": "22h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Bulls x Cavaliers",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "22h15",
+        "esporte": "nfl",
+        "competicao": "NFL · Thursday Night Football",
+        "jogo": "Rams x Chiefs",
+        "canal": "ge tv · sportv3",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 03/12 à 1h · Antenados na TV, Olimpíada Todo Dia, Rams",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de quinta-feira, 03/12, parte 3 de 3: Paulistano x Osasco às 19h30 (NBB, YouTube NBB, grátis); Minas x Cruzeiro às 19h30 (NBB, sportv3); Marcondes/Zormann x Peña/Pérez às 19h30 (Challenger de Temuco · duplas, a confirmar); Liverpool-URU x Peñarol às 20h00 (Uruguaio · final (ida), Disney+); Montes Claros x Guarulhos às 21h00 (Superliga Masculina, sportv2); Finais com brasileiros às 21h00 (US Open de Natação · finais, a confirmar); Duke x South Carolina às 21h00 (NCAA, ESPN 3); Wizards x Heat às 21h30 (NBA, Prime Video); Bulls x Cavaliers às 22h00 (NBA, NBA League Pass); Rams x Chiefs às 22h15 (NFL · Thursday Night Football, ge tv · sportv3, grátis)"
+     }
+    ],
+    "legenda": "📺 Agenda esportiva de quinta-feira, 03/12 (horário de Brasília)\n\n🏓 08h30 · Brasil x Coreia do Sul na Copa do Mundo de Tênis de Mesa 🆓\n🏉 11h00 · Brasil x Grã-Bretanha no Mundial feminino de rúgbi em cadeira de rodas\n🏀 16h45 · Real Madrid x Barcelona, o clássico da Euroliga 🆓\n🏐 18h30 · Sesc RJ Flamengo x Pinheiros na Superliga Feminina\n🏈 22h15 · Rams x Chiefs no Thursday Night Football da NFL 🆓\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Antenados na TV, Olimpíada Todo Dia e site oficial dos Rams.\n\n#agendaesportiva #ondeassistir #esportesnatela #nfl #euroliga #superliga #nbb"
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-12-03T07:30:00-03:00",
+    "alt": "Resultados de ontem e jogos de hoje, quinta-feira, 03/12",
+    "cards": [
+     {
+      "tipo": "placar",
+      "pilula": "QUA 02/12",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {
+        "competicao": "Brasileirão · última rodada",
+        "jogos": [
+         {
+          "casa": "Santos",
+          "gc": 4,
+          "fora": "Botafogo",
+          "gf": 0
+         },
+         {
+          "casa": "Cruzeiro",
+          "gc": 3,
+          "fora": "Internacional",
+          "gf": 2
+         },
+         {
+          "casa": "Grêmio",
+          "gc": 1,
+          "fora": "Mirassol",
+          "gf": 0
+         }
+        ]
+       },
+       {
+        "competicao": "Espanhol",
+        "jogos": [
+         {
+          "casa": "Barcelona",
+          "gc": 2,
+          "fora": "Atlético de Madrid",
+          "gf": 1
+         },
+         {
+          "casa": "Real Sociedad",
+          "gc": 0,
+          "fora": "Real Madrid",
+          "gf": 4
+         }
+        ]
+       }
+      ],
+      "destaque": "Botafogo e Inter rebaixados",
+      "fonte": "Conferido em 03/12 à 1h · O Tempo, Metrópoles, ESPN, Infobae",
+      "cta": "Arraste →",
+      "alt": "Resultados de ontem: Brasileirão, última rodada: Santos 4 x 0 Botafogo, Cruzeiro 3 x 2 Internacional, Grêmio 1 x 0 Mirassol. Espanhol: Barcelona 2 x 1 Atlético de Madrid, Real Sociedad 0 x 4 Real Madrid. Destaque: Botafogo e Internacional rebaixados"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "QUI 03/12",
+      "chamada": "JOGOS DE HOJE · HORÁRIO DE BRASÍLIA",
+      "titulo": "Onde assistir",
+      "itens": [
+       {
+        "data": "03/12",
+        "sub": "QUI · 17h00",
+        "titulo": "Tottenham x Fulham",
+        "detalhe": "Premier League · ESPN · Disney+",
+        "destaque": true
+       },
+       {
+        "data": "03/12",
+        "sub": "QUI · 14h30",
+        "titulo": "Al Hilal x Al Diriyah",
+        "detalhe": "Saudita · Band · GOAT · XSports",
+        "gratis": true
+       },
+       {
+        "data": "03/12",
+        "sub": "QUI · 17h00",
+        "titulo": "Juventus x Sassuolo",
+        "detalhe": "Copa da Itália · SportyNet"
+       },
+       {
+        "data": "03/12",
+        "sub": "QUI · 17h00",
+        "titulo": "Real Jaén x Valencia",
+        "detalhe": "Copa do Rei · ESPN 4"
+       },
+       {
+        "data": "03/12",
+        "sub": "QUI · 20h00",
+        "titulo": "Liverpool-URU x Peñarol",
+        "detalhe": "Final do Uruguaio (ida) · Disney+"
+       }
+      ],
+      "fonte": "Conferido em 03/12 à 1h · Antenados na TV, O Povo",
+      "cta": "Salve e compartilhe",
+      "alt": "Jogos de hoje, quinta-feira, 03/12, horário de Brasília: jogo do dia Tottenham x Fulham às 17h, pela Premier League, na ESPN e no Disney+; Al Hilal x Al Diriyah às 14h30, pelo Campeonato Saudita, na Band, no Canal GOAT e na XSports, grátis; Juventus x Sassuolo às 17h, pela Copa da Itália, na SportyNet; Real Jaén x Valencia às 17h, pela Copa do Rei, na ESPN 4; Liverpool do Uruguai x Peñarol às 20h, ida da final do Campeonato Uruguaio, no Disney+"
+     }
+    ],
+    "legenda": "⚽ Fim de Brasileirão com drama: Botafogo e Inter rebaixados, e o Grêmio se salvou na última rodada!\n\n📊 Ontem: Santos 4 x 0 Botafogo (3 gols de Cebolinha), Cruzeiro 3 x 2 Inter e Grêmio 1 x 0 Mirassol. Na Espanha, Barcelona 2 x 1 Atlético e Real Madrid 4 x 0 na Real Sociedad. E o Boca é campeão da Copa Argentina: 3 x 0 no Platense\n\n📺 Hoje (horário de Brasília):\n★ 17h00 · Tottenham x Fulham · ESPN e Disney+\n🆓 14h30 · Al Hilal x Al Diriyah · Band, GOAT e XSports\n17h00 · Juventus x Sassuolo · SportyNet\n17h00 · Real Jaén x Valencia · ESPN 4\n20h00 · Liverpool-URU x Peñarol, ida da final do Uruguaio · Disney+\n\n📌 Salve para ver mais tarde\n📤 Mande para quem torce com você\n\nQual jogo você vai ver? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: O Tempo, Metrópoles, ESPN, Infobae, La Nación, Antenados na TV e O Povo.\n\n#brasileirao #futebol #ondeassistir #botafogo #gremio #santos #jogosnatela"
+   }
+  ],
+  "lancamentosdegames": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "gratis",
+    "quando": "2026-12-03T14:00:00-03:00",
+    "alt": "Tudo grátis agora #9 na Epic Games Store",
+    "cards": [
+     {
+      "tipo": "agenda",
+      "pilula": "QUI 03/12",
+      "chamada": "TUDO GRÁTIS AGORA #9",
+      "titulo": "Resgate antes que acabe",
+      "itens": [
+       {
+        "data": "10/12",
+        "sub": "QUI · 13h",
+        "titulo": "Strange Antiquities",
+        "detalhe": "Epic · acaba em 167h · qui 10/12, 13h"
+       }
+      ],
+      "fonte": "Conferido em 03/12 à 1h · Epic Games Store, Oficina da Net, Critical Hits",
+      "cta": "Arraste →",
+      "alt": "Tudo grátis agora #9: Strange Antiquities grátis na Epic Games Store até quinta, 10/12, às 13h de Brasília"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "PASSO A PASSO",
+      "chamada": "COMO RESGATAR",
+      "titulo": "Leva 1 minuto",
+      "topicos": [
+       "Entre na Epic Games Store com a sua conta",
+       "Abra a página do jogo e toque em \"Obter\"",
+       "Pronto: o jogo fica na sua biblioteca para sempre"
+      ],
+      "fonte": "Conferido em 03/12 à 1h · Epic Games Store",
+      "cta": "Salve e mande",
+      "alt": "Como resgatar: entre na Epic Games Store com a sua conta, toque em Obter na página do jogo e ele fica na sua biblioteca para sempre."
+     }
+    ],
+    "legenda": "⏰ Você tem 167h para pegar o novo grátis da Epic (até quinta, 10/12, às 13h)!\n\n🎁 TUDO GRÁTIS AGORA #9\n🔮 Strange Antiquities · mistério e quebra-cabeça numa loja de antiguidades ocultas · PC · com textos em português · grátis na Epic\n\n📌 Salve para não perder o prazo\n📤 Mande para quem curte jogo de mistério\n\nJá resgatou? 👇\nSiga @lancamentosdegames para não perder os próximos grátis.\n\nFontes: Epic Games Store, Oficina da Net e Critical Hits.\n\n#jogosgratis #epicgames #strangeantiquities #pcgamer #games #gamer"
+   }
+  ]
+ }
+}

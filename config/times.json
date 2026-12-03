@@ -1087,5 +1087,13 @@
    "#FFFFFF"
   ],
   "texto": "#FFFFFF"
+ },
+ "Leeds": {
+  "sigla": "LEE",
+  "cores": [
+   "#FFFFFF",
+   "#1D428A"
+  ],
+  "texto": "#1D428A"
  }
 }
