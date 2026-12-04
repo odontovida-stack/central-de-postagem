@@ -1,0 +1,108 @@
+{
+  "dia": "04/12/2026",
+  "apurado_em": "2026-12-04",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-maratona",
+        "redes": ["tiktok"],
+        "quando": "2026-12-04T19:00:00-03:00",
+        "alt": "Maratona do fim de semana, 4 a 6 de dezembro: A Hora do Diabo no Prime Video, Ainda Estou Aqui na Netflix, Percy Jackson no Disney+ e O Diário de um Banana no Natal no Disney+",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "MARATONA DO FIM DE SEMANA",
+            "chamada": "SEXTA A DOMINGO, 04 A 06/12",
+            "titulo": "4 títulos para não sair do sofá",
+            "caixas": [
+              ["Neste post", "2 séries e 2 filmes"],
+              ["Plataformas", "Prime, Netflix, Disney+"]
+            ],
+            "nota": "Tem temporada final, filme do Oscar e programa para a família. Sem spoiler.",
+            "fonte": "Conferido em 04/12 às 11h · GameOverdrive, Giro Nerd, Terra, Critical Hits",
+            "cta": "Arraste →",
+            "alt": "Capa: maratona do fim de semana, 04 a 06/12: 4 títulos para não sair do sofá, 2 séries e 2 filmes no Prime Video, na Netflix e no Disney+"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "1/4 · PRIME VIDEO",
+            "chamada": "SUSPENSE · TEMPORADA FINAL",
+            "titulo": "A Hora do Diabo: 3ª temporada",
+            "texto": "Lucy acorda toda noite às 3h33, e a ligação com o misterioso Gideon Shepherd chega ao último capítulo. Estreou hoje, 04/12.",
+            "topicos": [
+              "5 episódios, todos de uma vez",
+              "Com Jessica Raine e Peter Capaldi",
+              "Série britânica criada por Tom Moran"
+            ],
+            "fonte": "Conferido em 04/12 às 11h · GameOverdrive, Giro Nerd",
+            "cta": "Arraste →",
+            "alt": "1 de 4: A Hora do Diabo, 3ª e última temporada, no Prime Video desde 04/12. Suspense com 5 episódios, com Jessica Raine e Peter Capaldi, criada por Tom Moran"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "2/4 · NETFLIX",
+            "chamada": "DRAMA · FILME NACIONAL",
+            "titulo": "Ainda Estou Aqui",
+            "texto": "Eunice Paiva reconstrói a vida e luta por justiça depois do desaparecimento do marido na ditadura. Chegou à Netflix em 1º/12.",
+            "topicos": [
+              "Vencedor do Oscar de filme internacional",
+              "Direção de Walter Salles",
+              "Com Fernanda Torres e Selton Mello"
+            ],
+            "fonte": "Conferido em 04/12 às 11h · Critical Hits, GameOverdrive, Omelete",
+            "cta": "Arraste →",
+            "alt": "2 de 4: Ainda Estou Aqui, drama nacional na Netflix desde 1º de dezembro. Vencedor do Oscar de filme internacional, direção de Walter Salles, com Fernanda Torres e Selton Mello"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "3/4 · DISNEY+",
+            "chamada": "FANTASIA · EPISÓDIOS 5 E 6",
+            "titulo": "Percy Jackson: 3ª temporada",
+            "texto": "Percy e os amigos encaram uma nova missão mitológica, que adapta o livro A Maldição do Titã. Dois episódios novos hoje.",
+            "topicos": [
+              "Episódios 5 e 6 no ar desde 04/12",
+              "Os 2 últimos chegam em 11/12",
+              "Com Walker Scobell e Leah Sava Jeffries"
+            ],
+            "fonte": "Conferido em 04/12 às 11h · GameOverdrive, Giro Nerd, Terra",
+            "cta": "Arraste →",
+            "alt": "3 de 4: Percy Jackson e os Olimpianos, 3ª temporada, no Disney+. Episódios 5 e 6 desde 04/12 e os 2 últimos em 11/12. Com Walker Scobell e Leah Sava Jeffries"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "4/4 · DISNEY+",
+            "chamada": "ANIMAÇÃO · PARA A FAMÍLIA",
+            "titulo": "O Diário de um Banana no Natal",
+            "texto": "Para fugir do estresse das festas, a família Heffley vai a um resort numa ilha, e as férias viram uma sequência de trapalhadas.",
+            "topicos": [
+              "Filme novo, estreou hoje, 04/12",
+              "Roteiro de Jeff Kinney, autor dos livros",
+              "Bom para ver com as crianças"
+            ],
+            "fonte": "Conferido em 04/12 às 11h · GameOverdrive, Giro Nerd, Terra",
+            "cta": "Arraste →",
+            "alt": "4 de 4: O Diário de um Banana no Natal: Apertem os Cintos, animação no Disney+ desde 04/12. A família Heffley vai a um resort numa ilha. Roteiro de Jeff Kinney"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "MARATONA DO FIM DE SEMANA",
+            "chamada": "RESPONDA",
+            "titulo": "Qual vai ser o seu primeiro play?",
+            "opcoes": [
+              "A Hora do Diabo",
+              "Ainda Estou Aqui",
+              "Percy Jackson",
+              "O Diário de um Banana"
+            ],
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual vai ser o seu primeiro play? A) A Hora do Diabo, B) Ainda Estou Aqui, C) Percy Jackson, D) O Diário de um Banana no Natal"
+          }
+        ],
+        "legenda": "🛋️ Fim de semana chegou: 4 títulos para não sair do sofá 👇\n\n🕒 A Hora do Diabo T3 · Prime Video · temporada final, 5 episódios\n🏆 Ainda Estou Aqui · Netflix · o filme do Oscar com Fernanda Torres\n⚡ Percy Jackson T3 · Disney+ · episódios 5 e 6\n🎄 O Diário de um Banana no Natal · Disney+ · para ver em família\n\nQual vai ser o primeiro? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#series #filmes #oquever #maratona #streaming"
+      }
+    ]
+  }
+}
