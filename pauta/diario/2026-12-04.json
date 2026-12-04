@@ -1,0 +1,207 @@
+{
+ "dia": "04/12/2026",
+ "apurado_em": "2026-12-04",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-04T11:00:00-03:00",
+    "pilula": "SEX 04/12",
+    "chamada": "HOJE TEM · HORÁRIO DE BRASÍLIA",
+    "titulo": "NBA Cup e Superliga",
+    "itens": [
+     {
+      "data": "04/12",
+      "sub": "SEX · 21h00",
+      "titulo": "Osasco x Gerdau Minas",
+      "detalhe": "Vôlei · Superliga Feminina · sportv2",
+      "destaque": true
+     },
+     {
+      "data": "04/12",
+      "sub": "SEX · 16h30",
+      "titulo": "Felipe Meligeni x Nicolás Jarry",
+      "detalhe": "Tênis · Challenger de Bogotá · canal a confirmar"
+     },
+     {
+      "data": "04/12",
+      "sub": "SEX · 18h30",
+      "titulo": "Sesi Bauru x Praia Clube",
+      "detalhe": "Vôlei · Superliga Feminina · ge tv · Globoplay",
+      "gratis": true
+     },
+     {
+      "data": "04/12",
+      "sub": "SEX · 21h00",
+      "titulo": "76ers x Hawks",
+      "detalhe": "Basquete · NBA Cup · quartas · Prime Video"
+     },
+     {
+      "data": "04/12",
+      "sub": "SEX · 23h30",
+      "titulo": "Spurs x Mavericks",
+      "detalhe": "Basquete · NBA Cup · quartas · Prime Video"
+     }
+    ],
+    "fonte": "Conferido em 04/12 à 1h · Antenados na TV, Olimpíada Todo Dia, AJC",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Hoje tem: Osasco x Gerdau Minas às 21h, pela Superliga Feminina de vôlei, no sportv2; Felipe Meligeni x Nicolás Jarry às 16h30, nas quartas do Challenger de tênis de Bogotá, canal a confirmar; Sesi Bauru x Praia Clube às 18h30, pela Superliga Feminina, no ge tv e no Globoplay, grátis; 76ers x Hawks às 21h e Spurs x Mavericks às 23h30, nas quartas de final da NBA Cup, no Prime Video",
+    "legenda": "🏀 Mata-mata na NBA e clássico na Superliga: hoje tem!\n\n🏐 21h00 · Osasco x Gerdau Minas · Superliga Feminina · sportv2\n🎾 16h30 · Felipe Meligeni x Nicolás Jarry · quartas do Challenger de Bogotá · canal a confirmar\n🏐 18h30 · Sesi Bauru x Praia Clube · Superliga Feminina · ge tv e Globoplay 🆓\n🏀 21h00 · 76ers x Hawks · quartas da NBA Cup · Prime Video\n🏀 23h30 · Spurs x Mavericks · quartas da NBA Cup · Prime Video\n\n🏆 Quem vencer as quartas vai para a semifinal da NBA Cup, e a final é em 11/12\n🆓 = transmissão grátis\n📌 Salve para não perder\n📤 Mande para quem vai ver com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: Antenados na TV, Olimpíada Todo Dia e AJC.\n\n#nba #nbacup #superliga #volei #tenis #esportesnatela"
+   },
+   {
+    "tipo": "destaque",
+    "sufixo": "noticia",
+    "quando": "2026-12-04T13:00:00-03:00",
+    "foto": "piscina-natacao",
+    "pilula": "RECORDE",
+    "chamada": "NATAÇÃO · MUNDIAL DE PISCINA CURTA",
+    "grande": "3min31s81",
+    "titulo": "Cai um recorde de 14 anos",
+    "caixas": [
+     [
+      "⏱️ Recorde anterior",
+      "3min32s25 · Yannick Agnel (FRA), 2012"
+     ],
+     [
+      "🌍 Em Pequim",
+      "18 recordes mundiais em 3 dias"
+     ]
+    ],
+    "nota": "Zhang Zhanshuo (China), nos 400 m livre · no mesmo dia caíram recordes de Kate Douglass e Léon Marchand",
+    "fonte": "Conferido em 04/12 à 1h · A Bola",
+    "cta": "Mande para quem nada com você",
+    "alt": "Recorde: o chinês Zhang Zhanshuo fez 3min31s81 nos 400 metros livre no Mundial de Piscina Curta, em Pequim, e derrubou o recorde mundial de Yannick Agnel, da França, de 3min32s25, que durava desde 2012. O Mundial já teve 18 recordes mundiais em 3 dias; no mesmo dia, Kate Douglass e Léon Marchand também bateram recordes",
+    "legenda": "⏱️ Caiu um recorde mundial que durava desde 2012: 3min31s81 nos 400 m livre!\n\n🏊 Zhang Zhanshuo, da China, fez 3min31s81 ontem no Mundial de Piscina Curta, em Pequim\n📜 O recorde anterior era do francês Yannick Agnel: 3min32s25, de 2012\n🇺🇸 No mesmo dia, Kate Douglass baixou o próprio recorde dos 100 m livre para 49s47\n🇫🇷 E Léon Marchand fez 1min46s30 nos 200 m borboleta (antes: 1min46s86, de Tomoru Honda)\n🌍 Já são 18 recordes mundiais em 3 dias de competição\n📺 As finais seguem hoje às 08h, no sportv2\n\n📌 Salve para lembrar desse Mundial\n📤 Mande para quem nada com você\n\nQual recorde te impressionou mais? 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFonte: A Bola.\n\n#natacao #recordemundial #mundialdenatacao #pequim #esportesnatela"
+   },
+   {
+    "tipo": "pergunta",
+    "sufixo": "palpite",
+    "quando": "2026-12-04T19:00:00-03:00",
+    "foto": "quadra-volei",
+    "pilula": "PALPITE",
+    "chamada": "HOJE · 21H · SPORTV2",
+    "titulo": "Osasco x Gerdau Minas: quem leva?",
+    "contexto": "Superliga Feminina de vôlei, hoje às 21h",
+    "opcoes": [
+     "Osasco",
+     "Gerdau Minas"
+    ],
+    "fonte": "Conferido em 04/12 à 1h · Antenados na TV",
+    "cta": "Responda A ou B",
+    "alt": "Palpite: Osasco x Gerdau Minas, hoje às 21h, no sportv2, pela Superliga Feminina de vôlei. Quem leva? A: Osasco. B: Gerdau Minas",
+    "legenda": "🏐 Osasco x Gerdau Minas, hoje às 21h: quem leva?\n\nA) Osasco\nB) Gerdau Minas\n\n📺 sportv2 e Globoplay · Superliga Feminina\n\n💬 Responda A ou B nos comentários\n📤 Mande para quem torce com você\n\nSiga @esportesnatela para todos os esportes, todo dia.\n\n#superliga #volei #osasco #minas #palpite #esportesnatela"
+   }
+  ],
+  "tudooqueestreia": [
+   {
+    "tipo": "duelo",
+    "sufixo": "duelo",
+    "quando": "2026-12-04T20:00:00-03:00",
+    "pilula": "DUELO",
+    "chamada": "VOCÊ ESCOLHE",
+    "pergunta": "Maratonar ou 1 por semana?",
+    "a": {
+     "nome": "Maratonar",
+     "detalhe": "Todos os episódios de uma vez"
+    },
+    "b": {
+     "nome": "1 por semana",
+     "detalhe": "Um episódio novo a cada semana"
+    },
+    "fonte": "Responda nos comentários",
+    "cta": "Comente A ou B",
+    "alt": "Duelo: você prefere maratonar ou ver 1 episódio por semana? A: maratonar, todos os episódios de uma vez. B: 1 por semana, um episódio novo a cada semana",
+    "legenda": "📺 Série nova: você prefere maratonar tudo no dia ou ver 1 episódio por semana?\n\n🅰️ Maratonar\n🅱️ 1 por semana\n\n💬 Comente A ou B: amanhã sai o resultado\nSiga @tudooqueestreia para saber tudo o que estreia.\n\n#series #maratona #streaming #estreias #tudooqueestreia"
+   }
+  ],
+  "showsconfirmados": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "pre-venda",
+    "quando": "2026-12-04T08:00:00-03:00",
+    "alt": "Vendas que abrem hoje: Queens of the Stone Age e Lionel Richie",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "grupo:shows",
+      "pilula": "SEX 04/12",
+      "chamada": "PRÉ-VENDA HOJE",
+      "grande": "10h",
+      "titulo": "Queens of the Stone Age",
+      "caixas": [
+       [
+        "🎟️ Pré-venda",
+        "Encerrada (Live Nation, até 03/12)"
+       ],
+       [
+        "🎟️ Venda geral",
+        "Hoje às 10h · Ticketmaster"
+       ],
+       [
+        "📍 Cidades",
+        "Curitiba · Pedreira Paulo Leminski · 21/03/2027"
+       ]
+      ],
+      "nota": "Só compre no site oficial: Ticketmaster",
+      "fonte": "Conferido em 04/12 à 1h · Billboard Brasil, Mundo Livre FM",
+      "cta": "Arraste →",
+      "alt": "Venda hoje: Queens of the Stone Age na Pedreira Paulo Leminski, em Curitiba, em 21 de março de 2027. A pré-venda Live Nation já terminou. Venda geral hoje às 10h na Ticketmaster. Só compre no site oficial: Ticketmaster"
+     },
+     {
+      "tipo": "destaque",
+      "foto": "grupo:shows",
+      "pilula": "SEX 04/12",
+      "chamada": "PRÉ-VENDA HOJE",
+      "grande": "12h",
+      "titulo": "Lionel Richie",
+      "caixas": [
+       [
+        "🎟️ Pré-venda",
+        "Até hoje às 9h59 · clientes Itaú"
+       ],
+       [
+        "🎟️ Venda geral",
+        "Hoje às 12h · Eventim"
+       ],
+       [
+        "📍 Cidades",
+        "São Paulo · Sala São Paulo · 20/12"
+       ]
+      ],
+      "nota": "Só compre no site oficial: Eventim",
+      "fonte": "Conferido em 04/12 à 1h · O Liberal, Estadão Conteúdo",
+      "cta": "Mande para quem vai com você",
+      "alt": "Venda hoje: Lionel Richie na Sala São Paulo, em 20 de dezembro. A pré-venda para clientes Itaú vai até hoje às 9h59. Venda geral hoje às 12h na Eventim. Só compre no site oficial: Eventim"
+     }
+    ],
+    "legenda": "🎟️ Duas vendas gerais abrem HOJE: Queens of the Stone Age às 10h e Lionel Richie às 12h!\n\n🎸 Queens of the Stone Age\n🎟️ Pré-venda: encerrada (Live Nation, até 03/12)\n🎟️ Venda geral: hoje, sex 04/12, às 10h · Ticketmaster (bilheteria do Couto Pereira às 11h, sem taxa)\n📍 Cidades: Curitiba · Pedreira Paulo Leminski · dom 21/03/2027\n\n🎹 Lionel Richie\n🎟️ Pré-venda: clientes Itaú, até hoje às 9h59\n🎟️ Venda geral: hoje, sex 04/12, às 12h · Eventim\n📍 Cidades: São Paulo · Sala São Paulo · dom 20/12\n\n🧾 QOTSA: até 6 ingressos por CPF\n⚠️ Cuidado com golpe: só o link oficial (Ticketmaster e Eventim)\n\n📌 Salve para não perder a hora\n📤 Mande para quem vai com você\n\nQual você vai tentar? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Billboard Brasil, Mundo Livre FM e O Liberal.\n\n#queensofthestoneage #lionelrichie #ingressos #shows #showsconfirmados"
+   },
+   {
+    "tipo": "destaque",
+    "sufixo": "atualizacao",
+    "quando": "2026-12-04T09:30:00-03:00",
+    "foto": "grupo:shows",
+    "pilula": "ATUALIZAÇÃO",
+    "chamada": "ESGOTADO",
+    "grande": "6 shows",
+    "titulo": "Sandy & Junior",
+    "caixas": [
+     [
+      "⏱️ Venda geral",
+      "Esgotou em cerca de 2 horas (qui 03/12)"
+     ],
+     [
+      "📅 Datas extras",
+      "Nenhuma anunciada até agora"
+     ]
+    ],
+    "nota": "Nubank Parque, São Paulo · 1º, 3, 9, 11, 23 e 25/07/2027",
+    "fonte": "Conferido em 04/12 à 1h · Pipoca Moderna, Live Nation",
+    "cta": "Mande para quem não conseguiu",
+    "alt": "Atualização: os 6 shows de Sandy & Junior no Nubank Parque, em São Paulo, em 1º, 3, 9, 11, 23 e 25 de julho de 2027, esgotaram em cerca de 2 horas na venda geral de quinta-feira, 03/12. Nenhuma data extra foi anunciada até agora",
+    "legenda": "🚨 Esgotou: os 6 shows de Sandy & Junior acabaram em cerca de 2 horas na venda geral!\n\n🎟️ A venda geral abriu ontem às 10h na Ticketmaster e acabou por volta do meio-dia (confirmado pela Live Nation)\n📍 São Paulo · Nubank Parque · 1º, 3, 9, 11, 23 e 25/07/2027\n📅 Data extra: nenhuma anunciada até agora\n🔔 Se sair data nova, a gente avisa na véspera e no dia da venda\n⚠️ Cuidado com golpe: ingresso fora da Ticketmaster pode ser falso\n\n📌 Salve para acompanhar\n📤 Mande para quem não conseguiu\n\nConseguiu ingresso? Sim ou não 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFonte: Pipoca Moderna.\n\n#sandyejunior #ingressos #esgotado #shows #showsconfirmados"
+   }
+  ]
+ }
+}
