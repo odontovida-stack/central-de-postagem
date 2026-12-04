@@ -1095,5 +1095,61 @@
    "#1D428A"
   ],
   "texto": "#1D428A"
+ },
+ "Fulham": {
+  "sigla": "FUL",
+  "cores": [
+   "#FFFFFF",
+   "#000000"
+  ],
+  "texto": "#000000"
+ },
+ "Sevilla": {
+  "sigla": "SEV",
+  "cores": [
+   "#FFFFFF",
+   "#D71920"
+  ],
+  "texto": "#D71920"
+ },
+ "Getafe": {
+  "sigla": "GET",
+  "cores": [
+   "#005999",
+   "#FFFFFF"
+  ],
+  "texto": "#FFFFFF"
+ },
+ "Peñarol": {
+  "sigla": "PEN",
+  "cores": [
+   "#FDD116",
+   "#000000"
+  ],
+  "texto": "#000000"
+ },
+ "Al-Hilal": {
+  "sigla": "HIL",
+  "cores": [
+   "#005BAC",
+   "#FFFFFF"
+  ],
+  "texto": "#FFFFFF"
+ },
+ "Sassuolo": {
+  "sigla": "SAS",
+  "cores": [
+   "#00A752",
+   "#000000"
+  ],
+  "texto": "#FFFFFF"
+ },
+ "Marrocos": {
+  "sigla": "MAR",
+  "cores": [
+   "#C1272D",
+   "#006233"
+  ],
+  "texto": "#FFFFFF"
  }
 }
