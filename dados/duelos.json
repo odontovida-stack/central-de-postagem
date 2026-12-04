@@ -70,5 +70,13 @@
   "nome_a": "Livro",
   "nome_b": "Série",
   "contado_em": "2026-12-03T02:06:31+00:00"
+ },
+ "2026-12-03-lancamentosdegames-duelo-duelo": {
+  "a": 0,
+  "b": 0,
+  "total": 0,
+  "nome_a": "Remake",
+  "nome_b": "Inédito",
+  "contado_em": "2026-12-04T04:10:39+00:00"
  }
 }
