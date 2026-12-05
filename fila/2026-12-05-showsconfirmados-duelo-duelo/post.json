@@ -6,12 +6,17 @@
     "facebook"
   ],
   "quando": "2026-12-05T20:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "midias": [
     "01.jpg"
   ],
   "textos_alternativos": [
     "Duelo: no show, você prefere filmar ou só curtir? A: filmar, guardar o show no celular. B: só curtir, celular no bolso o show todo"
   ],
-  "legenda": "📱 Noite de Ed Sheeran e Strokes: no show, você filma ou só curte?\n\n🅰️ Filmar\n🅱️ Só curtir\n\n💬 Comente A ou B: amanhã sai o resultado\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\n#shows #musica #aovivo #showsconfirmados"
+  "legenda": "📱 Noite de Ed Sheeran e Strokes: no show, você filma ou só curte?\n\n🅰️ Filmar\n🅱️ Só curtir\n\n💬 Comente A ou B: amanhã sai o resultado\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\n#shows #musica #aovivo #showsconfirmados",
+  "publicado_em": "2026-12-05T23:00:50+00:00",
+  "resultado": {
+    "instagram": "18103395191090138",
+    "facebook": "122130318387365966"
+  }
 }
