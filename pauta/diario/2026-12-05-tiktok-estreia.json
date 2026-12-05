@@ -1,0 +1,93 @@
+{
+  "dia": "05/12/2026",
+  "apurado_em": "2026-12-05",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-escondido",
+        "redes": ["tiktok"],
+        "quando": "2026-12-05T19:00:00-03:00",
+        "alt": "Escondido no streaming: 3 minisséries premiadas e pouco comentadas. Ripley na Netflix, Undone no Prime Video e Black Bird na Apple TV",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "ESCONDIDO NO STREAMING",
+            "chamada": "QUASE NINGUÉM FALA DESTAS 3",
+            "titulo": "3 séries premiadas que passaram batido",
+            "caixas": [
+              ["Neste post", "3 minisséries curtas"],
+              ["Plataformas", "Netflix, Prime, Apple TV"]
+            ],
+            "nota": "Todas terminam em poucos episódios: dá para ver num fim de semana. Sem spoiler.",
+            "fonte": "Conferido em 05/12 às 15h · Netflix, AdoroCinema, Magazine HD",
+            "cta": "Arraste →",
+            "alt": "Capa: escondido no streaming, 3 séries premiadas que passaram batido, minisséries curtas na Netflix, no Prime Video e na Apple TV"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "1/3 · NETFLIX",
+            "chamada": "SUSPENSE · 8 EPISÓDIOS",
+            "titulo": "Ripley",
+            "texto": "Um vigarista em Nova York é contratado para trazer de volta um herdeiro rico que vive na Itália. Toda filmada em preto e branco.",
+            "topicos": [
+              "Com Andrew Scott e Dakota Fanning",
+              "Emmy de direção para Steven Zaillian",
+              "Para quem gosta de suspense elegante"
+            ],
+            "fonte": "Conferido em 05/12 às 15h · Netflix, AdoroCinema",
+            "cta": "Arraste →",
+            "alt": "1 de 3: Ripley, minissérie de suspense na Netflix, 8 episódios em preto e branco, com Andrew Scott e Dakota Fanning. Emmy de direção para Steven Zaillian"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "2/3 · PRIME VIDEO",
+            "chamada": "ANIMAÇÃO ADULTA · 16 EPISÓDIOS",
+            "titulo": "Undone",
+            "texto": "Depois de um acidente, uma jovem descobre que consegue mexer com o tempo. Animação feita sobre atores reais, de visual único.",
+            "topicos": [
+              "Dos criadores de BoJack Horseman",
+              "98% no Rotten Tomatoes",
+              "2 temporadas com episódios de 25 min"
+            ],
+            "fonte": "Conferido em 05/12 às 15h · AdoroCinema",
+            "cta": "Arraste →",
+            "alt": "2 de 3: Undone, animação adulta no Prime Video, 2 temporadas e 16 episódios de 25 minutos, dos criadores de BoJack Horseman, 98% no Rotten Tomatoes"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "3/3 · APPLE TV",
+            "chamada": "CRIME · 6 EPISÓDIOS",
+            "titulo": "Black Bird",
+            "texto": "Um preso recebe uma proposta: ganhar a liberdade se arrancar uma confissão de um suspeito de assassinato. Baseada em história real.",
+            "topicos": [
+              "Com Taron Egerton e Paul Walter Hauser",
+              "Emmy para Paul Walter Hauser",
+              "98% no Rotten Tomatoes"
+            ],
+            "fonte": "Conferido em 05/12 às 15h · Magazine HD, AdoroCinema",
+            "cta": "Arraste →",
+            "alt": "3 de 3: Black Bird, minissérie de crime na Apple TV, 6 episódios baseados em história real, com Taron Egerton e Paul Walter Hauser, que ganhou o Emmy. 98% no Rotten Tomatoes"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "ESCONDIDO NO STREAMING",
+            "chamada": "RESPONDA",
+            "titulo": "Qual você já tinha visto?",
+            "opcoes": [
+              "Ripley",
+              "Undone",
+              "Black Bird",
+              "Nenhuma: vou ver agora"
+            ],
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual você já tinha visto? A) Ripley, B) Undone, C) Black Bird, D) Nenhuma, vou ver agora"
+          }
+        ],
+        "legenda": "🤫 3 séries premiadas que quase ninguém viu 👇\n\n🕵️ Ripley · Netflix · suspense em preto e branco, 8 episódios\n⏳ Undone · Prime Video · animação adulta dos criadores de BoJack\n🐦 Black Bird · Apple TV · crime real, 6 episódios, 98% no Rotten\n\nQual você já tinha visto? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#series #oquever #netflix #primevideo #streaming"
+      }
+    ]
+  }
+}
