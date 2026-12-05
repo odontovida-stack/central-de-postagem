@@ -1151,5 +1151,13 @@
    "#006233"
   ],
   "texto": "#FFFFFF"
+ },
+ "Bologna": {
+  "sigla": "BOL",
+  "cores": [
+   "#A21C26",
+   "#1A2F48"
+  ],
+  "texto": "#FFFFFF"
  }
 }
