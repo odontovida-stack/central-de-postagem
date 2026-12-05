@@ -1,0 +1,189 @@
+{
+ "dia": "05/12/2026",
+ "apurado_em": "2026-12-05",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-05T08:00:00-03:00",
+    "pilula": "SÁB 05/12",
+    "chamada": "HOJE TEM · HORÁRIO DE BRASÍLIA",
+    "titulo": "F1, UFC, futsal e Fonseca",
+    "itens": [
+     {
+      "data": "05/12",
+      "sub": "SÁB · 11h00",
+      "titulo": "Classificação do GP de Abu Dhabi",
+      "detalhe": "F1 · última etapa do ano · sportv3 · Globoplay"
+     },
+     {
+      "data": "05/12",
+      "sub": "SÁB · 15h00",
+      "titulo": "Adesanya x Kopylov",
+      "detalhe": "UFC · card principal com 2 brasileiros · Paramount+"
+     },
+     {
+      "data": "05/12",
+      "sub": "SÁB · 19h00",
+      "titulo": "Magnus x Joinville",
+      "detalhe": "Futsal · final da LNF, jogo 1 · XSports · LNFTV",
+      "gratis": true
+     },
+     {
+      "data": "05/12",
+      "sub": "SÁB · 20h00",
+      "titulo": "Federer x João Fonseca",
+      "detalhe": "Tênis · exibição no Pacaembu · CazéTV",
+      "gratis": true
+     },
+     {
+      "data": "05/12",
+      "sub": "SÁB · 21h30",
+      "titulo": "Celtics x Pistons",
+      "detalhe": "Basquete · quartas da NBA Cup · Prime Video"
+     }
+    ],
+    "fonte": "Conferido em 05/12 à 1h · site da F1, UFC.com, LNF, CNN Brasil, Antenados na TV",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Hoje tem, sábado, 05/12: classificação do GP de Abu Dhabi de F1 às 11h, no sportv3 e no Globoplay; Adesanya x Kopylov no UFC às 15h, com 2 brasileiros no card principal, no Paramount+; Magnus x Joinville, jogo 1 da final da Liga Nacional de Futsal, às 19h, na XSports e na LNFTV, grátis; Federer x João Fonseca, exibição no Pacaembu, às 20h, na CazéTV, grátis; Celtics x Pistons, quartas da NBA Cup, às 21h30, no Prime Video",
+    "legenda": "🎾 Federer x João Fonseca no Pacaembu e mais 4 eventos grandes: hoje tem!\n\n🏎️ 11h00 · Classificação do GP de Abu Dhabi, a última da F1 em 2026 · sportv3 e Globoplay\n🥊 15h00 · UFC: Adesanya x Kopylov, com Gabriel Santos e Mairon Santos no card principal · Paramount+\n⚽ 19h00 · Magnus x Joinville, jogo 1 da final da Liga Nacional de Futsal · XSports e LNFTV 🆓\n🎾 20h00 · Federer x João Fonseca, exibição no Pacaembu · CazéTV 🆓\n🏀 21h30 · Celtics x Pistons, quartas da NBA Cup · Prime Video\n\n🆓 = transmissão grátis\n📌 Salve para não perder\n📤 Mande para quem vai ver com você\n\nQual você não perde? 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: site oficial da F1, UFC.com, LNF, CNN Brasil e Antenados na TV.\n\n#hojetem #f1 #ufc #futsal #joaofonseca #nba #esportesnatela"
+   },
+   {
+    "tipo": "pergunta",
+    "sufixo": "palpite",
+    "quando": "2026-12-05T18:00:00-03:00",
+    "foto": "quadra-tenis",
+    "pilula": "PALPITE",
+    "chamada": "HOJE · 20H · CAZÉTV",
+    "titulo": "Federer x João Fonseca: quem leva?",
+    "contexto": "Exibição no Pacaembu, hoje às 20h, grátis na CazéTV",
+    "opcoes": [
+     "Federer",
+     "João Fonseca"
+    ],
+    "fonte": "Conferido em 05/12 à 1h · CNN Brasil",
+    "cta": "Responda A ou B",
+    "alt": "Palpite: Federer x João Fonseca, exibição no Pacaembu, hoje às 20h, grátis na CazéTV. Quem leva? A: Federer. B: João Fonseca",
+    "legenda": "🎾 Federer x João Fonseca, hoje às 20h no Pacaembu: quem leva?\n\nA) Federer\nB) João Fonseca\n\n📺 Grátis na CazéTV\n📤 Mande para quem vai assistir com você\n\nResponda A ou B nos comentários 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFonte: CNN Brasil.\n\n#tenis #joaofonseca #federer #pacaembu #esportesnatela"
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "duelo",
+    "sufixo": "duelo",
+    "quando": "2026-12-05T20:00:00-03:00",
+    "pilula": "DUELO",
+    "chamada": "FINAL É AMANHÃ",
+    "pergunta": "Quem leva a Copa do Brasil?",
+    "a": {
+     "nome": "Grêmio",
+     "detalhe": "Eliminou o Atlético-MG na semi"
+    },
+    "b": {
+     "nome": "Palmeiras",
+     "detalhe": "Eliminou o Vasco nos pênaltis"
+    },
+    "fonte": "Responda nos comentários",
+    "cta": "Comente A ou B",
+    "alt": "Duelo: quem leva a Copa do Brasil? A: Grêmio, que eliminou o Atlético-MG na semifinal. B: Palmeiras, que eliminou o Vasco nos pênaltis. A final é amanhã, domingo, às 16h, no Mané Garrincha",
+    "legenda": "🏆 Final em jogo único amanhã: quem leva a Copa do Brasil?\n\n🅰️ Grêmio\n🅱️ Palmeiras\n\n⚽ Domingo, 06/12, às 16h, no Mané Garrincha, em Brasília · TV Globo, sportv, Premiere, ge tv e Prime Video\n💬 Comente A ou B: amanhã sai o resultado\nSiga @jogosnatela para não perder nenhum jogo grande.\n\n#copadobrasil #gremio #palmeiras #final #jogosnatela"
+   }
+  ],
+  "showsconfirmados": [
+   {
+    "tipo": "destaque",
+    "sufixo": "atualizacao",
+    "quando": "2026-12-05T09:00:00-03:00",
+    "foto": "grupo:shows",
+    "pilula": "ATUALIZAÇÃO",
+    "chamada": "DATAS EXTRAS",
+    "grande": "+6 shows",
+    "titulo": "Sandy & Junior",
+    "caixas": [
+     [
+      "📅 Novas datas",
+      "29 e 31/07 · 24, 26 e 30/09 · 02/10"
+     ],
+     [
+      "🎟️ Vendas",
+      "Elo: ter 08/12, 10h · geral: qua 09/12, 10h"
+     ]
+    ],
+    "nota": "Nubank Parque (julho) e MorumBis (set/out) · só compre no site oficial: Ticketmaster",
+    "fonte": "Conferido em 05/12 à 1h · O Liberal, Live Nation",
+    "cta": "Mande para quem não conseguiu",
+    "alt": "Atualização: Sandy & Junior anunciaram 6 shows extras em São Paulo em 2027: 29 e 31 de julho no Nubank Parque, e 24, 26 e 30 de setembro e 2 de outubro no MorumBis. Pré-venda para clientes Elo na terça, 08/12, às 10h, e venda geral na quarta, 09/12, às 10h, na Ticketmaster",
+    "legenda": "🚨 Quem ficou sem ingresso tem nova chance: Sandy & Junior anunciaram 6 shows extras, 4 deles no MorumBis!\n\n📅 29 e 31/07/2027 · Nubank Parque\n🏟️ 24, 26 e 30/09 e 02/10/2027 · Estádio MorumBis\n🎟️ Pré-venda Elo: terça, 08/12, às 10h (online) e 11h (bilheteria)\n🎟️ Venda geral: quarta, 09/12, nos mesmos horários\n💸 Pista a R$ 390 (inteira) e R$ 195 (meia)\n⚠️ Cuidado com golpe: só o link oficial da Ticketmaster\n\n📌 Salve para lembrar na terça\n📤 Mande para quem não conseguiu\n\nVai tentar de novo? Sim ou não 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFonte: O Liberal, com informações da Live Nation.\n\n#sandyejunior #ingressos #morumbis #shows #showsconfirmados"
+   },
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-05T16:00:00-03:00",
+    "pilula": "SÁB 05/12",
+    "chamada": "HOJE TEM SHOW",
+    "titulo": "Ed Sheeran e Strokes",
+    "itens": [
+     {
+      "data": "05/12",
+      "sub": "SÁB · 20h45",
+      "titulo": "Ed Sheeran",
+      "detalhe": "São Paulo · Nubank Parque · esgotado · portões às 16h"
+     },
+     {
+      "data": "05/12",
+      "sub": "SÁB · 22h15",
+      "titulo": "The Strokes · Primavera Sound",
+      "detalhe": "São Paulo · Interlagos · FKA twigs às 19h20, Lily Allen às 20h55"
+     }
+    ],
+    "fonte": "Conferido em 05/12 à 1h · Billboard Brasil, Eventim, Itatiaia",
+    "cta": "Mande para quem vai hoje",
+    "alt": "Hoje tem show, sábado, 05/12: Ed Sheeran no Nubank Parque, em São Paulo, às 20h45, esgotado, portões às 16h; The Strokes no primeiro dia do Primavera Sound, no Autódromo de Interlagos, em São Paulo, às 22h15, com FKA twigs às 19h20 e Lily Allen às 20h55",
+    "legenda": "🎤 Sábado gigante em São Paulo: Ed Sheeran e The Strokes na mesma noite!\n\n🎸 Ed Sheeran, Loop Tour · Nubank Parque · portões às 16h, Isaac Slade às 19h15 e Ed às 20h45 · esgotado\n🎶 Primavera Sound, dia 1 · Interlagos · FKA twigs às 19h20, Lily Allen às 20h55 e The Strokes às 22h15\n🎟️ Ed Sheeran ainda tem ingresso para amanhã (06/12) na Eventim\n\n⚠️ Ingresso só no site oficial: cuidado com golpe na porta\n📤 Mande para quem vai hoje\n\nVai em qual? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Billboard Brasil, Eventim e Itatiaia.\n\n#shows #edsheeran #thestrokes #primaverasound #showsconfirmados"
+   },
+   {
+    "tipo": "duelo",
+    "sufixo": "duelo",
+    "quando": "2026-12-05T20:00:00-03:00",
+    "pilula": "DUELO",
+    "chamada": "VOCÊ ESCOLHE",
+    "pergunta": "Filmar ou só curtir?",
+    "a": {
+     "nome": "Filmar",
+     "detalhe": "Guardar o show no celular"
+    },
+    "b": {
+     "nome": "Só curtir",
+     "detalhe": "Celular no bolso o show todo"
+    },
+    "fonte": "Responda nos comentários",
+    "cta": "Comente A ou B",
+    "alt": "Duelo: no show, você prefere filmar ou só curtir? A: filmar, guardar o show no celular. B: só curtir, celular no bolso o show todo",
+    "legenda": "📱 Noite de Ed Sheeran e Strokes: no show, você filma ou só curte?\n\n🅰️ Filmar\n🅱️ Só curtir\n\n💬 Comente A ou B: amanhã sai o resultado\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\n#shows #musica #aovivo #showsconfirmados"
+   }
+  ],
+  "tudooqueestreia": [
+   {
+    "tipo": "pergunta",
+    "sufixo": "enquete",
+    "quando": "2026-12-05T20:00:00-03:00",
+    "foto": "grupo:estreia",
+    "pilula": "ENQUETE",
+    "chamada": "FIM DE SEMANA",
+    "titulo": "O que você vai assistir neste fim de semana?",
+    "contexto": "Jogos Vorazes lidera os cinemas há 2 semanas",
+    "opcoes": [
+     "Jogos Vorazes (cinema)",
+     "Orgulho e Preconceito (Netflix)",
+     "Missão Resgate de Natal (Prime)",
+     "Outra coisa: conta aí"
+    ],
+    "fonte": "Conferido em 05/12 à 1h · Moviecom, AdoroCinema",
+    "cta": "Responda A, B, C ou D",
+    "alt": "Enquete: o que você vai assistir neste fim de semana? A: Jogos Vorazes: Amanhecer na Colheita, no cinema. B: Orgulho e Preconceito, na Netflix. C: Missão Resgate de Natal, no Prime Video. D: outra coisa",
+    "legenda": "🍿 Sábado à noite: o que você vai assistir neste fim de semana?\n\n🅰️ Jogos Vorazes: Amanhecer na Colheita (cinema), 1º lugar nas bilheterias há 2 semanas\n🅱️ Orgulho e Preconceito (Netflix), a minissérie nova\n©️ Missão Resgate de Natal (Prime Video), com Arnold Schwarzenegger\n🇩 Outra coisa: conta qual\n\n📤 Mande para quem divide o sofá com você\n\nResponda A, B, C ou D nos comentários 👇\nSiga @tudooqueestreia para saber tudo o que estreia, toda semana.\n\n#estreias #netflix #primevideo #filmes #series #tudooqueestreia"
+   }
+  ]
+ }
+}
