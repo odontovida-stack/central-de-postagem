@@ -6,7 +6,7 @@
     "facebook"
   ],
   "quando": "2026-12-05T10:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "midias": [
     "01.jpg",
     "02.jpg",
@@ -31,5 +31,10 @@
   "fotos": [
     "quadra-futsal",
     "quadra-futsal"
-  ]
+  ],
+  "publicado_em": "2026-12-05T13:01:44+00:00",
+  "resultado": {
+    "instagram": "17979610200166285",
+    "facebook": "1208306652358113_122128969719372104"
+  }
 }
