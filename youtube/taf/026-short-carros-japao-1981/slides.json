@@ -1,0 +1,109 @@
+[
+ {
+  "tipo": "capa",
+  "titulo": "1981: Japan. 2026: China.",
+  "sub": "America has limited foreign cars before",
+  "px": 124,
+  "file": "026",
+  "stamp": "FILE #026",
+  "stamp_top": 150
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "JAPAN'S EXPORT RESTRAINT · MAY 1, 1981",
+  "valor": "1.68M",
+  "px": 280,
+  "texto": "Japanese cars a year allowed into the U.S.",
+  "fonte": "Toyota Motor Corp. history; National Security Archive (S. Cohen)",
+  "file": "026"
+ },
+ {
+  "tipo": "linha",
+  "titulo": "\"Temporary\"",
+  "marcos": [
+   [
+    "1981",
+    "Cap begins"
+   ],
+   [
+    "1982",
+    "Honda builds in Ohio"
+   ],
+   [
+    "1994",
+    "Restraint ends"
+   ]
+  ],
+  "fonte": "Honda; National Security Archive; NPR",
+  "file": "026"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "MARYSVILLE, OHIO · NOV. 1, 1982",
+  "valor": "First",
+  "px": 260,
+  "texto": "Japanese auto plant to build a car in America. Nissan and Toyota followed.",
+  "fonte": "Honda; NPR, Aug. 3, 2018",
+  "file": "026"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "NOW",
+  "titulo": "Something much bigger.",
+  "file": "026"
+ },
+ {
+  "tipo": "lista",
+  "titulo": "The 2026 bill would bar",
+  "itens": [
+   "Imports of Chinese-linked cars",
+   "Their sale in the U.S.",
+   "Building them in the U.S.",
+   "Chinese connected-car software"
+  ],
+  "fonte": "H.R. 8730, via Reuters and InsideEVs, Dec. 2026",
+  "file": "026"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "CONNECTED VEHICLE SECURITY ACT",
+  "valor": "15+ years",
+  "px": 230,
+  "texto": "Minimum length of the ban, renewable by the Commerce Secretary",
+  "fonte": "InsideEVs; Ford Authority, Dec. 2026",
+  "file": "026"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "Same goal, different door",
+  "itens": [
+   [
+    "1981 · JAPAN",
+    "Cap imports",
+    "Building here was the way in"
+   ],
+   [
+    "2026 · CHINA",
+    "Ban them",
+    "Building here would be barred too"
+   ]
+  ],
+  "px": 80,
+  "file": "026"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "STATUS",
+  "valor": "Not law",
+  "px": 250,
+  "texto": "Still needs to clear Congress and be signed",
+  "fonte": "Reuters via StockAnalysis, Dec. 2026",
+  "file": "026"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "FULL FILE ON THE CHANNEL",
+  "titulo": "When tariffs paid for the government.",
+  "file": "026"
+ }
+]
