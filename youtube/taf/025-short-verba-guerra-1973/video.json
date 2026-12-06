@@ -1,0 +1,30 @@
+{
+  "canal": "taf",
+  "formato": "short",
+  "status": "aprovado",
+  "titulo": "Congress hasn't declared war since 1942. In 1973, it cut one off with a spending bill. #shorts",
+  "quando": "2026-12-09T12:00:00-03:00",
+  "tags": [
+    "iran",
+    "congress",
+    "power of the purse",
+    "case-church amendment",
+    "government funding",
+    "war powers",
+    "vietnam",
+    "cambodia",
+    "1973",
+    "the american file",
+    "shorts"
+  ],
+  "categoria": "27",
+  "idioma": "en",
+  "voz": "cCYjmrGZaI86GUJ7F2Nn",
+  "modelo": "eleven_multilingual_v2",
+  "ajustes_voz": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.2
+  },
+  "_como_aprovar": "Short semanal (notícia da semana + paralelo histórico), montado pelo Craudio em 06/12/2026. Alimenta o longo 020 (War Powers 1973). Ao fazer merge, o robô narra, monta e agenda para 'quando'."
+}
