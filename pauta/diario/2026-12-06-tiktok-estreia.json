@@ -1,0 +1,94 @@
+{
+  "dia": "06/12/2026",
+  "apurado_em": "2026-12-06",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-top3",
+        "redes": ["tiktok"],
+        "quando": "2026-12-06T19:00:00-03:00",
+        "alt": "Top 3 da semana: o filme Behemoth! com Pedro Pascal nos cinemas, o documentário Jão: Memórias Póstumas na Netflix e a série Trinity na Netflix",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "TOP 3 DA SEMANA",
+            "chamada": "AS 3 MAIORES ESTREIAS · CINEMA E NETFLIX",
+            "titulo": "Pedro Pascal, Jão e um thriller de submarino",
+            "caixas": [
+              ["Cinemas", "Behemoth!"],
+              ["Netflix", "Jão e Trinity"]
+            ],
+            "nota": "Onde ver cada um nos próximos slides. Sem spoiler.",
+            "fonte": "Conferido em 06/12 às 10h · Disney, Netflix (via O Tempo e Olhar Digital), O Vício",
+            "cta": "Arraste →",
+            "alt": "Capa: top 3 da semana, as 3 maiores estreias no cinema e na Netflix: Behemoth! com Pedro Pascal nos cinemas, e Jão: Memórias Póstumas e Trinity na Netflix"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "1/3 · CINEMAS",
+            "chamada": "FILME · DRAMA · DESDE 03/12",
+            "titulo": "Behemoth!",
+            "texto": "Pedro Pascal é um violoncelista de quase 50 anos que volta para Los Angeles depois de muito tempo longe.",
+            "topicos": [
+              "Escrito e dirigido por Tony Gilroy, de Andor",
+              "85% de aprovação no Rotten Tomatoes",
+              "Distribuição da Disney"
+            ],
+            "fonte": "Conferido em 06/12 às 10h · Disney (canal oficial), O Vício, Rotten Tomatoes",
+            "cta": "Arraste →",
+            "alt": "1 de 3: Behemoth!, drama nos cinemas desde 03/12, com Pedro Pascal como um violoncelista que volta para Los Angeles, escrito e dirigido por Tony Gilroy, de Andor, com 85% de aprovação no Rotten Tomatoes"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "2/3 · NETFLIX",
+            "chamada": "DOCUMENTÁRIO · 78 MIN · DESDE 03/12",
+            "titulo": "Jão: Memórias Póstumas",
+            "texto": "O cantor mostra a pausa depois da Superturnê, o luto pelo pai e a criação do álbum Memórias Póstumas.",
+            "topicos": [
+              "O lado mais íntimo do cantor",
+              "Até a volta aos palcos em São Paulo",
+              "Classificação: 12 anos"
+            ],
+            "fonte": "Conferido em 06/12 às 10h · O Tempo, Exame, Terra",
+            "cta": "Arraste →",
+            "alt": "2 de 3: Jão: Memórias Póstumas, documentário de 78 minutos na Netflix desde 03/12, sobre a pausa do cantor depois da Superturnê, o luto pelo pai e a criação do álbum, até a volta aos palcos. Classificação 12 anos"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "3/3 · NETFLIX",
+            "chamada": "SÉRIE · THRILLER · DESDE 01/12",
+            "titulo": "Trinity",
+            "texto": "Uma comandante da Marinha dos EUA vai parar no meio de uma possível conspiração ligada a um sistema de defesa com IA.",
+            "topicos": [
+              "Gugu Mbatha-Raw e Richard Madden",
+              "Do criador de Bodyguard",
+              "Para quem curte 24 Horas"
+            ],
+            "fonte": "Conferido em 06/12 às 10h · Netflix (via Olhar Digital), Collider",
+            "cta": "Arraste →",
+            "alt": "3 de 3: Trinity, série thriller da Netflix desde 01/12, com Gugu Mbatha-Raw e Richard Madden, do criador de Bodyguard: uma comandante da Marinha dos EUA no meio de uma conspiração ligada a um sistema de defesa com inteligência artificial"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "TOP 3 DA SEMANA",
+            "chamada": "RESPONDA",
+            "titulo": "Qual você vai ver primeiro?",
+            "opcoes": [
+              "Behemoth!",
+              "Jão: Memórias Póstumas",
+              "Trinity",
+              "Já vi os três"
+            ],
+            "fonte": "Conferido em 06/12 às 10h",
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual você vai ver primeiro? A) Behemoth!, B) Jão: Memórias Póstumas, C) Trinity, D) Já vi os três"
+          }
+        ],
+        "legenda": "🏆 Pedro Pascal, Jão e um thriller de submarino: as 3 maiores estreias da semana 👇\n\n🎻 Behemoth! · cinemas · Pedro Pascal num drama de Tony Gilroy\n🎤 Jão: Memórias Póstumas · Netflix · o documentário do cantor\n🚢 Trinity · Netflix · série do criador de Bodyguard\n🤐 Tudo sem spoiler\n\nQual você vai ver primeiro? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#filmes #series #netflix #cinema #oquever"
+      }
+    ]
+  }
+}
