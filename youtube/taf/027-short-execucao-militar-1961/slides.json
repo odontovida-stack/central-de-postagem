@@ -1,0 +1,107 @@
+[
+ {
+  "tipo": "capa",
+  "titulo": "65 years without one.",
+  "sub": "The U.S. military's first execution since 1961",
+  "px": 130,
+  "file": "027",
+  "stamp": "FILE #027",
+  "stamp_top": 150
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "FORT HOOD, TEXAS · DECEMBER 5, 2026",
+  "valor": "Executed",
+  "px": 230,
+  "texto": "The 2009 Fort Hood gunman, by Army firing squad",
+  "fonte": "ABC News, Dec. 5, 2026",
+  "file": "027"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "FORT HOOD · NOVEMBER 5, 2009",
+  "valor": "13 killed",
+  "px": 240,
+  "texto": "and more than 30 wounded on the same base",
+  "fonte": "ABC News; WSB-TV, Oct. 2026",
+  "file": "027"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "Before the execution",
+  "itens": [
+   [
+    "SUPREME COURT",
+    "No stay",
+    "Two requests denied, no dissents"
+   ],
+   [
+    "MILITARY DEATH ROW",
+    "3 left",
+    "Army inmates, no dates set"
+   ]
+  ],
+  "px": 90,
+  "fonte": "ABC News, Dec. 5, 2026",
+  "file": "027"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "WHY SO LONG?",
+  "titulo": "One signature.",
+  "file": "027"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "UNIFORM CODE OF MILITARY JUSTICE · ART. 71",
+  "valor": "The president",
+  "px": 190,
+  "texto": "must approve any military death sentence before it can be carried out",
+  "fonte": "10 U.S.C. § 871; Task & Purpose, Oct. 2026",
+  "file": "027"
+ },
+ {
+  "tipo": "linha",
+  "titulo": "The last times",
+  "marcos": [
+   [
+    "1945",
+    "Last soldier shot by firing squad"
+   ],
+   [
+    "1961",
+    "Last military execution"
+   ],
+   [
+    "2026",
+    "Fort Hood"
+   ]
+  ],
+  "fonte": "ABC News; TIME; GV Wire/NYT",
+  "file": "027"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "FORT LEAVENWORTH, KANSAS · 1961",
+  "valor": "Hanged",
+  "px": 250,
+  "texto": "An Army private: the last military execution until 2026",
+  "fonte": "ABC News; TIME, Feb. 2019",
+  "file": "027"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "FRANCE · JANUARY 31, 1945",
+  "valor": "Firing squad",
+  "px": 200,
+  "texto": "The last time before 2026 that a U.S. soldier was shot by one",
+  "fonte": "GV Wire / New York Times, Oct. 2026",
+  "file": "027"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "FULL FILE ON THE CHANNEL",
+  "titulo": "The day America emptied death row.",
+  "file": "027"
+ }
+]
