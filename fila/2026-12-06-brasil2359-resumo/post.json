@@ -1,15 +1,30 @@
 {
   "conta": "brasil2359",
   "tipo": "carrossel",
-  "redes": ["instagram", "facebook", "tiktok"],
+  "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+  ],
   "quando": "2026-12-06T19:00:00-03:00",
-  "status": "aprovado",
-  "midias": ["01.jpg", "02.jpg", "03.jpg", "04.jpg"],
+  "status": "publicado",
+  "midias": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
   "textos_alternativos": [
     "Capa do resumo da semana de 30/11 a 06/12/2026: o relógio Brasil 23:59 marca 23:50:55, 25 segundos à frente das 23:50:30 de segunda-feira.",
     "O que adiantou o relógio (+45 s): PIB caiu 0,4% no 3º trimestre, primeira queda desde 2021 (IBGE, 02/12, +15 s); indústria −2,8% contra out/2025 (IBGE, 03/12, +10 s); 3.271 vagas, pior outubro desde 2020, e salário de admissão menor (MTE, 30/11, +10 s); dívida bruta de 82,9% para 83,7% do PIB e dívida federal de R$ 9,38 para R$ 9,5 trilhões (BC e Tesouro, 30/11, +10 s).",
     "Síntese de Indicadores Sociais do IBGE (04/12, −5 s no total): pobreza caiu de 26,5% para 24,8%, menor da série desde 2012 (−10 s); Gini subiu de 0,504 para 0,511 (+5 s); extrema pobreza estável em 4,6% (0 s).",
     "O que atrasou o relógio (−15 s): superávit do setor público em outubro de R$ 32,4 bi para R$ 49,1 bi, dívida líquida de 70,0% para 69,7% do PIB (BC, 30/11) e vagas com carteira de 48,36 para 48,37 milhões (MTE, 30/11), −5 s cada. Nota: a semana começou em 23:50:30 porque o crédito do BC de 27/11 entrou depois do post de 29/11 (+25 s)."
   ],
-  "legenda": "A hora do Brasil nesta semana (30/11 a 06/12): 23:50:55, 25 segundos para a frente.\nAdiantaram: PIB −0,4% no 3º trimestre, 1ª queda desde 2021 (+15 s), indústria −2,8% (+10 s), pior outubro de empregos desde 2020 (+10 s) e dívida bruta em 83,7% do PIB (+10 s).\nAtrasaram: pobreza em 24,8%, a menor da série (−10 s), superávit de R$ 49,1 bi em outubro, dívida líquida menor e mais vagas com carteira (−5 s cada). A desigualdade (Gini) subiu (+5 s).\nNota: a semana começou em 23:50:30, e não em 23:50:05, porque os dados de crédito do BC de 27/11 entraram depois do post de domingo passado (+25 s), como mostrado no ajuste de novembro.\nSegunda, às 19:00: o que pode mexer no relógio na próxima semana.\n\n📊 Fonte: IBGE, Contas Nacionais Trimestrais (divulgada em 02/12/2026), PIM-PF (divulgada em 03/12/2026) e Síntese de Indicadores Sociais (divulgada em 04/12/2026); MTE, Novo Caged (divulgado em 30/11/2026); Banco Central, Estatísticas fiscais (divulgada em 30/11/2026); Tesouro Nacional, Relatório Mensal da Dívida (divulgado em 30/11/2026)\nTodas as fontes clicáveis: link na bio\n\n#brasil2359 #economia #dadosoficiais #ibge #resumodasemana"
+  "legenda": "A hora do Brasil nesta semana (30/11 a 06/12): 23:50:55, 25 segundos para a frente.\nAdiantaram: PIB −0,4% no 3º trimestre, 1ª queda desde 2021 (+15 s), indústria −2,8% (+10 s), pior outubro de empregos desde 2020 (+10 s) e dívida bruta em 83,7% do PIB (+10 s).\nAtrasaram: pobreza em 24,8%, a menor da série (−10 s), superávit de R$ 49,1 bi em outubro, dívida líquida menor e mais vagas com carteira (−5 s cada). A desigualdade (Gini) subiu (+5 s).\nNota: a semana começou em 23:50:30, e não em 23:50:05, porque os dados de crédito do BC de 27/11 entraram depois do post de domingo passado (+25 s), como mostrado no ajuste de novembro.\nSegunda, às 19:00: o que pode mexer no relógio na próxima semana.\n\n📊 Fonte: IBGE, Contas Nacionais Trimestrais (divulgada em 02/12/2026), PIM-PF (divulgada em 03/12/2026) e Síntese de Indicadores Sociais (divulgada em 04/12/2026); MTE, Novo Caged (divulgado em 30/11/2026); Banco Central, Estatísticas fiscais (divulgada em 30/11/2026); Tesouro Nacional, Relatório Mensal da Dívida (divulgado em 30/11/2026)\nTodas as fontes clicáveis: link na bio\n\n#brasil2359 #economia #dadosoficiais #ibge #resumodasemana",
+  "publicado_em": "2026-12-06T22:00:56+00:00",
+  "resultado": {
+    "instagram": "18037110345065813",
+    "facebook": "1340041825868177_122116178139521412",
+    "tiktok": "RASCUNHO no TikTok (p_inbox_url~v2.7716314555366819858): abra o app, confira e toque em Publicar"
+  }
 }
