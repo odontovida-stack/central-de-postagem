@@ -1,0 +1,107 @@
+[
+ {
+  "tipo": "capa",
+  "titulo": "No war declared since 1942.",
+  "sub": "In 1973, Congress used a spending bill instead",
+  "px": 124,
+  "file": "025",
+  "stamp": "FILE #025",
+  "stamp_top": 150
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "GOVERNMENT FUNDING · DECEMBER 2026",
+  "valor": "Dec. 11",
+  "px": 240,
+  "texto": "Funding deadline. Lawmakers argued over limits on money for new offensive operations in Iran.",
+  "fonte": "UBS Washington Weekly, Dec. 4, 2026; CFR, Dec. 3, 2026",
+  "file": "025"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "IT HAPPENED BEFORE",
+  "titulo": "Summer, 1973.",
+  "file": "025"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "CASE-CHURCH · JUNE 1973",
+  "valor": "No funds",
+  "px": 230,
+  "texto": "for U.S. combat in or over Vietnam, Laos or Cambodia",
+  "fonte": "CRS Report RL33803; Vietnam War 50th Commemoration",
+  "file": "025"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "H.R. 7447 · JUNE 27, 1973",
+  "valor": "Vetoed",
+  "px": 240,
+  "texto": "Nixon rejected an immediate halt to U.S. air operations in Cambodia",
+  "fonte": "U.S. Senate, H. Doc. 93-125",
+  "file": "025"
+ },
+ {
+  "tipo": "linha",
+  "titulo": "Six weeks to a deadline",
+  "marcos": [
+   [
+    "JUN 27",
+    "Veto"
+   ],
+   [
+    "JUL 1",
+    "Compromise signed"
+   ],
+   [
+    "AUG 15",
+    "Bombing stops"
+   ]
+  ],
+  "fonte": "American Presidency Project; CRS RL33803",
+  "file": "025"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "How Congress can stop combat",
+  "itens": [
+   [
+    "THE VOTE",
+    "War powers",
+    "Resolution can be vetoed"
+   ],
+   [
+    "THE MONEY",
+    "Appropriations",
+    "No funds, no operation"
+   ]
+  ],
+  "px": 80,
+  "file": "025"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "AUGUST 15, 1973",
+  "valor": "Stopped",
+  "px": 250,
+  "texto": "American bombing in Cambodia ends on the date Congress set",
+  "fonte": "CRS Report RL33803",
+  "file": "025"
+ },
+ {
+  "tipo": "lista",
+  "titulo": "No declaration. No vote on war.",
+  "itens": [
+   "One line in a spending bill",
+   "A date: August 15",
+   "Same year: the 60-day law"
+  ],
+  "file": "025"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "FULL FILE ON THE CHANNEL",
+  "titulo": "The 1973 law that was supposed to fix it.",
+  "file": "025"
+ }
+]
