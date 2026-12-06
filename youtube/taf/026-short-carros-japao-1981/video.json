@@ -1,7 +1,7 @@
 {
   "canal": "taf",
   "formato": "short",
-  "status": "aprovado",
+  "status": "agendado",
   "titulo": "Congress may ban Chinese-built cars. In 1981, America capped Japanese ones. #shorts",
   "quando": "2026-12-10T12:00:00-03:00",
   "tags": [
@@ -26,5 +26,8 @@
     "similarity_boost": 0.8,
     "style": 0.2
   },
-  "_como_aprovar": "Short semanal (notícia da semana + paralelo histórico), montado pelo Craudio em 06/12/2026. Alimenta o longo 024 (tarifas, 08/12). Ao fazer merge, o robô narra, monta e agenda para 'quando'."
+  "_como_aprovar": "Short semanal (notícia da semana + paralelo histórico), montado pelo Craudio em 06/12/2026. Alimenta o longo 024 (tarifas, 08/12). Ao fazer merge, o robô narra, monta e agenda para 'quando'.",
+  "video_id": "TClb49SHhi0",
+  "short_id": "TClb49SHhi0",
+  "meta_hash": "7bfab2cb6865dc3d"
 }

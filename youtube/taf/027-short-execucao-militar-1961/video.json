@@ -1,7 +1,7 @@
 {
   "canal": "taf",
   "formato": "short",
-  "status": "aprovado",
+  "status": "agendado",
   "titulo": "The U.S. military just carried out its first execution since 1961. #shorts",
   "quando": "2026-12-11T12:00:00-03:00",
   "tags": [
@@ -25,5 +25,8 @@
     "similarity_boost": 0.8,
     "style": 0.2
   },
-  "_como_aprovar": "Short semanal (notícia da semana + paralelo histórico), montado pelo Craudio em 06/12/2026. Alimenta o longo 016 (pena de morte 1972). Ao fazer merge, o robô narra, monta e agenda para 'quando'."
+  "_como_aprovar": "Short semanal (notícia da semana + paralelo histórico), montado pelo Craudio em 06/12/2026. Alimenta o longo 016 (pena de morte 1972). Ao fazer merge, o robô narra, monta e agenda para 'quando'.",
+  "video_id": "8BNGkH-IOFI",
+  "short_id": "8BNGkH-IOFI",
+  "meta_hash": "53fec52e3a2b305d"
 }
