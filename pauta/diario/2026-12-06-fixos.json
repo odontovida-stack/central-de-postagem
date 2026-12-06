@@ -1,0 +1,415 @@
+{
+ "dia": "06/12/2026",
+ "apurado_em": "2026-12-06",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-12-06T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de domingo, 06/12, com horários de Brasília e onde assistir",
+    "legenda": "📺 Agenda esportiva de domingo, 06/12 (horário de Brasília)\n\n🏎️ 10h00 · GP de Abu Dhabi, a última corrida da F1 em 2026, com Bortoleto e Rafael Câmara · Globo 🆓\n🏉 12h13 · Final masculina do Rúgbi Sevens na Cidade do Cabo · ESPN3\n⚽ 16h00 · Grêmio x Palmeiras, final da Copa do Brasil em jogo único · Globo 🆓\n🏈 18h25 · Patriots x Bills na NFL · sportv2 e Globoplay\n🏀 19h10 · Mogi x Nacional, final da Liga Sul-Americana de basquete · YouTube BasqueteTV 🆓\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Antenados na TV, CNN Brasil, Mantos do Futebol e Metrópoles.\n\n#agendaesportiva #ondeassistir #esportesnatela #f1 #nfl #rugby #basquete #copadobrasil",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Domingo, 06/12",
+      "linhas": [
+       {
+        "hora": "07h00",
+        "esporte": "natacao",
+        "competicao": "Mundial de Piscina Curta",
+        "jogo": "Último dia de finais em Pequim",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "09h30",
+        "esporte": "automobilismo",
+        "competicao": "Moto1000GP · Goiânia",
+        "jogo": "Corrida da R3 Series",
+        "canal": "YouTube Moto1000GP",
+        "gratis": true
+       },
+       {
+        "hora": "10h00",
+        "esporte": "f1",
+        "competicao": "GP de Abu Dhabi",
+        "jogo": "Corrida, a última de 2026",
+        "canal": "Globo · sportv3 · Globoplay",
+        "gratis": true
+       },
+       {
+        "hora": "10h00",
+        "esporte": "automobilismo",
+        "competicao": "TCR South America · El Pinar",
+        "jogo": "Corrida 1",
+        "canal": "YouTube Esporte na Band",
+        "gratis": true
+       },
+       {
+        "hora": "10h15",
+        "esporte": "volei",
+        "competicao": "Vôlei de praia · Circuito Brasileiro",
+        "jogo": "Finais da etapa de Itapema",
+        "canal": "XSports · sportv2",
+        "gratis": true
+       },
+       {
+        "hora": "10h45",
+        "esporte": "rugby",
+        "competicao": "Rúgbi Sevens · Cidade do Cabo",
+        "jogo": "Mata-mata do dia 2",
+        "canal": "ESPN3"
+       },
+       {
+        "hora": "11h00",
+        "esporte": "volei",
+        "competicao": "Superliga Masculina",
+        "jogo": "São José x Monte Carmelo",
+        "canal": "ge tv",
+        "gratis": true
+       },
+       {
+        "hora": "11h00",
+        "esporte": "futebol",
+        "competicao": "Premier League",
+        "jogo": "Newcastle x Sunderland",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "11h30",
+        "esporte": "futebol",
+        "competicao": "Bundesliga",
+        "jogo": "Schalke x Dortmund",
+        "canal": "CazéTV · XSports",
+        "gratis": true
+       },
+       {
+        "hora": "11h30",
+        "esporte": "outros",
+        "competicao": "Skate · STU Pro Tour Rio",
+        "jogo": "Finais",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "12h00",
+        "esporte": "tenis",
+        "competicao": "ATP Challenger de Temuco",
+        "jogo": "Final",
+        "canal": "Disney+"
+       }
+      ],
+      "fonte": "Conferido em 06/12 à 1h · Antenados na TV, CNN Brasil, Mantos do Futebol, Metrópoles",
+      "cta": "Arraste →",
+      "alt": "Agenda de domingo, 06/12, parte 1 de 3: Último dia de finais em Pequim às 07h00 (Mundial de Piscina Curta, sportv2); Corrida da R3 Series às 09h30 (Moto1000GP · Goiânia, YouTube Moto1000GP, grátis); Corrida, a última de 2026 às 10h00 (GP de Abu Dhabi, Globo · sportv3 · Globoplay, grátis); Corrida 1 às 10h00 (TCR South America · El Pinar, YouTube Esporte na Band, grátis); Finais da etapa de Itapema às 10h15 (Vôlei de praia · Circuito Brasileiro, XSports · sportv2, grátis); Mata-mata do dia 2 às 10h45 (Rúgbi Sevens · Cidade do Cabo, ESPN3); São José x Monte Carmelo às 11h00 (Superliga Masculina, ge tv, grátis); Newcastle x Sunderland às 11h00 (Premier League, ESPN · Disney+); Schalke x Dortmund às 11h30 (Bundesliga, CazéTV · XSports, grátis); Finais às 11h30 (Skate · STU Pro Tour Rio, CazéTV, grátis); Final às 12h00 (ATP Challenger de Temuco, Disney+)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "2/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Domingo, 06/12",
+      "linhas": [
+       {
+        "hora": "12h13",
+        "esporte": "rugby",
+        "competicao": "Rúgbi Sevens · Cidade do Cabo",
+        "jogo": "Final masculina",
+        "canal": "ESPN3"
+       },
+       {
+        "hora": "12h15",
+        "esporte": "futebol",
+        "competicao": "LaLiga",
+        "jogo": "Athletic Bilbao x Real Madrid",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "13h20",
+        "esporte": "automobilismo",
+        "competicao": "Moto1000GP · Goiânia",
+        "jogo": "Corrida da GP600",
+        "canal": "YouTube · BandSports",
+        "gratis": true
+       },
+       {
+        "hora": "13h30",
+        "esporte": "futebol",
+        "competicao": "Premier League",
+        "jogo": "Tottenham x Arsenal",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "14h00",
+        "esporte": "futebol",
+        "competicao": "Serie A",
+        "jogo": "Juventus x Udinese",
+        "canal": "SportyNet · Disney+",
+        "gratis": true
+       },
+       {
+        "hora": "14h00",
+        "esporte": "outros",
+        "competicao": "Esqui alpino · Copa do Mundo",
+        "jogo": "Prova do dia",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "14h10",
+        "esporte": "automobilismo",
+        "competicao": "Moto1000GP · Goiânia",
+        "jogo": "Corrida principal, GP1000",
+        "canal": "YouTube Moto1000GP",
+        "gratis": true
+       },
+       {
+        "hora": "15h00",
+        "esporte": "nfl",
+        "competicao": "NFL · semana 13",
+        "jogo": "Browns x Bengals",
+        "canal": "sportv3 · Globoplay"
+       },
+       {
+        "hora": "15h00",
+        "esporte": "nfl",
+        "competicao": "NFL · semana 13",
+        "jogo": "Bears x Jaguars",
+        "canal": "ESPN2"
+       },
+       {
+        "hora": "15h00",
+        "esporte": "outros",
+        "competicao": "Golfe · World Champions Cup",
+        "jogo": "Dia 3",
+        "canal": "ESPN3"
+       },
+       {
+        "hora": "16h00",
+        "esporte": "futebol",
+        "competicao": "Copa do Brasil · final",
+        "jogo": "Grêmio x Palmeiras",
+        "canal": "Globo · ge tv · sportv",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 06/12 à 1h · Antenados na TV, CNN Brasil, Mantos do Futebol, Metrópoles",
+      "cta": "Arraste →",
+      "alt": "Agenda de domingo, 06/12, parte 2 de 3: Final masculina às 12h13 (Rúgbi Sevens · Cidade do Cabo, ESPN3); Athletic Bilbao x Real Madrid às 12h15 (LaLiga, CazéTV, grátis); Corrida da GP600 às 13h20 (Moto1000GP · Goiânia, YouTube · BandSports, grátis); Tottenham x Arsenal às 13h30 (Premier League, ESPN · Disney+); Juventus x Udinese às 14h00 (Serie A, SportyNet · Disney+, grátis); Prova do dia às 14h00 (Esqui alpino · Copa do Mundo, CazéTV, grátis); Corrida principal, GP1000 às 14h10 (Moto1000GP · Goiânia, YouTube Moto1000GP, grátis); Browns x Bengals às 15h00 (NFL · semana 13, sportv3 · Globoplay); Bears x Jaguars às 15h00 (NFL · semana 13, ESPN2); Dia 3 às 15h00 (Golfe · World Champions Cup, ESPN3); Grêmio x Palmeiras às 16h00 (Copa do Brasil · final, Globo · ge tv · sportv, grátis)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "3/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Domingo, 06/12",
+      "linhas": [
+       {
+        "hora": "16h00",
+        "esporte": "volei",
+        "competicao": "Superliga Masculina",
+        "jogo": "Bauru x Goiás",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "16h10",
+        "esporte": "basquete",
+        "competicao": "Liga Sul-Americana · 3º lugar",
+        "jogo": "Brasília x Flamengo",
+        "canal": "YouTube BasqueteTV",
+        "gratis": true
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "LaLiga",
+        "jogo": "Atlético de Madrid x Betis",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "17h30",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Rockets x Suns",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "18h25",
+        "esporte": "nfl",
+        "competicao": "NFL · semana 13",
+        "jogo": "Patriots x Bills",
+        "canal": "sportv2 · Globoplay"
+       },
+       {
+        "hora": "18h25",
+        "esporte": "nfl",
+        "competicao": "NFL · semana 13",
+        "jogo": "Vikings x Panthers",
+        "canal": "ESPN2"
+       },
+       {
+        "hora": "19h00",
+        "esporte": "futebol",
+        "competicao": "Argentino · semifinal",
+        "jogo": "River Plate x Independiente",
+        "canal": "ESPN3 · Disney+"
+       },
+       {
+        "hora": "19h00",
+        "esporte": "outros",
+        "competicao": "Futsal · Brasileiro CBFS · final (ida)",
+        "jogo": "Traipu x Atlético Piauiense",
+        "canal": "CBFS TV · BandSports"
+       },
+       {
+        "hora": "19h10",
+        "esporte": "basquete",
+        "competicao": "Liga Sul-Americana · final",
+        "jogo": "Mogi x Nacional",
+        "canal": "YouTube BasqueteTV",
+        "gratis": true
+       },
+       {
+        "hora": "21h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Thunder x Lakers",
+        "canal": "Prime Video"
+       },
+       {
+        "hora": "22h20",
+        "esporte": "nfl",
+        "competicao": "NFL · Sunday Night Football",
+        "jogo": "Steelers x Texans",
+        "canal": "sportv2 · Globoplay"
+       }
+      ],
+      "fonte": "Conferido em 06/12 à 1h · Antenados na TV, CNN Brasil, Mantos do Futebol, Metrópoles",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de domingo, 06/12, parte 3 de 3: Bauru x Goiás às 16h00 (Superliga Masculina, sportv2); Brasília x Flamengo às 16h10 (Liga Sul-Americana · 3º lugar, YouTube BasqueteTV, grátis); Atlético de Madrid x Betis às 17h00 (LaLiga, CazéTV, grátis); Rockets x Suns às 17h30 (NBA, NBA League Pass); Patriots x Bills às 18h25 (NFL · semana 13, sportv2 · Globoplay); Vikings x Panthers às 18h25 (NFL · semana 13, ESPN2); River Plate x Independiente às 19h00 (Argentino · semifinal, ESPN3 · Disney+); Traipu x Atlético Piauiense às 19h00 (Futsal · Brasileiro CBFS · final (ida), CBFS TV · BandSports); Mogi x Nacional às 19h10 (Liga Sul-Americana · final, YouTube BasqueteTV, grátis); Thunder x Lakers às 21h00 (NBA, Prime Video); Steelers x Texans às 22h20 (NFL · Sunday Night Football, sportv2 · Globoplay)"
+     }
+    ]
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-12-06T07:30:00-03:00",
+    "alt": "Resultados de ontem e jogos de hoje, domingo, 06/12",
+    "legenda": "🏆 Hoje é dia de final: Grêmio x Palmeiras decidem a Copa do Brasil às 16h, em jogo único!\n\n📊 Ontem: Chelsea 3 x 0 Liverpool, com gols de Caicedo, Emegha e Estêvão; Man. United 3 x 1 Coventry, com gol de Matheus Cunha; Barcelona 4 x 1 Celta; Frankfurt 2 x 1 Werder Bremen; Leverkusen 3 x 1 Gladbach; Lille 1 x 1 Auxerre. Na Copinha Feminina, Fluminense 2 x 2 Corinthians (7 x 6 nos pênaltis) e Internacional 3 x 0 Vasco\n\n📺 Hoje (horário de Brasília):\n★ 16h00 · Grêmio x Palmeiras, final da Copa do Brasil · Globo, ge tv 🆓, sportv, Premiere e Prime Video\n⚽ 11h00 · Newcastle x Sunderland · ESPN e Disney+\n🆓 11h30 · Schalke x Dortmund · CazéTV e XSports\n🆓 12h15 · Athletic Bilbao x Real Madrid · CazéTV\n⚽ 13h30 · Tottenham x Arsenal · ESPN e Disney+\n🆓 17h00 · Atlético de Madrid x Betis · CazéTV\n\n📌 Salve para ver mais tarde\n📤 Mande para quem torce com você\n\nQuem leva a Copa do Brasil? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: Liverpool FC, Sky Sports, ESPN, Flashscore, ZDF, Fluminense, Mantos do Futebol e Antenados na TV.\n\n#futebol #ondeassistir #copadobrasil #gremio #palmeiras #premierleague #jogosnatela",
+    "cards": [
+     {
+      "tipo": "placar",
+      "pilula": "SÁB 05/12",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {
+        "competicao": "Ligas da Europa",
+        "jogos": [
+         {
+          "casa": "Chelsea",
+          "gc": 3,
+          "fora": "Liverpool",
+          "gf": 0
+         },
+         {
+          "casa": "Man. United",
+          "gc": 3,
+          "fora": "Coventry",
+          "gf": 1
+         },
+         {
+          "casa": "Barcelona",
+          "gc": 4,
+          "fora": "Celta",
+          "gf": 1
+         }
+        ]
+       },
+       {
+        "competicao": "Copinha Feminina · quartas",
+        "jogos": [
+         {
+          "casa": "Fluminense",
+          "gc": 2,
+          "fora": "Corinthians",
+          "gf": 2,
+          "pc": 7,
+          "pf": 6,
+          "avanca": "casa"
+         },
+         {
+          "casa": "Internacional",
+          "gc": 3,
+          "fora": "Vasco",
+          "gf": 0
+         }
+        ]
+       }
+      ],
+      "destaque": "Estêvão marca e Chelsea faz 3 × 0",
+      "fonte": "Conferido em 06/12 à 1h · Sky Sports, ESPN, Fluminense",
+      "cta": "Arraste →",
+      "alt": "Resultados de ontem, sábado, 05/12. Ligas da Europa: Chelsea 3 x 0 Liverpool, Manchester United 3 x 1 Coventry e Barcelona 4 x 1 Celta. Copinha Feminina, quartas: Fluminense 2 x 2 Corinthians, Fluminense avança nos pênaltis por 7 x 6; Internacional 3 x 0 Vasco. Destaque: Chelsea 3 x 0 Liverpool, com gol de Estêvão"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "DOM 06/12",
+      "chamada": "JOGOS DE HOJE · HORÁRIO DE BRASÍLIA",
+      "titulo": "Onde assistir",
+      "itens": [
+       {
+        "data": "06/12",
+        "sub": "DOM · 16h00",
+        "titulo": "Grêmio x Palmeiras",
+        "detalhe": "Final da Copa do Brasil · Globo · ge tv",
+        "destaque": true,
+        "gratis": true
+       },
+       {
+        "data": "06/12",
+        "sub": "DOM · 11h00",
+        "titulo": "Newcastle x Sunderland",
+        "detalhe": "Premier League · ESPN · Disney+"
+       },
+       {
+        "data": "06/12",
+        "sub": "DOM · 11h30",
+        "titulo": "Schalke x Dortmund",
+        "detalhe": "Bundesliga · CazéTV · XSports",
+        "gratis": true
+       },
+       {
+        "data": "06/12",
+        "sub": "DOM · 12h15",
+        "titulo": "Athletic Bilbao x Real Madrid",
+        "detalhe": "LaLiga · CazéTV",
+        "gratis": true
+       },
+       {
+        "data": "06/12",
+        "sub": "DOM · 13h30",
+        "titulo": "Tottenham x Arsenal",
+        "detalhe": "Premier League · ESPN · Disney+"
+       },
+       {
+        "data": "06/12",
+        "sub": "DOM · 17h00",
+        "titulo": "Atlético de Madrid x Betis",
+        "detalhe": "LaLiga · CazéTV",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 06/12 à 1h · Mantos do Futebol, Antenados na TV, ESPN",
+      "cta": "Salve e compartilhe",
+      "alt": "Jogos de hoje, domingo, 06/12, horário de Brasília: jogo do dia Grêmio x Palmeiras às 16h, final da Copa do Brasil, na Globo e no ge tv, grátis, e também no sportv, Premiere e Prime Video; Newcastle x Sunderland às 11h, pela Premier League, na ESPN e no Disney+; Schalke x Dortmund às 11h30, pela Bundesliga, na CazéTV e na XSports, grátis; Athletic Bilbao x Real Madrid às 12h15, pela LaLiga, na CazéTV, grátis; Tottenham x Arsenal às 13h30, pela Premier League, na ESPN e no Disney+; Atlético de Madrid x Betis às 17h, pela LaLiga, na CazéTV, grátis"
+     }
+    ]
+   }
+  ]
+ }
+}
