@@ -1,0 +1,285 @@
+{
+ "dia": "07/12/2026",
+ "apurado_em": "2026-12-07",
+ "contas": {
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "campeao",
+    "quando": "2026-12-07T08:00:00-03:00",
+    "alt": "Campeão: o Palmeiras venceu o Grêmio por 2 a 1 na final da Copa do Brasil, em Brasília, e conquistou o quinto título",
+    "cards": [
+     {
+      "tipo": "campeao",
+      "pilula": "CAMPEÃO",
+      "chamada": "COPA DO BRASIL 2026",
+      "time": "Palmeiras",
+      "titulo": "Palmeiras é campeão",
+      "numero": "5º",
+      "numero_rotulo": "título da Copa do Brasil",
+      "decisao": "Final: Palmeiras 2 × 1 Grêmio",
+      "caixas": [
+       [
+        "⚽ Gols",
+        "Flaco López (pênalti) e Arias"
+       ],
+       [
+        "🧠 Técnico",
+        "Abel Ferreira"
+       ],
+       [
+        "🏆 Em 2026",
+        "3º título: Paulistão, Libertadores e Copa do Brasil"
+       ],
+       [
+        "📍 Final",
+        "Mané Garrincha, em Brasília"
+       ]
+      ],
+      "fonte": "Conferido em 07/12 à 1h · CNN Brasil, Futebol Interior, Metrópoles",
+      "cta": "Arraste →",
+      "alt": "Palmeiras campeão da Copa do Brasil 2026: venceu o Grêmio por 2 a 1 na final, no Mané Garrincha, em Brasília. É o quinto título da Copa do Brasil. Gols de Flaco López, de pênalti, e Arias. Técnico: Abel Ferreira. É o terceiro título do Palmeiras em 2026, depois do Paulistão e da Libertadores"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "CAMPEÃO",
+      "chamada": "COMO FOI A FINAL",
+      "titulo": "Penta em jogo único",
+      "topicos": [
+       "Flaco López abriu o placar de pênalti, e Arias ampliou ainda no 1º tempo",
+       "Wallace descontou de cabeça para o Grêmio, aos 33 do 2º tempo",
+       "Foi a 1ª final da história da Copa do Brasil em jogo único",
+       "Títulos do Palmeiras: 1998, 2012, 2015, 2020 e 2026"
+      ],
+      "fonte": "Conferido em 07/12 à 1h · CNN Brasil, Futebol Interior, Metrópoles",
+      "cta": "Arraste →",
+      "alt": "Como foi a final: Flaco López abriu o placar de pênalti e Arias ampliou no primeiro tempo; Wallace descontou de cabeça para o Grêmio aos 33 minutos do segundo tempo. Foi a primeira final da Copa do Brasil em jogo único. Títulos do Palmeiras: 1998, 2012, 2015, 2020 e 2026"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "futebol-gramado",
+      "pilula": "SUA VEZ",
+      "chamada": "COPA DO BRASIL 2026",
+      "titulo": "Quem foi o melhor do título?",
+      "contexto": "Palmeiras 2 × 1 Grêmio, em Brasília",
+      "opcoes": [
+       "Flaco López",
+       "Arias",
+       "Abel Ferreira",
+       "O time todo"
+      ],
+      "fonte": "Responda nos comentários",
+      "cta": "Responda A, B, C ou D",
+      "alt": "Pergunta: quem foi o melhor do título do Palmeiras na Copa do Brasil? A: Flaco López. B: Arias. C: Abel Ferreira. D: o time todo"
+     }
+    ],
+    "legenda": "🏆 O PALMEIRAS É CAMPEÃO DA COPA DO BRASIL!\n\n⚽ Palmeiras 2 x 1 Grêmio, no Mané Garrincha, em Brasília\n🎯 Flaco López, de pênalti, e Arias marcaram no 1º tempo; Wallace descontou de cabeça\n🏆 5º título: 1998, 2012, 2015, 2020 e 2026, igualando Grêmio e Flamengo\n🗓️ 3º título do ano, depois do Paulistão e da Libertadores, na 1ª final em jogo único da história\n\n💬 Comente 🏆 se você torceu\n📤 Mande para quem torce com você\n\nQuem foi o melhor do título? A, B, C ou D 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: CNN Brasil, Futebol Interior e Metrópoles.\n\n#palmeiras #copadobrasil #campeao #futebol #jogosnatela"
+   },
+   {
+    "tipo": "destaque",
+    "sufixo": "jogo-do-dia",
+    "quando": "2026-12-07T08:20:00-03:00",
+    "foto": "futebol-gramado",
+    "pilula": "SEG 07/12",
+    "chamada": "JOGO DO DIA",
+    "grande": "11h",
+    "titulo": "Itália x Brasil",
+    "caixas": [
+     [
+      "📺 Onde assistir",
+      "CazéTV (grátis) e sportv2"
+     ],
+     [
+      "🏆 Competição",
+      "Copa do Mundo Sub-17 · quartas de final"
+     ]
+    ],
+    "nota": "Na Aspire Zone, em Doha · o Brasil eliminou o Marrocos (2 × 0) nas oitavas",
+    "fonte": "Conferido em 07/12 à 1h · CBF, O Povo, Antenados na TV",
+    "cta": "Mande para quem vai assistir",
+    "alt": "Jogo do dia: Itália x Brasil, hoje, segunda-feira, 07/12, às 11h de Brasília, pelas quartas de final da Copa do Mundo Sub-17, na Aspire Zone, em Doha. Onde assistir: CazéTV, grátis, e sportv2. O Brasil eliminou o Marrocos por 2 a 0 nas oitavas",
+    "legenda": "🇧🇷 Hoje às 11h tem Seleção: Itália x Brasil vale vaga na semifinal da Copa do Mundo Sub-17!\n\n⚽ Quartas de final, na Aspire Zone, em Doha\n📺 CazéTV 🆓 no YouTube e sportv2\n✅ Nas oitavas, o Brasil bateu o Marrocos por 2 x 0, com gols de Lucca Caramico e Rodrigo Jr.\n\n📌 Salve para não perder o horário\n📤 Mande para quem vai assistir com você\n\nO Brasil passa? Sim ou não 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: CBF, O Povo e Antenados na TV.\n\n#selecaobrasileira #sub17 #copadomundosub17 #brasil #futebol #jogosnatela"
+   },
+   {
+    "tipo": "pergunta",
+    "sufixo": "enquete",
+    "quando": "2026-12-07T20:00:00-03:00",
+    "foto": "estadio-maracana",
+    "pilula": "ENQUETE",
+    "chamada": "SEM BRASILEIRÃO, VALE TUDO",
+    "titulo": "Quem foi o melhor time do fim de semana?",
+    "contexto": "Palmeiras penta, Chelsea 3 × 0 Liverpool e Betis 6 × 5 em Madri",
+    "opcoes": [
+     "Palmeiras",
+     "Chelsea",
+     "Betis",
+     "Sunderland"
+    ],
+    "fonte": "Conferido em 07/12 à 1h · CNN Brasil, Sky Sports, Into the Calderon",
+    "cta": "Responda A, B, C ou D",
+    "alt": "Enquete: quem foi o melhor time do fim de semana? A: Palmeiras, campeão da Copa do Brasil. B: Chelsea, que fez 3 a 0 no Liverpool. C: Betis, que venceu o Atlético de Madrid por 6 a 5. D: Sunderland, que venceu o clássico contra o Newcastle",
+    "legenda": "🏆 Teve título, goleada e jogo de 11 gols: quem foi o melhor time do fim de semana?\n\n🅰️ Palmeiras · penta da Copa do Brasil (2 x 1 no Grêmio)\n🅱️ Chelsea · 3 x 0 no Liverpool, com gol de Estêvão\n©️ Betis · 6 x 5 no Atlético de Madrid, fora de casa\n🇩 Sunderland · 1 x 0 no Newcastle, no clássico\n\n📤 Mande para quem discute futebol com você\n\nResponda A, B, C ou D 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: CNN Brasil, Sky Sports, Into the Calderon e 112.ua.\n\n#futebol #palmeiras #chelsea #betis #premierleague #laliga #jogosnatela"
+   }
+  ],
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-07T11:00:00-03:00",
+    "pilula": "SEG 07/12",
+    "chamada": "HOJE TEM · HORÁRIO DE BRASÍLIA",
+    "titulo": "Vôlei e NFL",
+    "itens": [
+     {
+      "data": "07/12",
+      "sub": "SEG · 18h30",
+      "titulo": "Cruzeiro x Praia Clube",
+      "detalhe": "Vôlei · Superliga Masculina · sportv2"
+     },
+     {
+      "data": "07/12",
+      "sub": "SEG · 22h15",
+      "titulo": "Seahawks x Cowboys",
+      "detalhe": "NFL · Monday Night Football · ESPN 2"
+     }
+    ],
+    "fonte": "Conferido em 07/12 à 1h · Antenados na TV, O Povo, Dallas Cowboys",
+    "cta": "Salve e compartilhe",
+    "alt": "Hoje tem, segunda-feira, 07/12, horário de Brasília: Cruzeiro x Praia Clube às 18h30, pela Superliga Masculina de vôlei, no sportv2; e Seahawks x Cowboys às 22h15, no Monday Night Football da NFL, na ESPN 2",
+    "legenda": "🏐 Clássico mineiro na Superliga e Cowboys no Monday Night: hoje tem!\n\n🏐 18h30 · Cruzeiro x Praia Clube, Superliga Masculina · sportv2\n🏈 22h15 · Seahawks x Cowboys, Monday Night Football da NFL · ESPN 2\n\n📌 Salve para não perder o horário\n📤 Mande para quem assiste com você\n\nVôlei ou NFL: qual você vai ver? 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: Antenados na TV, O Povo e Dallas Cowboys.\n\n#volei #superliga #nfl #mondaynightfootball #cowboys #esportesnatela"
+   },
+   {
+    "tipo": "pergunta",
+    "sufixo": "o-que-achou",
+    "quando": "2026-12-07T12:00:00-03:00",
+    "foto": "formula1-pista",
+    "pilula": "SUA VEZ",
+    "chamada": "GP DE ABU DHABI",
+    "titulo": "O que achou do último GP do ano?",
+    "contexto": "Verstappen passou Piastri na penúltima volta e venceu; Bortoleto abandonou",
+    "opcoes": [
+     "Corridaço",
+     "Foi boa",
+     "Morna",
+     "Não assisti"
+    ],
+    "fonte": "Conferido em 07/12 à 1h · Gazeta Esportiva, Lance!",
+    "cta": "Responda A, B, C ou D",
+    "alt": "Pergunta: o que achou do GP de Abu Dhabi, o último da F1 em 2026? Max Verstappen passou Oscar Piastri na penúltima volta e venceu; Gabriel Bortoleto abandonou. A: corridaço. B: foi boa. C: morna. D: não assisti",
+    "legenda": "🏁 Ultrapassagem na penúltima volta para fechar 2026: o que achou do GP de Abu Dhabi?\n\n🅰️ Corridaço\n🅱️ Foi boa\n©️ Morna\n🇩 Não assisti\n\n🥇 Verstappen venceu, passando Piastri na penúltima volta · Antonelli, o campeão, foi 3º\n🇧🇷 Bortoleto abandonou com o carro parado na pista, e Rafael Câmara terminou em 15º\n\n📤 Mande para quem acordou cedo para ver\n\nResponda A, B, C ou D 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: Gazeta Esportiva e Lance!.\n\n#f1 #formula1 #abudhabigp #verstappen #bortoleto #esportesnatela"
+   }
+  ],
+  "lancamentosdegames": [
+   {
+    "tipo": "duelo",
+    "sufixo": "duelo",
+    "quando": "2026-12-07T20:00:00-03:00",
+    "pilula": "DUELO",
+    "chamada": "VOCÊ ESCOLHE",
+    "pergunta": "PC ou console?",
+    "a": {
+     "nome": "PC",
+     "detalhe": "Teclado, mouse e mods"
+    },
+    "b": {
+     "nome": "Console",
+     "detalhe": "Sofá, TV e controle"
+    },
+    "fonte": "Responda nos comentários",
+    "cta": "Comente A ou B",
+    "alt": "Duelo: você prefere jogar no PC ou no console? A: PC, com teclado, mouse e mods. B: console, no sofá, com TV e controle",
+    "legenda": "🎮 PC ou console: onde você prefere jogar?\n\n🅰️ PC\n🅱️ Console\n\n💬 Comente A ou B: amanhã sai o resultado\nSiga @lancamentosdegames para os lançamentos e os jogos grátis.\n\n#games #gamer #pcgamer #videogame #lancamentosdegames"
+   }
+  ],
+  "tudooqueestreia": [
+   {
+    "tipo": "destaque",
+    "sufixo": "hoje",
+    "quando": "2026-12-07T12:00:00-03:00",
+    "foto": "grupo:estreia",
+    "pilula": "SEG 07/12",
+    "chamada": "ESTREIA HOJE",
+    "grande": "HOJE",
+    "titulo": "The Chosen · 6ª temporada",
+    "caixas": [
+     [
+      "📺 Onde",
+      "Netflix"
+     ],
+     [
+      "🕐 Horário",
+      "a confirmar"
+     ]
+    ],
+    "nota": "A série sobre a vida de Jesus, pelo olhar de quem andava com ele",
+    "fonte": "Conferido em 07/12 à 1h · Omelete, Critical Hits",
+    "cta": "Mande para quem acompanha a série",
+    "alt": "Estreia hoje, segunda-feira, 07/12: The Chosen, 6ª temporada, na Netflix. Horário de liberação a confirmar",
+    "legenda": "✝️ A 6ª temporada de The Chosen chega hoje à Netflix!\n\n📺 Netflix · seg 07/12\n🕐 Horário de liberação: a confirmar\n🎬 A série conta a vida de Jesus pelo olhar de quem andava com ele\n\n📌 Salve para não esquecer\n📤 Mande para quem acompanha a série com você\n\nVai maratonar hoje? Sim ou não 👇\nSiga @tudooqueestreia para saber tudo o que estreia.\n\nFontes: Omelete e Critical Hits.\n\n#thechosen #netflix #estreia #series #tudooqueestreia"
+   }
+  ],
+  "showsconfirmados": [
+   {
+    "tipo": "destaque",
+    "sufixo": "pre-venda",
+    "quando": "2026-12-07T08:00:00-03:00",
+    "foto": "grupo:shows",
+    "pilula": "SEG 07/12",
+    "chamada": "VENDA GERAL HOJE",
+    "grande": "12h",
+    "titulo": "Entretempos",
+    "caixas": [
+     [
+      "🎟️ Pré-venda",
+      "03 a 05/12 · clientes Sicoob (encerrada)"
+     ],
+     [
+      "🎟️ Venda geral",
+      "Hoje, seg 07/12, às 12h · aberta a todos"
+     ],
+     [
+      "📍 Cidades",
+      "São Paulo, Belém e Brasília"
+     ]
+    ],
+    "nota": "Só compre no site oficial: Q2 Ingressos",
+    "fonte": "Conferido em 07/12 à 1h · Clube FM, Billboard Brasil, Live Hoje",
+    "cta": "Mande para quem vai com você",
+    "alt": "Venda geral hoje: Entretempos, a turnê de Chitãozinho & Xororó e Jorge & Mateus. A pré-venda para clientes Sicoob foi de 03 a 05/12 e já acabou. A venda geral abre hoje, segunda-feira, 07/12, às 12h, na Q2 Ingressos, para os shows de São Paulo, Belém e Brasília",
+    "legenda": "🤠 Hoje às 12h abre a venda geral do Entretempos, a turnê de Chitãozinho & Xororó e Jorge & Mateus!\n\n🎟️ Pré-venda: 03 a 05/12 · clientes Sicoob (já encerrada)\n🎟️ Venda geral: hoje, seg 07/12, às 12h · aberta a todos · Q2 Ingressos\n📍 Cidades: São Paulo (20/03/2027, Nubank Parque), Belém (09/04/2027) e Brasília (01/05/2027)\n\n🗓️ As outras cidades abrem nos próximos dias, sempre às 12h: amanhã é a vez de Uberlândia, Cuiabá e Goiânia\n⚠️ Cuidado com golpe: só o link oficial\n\n📌 Salve para não perder a hora\n📤 Mande para quem vai com você\n\nVai tentar? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Clube FM, Billboard Brasil e Live Hoje.\n\n#entretempos #jorgeemateus #chitaozinhoexororo #ingressos #showsconfirmados"
+   },
+   {
+    "tipo": "agenda",
+    "sufixo": "venda-amanha",
+    "quando": "2026-12-07T19:00:00-03:00",
+    "pilula": "TER 08/12",
+    "chamada": "VENDAS DE AMANHÃ",
+    "titulo": "Alarme ligado",
+    "itens": [
+     {
+      "data": "08/12",
+      "sub": "TER · 10h",
+      "titulo": "Sandy & Junior",
+      "detalhe": "Pré-venda Elo · 10h · Ticketmaster · shows extras"
+     },
+     {
+      "data": "08/12",
+      "sub": "TER · 12h",
+      "titulo": "Entretempos",
+      "detalhe": "Venda geral · 12h · Q2 Ingressos · Uberlândia, Cuiabá e Goiânia"
+     },
+     {
+      "data": "08/12",
+      "sub": "TER · 12h",
+      "titulo": "Andrea Bocelli",
+      "detalhe": "Pré-venda do fã-clube · 12h · Fever"
+     }
+    ],
+    "fonte": "Conferido em 07/12 à 1h · SBT News, CNN Brasil, Live Hoje, Diário do Nordeste",
+    "cta": "Salve e compartilhe",
+    "alt": "Vendas de amanhã, terça-feira, 08/12: Sandy & Junior, pré-venda para clientes Elo às 10h na Ticketmaster, para os shows extras; Entretempos, venda geral às 12h na Q2 Ingressos, para Uberlândia, Cuiabá e Goiânia; Andrea Bocelli, pré-venda para o fã-clube às 12h na Fever",
+    "legenda": "⏰ Amanhã tem 3 vendas: Sandy & Junior às 10h, Entretempos e Andrea Bocelli às 12h\n\n💛 Sandy & Junior · shows extras em SP (Nubank Parque em julho e MorumBIS em setembro e outubro de 2027)\n🎟️ Pré-venda: ter 08/12, às 10h · clientes Elo · Ticketmaster\n🎟️ Venda geral: qua 09/12, às 10h\n📍 Cidades: São Paulo\n\n🤠 Entretempos (Chitãozinho & Xororó e Jorge & Mateus)\n🎟️ Pré-venda: já encerrada (clientes Sicoob)\n🎟️ Venda geral: ter 08/12, às 12h · Q2 Ingressos\n📍 Cidades: Uberlândia, Cuiabá e Goiânia\n\n🎻 Andrea Bocelli\n🎟️ Pré-venda: ter 08/12, às 12h · fã-clube e seguidores oficiais · Fever (qui 10/12: lista de espera)\n🎟️ Venda geral: ter 15/12\n📍 Cidades: Fortaleza, Recife, Curitiba e São Paulo (novembro de 2027)\n\n🔔 Salve este post e deixe a conta da tiqueteira pronta (login e cartão cadastrados)\n⚠️ Cuidado com golpe: só o link oficial\n\n📤 Mande para quem vai com você\n\nQual você vai tentar? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: SBT News, CNN Brasil, Live Hoje, Diário do Nordeste e O Povo.\n\n#ingressos #sandyejunior #entretempos #andreabocelli #showsconfirmados"
+   }
+  ]
+ }
+}
