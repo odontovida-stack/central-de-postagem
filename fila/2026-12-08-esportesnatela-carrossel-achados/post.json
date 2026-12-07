@@ -1,0 +1,44 @@
+{
+  "conta": "esportesnatela",
+  "tipo": "carrossel",
+  "redes": [
+    "instagram",
+    "facebook"
+  ],
+  "quando": "2026-12-08T12:20:00-03:00",
+  "status": "aprovado",
+  "midias": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "textos_alternativos": [
+    "Capa: 4 achados para o Mundial de vôlei. Links na bio ou comente LINK",
+    "Os achados: Bola Mikasa V200W, a bola oficial da FIVB; Joelheira Mizuno: protege o joelho na defesa; Tênis Mizuno Wave: amortece o salto e firma a quadra; Fone JBL Endurance: firme na orelha e resiste ao suor",
+    "Como pegar o link: comente LINK que a gente manda no direct, ou toque no link da bio. Como Associado da Amazon, ganho com compras qualificadas.",
+    "Siga @esportesnatela e ative as notificações para não perder os próximos posts"
+  ],
+  "legenda": "🏐 O Mundial de Clubes de vôlei começa hoje em São Paulo: 4 achados para quem também joga.\n\n🏐 Bola de vôlei Mikasa\n🦵 Joelheira de vôlei Mizuno\n👟 Tênis de vôlei Mizuno\n🎧 Fone esportivo JBL\n\n🔗 Comente LINK que a gente te manda no direct (ou toque no link da bio)\nComo Associado da Amazon, ganho com compras qualificadas.\n\nSiga @esportesnatela para os achados toda semana.\n\n#volei #mundialdeclubes #osasco #esportes #achadosamazon\n\n📷 Foto: Offonvictory · CC BY-SA 4.0, Wikimedia Commons",
+  "links": [
+    {
+      "titulo": "Bola de vôlei Mikasa",
+      "url": "https://www.amazon.com.br/s?k=bola+volei+mikasa+v200w&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Joelheira de vôlei Mizuno",
+      "url": "https://www.amazon.com.br/s?k=joelheira+volei+mizuno&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Tênis de vôlei Mizuno",
+      "url": "https://www.amazon.com.br/s?k=tenis+volei+mizuno+wave+lightning&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Fone esportivo JBL",
+      "url": "https://www.amazon.com.br/s?k=fone+jbl+endurance+peak+3&tag=llshop0d-20"
+    }
+  ],
+  "fotos": [
+    "quadra-volei"
+  ]
+}

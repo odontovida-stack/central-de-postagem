@@ -1,0 +1,45 @@
+{
+  "conta": "tudooqueestreia",
+  "tipo": "carrossel",
+  "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+  ],
+  "quando": "2026-12-08T12:25:00-03:00",
+  "status": "aprovado",
+  "midias": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "textos_alternativos": [
+    "Capa: 4 achados para maratonar em dezembro. Links na bio ou comente LINK",
+    "Os achados: O livro que vira série na HBO Max no dia 25; Fire TV Stick 4K: Disney+ e HBO Max em qualquer TV; Echo Dot: peça para a Alexa pausar e aumentar o som; Manta de microfibra, para a maratona no sofá",
+    "Como pegar o link: comente LINK que a gente manda no direct, ou toque no link da bio. Como Associado da Amazon, ganho com compras qualificadas.",
+    "Siga @tudooqueestreia e ative as notificações para não perder os próximos posts"
+  ],
+  "legenda": "🍿 Only Murders voltou hoje e Harry Potter vira série no Natal: 4 achados para maratonar em casa.\n\n📖 Livro Harry Potter e a Pedra Filosofal\n📺 Fire TV Stick 4K\n🔊 Echo Dot\n🛋️ Manta de microfibra para sofá\n\n🔗 Comente LINK que a gente te manda no direct (ou toque no link da bio)\nComo Associado da Amazon, ganho com compras qualificadas.\n\nSiga @tudooqueestreia para os achados toda semana.\n\n#onlymurdersinthebuilding #harrypotter #maratona #series #achadosamazon\n\n📷 Foto: Wolfmann · CC BY-SA 4.0, Wikimedia Commons",
+  "links": [
+    {
+      "titulo": "Livro Harry Potter e a Pedra Filosofal",
+      "url": "https://www.amazon.com.br/s?k=harry+potter+e+a+pedra+filosofal+livro+rocco&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Fire TV Stick 4K",
+      "url": "https://www.amazon.com.br/s?k=fire+tv+stick+4k&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Echo Dot",
+      "url": "https://www.amazon.com.br/s?k=echo+dot+5+geracao&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Manta de microfibra para sofá",
+      "url": "https://www.amazon.com.br/s?k=manta+microfibra+sofa+casal&tag=llshop0d-20"
+    }
+  ],
+  "fotos": [
+    "cinema-sala"
+  ]
+}
