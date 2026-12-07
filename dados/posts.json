@@ -1,4 +1,534 @@
 {
+ "ig:17881773150568008": {
+  "rede": "instagram",
+  "id": "17881773150568008",
+  "conta": "jogosnatela",
+  "pasta": "2026-12-07-jogosnatela-pergunta-enquete",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T23:01:27+00:00",
+  "dia_semana": "Mon",
+  "hora": 20,
+  "idioma": "pt",
+  "assunto": "pergunta-enquete",
+  "titulo": "🏆 Teve título, goleada e jogo de 11 gols: quem foi o melhor time do fim de semana?"
+ },
+ "fb:122139827103362772": {
+  "rede": "facebook",
+  "id": "122139827103362772",
+  "conta": "jogosnatela",
+  "pasta": "2026-12-07-jogosnatela-pergunta-enquete",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T23:01:27+00:00",
+  "dia_semana": "Mon",
+  "hora": 20,
+  "idioma": "pt",
+  "assunto": "pergunta-enquete",
+  "titulo": "🏆 Teve título, goleada e jogo de 11 gols: quem foi o melhor time do fim de semana?"
+ },
+ "ig:18444401113176694": {
+  "rede": "instagram",
+  "id": "18444401113176694",
+  "conta": "lancamentosdegames",
+  "pasta": "2026-12-07-lancamentosdegames-duelo-duelo",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T23:01:27+00:00",
+  "dia_semana": "Mon",
+  "hora": 20,
+  "idioma": "pt",
+  "assunto": "duelo-duelo",
+  "titulo": "🎮 PC ou console: onde você prefere jogar?"
+ },
+ "fb:122128615059368510": {
+  "rede": "facebook",
+  "id": "122128615059368510",
+  "conta": "lancamentosdegames",
+  "pasta": "2026-12-07-lancamentosdegames-duelo-duelo",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T23:01:27+00:00",
+  "dia_semana": "Mon",
+  "hora": 20,
+  "idioma": "pt",
+  "assunto": "duelo-duelo",
+  "titulo": "🎮 PC ou console: onde você prefere jogar?"
+ },
+ "ig:18116544392621295": {
+  "rede": "instagram",
+  "id": "18116544392621295",
+  "conta": "brasil2359",
+  "pasta": "2026-12-07-brasil2359-numero",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T22:01:20+00:00",
+  "dia_semana": "Mon",
+  "hora": 19,
+  "idioma": "pt",
+  "assunto": "numero",
+  "titulo": "Brasil em 1 número: 16,4 milhões."
+ },
+ "fb:122116348629521412": {
+  "rede": "facebook",
+  "id": "122116348629521412",
+  "conta": "brasil2359",
+  "pasta": "2026-12-07-brasil2359-numero",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T22:01:20+00:00",
+  "dia_semana": "Mon",
+  "hora": 19,
+  "idioma": "pt",
+  "assunto": "numero",
+  "titulo": "Brasil em 1 número: 16,4 milhões."
+ },
+ "ig:17948292939370482": {
+  "rede": "instagram",
+  "id": "17948292939370482",
+  "conta": "showsconfirmados",
+  "pasta": "2026-12-07-showsconfirmados-agenda-mes",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T22:01:20+00:00",
+  "dia_semana": "Mon",
+  "hora": 19,
+  "idioma": "pt",
+  "assunto": "agenda-mes",
+  "titulo": "🎤 O dezembro dos shows: Djavan, Slayer, Lionel Richie, Xuxa no Maracanã e Shakira na virada"
+ },
+ "fb:122130542181365966": {
+  "rede": "facebook",
+  "id": "122130542181365966",
+  "conta": "showsconfirmados",
+  "pasta": "2026-12-07-showsconfirmados-agenda-mes",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T22:01:20+00:00",
+  "dia_semana": "Mon",
+  "hora": 19,
+  "idioma": "pt",
+  "assunto": "agenda-mes",
+  "titulo": "🎤 O dezembro dos shows: Djavan, Slayer, Lionel Richie, Xuxa no Maracanã e Shakira na virada"
+ },
+ "ig:18123746410945906": {
+  "rede": "instagram",
+  "id": "18123746410945906",
+  "conta": "showsconfirmados",
+  "pasta": "2026-12-07-showsconfirmados-agenda-venda-amanha",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T22:01:20+00:00",
+  "dia_semana": "Mon",
+  "hora": 19,
+  "idioma": "pt",
+  "assunto": "agenda-venda-amanha",
+  "titulo": "⏰ Amanhã tem 3 vendas: Sandy & Junior às 10h, Entretempos e Andrea Bocelli às 12h"
+ },
+ "fb:122130542295365966": {
+  "rede": "facebook",
+  "id": "122130542295365966",
+  "conta": "showsconfirmados",
+  "pasta": "2026-12-07-showsconfirmados-agenda-venda-amanha",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T22:01:20+00:00",
+  "dia_semana": "Mon",
+  "hora": 19,
+  "idioma": "pt",
+  "assunto": "agenda-venda-amanha",
+  "titulo": "⏰ Amanhã tem 3 vendas: Sandy & Junior às 10h, Entretempos e Andrea Bocelli às 12h"
+ },
+ "ig:17870361006679081": {
+  "rede": "instagram",
+  "id": "17870361006679081",
+  "conta": "brazilonabudget",
+  "pasta": "2026-12-07-brazilonabudget-chapada",
+  "tipo": "carrossel",
+  "publicado_em": "2026-12-07T21:32:42+00:00",
+  "dia_semana": "Mon",
+  "hora": 18,
+  "idioma": "en",
+  "assunto": "chapada",
+  "titulo": "Chapada Diamantina's best waterfall walks cost US$ 0. Here's what the rest costs 💦"
+ },
+ "fb:1539525865901774_122117235735536722": {
+  "rede": "facebook",
+  "id": "1539525865901774_122117235735536722",
+  "conta": "brazilonabudget",
+  "pasta": "2026-12-07-brazilonabudget-chapada",
+  "tipo": "carrossel",
+  "publicado_em": "2026-12-07T21:32:42+00:00",
+  "dia_semana": "Mon",
+  "hora": 18,
+  "idioma": "en",
+  "assunto": "chapada",
+  "titulo": "Chapada Diamantina's best waterfall walks cost US$ 0. Here's what the rest costs 💦"
+ },
+ "ig:18104397809651823": {
+  "rede": "instagram",
+  "id": "18104397809651823",
+  "conta": "esportesnatela",
+  "pasta": "2026-12-07-esportesnatela-agenda-semana",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T15:31:36+00:00",
+  "dia_semana": "Mon",
+  "hora": 12,
+  "idioma": "pt",
+  "assunto": "agenda-semana",
+  "titulo": "🏆 Mundial de vôlei em São Paulo, 2 títulos decididos e 2 brasileiros valendo cinturão: a semana (horário de Brasília)"
+ },
+ "fb:122129288451372104": {
+  "rede": "facebook",
+  "id": "122129288451372104",
+  "conta": "esportesnatela",
+  "pasta": "2026-12-07-esportesnatela-agenda-semana",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T15:31:36+00:00",
+  "dia_semana": "Mon",
+  "hora": 12,
+  "idioma": "pt",
+  "assunto": "agenda-semana",
+  "titulo": "🏆 Mundial de vôlei em São Paulo, 2 títulos decididos e 2 brasileiros valendo cinturão: a semana (horário de Brasília)"
+ },
+ "ig:18395665915236595": {
+  "rede": "instagram",
+  "id": "18395665915236595",
+  "conta": "esportesnatela",
+  "pasta": "2026-12-07-esportesnatela-pergunta-o-que-achou",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T15:03:40+00:00",
+  "dia_semana": "Mon",
+  "hora": 12,
+  "idioma": "pt",
+  "assunto": "pergunta-o-que-achou",
+  "titulo": "🏁 Ultrapassagem na penúltima volta para fechar 2026: o que achou do GP de Abu Dhabi?"
+ },
+ "fb:122129286465372104": {
+  "rede": "facebook",
+  "id": "122129286465372104",
+  "conta": "esportesnatela",
+  "pasta": "2026-12-07-esportesnatela-pergunta-o-que-achou",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T15:03:40+00:00",
+  "dia_semana": "Mon",
+  "hora": 12,
+  "idioma": "pt",
+  "assunto": "pergunta-o-que-achou",
+  "titulo": "🏁 Ultrapassagem na penúltima volta para fechar 2026: o que achou do GP de Abu Dhabi?"
+ },
+ "ig:18120737024109182": {
+  "rede": "instagram",
+  "id": "18120737024109182",
+  "conta": "jogosnatela",
+  "pasta": "2026-12-07-jogosnatela-agenda-semana",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T15:03:40+00:00",
+  "dia_semana": "Mon",
+  "hora": 12,
+  "idioma": "pt",
+  "assunto": "agenda-semana",
+  "titulo": "🌍 Sem Brasileirão, o Palmeiras joga no Catar e a Champions tem 3 jogões: a semana (horário de Brasília)"
+ },
+ "fb:122139767307362772": {
+  "rede": "facebook",
+  "id": "122139767307362772",
+  "conta": "jogosnatela",
+  "pasta": "2026-12-07-jogosnatela-agenda-semana",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T15:03:40+00:00",
+  "dia_semana": "Mon",
+  "hora": 12,
+  "idioma": "pt",
+  "assunto": "agenda-semana",
+  "titulo": "🌍 Sem Brasileirão, o Palmeiras joga no Catar e a Champions tem 3 jogões: a semana (horário de Brasília)"
+ },
+ "ig:18062447762653444": {
+  "rede": "instagram",
+  "id": "18062447762653444",
+  "conta": "showsconfirmados",
+  "pasta": "2026-12-07-showsconfirmados-carrossel-vendas-semana",
+  "tipo": "carrossel",
+  "publicado_em": "2026-12-07T15:03:40+00:00",
+  "dia_semana": "Mon",
+  "hora": 12,
+  "idioma": "pt",
+  "assunto": "carrossel-vendas-semana",
+  "titulo": "🎟️ 9 vendas de ingresso abrem nesta semana (07 a 13/12)"
+ },
+ "fb:1198133490049538_122130504981365966": {
+  "rede": "facebook",
+  "id": "1198133490049538_122130504981365966",
+  "conta": "showsconfirmados",
+  "pasta": "2026-12-07-showsconfirmados-carrossel-vendas-semana",
+  "tipo": "carrossel",
+  "publicado_em": "2026-12-07T15:03:40+00:00",
+  "dia_semana": "Mon",
+  "hora": 12,
+  "idioma": "pt",
+  "assunto": "carrossel-vendas-semana",
+  "titulo": "🎟️ 9 vendas de ingresso abrem nesta semana (07 a 13/12)"
+ },
+ "ig:17958886887036472": {
+  "rede": "instagram",
+  "id": "17958886887036472",
+  "conta": "tudooqueestreia",
+  "pasta": "2026-12-07-tudooqueestreia-destaque-hoje",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T15:03:40+00:00",
+  "dia_semana": "Mon",
+  "hora": 12,
+  "idioma": "pt",
+  "assunto": "destaque-hoje",
+  "titulo": "✝️ A 6ª temporada de The Chosen chega hoje à Netflix!"
+ },
+ "fb:122145537675378589": {
+  "rede": "facebook",
+  "id": "122145537675378589",
+  "conta": "tudooqueestreia",
+  "pasta": "2026-12-07-tudooqueestreia-destaque-hoje",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T15:03:40+00:00",
+  "dia_semana": "Mon",
+  "hora": 12,
+  "idioma": "pt",
+  "assunto": "destaque-hoje",
+  "titulo": "✝️ A 6ª temporada de The Chosen chega hoje à Netflix!"
+ },
+ "ig:18106727651636687": {
+  "rede": "instagram",
+  "id": "18106727651636687",
+  "conta": "esportesnatela",
+  "pasta": "2026-12-07-esportesnatela-agenda-hoje",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T14:04:07+00:00",
+  "dia_semana": "Mon",
+  "hora": 11,
+  "idioma": "pt",
+  "assunto": "agenda-hoje",
+  "titulo": "🏐 Clássico mineiro na Superliga e Cowboys no Monday Night: hoje tem!"
+ },
+ "fb:122129279535372104": {
+  "rede": "facebook",
+  "id": "122129279535372104",
+  "conta": "esportesnatela",
+  "pasta": "2026-12-07-esportesnatela-agenda-hoje",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T14:04:07+00:00",
+  "dia_semana": "Mon",
+  "hora": 11,
+  "idioma": "pt",
+  "assunto": "agenda-hoje",
+  "titulo": "🏐 Clássico mineiro na Superliga e Cowboys no Monday Night: hoje tem!"
+ },
+ "ig:18135818767832151": {
+  "rede": "instagram",
+  "id": "18135818767832151",
+  "conta": "lancamentosdegames",
+  "pasta": "2026-12-07-lancamentosdegames-agenda-semana",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T12:04:23+00:00",
+  "dia_semana": "Mon",
+  "hora": 9,
+  "idioma": "pt",
+  "assunto": "agenda-semana",
+  "titulo": "🎮 5 lançamentos e 1 deles é de graça: a semana dos games (07 a 13/12)"
+ },
+ "fb:122128561305368510": {
+  "rede": "facebook",
+  "id": "122128561305368510",
+  "conta": "lancamentosdegames",
+  "pasta": "2026-12-07-lancamentosdegames-agenda-semana",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T12:04:23+00:00",
+  "dia_semana": "Mon",
+  "hora": 9,
+  "idioma": "pt",
+  "assunto": "agenda-semana",
+  "titulo": "🎮 5 lançamentos e 1 deles é de graça: a semana dos games (07 a 13/12)"
+ },
+ "yo:Q8qccSjNSAU": {
+  "rede": "youtube",
+  "id": "Q8qccSjNSAU",
+  "conta": "The American File",
+  "tipo": "video",
+  "publicado_em": "2026-12-07T12:00:00+00:00",
+  "dia_semana": "Mon",
+  "hora": null,
+  "titulo": "Tariffs once paid for 90% of the U.S. government. Today: about 3%. #shorts",
+  "idioma": "en",
+  "ultimo": {
+   "visualizacoes": 4,
+   "curtidas": 1,
+   "comentarios": 0,
+   "em": "2026-12-07T23:06:35+00:00"
+  }
+ },
+ "ig:18121645414812956": {
+  "rede": "instagram",
+  "id": "18121645414812956",
+  "conta": "jogosnatela",
+  "pasta": "2026-12-07-jogosnatela-destaque-jogo-do-dia",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T11:24:49+00:00",
+  "dia_semana": "Mon",
+  "hora": 8,
+  "idioma": "pt",
+  "assunto": "destaque-jogo-do-dia",
+  "titulo": "🇧🇷 Hoje às 11h tem Seleção: Itália x Brasil vale vaga na semifinal da Copa do Mundo Sub-17!"
+ },
+ "fb:122139739047362772": {
+  "rede": "facebook",
+  "id": "122139739047362772",
+  "conta": "jogosnatela",
+  "pasta": "2026-12-07-jogosnatela-destaque-jogo-do-dia",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T11:24:49+00:00",
+  "dia_semana": "Mon",
+  "hora": 8,
+  "idioma": "pt",
+  "assunto": "destaque-jogo-do-dia",
+  "titulo": "🇧🇷 Hoje às 11h tem Seleção: Itália x Brasil vale vaga na semifinal da Copa do Mundo Sub-17!"
+ },
+ "ig:17906659656376053": {
+  "rede": "instagram",
+  "id": "17906659656376053",
+  "conta": "jogosnatela",
+  "pasta": "2026-12-07-jogosnatela-carrossel-campeao",
+  "tipo": "carrossel",
+  "publicado_em": "2026-12-07T11:01:30+00:00",
+  "dia_semana": "Mon",
+  "hora": 8,
+  "idioma": "pt",
+  "assunto": "carrossel-campeao",
+  "titulo": "🏆 O PALMEIRAS É CAMPEÃO DA COPA DO BRASIL!",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-12-07T23:04:52+00:00"
+  }
+ },
+ "fb:1142393848963140_122139736179362772": {
+  "rede": "facebook",
+  "id": "1142393848963140_122139736179362772",
+  "conta": "jogosnatela",
+  "pasta": "2026-12-07-jogosnatela-carrossel-campeao",
+  "tipo": "carrossel",
+  "publicado_em": "2026-12-07T11:01:30+00:00",
+  "dia_semana": "Mon",
+  "hora": 8,
+  "idioma": "pt",
+  "assunto": "carrossel-campeao",
+  "titulo": "🏆 O PALMEIRAS É CAMPEÃO DA COPA DO BRASIL!"
+ },
+ "ig:18173177791467557": {
+  "rede": "instagram",
+  "id": "18173177791467557",
+  "conta": "showsconfirmados",
+  "pasta": "2026-12-07-showsconfirmados-destaque-pre-venda",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T11:01:30+00:00",
+  "dia_semana": "Mon",
+  "hora": 8,
+  "idioma": "pt",
+  "assunto": "destaque-pre-venda",
+  "titulo": "🤠 Hoje às 12h abre a venda geral do Entretempos, a turnê de Chitãozinho & Xororó e Jorge & Mateus!",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-12-07T23:04:52+00:00"
+  }
+ },
+ "fb:122130482613365966": {
+  "rede": "facebook",
+  "id": "122130482613365966",
+  "conta": "showsconfirmados",
+  "pasta": "2026-12-07-showsconfirmados-destaque-pre-venda",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-07T11:01:30+00:00",
+  "dia_semana": "Mon",
+  "hora": 8,
+  "idioma": "pt",
+  "assunto": "destaque-pre-venda",
+  "titulo": "🤠 Hoje às 12h abre a venda geral do Entretempos, a turnê de Chitãozinho & Xororó e Jorge & Mateus!",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-12-07T23:05:11+00:00"
+  }
+ },
+ "ig:18390992722227611": {
+  "rede": "instagram",
+  "id": "18390992722227611",
+  "conta": "jogosnatela",
+  "pasta": "2026-12-07-jogosnatela-carrossel-hoje",
+  "tipo": "carrossel",
+  "publicado_em": "2026-12-07T10:33:23+00:00",
+  "dia_semana": "Mon",
+  "hora": 7,
+  "idioma": "pt",
+  "assunto": "carrossel-hoje",
+  "titulo": "🏆 Palmeiras penta da Copa do Brasil e 11 gols em Madri: que domingo!",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-12-07T23:04:52+00:00"
+  }
+ },
+ "fb:1142393848963140_122139732465362772": {
+  "rede": "facebook",
+  "id": "1142393848963140_122139732465362772",
+  "conta": "jogosnatela",
+  "pasta": "2026-12-07-jogosnatela-carrossel-hoje",
+  "tipo": "carrossel",
+  "publicado_em": "2026-12-07T10:33:23+00:00",
+  "dia_semana": "Mon",
+  "hora": 7,
+  "idioma": "pt",
+  "assunto": "carrossel-hoje",
+  "titulo": "🏆 Palmeiras penta da Copa do Brasil e 11 gols em Madri: que domingo!"
+ },
+ "ig:18157822297491869": {
+  "rede": "instagram",
+  "id": "18157822297491869",
+  "conta": "esportesnatela",
+  "pasta": "2026-12-07-esportesnatela-carrossel-agenda-completa",
+  "tipo": "carrossel",
+  "publicado_em": "2026-12-07T10:04:36+00:00",
+  "dia_semana": "Mon",
+  "hora": 7,
+  "idioma": "pt",
+  "assunto": "carrossel-agenda-completa",
+  "titulo": "📺 Agenda esportiva de segunda-feira, 07/12 (horário de Brasília)",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-12-07T23:04:53+00:00"
+  }
+ },
+ "fb:1208306652358113_122129256417372104": {
+  "rede": "facebook",
+  "id": "1208306652358113_122129256417372104",
+  "conta": "esportesnatela",
+  "pasta": "2026-12-07-esportesnatela-carrossel-agenda-completa",
+  "tipo": "carrossel",
+  "publicado_em": "2026-12-07T10:04:36+00:00",
+  "dia_semana": "Mon",
+  "hora": 7,
+  "idioma": "pt",
+  "assunto": "carrossel-agenda-completa",
+  "titulo": "📺 Agenda esportiva de segunda-feira, 07/12 (horário de Brasília)"
+ },
  "ig:18131127506488021": {
   "rede": "instagram",
   "id": "18131127506488021",
@@ -10,7 +540,29 @@
   "hora": 20,
   "idioma": "pt",
   "assunto": "pergunta-enquete",
-  "titulo": "🎁 Três lojas, três jogos de graça: qual vale o seu tempo?"
+  "titulo": "🎁 Três lojas, três jogos de graça: qual vale o seu tempo?",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-12-07T23:04:53+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:04:53+00:00"
+   }
+  }
  },
  "fb:122128509363368510": {
   "rede": "facebook",
@@ -23,7 +575,19 @@
   "hora": 20,
   "idioma": "pt",
   "assunto": "pergunta-enquete",
-  "titulo": "🎁 Três lojas, três jogos de graça: qual vale o seu tempo?"
+  "titulo": "🎁 Três lojas, três jogos de graça: qual vale o seu tempo?",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-12-07T23:05:14+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:14+00:00"
+   }
+  }
  },
  "ig:18343769377279834": {
   "rede": "instagram",
@@ -36,7 +600,29 @@
   "hora": 20,
   "idioma": "pt",
   "assunto": "pergunta-o-que-achou",
-  "titulo": "💌 Orgulho e Preconceito ganhou série nova na Netflix: já maratonou? O que achou?"
+  "titulo": "💌 Orgulho e Preconceito ganhou série nova na Netflix: já maratonou? O que achou?",
+  "ultimo": {
+   "alcance": 1,
+   "visualizacoes": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-12-07T23:04:53+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 1,
+    "visualizacoes": 2,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:04:53+00:00"
+   }
+  }
  },
  "fb:122145433437378589": {
   "rede": "facebook",
@@ -49,7 +635,19 @@
   "hora": 20,
   "idioma": "pt",
   "assunto": "pergunta-o-que-achou",
-  "titulo": "💌 Orgulho e Preconceito ganhou série nova na Netflix: já maratonou? O que achou?"
+  "titulo": "💌 Orgulho e Preconceito ganhou série nova na Netflix: já maratonou? O que achou?",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-12-07T23:05:15+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:15+00:00"
+   }
+  }
  },
  "ig:18037110345065813": {
   "rede": "instagram",
@@ -62,7 +660,29 @@
   "hora": 19,
   "idioma": "pt",
   "assunto": "resumo",
-  "titulo": "A hora do Brasil nesta semana (30/11 a 06/12): 23:50:55, 25 segundos para a frente."
+  "titulo": "A hora do Brasil nesta semana (30/11 a 06/12): 23:50:55, 25 segundos para a frente.",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-12-07T23:04:54+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:04:54+00:00"
+   }
+  }
  },
  "fb:1340041825868177_122116178139521412": {
   "rede": "facebook",
@@ -88,7 +708,29 @@
   "hora": 19,
   "idioma": "pt",
   "assunto": "destaque-venda-amanha",
-  "titulo": "⏰ Amanhã às 12h: abre a venda geral do Entretempos, a turnê de Chitãozinho & Xororó e Jorge & Mateus"
+  "titulo": "⏰ Amanhã às 12h: abre a venda geral do Entretempos, a turnê de Chitãozinho & Xororó e Jorge & Mateus",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-12-07T23:04:54+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:04:54+00:00"
+   }
+  }
  },
  "fb:122130429339365966": {
   "rede": "facebook",
@@ -101,7 +743,19 @@
   "hora": 19,
   "idioma": "pt",
   "assunto": "destaque-venda-amanha",
-  "titulo": "⏰ Amanhã às 12h: abre a venda geral do Entretempos, a turnê de Chitãozinho & Xororó e Jorge & Mateus"
+  "titulo": "⏰ Amanhã às 12h: abre a venda geral do Entretempos, a turnê de Chitãozinho & Xororó e Jorge & Mateus",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-12-07T23:05:17+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:17+00:00"
+   }
+  }
  },
  "ig:17880071910636221": {
   "rede": "instagram",
@@ -123,7 +777,19 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-07T09:43:08+00:00"
+   "em": "2026-12-07T23:04:54+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:04:54+00:00"
+   }
   }
  },
  "fb:1539525865901774_122116981947536722": {
@@ -159,7 +825,19 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-07T09:43:08+00:00"
+   "em": "2026-12-07T23:04:55+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:04:55+00:00"
+   }
   }
  },
  "fb:122139627297362772": {
@@ -177,7 +855,14 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:43:18+00:00"
+   "em": "2026-12-07T23:05:19+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:19+00:00"
+   }
   }
  },
  "ig:18162854536519631": {
@@ -200,7 +885,19 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-07T09:43:09+00:00"
+   "em": "2026-12-07T23:04:55+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:04:55+00:00"
+   }
   }
  },
  "fb:122139612789362772": {
@@ -218,7 +915,14 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:43:18+00:00"
+   "em": "2026-12-07T23:05:19+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:19+00:00"
+   }
   }
  },
  "ig:18444300916181793": {
@@ -241,7 +945,19 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-07T09:43:09+00:00"
+   "em": "2026-12-07T23:04:56+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:04:56+00:00"
+   }
   }
  },
  "fb:122130397209365966": {
@@ -259,7 +975,14 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:43:20+00:00"
+   "em": "2026-12-07T23:05:19+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:19+00:00"
+   }
   }
  },
  "ig:18184459414443036": {
@@ -282,7 +1005,19 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-07T09:43:09+00:00"
+   "em": "2026-12-07T23:04:56+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:04:56+00:00"
+   }
   }
  },
  "fb:122130390969365966": {
@@ -300,7 +1035,14 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:43:20+00:00"
+   "em": "2026-12-07T23:05:20+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:20+00:00"
+   }
   }
  },
  "ig:17994502674115331": {
@@ -323,7 +1065,19 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-07T09:43:09+00:00"
+   "em": "2026-12-07T23:04:56+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:04:56+00:00"
+   }
   }
  },
  "fb:122129109573372104": {
@@ -341,7 +1095,14 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:43:21+00:00"
+   "em": "2026-12-07T23:05:20+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:20+00:00"
+   }
   }
  },
  "ig:18001232247048377": {
@@ -364,7 +1125,19 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-07T09:43:10+00:00"
+   "em": "2026-12-07T23:04:57+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:04:57+00:00"
+   }
   }
  },
  "fb:122129104767372104": {
@@ -382,7 +1155,14 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:43:21+00:00"
+   "em": "2026-12-07T23:05:21+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:21+00:00"
+   }
   }
  },
  "ig:17919110754514005": {
@@ -405,7 +1185,19 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-07T09:43:10+00:00"
+   "em": "2026-12-07T23:04:57+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:04:57+00:00"
+   }
   }
  },
  "fb:1142393848963140_122139567027362772": {
@@ -441,7 +1233,19 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-07T09:43:10+00:00"
+   "em": "2026-12-07T23:04:58+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:04:58+00:00"
+   }
   }
  },
  "fb:1208306652358113_122129097351372104": {
@@ -1101,7 +1905,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-06T09:43:38+00:00"
+   "em": "2026-12-07T23:04:58+00:00"
   },
   "fotos": {
    "d1": {
@@ -1113,6 +1917,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-06T09:43:38+00:00"
+   },
+   "d3": {
+    "alcance": 1,
+    "visualizacoes": 6,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:04:58+00:00"
    }
   }
  },
@@ -1131,13 +1945,18 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-06T09:43:54+00:00"
+   "em": "2026-12-07T23:05:24+00:00"
   },
   "fotos": {
    "d1": {
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-06T09:43:54+00:00"
+   },
+   "d3": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:24+00:00"
    }
   }
  },
@@ -1161,7 +1980,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-06T09:43:39+00:00"
+   "em": "2026-12-07T23:04:58+00:00"
   },
   "fotos": {
    "d1": {
@@ -1173,6 +1992,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-06T09:43:39+00:00"
+   },
+   "d3": {
+    "alcance": 1,
+    "visualizacoes": 3,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:04:58+00:00"
    }
   }
  },
@@ -1191,13 +2020,18 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-06T09:43:54+00:00"
+   "em": "2026-12-07T23:05:25+00:00"
   },
   "fotos": {
    "d1": {
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-06T09:43:54+00:00"
+   },
+   "d3": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:25+00:00"
    }
   }
  },
@@ -1221,7 +2055,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-06T09:43:39+00:00"
+   "em": "2026-12-07T23:04:59+00:00"
   },
   "fotos": {
    "d1": {
@@ -1233,6 +2067,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-06T09:43:39+00:00"
+   },
+   "d3": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:04:59+00:00"
    }
   }
  },
@@ -1251,13 +2095,18 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-06T09:43:55+00:00"
+   "em": "2026-12-07T23:05:25+00:00"
   },
   "fotos": {
    "d1": {
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-06T09:43:55+00:00"
+   },
+   "d3": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:25+00:00"
    }
   }
  },
@@ -1281,7 +2130,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-06T09:43:39+00:00"
+   "em": "2026-12-07T23:04:59+00:00"
   },
   "fotos": {
    "d1": {
@@ -1293,6 +2142,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-06T09:43:39+00:00"
+   },
+   "d3": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:04:59+00:00"
    }
   }
  },
@@ -1329,7 +2188,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-06T09:43:39+00:00"
+   "em": "2026-12-07T23:04:59+00:00"
   },
   "fotos": {
    "d1": {
@@ -1341,6 +2200,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-06T09:43:39+00:00"
+   },
+   "d3": {
+    "alcance": 1,
+    "visualizacoes": 2,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:04:59+00:00"
    }
   }
  },
@@ -1359,13 +2228,18 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-06T09:43:56+00:00"
+   "em": "2026-12-07T23:05:26+00:00"
   },
   "fotos": {
    "d1": {
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-06T09:43:56+00:00"
+   },
+   "d3": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:26+00:00"
    }
   }
  },
@@ -1390,7 +2264,7 @@
    "salvamentos": 0,
    "interacoes": 0,
    "tempo_medio_ms": 2900,
-   "em": "2026-12-05T18:14:38+00:00"
+   "em": "2026-12-07T23:05:00+00:00"
   },
   "fotos": {
    "d1": {
@@ -1403,6 +2277,17 @@
     "interacoes": 0,
     "tempo_medio_ms": 2900,
     "em": "2026-12-05T18:14:38+00:00"
+   },
+   "d3": {
+    "alcance": 28,
+    "visualizacoes": 33,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "tempo_medio_ms": 2900,
+    "em": "2026-12-07T23:05:00+00:00"
    }
   }
  },
@@ -1421,13 +2306,18 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-05T18:14:55+00:00"
+   "em": "2026-12-07T23:05:27+00:00"
   },
   "fotos": {
    "d1": {
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-05T18:14:55+00:00"
+   },
+   "d3": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:27+00:00"
    }
   }
  },
@@ -1451,7 +2341,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-05T18:14:38+00:00"
+   "em": "2026-12-07T23:05:00+00:00"
   },
   "fotos": {
    "d1": {
@@ -1463,6 +2353,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-05T18:14:38+00:00"
+   },
+   "d3": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:00+00:00"
    }
   }
  },
@@ -1481,13 +2381,18 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-05T18:14:56+00:00"
+   "em": "2026-12-07T23:05:27+00:00"
   },
   "fotos": {
    "d1": {
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-05T18:14:56+00:00"
+   },
+   "d3": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:27+00:00"
    }
   }
  },
@@ -1504,14 +2409,14 @@
   "assunto": "carrossel-estreias-da-semana",
   "titulo": "🎬 18 estreias esta semana (04 a 10/12): 9 filmes e 9 séries",
   "ultimo": {
-   "alcance": 0,
-   "visualizacoes": 0,
+   "alcance": 1,
+   "visualizacoes": 2,
    "curtidas": 0,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-05T18:14:38+00:00"
+   "em": "2026-12-07T23:05:00+00:00"
   },
   "fotos": {
    "d1": {
@@ -1523,6 +2428,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-05T18:14:38+00:00"
+   },
+   "d3": {
+    "alcance": 1,
+    "visualizacoes": 2,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:00+00:00"
    }
   }
  },
@@ -1559,7 +2474,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-05T18:14:39+00:00"
+   "em": "2026-12-07T23:05:01+00:00"
   },
   "fotos": {
    "d1": {
@@ -1571,6 +2486,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-05T18:14:39+00:00"
+   },
+   "d3": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:01+00:00"
    }
   }
  },
@@ -1589,13 +2514,18 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-05T18:14:58+00:00"
+   "em": "2026-12-07T23:05:28+00:00"
   },
   "fotos": {
    "d1": {
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-05T18:14:58+00:00"
+   },
+   "d3": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:28+00:00"
    }
   }
  },
@@ -1619,7 +2549,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-05T18:14:39+00:00"
+   "em": "2026-12-07T23:05:01+00:00"
   },
   "fotos": {
    "d1": {
@@ -1631,6 +2561,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-05T18:14:39+00:00"
+   },
+   "d3": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:01+00:00"
    }
   }
  },
@@ -1649,13 +2589,18 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-05T18:14:58+00:00"
+   "em": "2026-12-07T23:05:29+00:00"
   },
   "fotos": {
    "d1": {
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-05T18:14:58+00:00"
+   },
+   "d3": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:29+00:00"
    }
   }
  },
@@ -1679,7 +2624,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-05T18:14:39+00:00"
+   "em": "2026-12-07T23:05:01+00:00"
   },
   "fotos": {
    "d1": {
@@ -1691,6 +2636,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-05T18:14:39+00:00"
+   },
+   "d3": {
+    "alcance": 1,
+    "visualizacoes": 1,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:01+00:00"
    }
   }
  },
@@ -1709,13 +2664,18 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-05T18:15:00+00:00"
+   "em": "2026-12-07T23:05:29+00:00"
   },
   "fotos": {
    "d1": {
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-05T18:15:00+00:00"
+   },
+   "d3": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:29+00:00"
    }
   }
  },
@@ -1733,7 +2693,7 @@
    "visualizacoes": 3,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d1": {
@@ -1741,6 +2701,12 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-05T18:16:27+00:00"
+   },
+   "d3": {
+    "visualizacoes": 3,
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:06:35+00:00"
    }
   }
  },
@@ -1764,7 +2730,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-05T18:14:40+00:00"
+   "em": "2026-12-07T23:05:02+00:00"
   },
   "fotos": {
    "d1": {
@@ -1776,6 +2742,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-05T18:14:40+00:00"
+   },
+   "d3": {
+    "alcance": 1,
+    "visualizacoes": 1,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:02+00:00"
    }
   }
  },
@@ -1812,7 +2788,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-05T18:14:40+00:00"
+   "em": "2026-12-07T23:05:02+00:00"
   },
   "fotos": {
    "d1": {
@@ -1824,6 +2800,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-05T18:14:40+00:00"
+   },
+   "d3": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:02+00:00"
    }
   }
  },
@@ -1860,7 +2846,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-05T18:14:40+00:00"
+   "em": "2026-12-07T23:05:02+00:00"
   },
   "fotos": {
    "d1": {
@@ -1872,6 +2858,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-05T18:14:40+00:00"
+   },
+   "d3": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:02+00:00"
    }
   }
  },
@@ -2792,7 +3788,7 @@
    "visualizacoes": 56,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d1": {
@@ -3921,7 +4917,7 @@
    "visualizacoes": 22,
    "curtidas": 0,
    "comentarios": 1,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d1": {
@@ -5326,7 +6322,7 @@
    "visualizacoes": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d1": {
@@ -5554,7 +6550,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-04T09:42:59+00:00"
+   "em": "2026-12-07T23:05:03+00:00"
   },
   "fotos": {
    "d1": {
@@ -5576,6 +6572,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-04T09:42:59+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:03+00:00"
    }
   }
  },
@@ -5594,7 +6600,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-04T09:43:29+00:00"
+   "em": "2026-12-07T23:05:45+00:00"
   },
   "fotos": {
    "d1": {
@@ -5606,6 +6612,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-04T09:43:29+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:45+00:00"
    }
   }
  },
@@ -5629,7 +6640,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-04T09:42:59+00:00"
+   "em": "2026-12-07T23:05:03+00:00"
   },
   "fotos": {
    "d1": {
@@ -5651,6 +6662,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-04T09:42:59+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:03+00:00"
    }
   }
  },
@@ -5669,7 +6690,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-04T09:43:30+00:00"
+   "em": "2026-12-07T23:05:46+00:00"
   },
   "fotos": {
    "d1": {
@@ -5681,6 +6702,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-04T09:43:30+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:46+00:00"
    }
   }
  },
@@ -5697,14 +6723,14 @@
   "assunto": "pergunta-o-que-achou",
   "titulo": "🕷️ Homem-Aranha: Um Novo Dia chegou à HBO Max na sexta: já viu? O que achou?",
   "ultimo": {
-   "alcance": 0,
-   "visualizacoes": 0,
+   "alcance": 1,
+   "visualizacoes": 1,
    "curtidas": 0,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-04T09:43:00+00:00"
+   "em": "2026-12-07T23:05:03+00:00"
   },
   "fotos": {
    "d1": {
@@ -5726,6 +6752,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-04T09:43:00+00:00"
+   },
+   "d7": {
+    "alcance": 1,
+    "visualizacoes": 1,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:03+00:00"
    }
   }
  },
@@ -5744,7 +6780,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-04T09:43:30+00:00"
+   "em": "2026-12-07T23:05:46+00:00"
   },
   "fotos": {
    "d1": {
@@ -5756,6 +6792,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-04T09:43:30+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:46+00:00"
    }
   }
  },
@@ -5779,7 +6820,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-04T09:43:00+00:00"
+   "em": "2026-12-07T23:05:04+00:00"
   },
   "fotos": {
    "d1": {
@@ -5801,6 +6842,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-04T09:43:00+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:04+00:00"
    }
   }
  },
@@ -5819,7 +6870,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-04T09:43:30+00:00"
+   "em": "2026-12-07T23:05:46+00:00"
   },
   "fotos": {
    "d1": {
@@ -5831,6 +6882,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-04T09:43:30+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:46+00:00"
    }
   }
  },
@@ -5847,14 +6903,14 @@
   "assunto": "agenda-semana",
   "titulo": "🎤 Semana de Ed Sheeran no estádio, Primavera Sound e mais 3 shows grandes:",
   "ultimo": {
-   "alcance": 0,
-   "visualizacoes": 0,
+   "alcance": 1,
+   "visualizacoes": 1,
    "curtidas": 0,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-04T09:43:01+00:00"
+   "em": "2026-12-07T23:05:04+00:00"
   },
   "fotos": {
    "d1": {
@@ -5876,6 +6932,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-04T09:43:01+00:00"
+   },
+   "d7": {
+    "alcance": 1,
+    "visualizacoes": 1,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:04+00:00"
    }
   }
  },
@@ -5894,7 +6960,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-04T09:43:31+00:00"
+   "em": "2026-12-07T23:05:47+00:00"
   },
   "fotos": {
    "d1": {
@@ -5906,6 +6972,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-04T09:43:31+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:47+00:00"
    }
   }
  },
@@ -5922,14 +6993,14 @@
   "assunto": "destaque-venda-amanha",
   "titulo": "⏰ Amanhã às 10h: abre a pré-venda de Sandy & Junior",
   "ultimo": {
-   "alcance": 0,
-   "visualizacoes": 0,
+   "alcance": 1,
+   "visualizacoes": 1,
    "curtidas": 0,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-04T09:43:01+00:00"
+   "em": "2026-12-07T23:05:04+00:00"
   },
   "fotos": {
    "d1": {
@@ -5951,6 +7022,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-04T09:43:01+00:00"
+   },
+   "d7": {
+    "alcance": 1,
+    "visualizacoes": 1,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:04+00:00"
    }
   }
  },
@@ -5969,7 +7050,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-04T09:43:31+00:00"
+   "em": "2026-12-07T23:05:47+00:00"
   },
   "fotos": {
    "d1": {
@@ -5981,6 +7062,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-04T09:43:31+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:47+00:00"
    }
   }
  },
@@ -6004,7 +7090,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-04T09:43:01+00:00"
+   "em": "2026-12-07T23:05:05+00:00"
   },
   "fotos": {
    "d1": {
@@ -6026,6 +7112,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-04T09:43:01+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:05+00:00"
    }
   }
  },
@@ -6062,7 +7158,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-04T09:43:02+00:00"
+   "em": "2026-12-07T23:05:05+00:00"
   },
   "fotos": {
    "d1": {
@@ -6084,6 +7180,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-04T09:43:02+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:05+00:00"
    }
   }
  },
@@ -6102,7 +7208,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-04T09:43:32+00:00"
+   "em": "2026-12-07T23:05:48+00:00"
   },
   "fotos": {
    "d1": {
@@ -6114,6 +7220,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-04T09:43:32+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:48+00:00"
    }
   }
  },
@@ -6137,7 +7248,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-04T09:43:02+00:00"
+   "em": "2026-12-07T23:05:05+00:00"
   },
   "fotos": {
    "d1": {
@@ -6159,6 +7270,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-04T09:43:02+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:05+00:00"
    }
   }
  },
@@ -6177,7 +7298,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-04T09:43:33+00:00"
+   "em": "2026-12-07T23:05:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -6189,6 +7310,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-04T09:43:33+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:49+00:00"
    }
   }
  },
@@ -6205,14 +7331,14 @@
   "assunto": "agenda-vendas-semana",
   "titulo": "🎟️ 3 vendas de ingresso abrem nesta semana (30/11 a 06/12)",
   "ultimo": {
-   "alcance": 0,
-   "visualizacoes": 0,
+   "alcance": 1,
+   "visualizacoes": 4,
    "curtidas": 0,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-04T09:43:03+00:00"
+   "em": "2026-12-07T23:05:06+00:00"
   },
   "fotos": {
    "d1": {
@@ -6234,6 +7360,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-04T09:43:03+00:00"
+   },
+   "d7": {
+    "alcance": 1,
+    "visualizacoes": 4,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:06+00:00"
    }
   }
  },
@@ -6252,7 +7388,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-04T09:43:33+00:00"
+   "em": "2026-12-07T23:05:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -6264,6 +7400,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-04T09:43:33+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:49+00:00"
    }
   }
  },
@@ -6287,7 +7428,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-04T09:43:03+00:00"
+   "em": "2026-12-07T23:05:06+00:00"
   },
   "fotos": {
    "d1": {
@@ -6309,6 +7450,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-04T09:43:03+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 1,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:06+00:00"
    }
   }
  },
@@ -6327,7 +7478,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-04T09:43:33+00:00"
+   "em": "2026-12-07T23:05:50+00:00"
   },
   "fotos": {
    "d1": {
@@ -6339,6 +7490,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-04T09:43:33+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:50+00:00"
    }
   }
  },
@@ -6362,7 +7518,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-04T09:43:03+00:00"
+   "em": "2026-12-07T23:05:06+00:00"
   },
   "fotos": {
    "d1": {
@@ -6384,6 +7540,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-04T09:43:03+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:06+00:00"
    }
   }
  },
@@ -6420,7 +7586,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-04T09:43:04+00:00"
+   "em": "2026-12-07T23:05:06+00:00"
   },
   "fotos": {
    "d1": {
@@ -6442,6 +7608,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-04T09:43:04+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:06+00:00"
    }
   }
  },
@@ -6478,7 +7654,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-04T09:43:04+00:00"
+   "em": "2026-12-07T23:05:07+00:00"
   },
   "fotos": {
    "d1": {
@@ -6500,6 +7676,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-04T09:43:04+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:07+00:00"
    }
   }
  },
@@ -6518,7 +7704,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-04T09:43:35+00:00"
+   "em": "2026-12-07T23:05:51+00:00"
   },
   "fotos": {
    "d1": {
@@ -6530,6 +7716,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-04T09:43:35+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:05:51+00:00"
    }
   }
  },
@@ -6547,7 +7738,7 @@
    "visualizacoes": 20,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d1": {
@@ -6561,6 +7752,12 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-04T09:44:19+00:00"
+   },
+   "d7": {
+    "visualizacoes": 20,
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-07T23:06:35+00:00"
    }
   }
  },
@@ -6584,7 +7781,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-03T11:48:17+00:00"
+   "em": "2026-12-07T23:05:07+00:00"
   },
   "fotos": {
    "d1": {
@@ -6606,6 +7803,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-03T11:48:17+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:07+00:00"
    }
   }
  },
@@ -6642,7 +7849,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-03T11:48:17+00:00"
+   "em": "2026-12-07T23:05:07+00:00"
   },
   "fotos": {
    "d1": {
@@ -6664,6 +7871,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-03T11:48:17+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:07+00:00"
    }
   }
  },
@@ -6700,7 +7917,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-03T11:48:18+00:00"
+   "em": "2026-12-07T23:05:08+00:00"
   },
   "fotos": {
    "d1": {
@@ -6722,6 +7939,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-03T11:48:18+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-07T23:05:08+00:00"
    }
   }
  },
@@ -9704,7 +10931,7 @@
    "visualizacoes": 48,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d1": {
@@ -9741,7 +10968,7 @@
    "visualizacoes": 34,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d1": {
@@ -9778,7 +11005,7 @@
    "visualizacoes": 773,
    "curtidas": 12,
    "comentarios": 2,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d1": {
@@ -10695,7 +11922,7 @@
    "visualizacoes": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d1": {
@@ -11746,7 +12973,7 @@
    "visualizacoes": 2,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d1": {
@@ -12531,7 +13758,7 @@
    "visualizacoes": 2,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d1": {
@@ -13784,7 +15011,7 @@
    "visualizacoes": 4,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d1": {
@@ -15943,7 +17170,7 @@
    "visualizacoes": 8,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d1": {
@@ -17698,7 +18925,7 @@
    "visualizacoes": 2,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d1": {
@@ -17732,10 +18959,10 @@
   "titulo": "Churchill vs. Halifax: The 3 Days Britain Debated Asking for Hitler's Terms (May 1940)",
   "idioma": "en",
   "ultimo": {
-   "visualizacoes": 52,
+   "visualizacoes": 54,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d1": {
@@ -18948,7 +20175,7 @@
    "visualizacoes": 17,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d1": {
@@ -19684,7 +20911,7 @@
    "visualizacoes": 12,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d3": {
@@ -19715,7 +20942,7 @@
    "visualizacoes": 63,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d3": {
@@ -20673,7 +21900,7 @@
    "visualizacoes": 14,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d3": {
@@ -20704,7 +21931,7 @@
    "visualizacoes": 44,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d3": {
@@ -21226,7 +22453,7 @@
    "visualizacoes": 414,
    "curtidas": 7,
    "comentarios": 2,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d3": {
@@ -21959,7 +23186,7 @@
    "visualizacoes": 39,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d3": {
@@ -22660,7 +23887,7 @@
    "visualizacoes": 16,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d7": {
@@ -23057,7 +24284,7 @@
    "visualizacoes": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d7": {
@@ -23082,7 +24309,7 @@
    "visualizacoes": 4,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d7": {
@@ -23539,7 +24766,7 @@
    "visualizacoes": 74,
    "curtidas": 5,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d7": {
@@ -23564,7 +24791,7 @@
    "visualizacoes": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d7": {
@@ -24201,7 +25428,7 @@
    "visualizacoes": 9,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d7": {
@@ -24226,7 +25453,7 @@
    "visualizacoes": 43,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d7": {
@@ -24995,7 +26222,7 @@
    "visualizacoes": 5,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d7": {
@@ -25020,7 +26247,7 @@
    "visualizacoes": 40,
    "curtidas": 1,
    "comentarios": 1,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d7": {
@@ -26715,7 +27942,7 @@
    "visualizacoes": 298,
    "curtidas": 10,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d7": {
@@ -27702,7 +28929,7 @@
    "visualizacoes": 11,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d7": {
@@ -28279,7 +29506,7 @@
    "visualizacoes": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d7": {
@@ -28592,7 +29819,7 @@
    "visualizacoes": 10,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d7": {
@@ -29181,7 +30408,7 @@
    "visualizacoes": 149,
    "curtidas": 4,
    "comentarios": 0,
-   "em": "2026-12-07T09:44:36+00:00"
+   "em": "2026-12-07T23:06:35+00:00"
   },
   "fotos": {
    "d7": {
