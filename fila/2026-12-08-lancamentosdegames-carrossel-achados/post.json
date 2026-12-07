@@ -1,0 +1,44 @@
+{
+  "conta": "lancamentosdegames",
+  "tipo": "carrossel",
+  "redes": [
+    "instagram",
+    "facebook"
+  ],
+  "quando": "2026-12-08T12:30:00-03:00",
+  "status": "aprovado",
+  "midias": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "textos_alternativos": [
+    "Capa: 4 achados para a semana de Attack on Titan. Links na bio ou comente LINK",
+    "Os achados: Attack on Titan 3, em mídia física para PS5; Controle sem fio Xbox: para Xbox e PC; Headset Logitech G435: sem fio e leve para horas de jogo; Cartão presente Steam: créditos para jogos no PC",
+    "Como pegar o link: comente LINK que a gente manda no direct, ou toque no link da bio. Como Associado da Amazon, ganho com compras qualificadas.",
+    "Siga @lancamentosdegames e ative as notificações para não perder os próximos posts"
+  ],
+  "legenda": "🧱 Attack on Titan 3 sai na quinta e o Game Awards é no mesmo dia: 4 achados para gamer.\n\n🧱 Attack on Titan 3 (PS5)\n🎮 Controle sem fio Xbox\n🎧 Headset Logitech G435\n🎁 Cartão presente Steam\n\n🔗 Comente LINK que a gente te manda no direct (ou toque no link da bio)\nComo Associado da Amazon, ganho com compras qualificadas.\n\nSiga @lancamentosdegames para os achados toda semana.\n\n#games #attackontitan #thegameawards #gamer #achadosamazon\n\n📷 Foto: George Becker · CC0, Wikimedia Commons",
+  "links": [
+    {
+      "titulo": "Attack on Titan 3 (PS5)",
+      "url": "https://www.amazon.com.br/s?k=attack+on+titan+3+ps5&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Controle sem fio Xbox",
+      "url": "https://www.amazon.com.br/s?k=controle+xbox+series+sem+fio&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Headset Logitech G435",
+      "url": "https://www.amazon.com.br/s?k=headset+logitech+g435&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Cartão presente Steam",
+      "url": "https://www.amazon.com.br/s?k=cartao+presente+steam&tag=llshop0d-20"
+    }
+  ],
+  "fotos": [
+    "game-arcade"
+  ]
+}
