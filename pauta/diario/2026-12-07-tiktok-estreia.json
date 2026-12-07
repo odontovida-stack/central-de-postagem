@@ -1,0 +1,80 @@
+{
+  "dia": "07/12/2026",
+  "apurado_em": "2026-12-07",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-top10",
+        "redes": ["tiktok"],
+        "quando": "2026-12-07T19:00:00-03:00",
+        "alt": "Top 10 de séries da Netflix no Brasil na semana de 23 a 29 de novembro: as brasileiras Ilhados com a Sogra e Os 12 Signos de Valentina lideram, com O Corpo, Os Julgamentos de Karen Read e Lupin na lista",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "AS 10 SÉRIES MAIS VISTAS DA SEMANA",
+            "titulo": "Duas brasileiras no topo",
+            "caixas": [
+              ["Nº 1", "Ilhados com a Sogra"],
+              ["Nº 2", "Os 12 Signos de Valentina"]
+            ],
+            "nota": "Ranking oficial da Netflix, semana de 23 a 29/11. Sem spoiler.",
+            "fonte": "Conferido em 07/12 às 10h · Netflix Top 10 (Tudum)",
+            "cta": "Arraste →",
+            "alt": "Capa: top 10 da Netflix no Brasil, as 10 séries mais vistas da semana de 23 a 29/11, com as brasileiras Ilhados com a Sogra em 1º e Os 12 Signos de Valentina em 2º"
+          },
+          {
+            "tipo": "agenda",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "SEMANA DE 23 A 29/11",
+            "titulo": "Do 1º ao 5º",
+            "itens": [
+              {"data": "1º", "sub": "T4", "titulo": "Ilhados com a Sogra", "detalhe": "Reality brasileiro com Fernanda Souza"},
+              {"data": "2º", "sub": "T1", "titulo": "Os 12 Signos de Valentina", "detalhe": "Brasileira: um date com cada signo"},
+              {"data": "3º", "sub": "T1", "titulo": "O Corpo (The Body)", "detalhe": "Terror teen: 3ª semana no top"},
+              {"data": "4º", "sub": "DOC", "titulo": "Os Julgamentos de Karen Read", "detalhe": "Crime real dos EUA em 3 episódios"},
+              {"data": "5º", "sub": "T3", "titulo": "A Imperatriz", "detalhe": "Drama de época: Sissi na corte de Viena"}
+            ],
+            "fonte": "Conferido em 07/12 às 10h · Netflix Top 10 (Tudum), Mix Vale",
+            "cta": "Arraste →",
+            "alt": "Do 1º ao 5º: o reality brasileiro Ilhados com a Sogra temporada 4, a brasileira Os 12 Signos de Valentina, O Corpo, a série documental Os Julgamentos de Karen Read e A Imperatriz temporada 3"
+          },
+          {
+            "tipo": "agenda",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "SEMANA DE 23 A 29/11",
+            "titulo": "Do 6º ao 10º",
+            "itens": [
+              {"data": "6º", "sub": "MINI", "titulo": "A Lei dos Monstros", "detalhe": "Polonesa, baseada em um caso real"},
+              {"data": "7º", "sub": "T1", "titulo": "Pronto-Socorro", "detalhe": "Norueguesa: uma cirurgiã num PS lotado"},
+              {"data": "8º", "sub": "T2", "titulo": "Galinha Pintadinha", "detalhe": "A turminha infantil segue firme no top"},
+              {"data": "9º", "sub": "PARTE 4", "titulo": "Lupin", "detalhe": "6ª semana seguida no top 10"},
+              {"data": "10º", "sub": "T1", "titulo": "Os 12 Jogos de Natal de Salish", "detalhe": "Reality com provas de fim de ano"}
+            ],
+            "fonte": "Conferido em 07/12 às 10h · Netflix Top 10 (Tudum), Mix Vale, What's on Netflix",
+            "cta": "Arraste →",
+            "alt": "Do 6º ao 10º: A Lei dos Monstros, a norueguesa Pronto-Socorro, Galinha Pintadinha temporada 2, Lupin parte 4 e o reality Os 12 Jogos de Natal de Salish"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "RESPONDA",
+            "titulo": "Qual desse top 10 você já viu?",
+            "opcoes": [
+              "Ilhados com a Sogra",
+              "Os 12 Signos de Valentina",
+              "Os Julgamentos de Karen Read",
+              "Nenhuma (conta o que você vê!)"
+            ],
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual desse top 10 você já viu? A) Ilhados com a Sogra, B) Os 12 Signos de Valentina, C) Os Julgamentos de Karen Read, D) Nenhuma"
+          }
+        ],
+        "legenda": "🇧🇷 As 2 séries mais vistas da Netflix no Brasil são brasileiras 👇\n\n🏝️ 1º Ilhados com a Sogra · 4ª temporada do reality\n♈ 2º Os 12 Signos de Valentina · 2ª semana no top\n⚖️ 4º Os Julgamentos de Karen Read · estreou no top\n🎩 Lupin: 6 semanas seguidas no top\n🍿 Ranking oficial da Netflix, semana de 23 a 29/11\n\nQual você já viu? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#series #netflix #top10 #oquever #maratona"
+      }
+    ]
+  }
+}
