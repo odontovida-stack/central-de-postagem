@@ -1159,5 +1159,13 @@
    "#1A2F48"
   ],
   "texto": "#FFFFFF"
+ },
+ "Betis": {
+  "sigla": "BET",
+  "cores": [
+   "#00954C",
+   "#FFFFFF"
+  ],
+  "texto": "#FFFFFF"
  }
 }
