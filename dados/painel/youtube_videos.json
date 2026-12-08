@@ -1,12 +1,22 @@
 {
  "The American File": [
   {
+   "id": "cqRodGf1z7o",
+   "titulo": "Tariffs Once Paid for 90% of the U.S. Government. Here's What Happened.",
+   "publicado": "2026-12-08",
+   "status": "public",
+   "agendado": "",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "id": "Q8qccSjNSAU",
    "titulo": "Tariffs once paid for 90% of the U.S. government. Today: about 3%. #shorts",
    "publicado": "2026-12-07",
    "status": "public",
    "agendado": "",
-   "views": 16,
+   "views": 19,
    "likes": 1,
    "comentarios": 1
   },
@@ -58,16 +68,6 @@
    "agendado": "",
    "views": 56,
    "likes": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "cqRodGf1z7o",
-   "titulo": "Tariffs Once Paid for 90% of the U.S. Government. Here's What Happened.",
-   "publicado": "2026-12-02",
-   "status": "private",
-   "agendado": "2026-12-08T19:00",
-   "views": 0,
-   "likes": 0,
    "comentarios": 0
   },
   {
@@ -358,7 +358,7 @@
    "publicado": "2026-11-19",
    "status": "public",
    "agendado": "",
-   "views": 55,
+   "views": 57,
    "likes": 0,
    "comentarios": 0
   },
