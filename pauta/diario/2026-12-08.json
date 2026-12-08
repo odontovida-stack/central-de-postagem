@@ -1,0 +1,263 @@
+{
+ "dia": "08/12/2026",
+ "apurado_em": "2026-12-08",
+ "contas": {
+  "jogosnatela": [
+   {
+    "tipo": "pergunta",
+    "sufixo": "o-que-achou",
+    "quando": "2026-12-08T12:00:00-03:00",
+    "foto": "estadio-maracana",
+    "pilula": "SUA VEZ",
+    "chamada": "MUNDIAL SUB-17",
+    "titulo": "Brasil fora nos pênaltis: o que achou?",
+    "contexto": "Itália 0 × 0 Brasil e 3 × 2 nos pênaltis, mesmo com 3 defesas de Werneck",
+    "opcoes": [
+     "Faltou gol",
+     "Azar nos pênaltis",
+     "A Itália mereceu",
+     "Não assisti"
+    ],
+    "fonte": "Conferido em 08/12 à 1h · CNN Brasil, Olimpíada Todo Dia",
+    "cta": "Responda A, B, C ou D",
+    "alt": "Pergunta: o Brasil caiu nos pênaltis para a Itália nas quartas do Mundial Sub-17, o que achou? O jogo terminou 0 a 0, e a Itália venceu por 3 a 2 nos pênaltis, mesmo com 3 defesas do goleiro Werneck. A: faltou gol. B: azar nos pênaltis. C: a Itália mereceu. D: não assisti",
+    "legenda": "😤 Werneck pegou 3 pênaltis, e mesmo assim o Brasil caiu: o que achou da eliminação no Mundial Sub-17?\n\n🅰️ Faltou gol\n🅱️ Azar nos pênaltis\n©️ A Itália mereceu\n🇩 Não assisti\n\n⚽ Itália 0 x 0 Brasil nas quartas, em Doha · 3 x 2 para a Itália nos pênaltis\n🧤 Werneck defendeu 3 cobranças, mas o italiano Galliera também pegou 3\n📺 Um pênalti a favor do Brasil, no 2º tempo, foi anulado na revisão de vídeo\n🇮🇹 A Itália pega a França na semifinal, na quinta (10)\n\n📤 Mande para quem acordou cedo para ver\n\nResponda A, B, C ou D 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: CNN Brasil e Olimpíada Todo Dia.\n\n#selecaobrasileira #sub17 #mundialsub17 #brasil #futebol #jogosnatela"
+   },
+   {
+    "tipo": "destaque",
+    "sufixo": "jogo-do-dia",
+    "quando": "2026-12-08T14:00:00-03:00",
+    "foto": "futebol-gramado",
+    "pilula": "TER 08/12",
+    "chamada": "JOGO DO DIA",
+    "grande": "17h",
+    "titulo": "Barcelona x Man. City",
+    "caixas": [
+     [
+      "📺 Onde assistir",
+      "SBT (grátis), TNT e HBO Max"
+     ],
+     [
+      "🏆 Competição",
+      "Champions League · 6ª rodada"
+     ]
+    ],
+    "nota": "Também às 17h: Aston Villa x PSG, Man. United x Leipzig e Bayern x Slavia",
+    "fonte": "Conferido em 08/12 à 1h · ESPN, Antenados na TV, Álvaro Maia",
+    "cta": "Mande para quem vai assistir",
+    "alt": "Jogo do dia: Barcelona x Manchester City, hoje, terça-feira, 08/12, às 17h de Brasília, pela 6ª rodada da Champions League. Onde assistir: SBT, grátis, TNT e HBO Max. Também às 17h: Aston Villa x PSG, Manchester United x RB Leipzig e Bayern x Slavia Praga",
+    "legenda": "🔥 Barcelona x Manchester City hoje às 17h, e de graça na TV aberta!\n\n🏆 Champions League · 6ª rodada\n📺 SBT 🆓, TNT e HBO Max\n⚽ Também às 17h: Aston Villa x PSG (TNT e HBO Max), Manchester United x RB Leipzig (Space e HBO Max) e Bayern x Slavia Praga (HBO Max)\n\n📌 Salve para não perder o horário\n📤 Mande para quem vai assistir com você\n\nBarça ou City: quem leva? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: ESPN, Antenados na TV e Álvaro Maia.\n\n#championsleague #barcelona #mancity #futebol #ondeassistir #jogosnatela"
+   }
+  ],
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-08T11:00:00-03:00",
+    "pilula": "TER 08/12",
+    "chamada": "HOJE TEM · HORÁRIO DE BRASÍLIA",
+    "titulo": "Vôlei e NBA Cup",
+    "itens": [
+     {
+      "data": "08/12",
+      "sub": "TER · 17h00",
+      "titulo": "Sesi Bauru x Al Ahly",
+      "detalhe": "Vôlei · Mundial de Clubes · ge TV · sportv2",
+      "gratis": true
+     },
+     {
+      "data": "08/12",
+      "sub": "TER · 20h30",
+      "titulo": "Osasco x Alianza Lima",
+      "detalhe": "Vôlei · Mundial de Clubes · ge TV · sportv2",
+      "gratis": true
+     },
+     {
+      "data": "08/12",
+      "sub": "TER · 21h00",
+      "titulo": "Hawks x Celtics",
+      "detalhe": "Basquete · NBA Cup · semifinal · Prime Video"
+     },
+     {
+      "data": "08/12",
+      "sub": "TER · 23h30",
+      "titulo": "Grizzlies x Spurs",
+      "detalhe": "Basquete · NBA Cup · semifinal · Prime Video"
+     }
+    ],
+    "fonte": "Conferido em 08/12 à 1h · Antenados na TV, Álvaro Maia, SI",
+    "cta": "Salve e compartilhe",
+    "alt": "Hoje tem, terça-feira, 08/12, horário de Brasília: Sesi Bauru x Al Ahly às 17h e Osasco x Alianza Lima às 20h30, na estreia dos brasileiros no Mundial de Clubes de vôlei feminino, na ge TV (grátis) e no sportv2; e as semifinais da NBA Cup no Prime Video: Hawks x Celtics às 21h e Grizzlies x Spurs às 23h30",
+    "legenda": "🏐 Os brasileiros estreiam no Mundial de vôlei em SP, e a NBA Cup tem semifinal: hoje tem!\n\n🏐 17h00 · Sesi Bauru x Al Ahly · ge TV 🆓 e sportv2\n🏐 20h30 · Osasco x Alianza Lima · ge TV 🆓 e sportv2\n🏀 21h00 · Hawks x Celtics, semifinal da NBA Cup · Prime Video\n🏀 23h30 · Grizzlies x Spurs, semifinal da NBA Cup · Prime Video\n🏆 A final da NBA Cup é na sexta (11), em Indianápolis\n\n📌 Salve para não perder o horário\n📤 Mande para quem assiste com você\n\nVôlei ou NBA: qual você vai ver? 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: Antenados na TV, Álvaro Maia e Sports Illustrated.\n\n#volei #mundialdeclubes #osasco #sesibauru #nba #nbacup #esportesnatela"
+   }
+  ],
+  "tudooqueestreia": [
+   {
+    "tipo": "destaque",
+    "sufixo": "hoje",
+    "quando": "2026-12-08T12:00:00-03:00",
+    "foto": "grupo:estreia",
+    "pilula": "TER 08/12",
+    "chamada": "ESTREIA HOJE",
+    "grande": "HOJE",
+    "titulo": "Only Murders · 6ª temporada",
+    "caixas": [
+     [
+      "📺 Onde",
+      "Disney+"
+     ],
+     [
+      "🕐 Horário",
+      "a confirmar"
+     ]
+    ],
+    "nota": "Agora em Londres · 2 episódios hoje, depois 1 por semana, às terças",
+    "fonte": "Conferido em 08/12 à 1h · Olhar Digital, Omelete",
+    "cta": "Mande para quem acompanha a série",
+    "alt": "Estreia hoje, terça-feira, 08/12: a 6ª temporada de Only Murders in the Building, agora em Londres, no Disney+, com 2 episódios hoje e depois 1 por semana, às terças. Horário de liberação a confirmar",
+    "legenda": "🔎 O trio de Only Murders in the Building vai a Londres: a 6ª temporada estreia hoje no Disney+!\n\n📺 Disney+ · ter 08/12\n🎬 2 episódios hoje, depois 1 por semana, às terças\n🕵️ Charles, Oliver e Mabel investigam um assassinato em Londres\n🕐 Horário de liberação: a confirmar\n\n📌 Salve para não esquecer\n📤 Mande para quem assiste com você\n\nVai ver hoje? Sim ou não 👇\nSiga @tudooqueestreia para saber tudo o que estreia.\n\nFontes: Olhar Digital e Omelete.\n\n#onlymurdersinthebuilding #disneyplus #estreia #series #tudooqueestreia"
+   },
+   {
+    "tipo": "duelo",
+    "sufixo": "duelo",
+    "quando": "2026-12-08T20:00:00-03:00",
+    "pilula": "DUELO",
+    "chamada": "VOCÊ ESCOLHE",
+    "pergunta": "Dublado ou legendado?",
+    "a": {
+     "nome": "Dublado",
+     "detalhe": "Na nossa língua, sem ler nada"
+    },
+    "b": {
+     "nome": "Legendado",
+     "detalhe": "Com a voz original"
+    },
+    "fonte": "Responda nos comentários",
+    "cta": "Comente A ou B",
+    "alt": "Duelo: você prefere ver filmes e séries dublados ou legendados? A: dublado, na nossa língua, sem ler nada. B: legendado, com a voz original",
+    "legenda": "🍿 A briga mais antiga do sofá: você vê dublado ou legendado?\n\n🅰️ Dublado\n🅱️ Legendado\n\n💬 Comente A ou B: amanhã sai o resultado\nSiga @tudooqueestreia para saber tudo o que estreia.\n\n#filmes #series #streaming #dublagem #tudooqueestreia"
+   }
+  ],
+  "showsconfirmados": [
+   {
+    "tipo": "agenda",
+    "sufixo": "pre-venda",
+    "quando": "2026-12-08T08:00:00-03:00",
+    "pilula": "TER 08/12",
+    "chamada": "VENDAS DE HOJE",
+    "titulo": "Alarme ligado",
+    "itens": [
+     {
+      "data": "08/12",
+      "sub": "TER · 10h",
+      "titulo": "Sandy & Junior",
+      "detalhe": "Pré-venda Elo · 10h · Ticketmaster · shows extras"
+     },
+     {
+      "data": "08/12",
+      "sub": "TER · 12h",
+      "titulo": "Entretempos",
+      "detalhe": "Venda geral · 12h · Q2 Ingressos · 3 cidades"
+     },
+     {
+      "data": "08/12",
+      "sub": "TER · 12h",
+      "titulo": "Andrea Bocelli",
+      "detalhe": "Pré-venda do fã-clube · 12h · Fever"
+     },
+     {
+      "data": "08/12",
+      "sub": "TER · 12h",
+      "titulo": "Sideshows do Lollapalooza",
+      "detalhe": "Venda · 12h · Ticketmaster · São Paulo"
+     }
+    ],
+    "fonte": "Conferido em 08/12 à 1h · NSC Total, Folha PE, Q2 Ingressos, Diário do Nordeste, Billboard",
+    "cta": "Salve e compartilhe",
+    "alt": "Vendas de hoje, terça-feira, 08/12: Sandy & Junior, pré-venda para clientes Elo às 10h na Ticketmaster, para os 6 shows extras em São Paulo; Entretempos, venda geral às 12h na Q2 Ingressos, para Uberlândia, Cuiabá e Goiânia; Andrea Bocelli, pré-venda do fã-clube às 12h na Fever; e os sideshows do Lollapalooza em São Paulo, venda às 12h na Ticketmaster",
+    "legenda": "⏰ Hoje tem 4 vendas de ingresso: a primeira abre às 10h\n\n💛 Sandy & Junior · 6 shows extras em SP (Nubank Parque em 29 e 31/07; MorumBIS em 24, 26 e 30/09 e 02/10/2027)\n🎟️ Pré-venda: hoje, ter 08/12, às 10h · cartão Elo · Ticketmaster (bilheteria às 11h)\n🎟️ Venda geral: amanhã, qua 09/12, às 10h\n📍 Cidades: São Paulo\n\n🤠 Entretempos (Chitãozinho & Xororó e Jorge & Mateus)\n🎟️ Pré-venda: encerrada (clientes Sicoob)\n🎟️ Venda geral: hoje, às 12h · Q2 Ingressos\n📍 Cidades: Uberlândia (08/05), Cuiabá (15/05) e Goiânia (03/07/2027)\n\n🎻 Andrea Bocelli\n🎟️ Pré-venda: hoje, às 12h · fã-clube e seguidores oficiais · Fever\n🎟️ Venda geral: ter 15/12\n📍 Cidades: Fortaleza, Recife, Curitiba e São Paulo (novembro de 2027)\n\n🎸 Sideshows do Lollapalooza 2027\n🎟️ Venda: hoje, às 12h · Ticketmaster\n📍 São Paulo: Lola Young, Geese, Angine de Poitrine, Santos Bravos e ADÉLA (17 a 22/03/2027)\n\n⚠️ Cuidado com golpe: só o link oficial\n📌 Salve para não perder a hora\n📤 Mande para quem vai com você\n\nQual você vai tentar? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: NSC Total, Folha de Pernambuco, Q2 Ingressos, Diário do Nordeste e Billboard Brasil.\n\n#ingressos #sandyejunior #entretempos #andreabocelli #lollapalooza #showsconfirmados"
+   },
+   {
+    "tipo": "destaque",
+    "sufixo": "anunciado",
+    "quando": "2026-12-08T10:00:00-03:00",
+    "foto": "grupo:shows",
+    "pilula": "TURNÊ 2027",
+    "chamada": "SHOW ANUNCIADO",
+    "grande": "12/06",
+    "titulo": "Bruno & Marrone",
+    "caixas": [
+     [
+      "📅 Datas",
+      "12/06 a 20/11/2027 · 8 shows"
+     ],
+     [
+      "📍 Cidades",
+      "SP, POA, Curitiba, Recife, BH, Brasília, Rio e Floripa"
+     ],
+     [
+      "🎟️ Vendas",
+      "Pré Itaú hoje, 14h · geral qui 10/12, 14h"
+     ]
+    ],
+    "nota": "Fonte: Billboard Brasil · venda oficial na Eventim",
+    "fonte": "Conferido em 08/12 à 1h · Billboard Brasil",
+    "cta": "Mande para quem vai com você",
+    "alt": "Show anunciado: Bruno & Marrone, turnê Inseparáveis, de 40 anos, em 8 estádios e arenas em 2027, de 12/06 a 20/11: São Paulo, Porto Alegre, Curitiba, Recife, Belo Horizonte, Brasília, Rio de Janeiro e Florianópolis. Pré-venda para clientes Itaú hoje, terça-feira, 08/12, às 14h; venda geral na quinta, 10/12, às 14h, na Eventim",
+    "legenda": "🎤 Bruno & Marrone anunciam a turnê Inseparáveis: 40 anos de dupla e a primeira turnê deles em estádios e arenas!\n\n📅 Datas: 12/06 (São Paulo, Nubank Parque) · 14/08 (Porto Alegre) · 21/08 (Curitiba) · 28/08 (Recife) · 11/09 (BH) · 25/09 (Brasília) · 30/10 (Rio) · 20/11/2027 (Florianópolis)\n📍 Cidades: SP, Porto Alegre, Curitiba, Recife, BH, Brasília, Rio e Florianópolis\n🎟️ Vendas: pré-venda Itaú hoje, ter 08/12, às 14h · venda geral qui 10/12, às 14h · Eventim\n\n🔔 Siga e ative as notificações: a gente avisa na véspera e no dia da venda\n⚠️ Cuidado com golpe: só o link oficial\n\nVai? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFonte: Billboard Brasil.\n\n#brunoemarrone #inseparaveis #sertanejo #ingressos #showsconfirmados"
+   },
+   {
+    "tipo": "agenda",
+    "sufixo": "venda-amanha",
+    "quando": "2026-12-08T19:00:00-03:00",
+    "pilula": "QUA 09/12",
+    "chamada": "VENDAS DE AMANHÃ",
+    "titulo": "Alarme ligado",
+    "itens": [
+     {
+      "data": "09/12",
+      "sub": "QUA · 10h",
+      "titulo": "Sandy & Junior",
+      "detalhe": "Venda geral · 10h · Ticketmaster · shows extras"
+     },
+     {
+      "data": "09/12",
+      "sub": "QUA · 10h",
+      "titulo": "BABYMONSTER",
+      "detalhe": "Pré-venda Weverse · 10h · geral às 15h · Ticketmaster"
+     },
+     {
+      "data": "09/12",
+      "sub": "QUA · 12h",
+      "titulo": "Entretempos",
+      "detalhe": "Venda geral · 12h · Q2 Ingressos · 4 cidades"
+     }
+    ],
+    "fonte": "Conferido em 08/12 à 1h · NSC Total, Billboard Brasil, Q2 Ingressos",
+    "cta": "Salve e compartilhe",
+    "alt": "Vendas de amanhã, quarta-feira, 09/12: Sandy & Junior, venda geral às 10h na Ticketmaster, para os shows extras em São Paulo; BABYMONSTER, pré-venda para assinantes do Weverse às 10h e venda geral às 15h na Ticketmaster; Entretempos, venda geral às 12h na Q2 Ingressos, para Maringá, Porto Alegre, Curitiba e Cariacica",
+    "legenda": "⏰ Amanhã às 10h: abre a venda geral de Sandy & Junior, e tem mais 2 vendas no dia\n\n💛 Sandy & Junior · shows extras em SP (Nubank Parque e MorumBIS, 2027)\n🎟️ Pré-venda: hoje, ter 08/12, às 10h · cartão Elo\n🎟️ Venda geral: qua 09/12, às 10h · Ticketmaster (bilheteria às 11h)\n📍 Cidades: São Paulo\n\n🖤 BABYMONSTER · CHOOM World Tour\n🎟️ Pré-venda: qua 09/12, às 10h · assinantes do Weverse Membership\n🎟️ Venda geral: qua 09/12, às 15h · Ticketmaster\n📍 Cidades: São Paulo (18/03/2027, Suhai Music Hall)\n\n🤠 Entretempos (Chitãozinho & Xororó e Jorge & Mateus)\n🎟️ Pré-venda: encerrada (clientes Sicoob)\n🎟️ Venda geral: qua 09/12, às 12h · Q2 Ingressos\n📍 Cidades: Maringá, Porto Alegre, Curitiba e Cariacica (setembro e outubro de 2027)\n\n🔔 Salve este post e deixe a conta da tiqueteira pronta (login e cartão cadastrados)\n⚠️ Cuidado com golpe: só o link oficial\n\n📤 Mande para quem vai com você\n\nQual você vai tentar? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: NSC Total, Billboard Brasil e Q2 Ingressos.\n\n#ingressos #sandyejunior #babymonster #entretempos #showsconfirmados"
+   },
+   {
+    "tipo": "duelo",
+    "sufixo": "duelo",
+    "quando": "2026-12-08T20:00:00-03:00",
+    "pilula": "DUELO",
+    "chamada": "VOCÊ ESCOLHE",
+    "pergunta": "Sozinho ou com a galera?",
+    "a": {
+     "nome": "Sozinho",
+     "detalhe": "Do seu jeito, sem esperar ninguém"
+    },
+    "b": {
+     "nome": "Com a galera",
+     "detalhe": "Cantar junto com os amigos"
+    },
+    "fonte": "Responda nos comentários",
+    "cta": "Comente A ou B",
+    "alt": "Duelo: você prefere ir a show sozinho ou com a galera? A: sozinho, do seu jeito, sem esperar ninguém. B: com a galera, cantando junto com os amigos",
+    "legenda": "🎤 Ingresso na mão: você vai ao show sozinho ou com a galera?\n\n🅰️ Sozinho\n🅱️ Com a galera\n\n💬 Comente A ou B: amanhã sai o resultado\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\n#shows #musica #ingressos #showaovivo #showsconfirmados"
+   }
+  ]
+ }
+}
