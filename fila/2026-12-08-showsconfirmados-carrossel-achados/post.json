@@ -6,7 +6,7 @@
     "facebook"
   ],
   "quando": "2026-12-08T12:35:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "midias": [
     "01.jpg",
     "02.jpg",
@@ -40,5 +40,10 @@
   ],
   "fotos": [
     "show-plateia"
-  ]
+  ],
+  "publicado_em": "2026-12-08T15:35:13+00:00",
+  "resultado": {
+    "instagram": "18112954058218861",
+    "facebook": "1198133490049538_122130631737365966"
+  }
 }
