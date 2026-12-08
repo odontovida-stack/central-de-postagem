@@ -1,0 +1,101 @@
+{
+  "dia": "08/12/2026",
+  "apurado_em": "2026-12-08",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-vale-a-pena",
+        "redes": [
+          "tiktok"
+        ],
+        "quando": "2026-12-08T19:00:00-03:00",
+        "alt": "Vale a pena? C.B. Strike: The Running Grave, série baseada no 7º livro de Robert Galbraith, pseudônimo de J.K. Rowling, que estreou em 07/12 no HBO Max: do que se trata, o que a crítica diz e para quem é",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "VALE A PENA?",
+            "chamada": "ESTREOU NO HBO MAX · SÉRIE",
+            "titulo": "A série de J.K. Rowling que não é Harry Potter",
+            "caixas": [
+              [
+                "Estreia",
+                "07/12 · 2 episódios"
+              ],
+              [
+                "Final",
+                "14/12 · mais 3"
+              ]
+            ],
+            "nota": "C.B. Strike: The Running Grave. Com Tom Burke e Holliday Grainger. Sem spoiler.",
+            "fonte": "Conferido em 08/12 às 10h · Máquina Nerd, Critical Hits, Collider",
+            "cta": "Arraste →",
+            "alt": "Capa: vale a pena? C.B. Strike: The Running Grave estreou em 07/12 no HBO Max com 2 episódios; os 3 últimos chegam em 14/12. Com Tom Burke e Holliday Grainger, baseada em livro de J.K. Rowling"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "1/3 · DO QUE SE TRATA",
+            "chamada": "SUSPENSE POLICIAL BRITÂNICO",
+            "titulo": "Infiltrada numa igreja",
+            "texto": "Um casal contrata os detetives Strike e Robin porque o filho entrou para um grupo religioso no interior da Inglaterra. Robin se infiltra e passa a viver entre os membros.",
+            "topicos": [
+              "Baseada no 7º livro de Robert Galbraith",
+              "Galbraith é o pseudônimo de J.K. Rowling",
+              "5 episódios de cerca de 1 hora"
+            ],
+            "fonte": "Conferido em 08/12 às 10h · Collider, Critical Hits, Martin Cid",
+            "cta": "Arraste →",
+            "alt": "1 de 3, do que se trata: um casal contrata os detetives Strike e Robin porque o filho entrou para um grupo religioso; Robin se infiltra. Baseada no 7º livro de Robert Galbraith, pseudônimo de J.K. Rowling, em 5 episódios de cerca de 1 hora"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "2/3 · O QUE A CRÍTICA DIZ",
+            "chamada": "PRIMEIRAS CRÍTICAS",
+            "titulo": "Começo frio",
+            "texto": "Os jornais Irish Independent e Daily Mail deram 2 de 5 estrelas. O Daily Mail chamou a série de confusa e arrastada.",
+            "topicos": [
+              "👍 A química entre Tom Burke e Holliday Grainger",
+              "👎 Trama confusa e lenta",
+              "Rotten Tomatoes ainda sem nota fechada"
+            ],
+            "fonte": "Conferido em 08/12 às 10h · Rotten Tomatoes, Irish Independent, Daily Mail",
+            "cta": "Arraste →",
+            "alt": "2 de 3, o que a crítica diz: Irish Independent e Daily Mail deram 2 de 5 estrelas; o Daily Mail chamou de confusa e arrastada. Elogio para a química entre Tom Burke e Holliday Grainger. Rotten Tomatoes ainda sem nota fechada"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "3/3 · PARA QUEM É",
+            "chamada": "VEREDITO",
+            "titulo": "Dê o play se você...",
+            "texto": "Pule se quer um suspense rápido e cheio de ação. Para fãs da dupla, vale ver os 2 primeiros episódios.",
+            "topicos": [
+              "Curte suspense policial britânico",
+              "Acompanha a dupla Strike e Robin",
+              "Leu os livros de Robert Galbraith"
+            ],
+            "fonte": "Conferido em 08/12 às 10h · Rotten Tomatoes, Collider",
+            "cta": "Arraste →",
+            "alt": "3 de 3, para quem é: vale para quem curte suspense policial britânico, acompanha a dupla Strike e Robin e leu os livros de Robert Galbraith. Pule se quer um suspense rápido e cheio de ação"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "VALE A PENA?",
+            "chamada": "RESPONDA",
+            "titulo": "Você vai dar o play em Strike?",
+            "opcoes": [
+              "Já estou vendo",
+              "Vou testar o 1º episódio",
+              "Depois dessas críticas, não",
+              "Nem conhecia a série"
+            ],
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: você vai dar o play em Strike? A) Já estou vendo, B) Vou testar o 1º episódio, C) Depois dessas críticas, não, D) Nem conhecia a série"
+          }
+        ],
+        "legenda": "🕵️ J.K. Rowling tem uma série nova no HBO Max, e não é Harry Potter. Vale a pena? 👇\n\n📺 C.B. Strike: The Running Grave · 2 episódios desde 07/12, os 3 últimos em 14/12\n⛪ A detetive Robin se infiltra num grupo religioso\n👎 Irish Independent e Daily Mail: 2 de 5\n👍 Mas a química de Tom Burke e Holliday Grainger segura\n🤐 Tudo sem spoiler\n\nVocê vai dar o play? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#series #hbomax #strike #oquever #valeapena"
+      }
+    ]
+  }
+}
