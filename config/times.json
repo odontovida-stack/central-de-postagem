@@ -1167,5 +1167,53 @@
    "#FFFFFF"
   ],
   "texto": "#FFFFFF"
+ },
+ "Fiorentina": {
+  "sigla": "FIO",
+  "cores": [
+   "#592C82",
+   "#FFFFFF"
+  ],
+  "texto": "#FFFFFF"
+ },
+ "Rangers": {
+  "sigla": "RAN",
+  "cores": [
+   "#1B458F",
+   "#FFFFFF"
+  ],
+  "texto": "#FFFFFF"
+ },
+ "Málaga": {
+  "sigla": "MAL",
+  "cores": [
+   "#5BA4D9",
+   "#FFFFFF"
+  ],
+  "texto": "#FFFFFF"
+ },
+ "Cagliari": {
+  "sigla": "CAG",
+  "cores": [
+   "#A6192E",
+   "#002350"
+  ],
+  "texto": "#FFFFFF"
+ },
+ "Venezia": {
+  "sigla": "VEN",
+  "cores": [
+   "#111111",
+   "#F28C28"
+  ],
+  "texto": "#F28C28"
+ },
+ "Hibernian": {
+  "sigla": "HIB",
+  "cores": [
+   "#005A2B",
+   "#FFFFFF"
+  ],
+  "texto": "#FFFFFF"
  }
 }
