@@ -6,7 +6,7 @@
     "facebook"
   ],
   "quando": "2026-12-08T19:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "midias": [
     "01.jpg",
     "02.jpg",
@@ -31,5 +31,10 @@
   "fotos": [
     "game-controle",
     "game-console"
-  ]
+  ],
+  "publicado_em": "2026-12-08T22:04:46+00:00",
+  "resultado": {
+    "instagram": "18167709904497570",
+    "facebook": "1155011061031746_122128707993368510"
+  }
 }
