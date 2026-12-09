@@ -1215,5 +1215,29 @@
    "#FFFFFF"
   ],
   "texto": "#FFFFFF"
+ },
+ "Slavia Praga": {
+  "sigla": "SLA",
+  "cores": [
+   "#E30613",
+   "#FFFFFF"
+  ],
+  "texto": "#FFFFFF"
+ },
+ "AEK Atenas": {
+  "sigla": "AEK",
+  "cores": [
+   "#FFD100",
+   "#111111"
+  ],
+  "texto": "#111111"
+ },
+ "Ferroviária": {
+  "sigla": "FER",
+  "cores": [
+   "#7B1E2B",
+   "#FFFFFF"
+  ],
+  "texto": "#FFFFFF"
  }
 }

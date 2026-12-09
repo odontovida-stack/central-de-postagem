@@ -1,0 +1,420 @@
+{
+ "dia": "09/12/2026",
+ "apurado_em": "2026-12-09",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-12-09T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de quarta-feira, 09/12, com horários de Brasília e onde assistir",
+    "legenda": "📺 Agenda esportiva de quarta-feira, 09/12 (horário de Brasília)\n\n⚽ 14h00 · Palmeiras x Toluca no Intercontinental, no Catar · Globo 🆓, CazéTV 🆓, ge TV 🆓 e sportv\n🏐 17h00 e 20h30 · Sesi Bauru x Zhetysu e Osasco x Eczacibasi no Mundial de Clubes, em SP · ge TV 🆓\n⚽ 17h00 · Liverpool x Porto e Arsenal x Real Madrid na Champions · TNT, YouTube da TNT 🆓 e HBO Max\n🥅 16h15 · Brasil x Alemanha no futsal · sportv2, XSports e Canal GOL\n🏀 21h10 · Quimsa x Sesi Franca na BCL Américas · YouTube da FIBA 🆓\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Antenados na TV, Álvaro Maia, O Povo e Olimpíada Todo Dia.\n\n#agendaesportiva #ondeassistir #esportesnatela #volei #mundialdeclubes #futsal #championsleague",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Quarta-feira, 09/12",
+      "linhas": [
+       {
+        "hora": "10h00",
+        "esporte": "volei",
+        "competicao": "Mundial de Clubes Fem.",
+        "jogo": "VakifBank x Al Ahli",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "10h00",
+        "esporte": "tenis",
+        "competicao": "ATP Next Gen",
+        "jogo": "Sessão da manhã",
+        "canal": "ESPN 3"
+       },
+       {
+        "hora": "10h00",
+        "esporte": "basquete",
+        "competicao": "FIBA Europe Cup",
+        "jogo": "Landau x Bakken Bears",
+        "canal": "YouTube FIBA",
+        "gratis": true
+       },
+       {
+        "hora": "11h00",
+        "esporte": "outros",
+        "competicao": "Futsal · Taça Brasil Fem.",
+        "jogo": "ADTB x Boa Esperança",
+        "canal": "CBFS TV (YouTube)",
+        "gratis": true
+       },
+       {
+        "hora": "12h00",
+        "esporte": "outros",
+        "competicao": "Vela · SSL",
+        "jogo": "SSL Copa do Mundo",
+        "canal": "YouTube do Lance!",
+        "gratis": true
+       },
+       {
+        "hora": "13h00",
+        "esporte": "volei",
+        "competicao": "Mundial de Clubes Fem.",
+        "jogo": "NEC x Alianza Lima",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "13h00",
+        "esporte": "basquete",
+        "competicao": "FIBA Europe Cup",
+        "jogo": "Kolossos x Sporting",
+        "canal": "YouTube FIBA",
+        "gratis": true
+       },
+       {
+        "hora": "14h00",
+        "esporte": "futebol",
+        "competicao": "Copa Intercontinental",
+        "jogo": "Palmeiras x Toluca",
+        "canal": "Globo · CazéTV · sportv",
+        "gratis": true
+       },
+       {
+        "hora": "14h30",
+        "esporte": "outros",
+        "competicao": "Futsal · Jogo de Lendas",
+        "jogo": "Alemanha x Brasil",
+        "canal": "XSports"
+       },
+       {
+        "hora": "14h45",
+        "esporte": "futebol",
+        "competicao": "Champions League",
+        "jogo": "Betis x Como",
+        "canal": "TNT · HBO Max"
+       },
+       {
+        "hora": "15h00",
+        "esporte": "surfe",
+        "competicao": "WSL · Pipeline",
+        "jogo": "Etapa de Pipeline",
+        "canal": "sportv3"
+       }
+      ],
+      "fonte": "Conferido em 09/12 à 1h · Antenados na TV, Álvaro Maia, O Povo, Olimpíada Todo Dia",
+      "cta": "Arraste →",
+      "alt": "Agenda de quarta-feira, 09/12, parte 1 de 3: VakifBank x Al Ahli às 10h00 (Mundial de Clubes Fem., sportv2); Sessão da manhã às 10h00 (ATP Next Gen, ESPN 3); Landau x Bakken Bears às 10h00 (FIBA Europe Cup, YouTube FIBA, grátis); ADTB x Boa Esperança às 11h00 (Futsal · Taça Brasil Fem., CBFS TV (YouTube), grátis); SSL Copa do Mundo às 12h00 (Vela · SSL, YouTube do Lance!, grátis); NEC x Alianza Lima às 13h00 (Mundial de Clubes Fem., sportv2); Kolossos x Sporting às 13h00 (FIBA Europe Cup, YouTube FIBA, grátis); Palmeiras x Toluca às 14h00 (Copa Intercontinental, Globo · CazéTV · sportv, grátis); Alemanha x Brasil às 14h30 (Futsal · Jogo de Lendas, XSports); Betis x Como às 14h45 (Champions League, TNT · HBO Max); Etapa de Pipeline às 15h00 (WSL · Pipeline, sportv3)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "2/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Quarta-feira, 09/12",
+      "linhas": [
+       {
+        "hora": "15h15",
+        "esporte": "volei",
+        "competicao": "Italiano Feminino",
+        "jogo": "Scandicci x Talmassons",
+        "canal": "YouTube Lega Volley",
+        "gratis": true
+       },
+       {
+        "hora": "15h30",
+        "esporte": "tenis",
+        "competicao": "ATP Next Gen",
+        "jogo": "Sessão da tarde",
+        "canal": "ESPN 3"
+       },
+       {
+        "hora": "16h00",
+        "esporte": "outros",
+        "competicao": "Handebol · Sul-Centro Fem.",
+        "jogo": "Chile x Guatemala",
+        "canal": "YouTube Time Brasil",
+        "gratis": true
+       },
+       {
+        "hora": "16h15",
+        "esporte": "outros",
+        "competicao": "Futsal · Amistoso",
+        "jogo": "Brasil x Alemanha",
+        "canal": "sportv2 · XSports · Canal GOL"
+       },
+       {
+        "hora": "16h30",
+        "esporte": "volei",
+        "competicao": "Champions League Masc.",
+        "jogo": "Verona x Tours",
+        "canal": "YouTube European Volley",
+        "gratis": true
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Champions League",
+        "jogo": "Liverpool x Porto",
+        "canal": "TNT · HBO Max · YouTube TNT",
+        "gratis": true
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Champions League",
+        "jogo": "Arsenal x Real Madrid",
+        "canal": "HBO Max"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Champions League",
+        "jogo": "Dortmund x Inter",
+        "canal": "HBO Max"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Champions League",
+        "jogo": "PSV x Atlético",
+        "canal": "Space · HBO Max"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "volei",
+        "competicao": "Mundial de Clubes Fem.",
+        "jogo": "Sesi Bauru x Zhetysu",
+        "canal": "ge TV",
+        "gratis": true
+       },
+       {
+        "hora": "18h00",
+        "esporte": "outros",
+        "competicao": "Handebol · Sul-Centro Fem.",
+        "jogo": "Argentina x Uruguai",
+        "canal": "YouTube Time Brasil",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 09/12 à 1h · Antenados na TV, Álvaro Maia, O Povo, Olimpíada Todo Dia",
+      "cta": "Arraste →",
+      "alt": "Agenda de quarta-feira, 09/12, parte 2 de 3: Scandicci x Talmassons às 15h15 (Italiano Feminino, YouTube Lega Volley, grátis); Sessão da tarde às 15h30 (ATP Next Gen, ESPN 3); Chile x Guatemala às 16h00 (Handebol · Sul-Centro Fem., YouTube Time Brasil, grátis); Brasil x Alemanha às 16h15 (Futsal · Amistoso, sportv2 · XSports · Canal GOL); Verona x Tours às 16h30 (Champions League Masc., YouTube European Volley, grátis); Liverpool x Porto às 17h00 (Champions League, TNT · HBO Max · YouTube TNT, grátis); Arsenal x Real Madrid às 17h00 (Champions League, HBO Max); Dortmund x Inter às 17h00 (Champions League, HBO Max); PSV x Atlético às 17h00 (Champions League, Space · HBO Max); Sesi Bauru x Zhetysu às 17h00 (Mundial de Clubes Fem., ge TV, grátis); Argentina x Uruguai às 18h00 (Handebol · Sul-Centro Fem., YouTube Time Brasil, grátis)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "3/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Quarta-feira, 09/12",
+      "linhas": [
+       {
+        "hora": "18h30",
+        "esporte": "futebol",
+        "competicao": "Copinha Fem. · semifinal",
+        "jogo": "Internacional x Fluminense",
+        "canal": "CazéTV · TV Brasil · Record News",
+        "gratis": true
+       },
+       {
+        "hora": "18h30",
+        "esporte": "volei",
+        "competicao": "Superliga Feminina",
+        "jogo": "Brasília x Londrina",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "20h00",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Botafogo x Bauru",
+        "canal": "XSports · YouTube XSports",
+        "gratis": true
+       },
+       {
+        "hora": "20h00",
+        "esporte": "outros",
+        "competicao": "Handebol · Sul-Centro Fem.",
+        "jogo": "Brasil x Nicarágua",
+        "canal": "YouTube Time Brasil",
+        "gratis": true
+       },
+       {
+        "hora": "20h30",
+        "esporte": "futebol",
+        "competicao": "Paulistão Fem. · semifinal",
+        "jogo": "RB Bragantino x Ferroviária",
+        "canal": "CazéTV · Record News · sportv",
+        "gratis": true
+       },
+       {
+        "hora": "20h30",
+        "esporte": "volei",
+        "competicao": "Mundial de Clubes Fem.",
+        "jogo": "Osasco x Eczacibasi",
+        "canal": "ge TV",
+        "gratis": true
+       },
+       {
+        "hora": "21h00",
+        "esporte": "volei",
+        "competicao": "Superliga Feminina",
+        "jogo": "Paulistano x Fluminense",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "basquete",
+        "competicao": "NCAA",
+        "jogo": "UConn x Notre Dame",
+        "canal": "ESPN 3"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "outros",
+        "competicao": "Hóquei · NHL",
+        "jogo": "Devils x Red Wings",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "21h10",
+        "esporte": "basquete",
+        "competicao": "BCL Américas",
+        "jogo": "Quimsa x Sesi Franca",
+        "canal": "YouTube FIBA",
+        "gratis": true
+       },
+       {
+        "hora": "23h30",
+        "esporte": "outros",
+        "competicao": "Hóquei · NHL",
+        "jogo": "Kings x Sharks",
+        "canal": "Disney+"
+       }
+      ],
+      "fonte": "Conferido em 09/12 à 1h · Antenados na TV, Álvaro Maia, O Povo, Olimpíada Todo Dia",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de quarta-feira, 09/12, parte 3 de 3: Internacional x Fluminense às 18h30 (Copinha Fem. · semifinal, CazéTV · TV Brasil · Record News, grátis); Brasília x Londrina às 18h30 (Superliga Feminina, sportv2); Botafogo x Bauru às 20h00 (NBB, XSports · YouTube XSports, grátis); Brasil x Nicarágua às 20h00 (Handebol · Sul-Centro Fem., YouTube Time Brasil, grátis); RB Bragantino x Ferroviária às 20h30 (Paulistão Fem. · semifinal, CazéTV · Record News · sportv, grátis); Osasco x Eczacibasi às 20h30 (Mundial de Clubes Fem., ge TV, grátis); Paulistano x Fluminense às 21h00 (Superliga Feminina, sportv2); UConn x Notre Dame às 21h00 (NCAA, ESPN 3); Devils x Red Wings às 21h00 (Hóquei · NHL, ESPN 2); Quimsa x Sesi Franca às 21h10 (BCL Américas, YouTube FIBA, grátis); Kings x Sharks às 23h30 (Hóquei · NHL, Disney+)"
+     }
+    ]
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-12-09T07:30:00-03:00",
+    "alt": "Resultados de ontem e jogos de hoje, quarta-feira, 09/12",
+    "legenda": "😱 O Slavia Praga fez 5 no Bayern em Munique, e hoje o Palmeiras joga o Intercontinental na TV aberta\n\n📊 Ontem na Champions: Barcelona 2 x 1 Manchester City; Bayern 3 x 5 Slavia Praga; Aston Villa 1 x 1 PSG; Manchester United 1 x 1 RB Leipzig; Napoli 2 x 1 Club Brugge; Roma 0 x 0 Sporting; AEK 3 x 3 Galatasaray\n⚽ Copinha Feminina: Ferroviária 0 x 0 Flamengo, e a Ferroviária vai à final nos pênaltis (5 x 4)\n\n📺 Hoje (horário de Brasília):\n★ 14h00 · Palmeiras x Toluca, Copa Intercontinental · Globo 🆓, CazéTV 🆓, ge TV 🆓 e sportv\n🆓 17h00 · Liverpool x Porto · TNT, YouTube da TNT e HBO Max\n⚽ 17h00 · Arsenal x Real Madrid · HBO Max\n⚽ 17h00 · Dortmund x Inter · HBO Max\n⚽ 17h00 · PSV x Atlético de Madrid · Space e HBO Max\n🆓 18h30 · Internacional x Fluminense, semifinal da Copinha Feminina · CazéTV, TV Brasil e Record News\n\n📌 Salve para ver mais tarde\n📤 Mande para quem torce com você\n\nPalmeiras ou Toluca: quem leva? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: GF Esporte, ESPN, Flamengo, Olimpíada Todo Dia, Antenados na TV, Álvaro Maia e O Povo.\n\n#futebol #ondeassistir #championsleague #palmeiras #intercontinental #jogosnatela",
+    "cards": [
+     {
+      "tipo": "placar",
+      "pilula": "TER 08/12",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {
+        "competicao": "Champions League · 6ª rodada",
+        "jogos": [
+         {
+          "casa": "Barcelona",
+          "gc": 2,
+          "fora": "Man. City",
+          "gf": 1
+         },
+         {
+          "casa": "Bayern",
+          "gc": 3,
+          "fora": "Slavia Praga",
+          "gf": 5
+         },
+         {
+          "casa": "Aston Villa",
+          "gc": 1,
+          "fora": "PSG",
+          "gf": 1
+         },
+         {
+          "casa": "Man. United",
+          "gc": 1,
+          "fora": "RB Leipzig",
+          "gf": 1
+         },
+         {
+          "casa": "Napoli",
+          "gc": 2,
+          "fora": "Club Brugge",
+          "gf": 1
+         },
+         {
+          "casa": "Roma",
+          "gc": 0,
+          "fora": "Sporting",
+          "gf": 0
+         },
+         {
+          "casa": "AEK Atenas",
+          "gc": 3,
+          "fora": "Galatasaray",
+          "gf": 3
+         }
+        ]
+       }
+      ],
+      "destaque": "Slavia faz 5 × 3 no Bayern em Munique",
+      "destaque_rotulo": "DESTAQUE DO DIA",
+      "fonte": "Conferido em 09/12 à 1h · GF Esporte, ESPN, Jovem Pan",
+      "cta": "Arraste →",
+      "alt": "Resultados de ontem, terça-feira, 08/12. Champions League, 6ª rodada: Barcelona 2 x 1 Manchester City, Bayern 3 x 5 Slavia Praga, Aston Villa 1 x 1 PSG, Manchester United 1 x 1 RB Leipzig, Napoli 2 x 1 Club Brugge, Roma 0 x 0 Sporting e AEK Atenas 3 x 3 Galatasaray. Destaque: o Slavia Praga venceu o Bayern por 5 a 3 em Munique"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "QUA 09/12",
+      "chamada": "JOGOS DE HOJE · HORÁRIO DE BRASÍLIA",
+      "titulo": "Onde assistir",
+      "itens": [
+       {
+        "data": "09/12",
+        "sub": "QUA · 14h00",
+        "titulo": "Palmeiras x Toluca",
+        "detalhe": "Intercontinental · Globo · CazéTV · ge TV · sportv",
+        "destaque": true,
+        "gratis": true
+       },
+       {
+        "data": "09/12",
+        "sub": "QUA · 17h00",
+        "titulo": "Liverpool x Porto",
+        "detalhe": "Champions · TNT · YouTube TNT · HBO Max",
+        "gratis": true
+       },
+       {
+        "data": "09/12",
+        "sub": "QUA · 17h00",
+        "titulo": "Arsenal x Real Madrid",
+        "detalhe": "Champions · HBO Max"
+       },
+       {
+        "data": "09/12",
+        "sub": "QUA · 17h00",
+        "titulo": "Dortmund x Inter",
+        "detalhe": "Champions · HBO Max"
+       },
+       {
+        "data": "09/12",
+        "sub": "QUA · 17h00",
+        "titulo": "PSV x Atlético de Madrid",
+        "detalhe": "Champions · Space · HBO Max"
+       },
+       {
+        "data": "09/12",
+        "sub": "QUA · 18h30",
+        "titulo": "Internacional x Fluminense",
+        "detalhe": "Copinha Fem. · CazéTV · TV Brasil · Record News",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 09/12 à 1h · Antenados na TV, Álvaro Maia, O Povo",
+      "cta": "Salve e compartilhe",
+      "alt": "Jogos de hoje, quarta-feira, 09/12, horário de Brasília. Jogo do dia: Palmeiras x Toluca às 14h, pela Copa Intercontinental, na Globo, CazéTV e ge TV (grátis) e no sportv. Às 17h, pela Champions: Liverpool x Porto (TNT, YouTube da TNT, grátis, e HBO Max), Arsenal x Real Madrid (HBO Max), Dortmund x Inter (HBO Max) e PSV x Atlético de Madrid (Space e HBO Max). Às 18h30, Internacional x Fluminense, semifinal da Copinha Feminina, na CazéTV, TV Brasil e Record News (grátis)"
+     }
+    ]
+   }
+  ]
+ }
+}
