@@ -1,3 +1,5 @@
 [
- {"tipo": "broll", "commons": "File:Washington Monument flags 2022-03-28 18-48-12 1.webm", "inicio": 0, "duracao": 8, "legenda": "Washington, D.C.", "file": "000"}
+ {"tipo": "broll", "commons": "File:Ocean surface waves.ogv", "inicio": 2, "duracao": 8, "legenda": "Teste 1", "file": "000"},
+ {"tipo": "broll", "commons": "File:Okeanos Explorer on Horizon Guyot.webm", "inicio": 5, "duracao": 8, "legenda": "Teste 2", "file": "000"},
+ {"tipo": "broll", "commons": "File:Ex1402-dive01.webm", "inicio": 60, "duracao": 8, "legenda": "Teste 3", "file": "000"}
 ]
