@@ -1,6 +1,6 @@
 {
   "canal": "taf",
-  "status": "aprovado",
+  "status": "agendado",
   "titulo": "\"We Can Neither Confirm Nor Deny\": The Secret Mission Behind the CIA's Famous Non-Answer",
   "quando": "2026-12-15T16:00:00-03:00",
   "short_antes_horas": 24,
@@ -75,5 +75,9 @@
     34,
     35,
     36
-  ]
+  ],
+  "video_id": "tsLZes8xonY",
+  "thumbnail": true,
+  "short_id": "WAYq7RghLa4",
+  "meta_hash": "60313e0538880020"
 }
