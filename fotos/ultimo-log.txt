@@ -7,3 +7,16 @@ NADA para futsal-ginasio (indoor futsal court arena empty)
 NADA para ufc-octogono (empty MMA octagon cage arena)
 NADA para game-setup-rgb (gaming setup RGB lights desk)
 NADA para luta-tatame (judo tatami mat empty)
+OK yt-taf028-glomar-ship: Foto: TedQuackenbush · CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Hughes_Glomar_Explorer_At_Port_of_Long_Beach.jpg)
+Wikimedia falhou para yt-taf028-cia-hq: HTTP Error 429: Too Many Requests
+NADA para yt-taf028-cia-hq (CIA headquarters Langley aerial)
+Wikimedia falhou para yt-taf028-pacific: HTTP Error 429: Too Many Requests
+NADA para yt-taf028-pacific (Pacific Ocean open sea horizon)
+Wikimedia falhou para yt-taf028-golf-sub: HTTP Error 429: Too Many Requests
+NADA para yt-taf028-golf-sub (Soviet Golf class submarine)
+Wikimedia falhou para yt-taf028-file-cabinet: HTTP Error 429: Too Many Requests
+NADA para yt-taf028-file-cabinet (old filing cabinet drawers archive)
+OK yt-taf028-printing-press: Foto: autor desconhecido · CC0 (https://www.rawpixel.com/image/5934353/photo-image-newspaper-white)
+OK yt-taf028-typewriter: Foto: it's me neosiam · CC0 (https://stocksnap.io/photo/paper-vintage-WRVYIIHEPY)
+Wikimedia falhou para yt-taf028-nodules: HTTP Error 429: Too Many Requests
+NADA para yt-taf028-nodules (manganese nodules seabed)
