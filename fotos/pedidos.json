@@ -760,25 +760,25 @@
   },
   {
     "nome": "yt-taf028-cia-hq",
-    "busca": "CIA headquarters Langley aerial",
+    "busca": "Central Intelligence Agency headquarters",
     "formato": "paisagem",
     "opcao": 1
   },
   {
     "nome": "yt-taf028-pacific",
-    "busca": "Pacific Ocean open sea horizon",
+    "busca": "Pacific Ocean",
     "formato": "paisagem",
     "opcao": 1
   },
   {
     "nome": "yt-taf028-golf-sub",
-    "busca": "Soviet Golf class submarine",
+    "busca": "submarine surfaced ocean",
     "formato": "paisagem",
     "opcao": 1
   },
   {
     "nome": "yt-taf028-file-cabinet",
-    "busca": "old filing cabinet drawers archive",
+    "busca": "filing cabinet",
     "formato": "paisagem",
     "opcao": 1
   },
@@ -796,7 +796,7 @@
   },
   {
     "nome": "yt-taf028-nodules",
-    "busca": "manganese nodules seabed",
+    "busca": "deep sea floor",
     "formato": "paisagem",
     "opcao": 1
   }
