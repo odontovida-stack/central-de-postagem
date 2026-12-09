@@ -7,3 +7,7 @@ NADA para futsal-ginasio (indoor futsal court arena empty)
 NADA para ufc-octogono (empty MMA octagon cage arena)
 NADA para game-setup-rgb (gaming setup RGB lights desk)
 NADA para luta-tatame (judo tatami mat empty)
+OK yt-taf028-pacific: Foto: JJ Skys the Limit · CC0 (https://stocksnap.io/photo/ocean-water-4I0HL37YBO)
+OK yt-taf028-golf-sub: Foto: NOAA/National Science Foundation · PUBLIC DOMAIN (https://commons.wikimedia.org/wiki/File:Bands_of_glowing_magma_from_submarine_volcano.jpg)
+Wikimedia falhou para yt-taf028-nodules: HTTP Error 429: Too Many Requests
+NADA para yt-taf028-nodules (polymetallic nodules)

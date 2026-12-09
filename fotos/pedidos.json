@@ -751,5 +751,53 @@
   {
     "nome": "luta-tatame",
     "busca": "judo tatami mat empty"
+  },
+  {
+    "nome": "yt-taf028-glomar-ship",
+    "busca": "Hughes Glomar Explorer ship",
+    "formato": "paisagem",
+    "opcao": 1
+  },
+  {
+    "nome": "yt-taf028-cia-hq",
+    "busca": "Central Intelligence Agency headquarters",
+    "formato": "paisagem",
+    "opcao": 1
+  },
+  {
+    "nome": "yt-taf028-pacific",
+    "busca": "open ocean waves horizon",
+    "formato": "paisagem",
+    "opcao": 1
+  },
+  {
+    "nome": "yt-taf028-golf-sub",
+    "busca": "submarine surfaced ocean",
+    "formato": "paisagem",
+    "opcao": 1
+  },
+  {
+    "nome": "yt-taf028-file-cabinet",
+    "busca": "filing cabinet",
+    "formato": "paisagem",
+    "opcao": 1
+  },
+  {
+    "nome": "yt-taf028-printing-press",
+    "busca": "newspaper printing press",
+    "formato": "paisagem",
+    "opcao": 1
+  },
+  {
+    "nome": "yt-taf028-typewriter",
+    "busca": "vintage typewriter close up",
+    "formato": "paisagem",
+    "opcao": 1
+  },
+  {
+    "nome": "yt-taf028-nodules",
+    "busca": "polymetallic nodules",
+    "formato": "paisagem",
+    "opcao": 1
   }
 ]
