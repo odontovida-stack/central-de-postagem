@@ -1,0 +1,103 @@
+{
+  "dia": "09/12/2026",
+  "apurado_em": "2026-12-09",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-chega-amanha",
+        "redes": [
+          "tiktok"
+        ],
+        "quando": "2026-12-09T19:00:00-03:00",
+        "alt": "Chega amanhã nos cinemas: 12 filmes estreiam na quinta, 10/12, e 5 são relançamentos de filmes conhecidos, como Shrek e Diário de uma Paixão",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "CHEGA AMANHÃ NOS CINEMAS",
+            "chamada": "QUINTA, 10/12 · CINEMAS DO BRASIL",
+            "titulo": "12 filmes chegam amanhã, e 5 você já viu",
+            "caixas": [
+              [
+                "Estreias",
+                "12 filmes"
+              ],
+              [
+                "De volta",
+                "5 clássicos"
+              ]
+            ],
+            "nota": "Shrek, Godzilla e romances que voltam à tela grande. Sem spoiler.",
+            "fonte": "Conferido em 09/12 às 11h · Ingresso.com, Oficina da Net, Gazeta Culturismo",
+            "cta": "Arraste →",
+            "alt": "Capa: chega amanhã nos cinemas. Na quinta, 10/12, 12 filmes estreiam nos cinemas do Brasil e 5 são relançamentos, com Shrek, Godzilla e romances de volta à tela grande"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "1/3 · DE VOLTA À TELA GRANDE",
+            "chamada": "RELANÇAMENTOS",
+            "titulo": "Os 5 que você já conhece",
+            "texto": "Shrek volta pelos 25 anos. A Paixão de Cristo, de Mel Gibson, também reestreia.",
+            "topicos": [
+              "Diário de uma Paixão",
+              "Antes do Amanhecer",
+              "O Amor Não Tira Férias",
+              "Os 3 românticos voltam juntos"
+            ],
+            "fonte": "Conferido em 09/12 às 11h · Ingresso.com, Showmetech",
+            "cta": "Arraste →",
+            "alt": "1 de 3, de volta à tela grande: Shrek volta pelos 25 anos e A Paixão de Cristo, de Mel Gibson, reestreia. Os românticos Diário de uma Paixão, Antes do Amanhecer e O Amor Não Tira Férias também voltam aos cinemas"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "2/3 · PARA FÃS",
+            "chamada": "MONSTRO E ANIME",
+            "titulo": "Godzilla em preto e branco",
+            "texto": "Godzilla Minus Zero ganha versão em preto e branco: Minus Zero/C. Na história, Shikishima enfrenta uma nova ameaça.",
+            "topicos": [
+              "One Piece: Aventura em Dobro",
+              "2 episódios especiais na tela grande",
+              "Com o curta do Rei do Beisebol Pirata"
+            ],
+            "fonte": "Conferido em 09/12 às 11h · Ingresso.com, Oficina da Net",
+            "cta": "Arraste →",
+            "alt": "2 de 3, para fãs: Godzilla Minus Zero ganha versão em preto e branco, Minus Zero/C. E One Piece: Aventura em Dobro leva 2 episódios especiais ao cinema, com um curta"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "3/3 · NOVIDADES",
+            "chamada": "PARA QUEM QUER ALGO NOVO",
+            "titulo": "Comédia e cinema nacional",
+            "texto": "A Última Praia: um pastor de ovelhas da Sardenha se recusa a vender sua terra para um resort de luxo.",
+            "topicos": [
+              "O Sertão das Nossas Memórias, de Lucia Murat",
+              "Sobre Memória e Esquecimento",
+              "Paraíso Prometido",
+              "Talismã, premiado no Festival do Rio"
+            ],
+            "fonte": "Conferido em 09/12 às 11h · Ingresso.com, Showmetech",
+            "cta": "Arraste →",
+            "alt": "3 de 3, novidades: A Última Praia, comédia sobre um pastor de ovelhas da Sardenha que se recusa a vender sua terra para um resort. Também estreiam O Sertão das Nossas Memórias, de Lucia Murat, Sobre Memória e Esquecimento, Paraíso Prometido e Talismã"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "CHEGA AMANHÃ",
+            "chamada": "RESPONDA",
+            "titulo": "Qual você vai ver no cinema?",
+            "opcoes": [
+              "Shrek",
+              "Um dos românticos",
+              "Godzilla",
+              "Nenhum, fico no sofá"
+            ],
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual você vai ver no cinema? A) Shrek, B) Um dos românticos, C) Godzilla, D) Nenhum, fico no sofá"
+          }
+        ],
+        "legenda": "🍿 12 filmes chegam amanhã aos cinemas, e 5 você já viu 👇\n\n🟢 Shrek volta à tela grande pelos 25 anos\n💌 Diário de uma Paixão, Antes do Amanhecer e O Amor Não Tira Férias também voltam\n🦖 Godzilla Minus Zero ganha versão em preto e branco\n🎬 E tem novidade: A Última Praia e cinema nacional\n📅 Tudo na quinta, 10/12\n\nQual você vai ver? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#filmes #cinema #estreias #shrek #oquever"
+      }
+    ]
+  }
+}
