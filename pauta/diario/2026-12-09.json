@@ -1,0 +1,262 @@
+{
+ "dia": "09/12/2026",
+ "apurado_em": "2026-12-09",
+ "contas": {
+  "jogosnatela": [
+   {
+    "tipo": "destaque",
+    "sufixo": "jogo-do-dia",
+    "quando": "2026-12-09T11:00:00-03:00",
+    "foto": "futebol-gramado",
+    "pilula": "QUA 09/12",
+    "chamada": "JOGO DO DIA",
+    "grande": "14h",
+    "titulo": "Palmeiras x Toluca",
+    "caixas": [
+     [
+      "📺 Onde assistir",
+      "Globo, CazéTV e ge TV (grátis) e sportv"
+     ],
+     [
+      "🏆 Competição",
+      "Copa Intercontinental · Dérbi das Américas"
+     ]
+    ],
+    "nota": "No Estádio Jassim bin Hamad, em Al Rayyan (Catar) · quem vencer pega o Mamelodi Sundowns",
+    "fonte": "Conferido em 09/12 à 1h · GF Esporte, O Povo, Antenados na TV",
+    "cta": "Mande para quem vai assistir",
+    "alt": "Jogo do dia: Palmeiras x Toluca, hoje, quarta-feira, 09/12, às 14h de Brasília, pela Copa Intercontinental, no Dérbi das Américas, no Estádio Jassim bin Hamad, em Al Rayyan, no Catar. Onde assistir: Globo, CazéTV e ge TV, grátis, e sportv. Quem vencer pega o Mamelodi Sundowns",
+    "legenda": "🔥 Palmeiras x Toluca hoje às 14h, e de graça na TV aberta!\n\n🏆 Copa Intercontinental · Dérbi das Américas: o campeão da Libertadores contra o campeão da Concacaf\n📍 Estádio Jassim bin Hamad, em Al Rayyan (Catar)\n📺 Globo 🆓, CazéTV 🆓, ge TV 🆓 e sportv\n➡️ Quem vencer enfrenta o Mamelodi Sundowns, da África do Sul\n\n📌 Salve para não perder o horário\n📤 Mande para quem vai assistir com você\n\nVerdão ou Toluca: quem leva? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: GF Esporte, O Povo e Antenados na TV.\n\n#palmeiras #intercontinental #toluca #futebol #ondeassistir #jogosnatela"
+   },
+   {
+    "tipo": "pergunta",
+    "sufixo": "palpite",
+    "quando": "2026-12-09T12:00:00-03:00",
+    "foto": "estadio-maracana",
+    "pilula": "PALPITE",
+    "chamada": "INTERCONTINENTAL · 14H",
+    "titulo": "Palmeiras x Toluca: quem vence?",
+    "contexto": "Hoje às 14h, no Catar, na Globo e na CazéTV · quem vencer pega o Mamelodi Sundowns",
+    "opcoes": [
+     "Palmeiras no tempo normal",
+     "Toluca no tempo normal",
+     "Decisão nos pênaltis"
+    ],
+    "fonte": "Conferido em 09/12 à 1h · GF Esporte, O Povo",
+    "cta": "Responda A, B ou C",
+    "alt": "Palpite: Palmeiras x Toluca, hoje às 14h, pela Copa Intercontinental, no Catar. Quem vence? A: Palmeiras no tempo normal. B: Toluca no tempo normal. C: decisão nos pênaltis",
+    "legenda": "⚽ Palmeiras x Toluca daqui a 2 horas: qual é o seu palpite?\n\n🅰️ Palmeiras no tempo normal\n🅱️ Toluca no tempo normal\n©️ Decisão nos pênaltis\n\n🏆 Copa Intercontinental · Dérbi das Américas, às 14h\n📺 Globo 🆓, CazéTV 🆓, ge TV 🆓 e sportv\n➡️ Quem vencer pega o Mamelodi Sundowns\n\n📤 Mande para quem vai assistir com você\n\nResponda A, B ou C 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: GF Esporte e O Povo.\n\n#palmeiras #intercontinental #toluca #palpite #futebol #jogosnatela"
+   }
+  ],
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-09T11:00:00-03:00",
+    "pilula": "QUA 09/12",
+    "chamada": "HOJE TEM · HORÁRIO DE BRASÍLIA",
+    "titulo": "Futsal e Mundial de vôlei",
+    "itens": [
+     {
+      "data": "09/12",
+      "sub": "QUA · 16h15",
+      "titulo": "Brasil x Alemanha",
+      "detalhe": "Futsal · amistoso · sportv2 · XSports · Canal GOL"
+     },
+     {
+      "data": "09/12",
+      "sub": "QUA · 17h00",
+      "titulo": "Sesi Bauru x Zhetysu",
+      "detalhe": "Vôlei · Mundial de Clubes Fem. · ge TV",
+      "gratis": true
+     },
+     {
+      "data": "09/12",
+      "sub": "QUA · 20h30",
+      "titulo": "Osasco x Eczacibasi",
+      "detalhe": "Vôlei · Mundial de Clubes Fem. · ge TV",
+      "gratis": true
+     },
+     {
+      "data": "09/12",
+      "sub": "QUA · 21h10",
+      "titulo": "Quimsa x Sesi Franca",
+      "detalhe": "Basquete · BCL Américas · YouTube FIBA",
+      "gratis": true
+     }
+    ],
+    "fonte": "Conferido em 09/12 à 1h · Antenados na TV, Álvaro Maia, Olimpíada Todo Dia",
+    "cta": "Salve e compartilhe",
+    "alt": "Hoje tem, quarta-feira, 09/12, horário de Brasília: Brasil x Alemanha no futsal às 16h15 (sportv2, XSports e Canal GOL); Sesi Bauru x Zhetysu às 17h e Osasco x Eczacibasi às 20h30 no Mundial de Clubes de vôlei feminino, na ge TV, grátis; e Quimsa x Sesi Franca às 21h10 na BCL Américas de basquete, no YouTube da FIBA, grátis",
+    "legenda": "🏐 Osasco encara o Eczacibasi no Mundial, e a seleção de futsal joga contra a Alemanha: hoje tem!\n\n🥅 16h15 · Brasil x Alemanha, amistoso de futsal · sportv2, XSports e Canal GOL\n🏐 17h00 · Sesi Bauru x Zhetysu, Mundial de Clubes · ge TV 🆓\n🏐 20h30 · Osasco x Eczacibasi, Mundial de Clubes · ge TV 🆓\n🏀 21h10 · Quimsa x Sesi Franca, BCL Américas · YouTube da FIBA 🆓\n✅ Bauru e Osasco estrearam ontem com 3 x 0, no ginásio do Parque São Jorge, em SP\n\n📌 Salve para não perder o horário\n📤 Mande para quem assiste com você\n\nQual você vai ver? 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: Antenados na TV, Álvaro Maia, Olimpíada Todo Dia e O Tempo.\n\n#volei #mundialdeclubes #osasco #sesibauru #futsal #esportesnatela"
+   },
+   {
+    "tipo": "pergunta",
+    "sufixo": "palpite",
+    "quando": "2026-12-09T18:30:00-03:00",
+    "foto": "quadra-volei",
+    "pilula": "PALPITE",
+    "chamada": "MUNDIAL DE CLUBES · 20H30",
+    "titulo": "Osasco x Eczacibasi: quem leva?",
+    "contexto": "Hoje às 20h30, em São Paulo, na ge TV (grátis) · Osasco estreou com 3 x 0 no Alianza Lima",
+    "opcoes": [
+     "Osasco",
+     "Eczacibasi"
+    ],
+    "fonte": "Conferido em 09/12 à 1h · Olimpíada Todo Dia, O Tempo",
+    "cta": "Responda A ou B",
+    "alt": "Palpite: Osasco x Eczacibasi, hoje às 20h30, pelo Mundial de Clubes de vôlei feminino, em São Paulo, na ge TV. Quem leva? A: Osasco. B: Eczacibasi",
+    "legenda": "🏐 Osasco x Eczacibasi daqui a 2 horas no Mundial de Clubes: quem leva?\n\n🅰️ Osasco\n🅱️ Eczacibasi\n\n🕣 20h30 · Ginásio Wlamir Marques, no Parque São Jorge, em SP\n📺 ge TV 🆓 e VBTV\n✅ Osasco estreou ontem com 3 x 0 no Alianza Lima (25/20, 25/17 e 25/21)\n\n📤 Mande para quem torce com você\n\nResponda A ou B 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: Olimpíada Todo Dia e O Tempo.\n\n#volei #mundialdeclubes #osasco #palpite #esportesnatela"
+   }
+  ],
+  "tudooqueestreia": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-09T12:00:00-03:00",
+    "pilula": "QUA 09/12",
+    "chamada": "ESTREIA HOJE",
+    "titulo": "Para ver hoje",
+    "itens": [
+     {
+      "data": "09/12",
+      "sub": "QUA · HOJE",
+      "titulo": "Maxton Hall · 3ª temporada",
+      "detalhe": "Prime Video · temporada final · 2 episódios hoje"
+     },
+     {
+      "data": "09/12",
+      "sub": "QUA · HOJE",
+      "titulo": "Rauls",
+      "detalhe": "Netflix · série brasileira"
+     }
+    ],
+    "fonte": "Conferido em 09/12 à 1h · Amazon, Netflix Tudum, Einerd",
+    "cta": "Mande para quem assiste com você",
+    "alt": "Estreia hoje, quarta-feira, 09/12: a 3ª e última temporada de Maxton Hall, no Prime Video, com 2 episódios hoje; e Rauls, série brasileira da Netflix",
+    "legenda": "🍿 Maxton Hall chega ao fim: a temporada final estreia hoje no Prime Video!\n\n💔 Maxton Hall: O Mundo Entre Nós · 3ª e última temporada · Prime Video\n🎬 2 episódios hoje, depois 2 por semana, até o final em 23/12 (6 no total)\n🇧🇷 Rauls · série brasileira · Netflix: um jovem é atraído por um grupo que comete crimes digitais\n🕐 Horário de liberação: a confirmar\n\n📌 Salve para não esquecer\n📤 Mande para quem assiste com você\n\nQual você vai ver primeiro? 👇\nSiga @tudooqueestreia para saber tudo o que estreia.\n\nFontes: Amazon, Netflix Tudum e Einerd.\n\n#maxtonhall #primevideo #netflix #rauls #estreia #series #tudooqueestreia"
+   }
+  ],
+  "showsconfirmados": [
+   {
+    "tipo": "agenda",
+    "sufixo": "pre-venda",
+    "quando": "2026-12-09T08:00:00-03:00",
+    "pilula": "QUA 09/12",
+    "chamada": "VENDAS DE HOJE",
+    "titulo": "Alarme ligado",
+    "itens": [
+     {
+      "data": "09/12",
+      "sub": "QUA · 10h",
+      "titulo": "Sandy & Junior",
+      "detalhe": "Venda geral · 10h · Ticketmaster · shows extras"
+     },
+     {
+      "data": "09/12",
+      "sub": "QUA · 10h",
+      "titulo": "BABYMONSTER",
+      "detalhe": "Pré Weverse · 10h · geral às 15h · Ticketmaster"
+     },
+     {
+      "data": "09/12",
+      "sub": "QUA · 12h",
+      "titulo": "Entretempos",
+      "detalhe": "Venda geral · 12h · Q2 Ingressos"
+     },
+     {
+      "data": "09/12",
+      "sub": "QUA · 15h",
+      "titulo": "Lulu Santos",
+      "detalhe": "Pré Itaú Personnalité e Private · 15h · Eventim"
+     }
+    ],
+    "fonte": "Conferido em 09/12 à 1h · NSC Total, Omelete, Q2 Ingressos, O Tempo",
+    "cta": "Salve e compartilhe",
+    "alt": "Vendas de hoje, quarta-feira, 09/12: Sandy & Junior, venda geral às 10h na Ticketmaster, para os 6 shows extras em São Paulo; BABYMONSTER, pré-venda para membros do Weverse às 10h e venda geral às 15h na Ticketmaster; Entretempos, venda geral às 12h na Q2 Ingressos; e Lulu Santos, pré-venda para clientes Itaú Personnalité e Private às 15h na Eventim",
+    "legenda": "⏰ Hoje tem 4 vendas de ingresso: a primeira abre às 10h\n\n💛 Sandy & Junior · 6 shows extras em SP (Nubank Parque em 29 e 31/07; MorumBIS em 24, 26 e 30/09 e 02/10/2027)\n🎟️ Pré-venda: encerrada (cartão Elo, ontem)\n🎟️ Venda geral: hoje, qua 09/12, às 10h · Ticketmaster (bilheteria às 11h)\n📍 Cidades: São Paulo\n\n🖤 BABYMONSTER · CHOOM World Tour\n🎟️ Pré-venda: hoje, às 10h · membros do Weverse\n🎟️ Venda geral: hoje, às 15h · Ticketmaster\n📍 Cidades: São Paulo (18/03/2027, Suhai Music Hall)\n\n🤠 Entretempos (Chitãozinho & Xororó e Jorge & Mateus)\n🎟️ Pré-venda: encerrada (clientes Sicoob)\n🎟️ Venda geral: hoje, às 12h · Q2 Ingressos\n📍 Cidades: Maringá, Porto Alegre, Curitiba e Cariacica (setembro e outubro de 2027)\n\n🎶 Lulu Santos · turnê Voltando\n🎟️ Pré-venda: hoje, às 15h · clientes Itaú Personnalité e Private · Eventim\n🎟️ Venda geral: sex 11/12, às 15h\n📍 Cidades: São Paulo (22/05/2027) e Rio (19/06/2027)\n\n⚠️ Cuidado com golpe: só o link oficial\n📌 Salve para não perder a hora\n📤 Mande para quem vai com você\n\nQual você vai tentar? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: NSC Total, Omelete, Q2 Ingressos e O Tempo.\n\n#ingressos #sandyejunior #babymonster #lulusantos #entretempos #showsconfirmados"
+   },
+   {
+    "tipo": "destaque",
+    "sufixo": "anunciado",
+    "quando": "2026-12-09T10:00:00-03:00",
+    "foto": "grupo:shows",
+    "pilula": "TURNÊ 2027",
+    "chamada": "SHOW ANUNCIADO",
+    "grande": "22/05",
+    "titulo": "Lulu Santos",
+    "caixas": [
+     [
+      "📅 Datas",
+      "22/05 e 19/06/2027"
+     ],
+     [
+      "📍 Cidades",
+      "SP (Nubank Parque) e Rio (Farmasi Arena)"
+     ],
+     [
+      "🎟️ Vendas",
+      "Pré Itaú qua 09 e qui 10, 15h · geral sex 11/12, 15h"
+     ]
+    ],
+    "nota": "Fonte oficial: 30e · venda na Eventim",
+    "fonte": "Conferido em 09/12 à 1h · O Tempo/Folhapress",
+    "cta": "Mande para quem vai com você",
+    "alt": "Show anunciado: Lulu Santos, turnê Voltando, em 2027: 22 de maio em São Paulo, no Nubank Parque, e 19 de junho no Rio, na Farmasi Arena. Pré-vendas para clientes Itaú na quarta, 09/12, e na quinta, 10/12, às 15h; venda geral na sexta, 11/12, às 15h, na Eventim. Produção da 30e",
+    "legenda": "🎶 Lulu Santos está voltando: a turnê Voltando tem 2 shows em 2027!\n\n📅 Datas: sáb 22/05 (São Paulo) e sáb 19/06/2027 (Rio)\n📍 Cidades: São Paulo, no Nubank Parque, e Rio, na Farmasi Arena\n🎟️ Vendas: pré Itaú Personnalité e Private hoje, qua 09/12, às 15h · pré para os outros clientes Itaú qui 10/12, às 15h · venda geral sex 11/12, às 15h (bilheteria às 16h) · Eventim\n💸 De R$ 225 a R$ 1.245, sem taxas; clientes Itaú têm 30% de desconto\n\n🔔 Siga e ative as notificações: a gente avisa na véspera e no dia da venda\n⚠️ Cuidado com golpe: só o link oficial\n\nVai? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFonte: O Tempo (Folhapress).\n\n#lulusantos #voltando #mpb #ingressos #showsconfirmados"
+   },
+   {
+    "tipo": "agenda",
+    "sufixo": "venda-amanha",
+    "quando": "2026-12-09T19:00:00-03:00",
+    "pilula": "QUI 10/12",
+    "chamada": "VENDAS DE AMANHÃ",
+    "titulo": "Alarme ligado",
+    "itens": [
+     {
+      "data": "10/12",
+      "sub": "QUI · 12h",
+      "titulo": "The Town 2027",
+      "detalhe": "Pré-venda The Town Club · 12h · Ticketmaster"
+     },
+     {
+      "data": "10/12",
+      "sub": "QUI · 14h",
+      "titulo": "Bruno & Marrone",
+      "detalhe": "Venda geral · 14h · Eventim · turnê Inseparáveis"
+     },
+     {
+      "data": "10/12",
+      "sub": "QUI · 15h",
+      "titulo": "Lulu Santos",
+      "detalhe": "Pré-venda clientes Itaú · 15h · Eventim"
+     }
+    ],
+    "fonte": "Conferido em 09/12 à 1h · Rock On Board, Billboard Brasil, O Tempo",
+    "cta": "Salve e compartilhe",
+    "alt": "Vendas de amanhã, quinta-feira, 10/12: The Town 2027, pré-venda para o The Town Club às 12h na Ticketmaster; Bruno & Marrone, venda geral da turnê Inseparáveis às 14h na Eventim; e Lulu Santos, pré-venda para clientes Itaú às 15h na Eventim",
+    "legenda": "⏰ Amanhã às 12h: abre a pré-venda do The Town 2027, e tem mais 2 vendas no dia\n\n🎸 The Town 2027 · 4, 5, 6, 11 e 12/09/2027\n🎟️ Pré-venda: qui 10/12, às 12h · The Town Club · Ticketmaster\n🎟️ Venda geral: ter 15/12, às 12h\n📍 Cidades: São Paulo (Autódromo de Interlagos)\n\n🤠 Bruno & Marrone · turnê Inseparáveis, 40 anos\n🎟️ Pré-venda: foi ontem (clientes Itaú)\n🎟️ Venda geral: qui 10/12, às 14h · Eventim\n📍 Cidades: SP, Porto Alegre, Curitiba, Recife, BH, Brasília, Rio e Florianópolis (2027)\n\n🎶 Lulu Santos · turnê Voltando\n🎟️ Pré-venda: qui 10/12, às 15h · clientes Itaú (só online) · Eventim\n🎟️ Venda geral: sex 11/12, às 15h\n📍 Cidades: São Paulo (22/05) e Rio (19/06/2027)\n\n🔔 Salve este post e deixe a conta da tiqueteira pronta (login e cartão cadastrados)\n⚠️ Cuidado com golpe: só o link oficial\n\n📤 Mande para quem vai com você\n\nQual você vai tentar? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Rock On Board, Billboard Brasil e O Tempo.\n\n#ingressos #thetown #brunoemarrone #lulusantos #showsconfirmados"
+   },
+   {
+    "tipo": "pergunta",
+    "sufixo": "enquete",
+    "quando": "2026-12-09T20:00:00-03:00",
+    "foto": "grupo:shows",
+    "pilula": "ENQUETE",
+    "chamada": "SHOWS DE 2027",
+    "titulo": "Qual destes shows você mais quer ver?",
+    "contexto": "Todos com venda aberta ou abrindo nesta semana",
+    "opcoes": [
+     "Sandy & Junior",
+     "Lulu Santos",
+     "Bruno & Marrone",
+     "Bon Jovi no The Town"
+    ],
+    "fonte": "Conferido em 09/12 à 1h · NSC Total, O Tempo, Billboard Brasil, Rock On Board",
+    "cta": "Responda A, B, C ou D",
+    "alt": "Enquete: qual destes shows de 2027 você mais quer ver? A: Sandy & Junior. B: Lulu Santos. C: Bruno & Marrone. D: Bon Jovi no The Town",
+    "legenda": "🎤 Semana cheia de venda de ingresso: qual destes shows você mais quer ver?\n\n🅰️ Sandy & Junior · 6 shows extras em SP\n🅱️ Lulu Santos · turnê Voltando, em SP e no Rio\n©️ Bruno & Marrone · turnê Inseparáveis, em 8 capitais\n🇩 Bon Jovi no The Town · 05/09/2027, em Interlagos\n\n📤 Mande para quem vai com você\n\nResponda A, B, C ou D 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: NSC Total, O Tempo, Billboard Brasil e Rock On Board.\n\n#shows #ingressos #musica #showaovivo #showsconfirmados"
+   }
+  ]
+ }
+}
