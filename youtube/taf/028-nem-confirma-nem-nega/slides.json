@@ -1,0 +1,429 @@
+[
+ {
+  "tipo": "capa",
+  "foto": "yt-taf028-glomar-ship",
+  "titulo": "Neither Confirm Nor Deny",
+  "sub": "A Soviet submarine, a fake mining ship and the sentence they left behind.",
+  "linha_riscada": "Project AZORIAN · 1974",
+  "px": 128,
+  "stamp": "FILE #028",
+  "file": "028"
+ },
+ {
+  "tipo": "citacao",
+  "texto": "…can neither be confirmed nor denied.",
+  "autor": "CIA letter to journalist Harriet Ann Phillippi, May 21, 1975",
+  "px": 80,
+  "file": "028"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "THE DEPTH OF THE SECRET",
+  "valor": "16,500 FT",
+  "px": 260,
+  "texto": "More than three miles under the Pacific",
+  "fonte": "CIA Museum, Project AZORIAN",
+  "file": "028"
+ },
+ {
+  "tipo": "numero",
+  "foto": "yt-taf016-courtroom",
+  "rotulo": "U.S. COURT OF APPEALS, D.C. CIRCUIT · 2013",
+  "valor": "“Neither logical nor plausible”",
+  "px": 120,
+  "texto": "a federal appeals court on a CIA non-answer",
+  "fonte": "ACLU v. CIA, No. 11-5320 (D.C. Cir. 2013)",
+  "file": "028"
+ },
+ {
+  "tipo": "lista",
+  "titulo": "The file in four documents",
+  "itens": [
+   "A cover story · 1971",
+   "A letter · 1975",
+   "An order · 1878",
+   "A court opinion · 2013"
+  ],
+  "file": "028"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "DOCUMENT 1",
+  "titulo": "The cover story",
+  "foto": "yt-taf028-glomar-ship",
+  "file": "028",
+  "parte": "PART 1"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "MARCH 1968 · SOVIET BALLISTIC-MISSILE SUBMARINE",
+  "valor": "K-129",
+  "px": 280,
+  "texto": "Lost in the Pacific with all 98 men aboard",
+  "fonte": "U.S. Naval Institute, Proceedings, Dec. 2010",
+  "file": "028",
+  "parte": "PART 1"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "Where it lay",
+  "itens": [
+   [
+    "DEPTH",
+    "16,500 ft",
+    "more than three miles down"
+   ],
+   [
+    "WHERE",
+    "Mid-Pacific",
+    "northwest of Hawaii"
+   ],
+   [
+    "THE PROBLEM",
+    "Never done",
+    "nothing that heavy lifted from that deep"
+   ]
+  ],
+  "px": 84,
+  "fonte": "CIA Museum; National Security Archive",
+  "file": "028",
+  "parte": "PART 1"
+ },
+ {
+  "tipo": "numero",
+  "foto": "yt-taf028-glomar-ship",
+  "rotulo": "NOV. 16, 1971 · CHESTER, PENNSYLVANIA",
+  "valor": "THE KEEL",
+  "px": 230,
+  "texto": "of the Hughes Glomar Explorer is laid",
+  "fonte": "CIA, Studies in Intelligence (1985), via National Security Archive",
+  "file": "028",
+  "parte": "PART 1"
+ },
+ {
+  "tipo": "citacao",
+  "texto": "…conducting marine research at extreme ocean depths and mining manganese nodules lying on the sea bottom.",
+  "autor": "CIA, The Exposing of Project AZORIAN",
+  "px": 62,
+  "file": "028",
+  "parte": "PART 1"
+ },
+ {
+  "tipo": "numero",
+  "foto": "yt-taf028-pacific",
+  "rotulo": "THE COVER",
+  "valor": "“DEEP-SEA MINING”",
+  "px": 170,
+  "texto": "Metal-rich rocks scattered across the ocean floor",
+  "file": "028",
+  "parte": "PART 1"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "THE MISSION",
+  "titulo": "Three miles down",
+  "foto": "yt-taf028-glomar-ship",
+  "file": "028",
+  "parte": "PART 2"
+ },
+ {
+  "tipo": "linha",
+  "titulo": "Summer 1974, on the Pacific",
+  "marcos": [
+   [
+    "MARCH 1968",
+    "K-129 sinks"
+   ],
+   [
+    "NOV. 1971",
+    "Keel laid in Pennsylvania"
+   ],
+   [
+    "JULY 4, 1974",
+    "Reaches the wreck site"
+   ],
+   [
+    "AUG. 1",
+    "The lift begins"
+   ],
+   [
+    "AUG. 8",
+    "Secured inside the ship"
+   ]
+  ],
+  "fonte": "CIA, Project AZORIAN (declassified 2010), via National Security Archive",
+  "file": "028",
+  "parte": "PART 2"
+ },
+ {
+  "tipo": "broll",
+  "commons": "File:Ocean surface waves.ogv",
+  "inicio": 2,
+  "duracao": 8,
+  "legenda": "Somewhere below: 16,500 feet of water",
+  "file": "028",
+  "parte": "PART 2"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "PARTWAY UP, THE SUBMARINE BROKE APART",
+  "valor": "“A portion plunged back”",
+  "px": 120,
+  "texto": "to the ocean bottom",
+  "fonte": "CIA Museum, Project AZORIAN",
+  "file": "028",
+  "parte": "PART 2"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "IN THE RECOVERED SECTION",
+  "valor": "6",
+  "px": 340,
+  "texto": "Soviet submariners, buried at sea. In 1992, the CIA gave Russia the film.",
+  "fonte": "CIA Museum, Project AZORIAN",
+  "file": "028",
+  "parte": "PART 2"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "LATER ESTIMATES OF THE COST, IN 1974 DOLLARS",
+  "valor": "UP TO $500M",
+  "px": 220,
+  "texto": "The CIA has never published a figure",
+  "fonte": "National Security Archive, Electronic Briefing Book 305",
+  "file": "028",
+  "parte": "PART 2"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "THE LEAK",
+  "titulo": "Winter 1975",
+  "foto": "yt-taf028-printing-press",
+  "file": "028",
+  "parte": "PART 3"
+ },
+ {
+  "tipo": "linha",
+  "titulo": "How the secret came out",
+  "marcos": [
+   [
+    "FEB. 1975",
+    "Los Angeles Times"
+   ],
+   [
+    "MARCH 18",
+    "Jack Anderson broadcast"
+   ],
+   [
+    "MARCH 19",
+    "The New York Times"
+   ],
+   [
+    "MARCH 19",
+    "White House meeting"
+   ]
+  ],
+  "fonte": "CIA; National Security Archive",
+  "file": "028",
+  "parte": "PART 3"
+ },
+ {
+  "tipo": "citacao",
+  "foto": "yt-taf001-white-house",
+  "texto": "We should not put the Soviet Union under such pressure to respond.",
+  "autor": "CIA Director William Colby, White House meeting, March 19, 1975",
+  "px": 66,
+  "file": "028",
+  "parte": "PART 3"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "THE OFFICIAL LINE",
+  "valor": "NO COMMENT",
+  "px": 250,
+  "texto": "The administration neither confirmed nor denied the stories",
+  "fonte": "CIA, The Exposing of Project AZORIAN",
+  "file": "028",
+  "parte": "PART 3",
+  "foto": "yt-taf028-cia-hq"
+ },
+ {
+  "tipo": "numero",
+  "foto": "yt-taf020-archives",
+  "rotulo": "COMING UP",
+  "valor": "?",
+  "px": 340,
+  "texto": "How did “no comment” become a legal doctrine? The answer is older than the CIA.",
+  "file": "028",
+  "parte": "PART 3"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "DOCUMENT 2",
+  "titulo": "The letter",
+  "foto": "yt-taf028-typewriter",
+  "file": "028",
+  "parte": "PART 4"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "The Freedom of Information Act",
+  "itens": [
+   [
+    "JULY 4, 1966",
+    "Signed",
+    "by a president who opposed it"
+   ],
+   [
+    "1967",
+    "In force",
+    "agencies must answer requests"
+   ],
+   [
+    "NOV. 21, 1974",
+    "Rewritten",
+    "judges may review classified records"
+   ]
+  ],
+  "px": 90,
+  "fonte": "National Security Archive; U.S. Department of Justice",
+  "file": "028",
+  "parte": "PART 4"
+ },
+ {
+  "tipo": "citacao",
+  "texto": "I remain concerned that our military or intelligence secrets and diplomatic relations could be adversely affected…",
+  "autor": "President Gerald Ford, veto message, Oct. 17, 1974",
+  "px": 60,
+  "file": "028",
+  "parte": "PART 4"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "MAY 21, 1975 · CIA TO JOURNALIST HARRIET ANN PHILLIPPI",
+  "valor": "“Neither confirmed nor denied”",
+  "px": 110,
+  "texto": "Not “we have nothing.” Not “it’s classified.”",
+  "fonte": "Phillippi v. CIA, 546 F.2d 1009 (D.C. Cir. 1976)",
+  "file": "028",
+  "parte": "PART 4"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "DOCUMENT 3",
+  "titulo": "June 1878",
+  "foto": "yt-taf016-law-library",
+  "file": "028",
+  "parte": "PART 4"
+ },
+ {
+  "tipo": "citacao",
+  "texto": "…neither affirmative or negative replies are to be made to inquiries outside of the Department.",
+  "autor": "Secretary of State William Evarts, order of June 1878 (National Archives)",
+  "px": 62,
+  "file": "028",
+  "parte": "PART 4"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "DOCUMENT 4",
+  "titulo": "The court opinion",
+  "foto": "yt-taf016-supreme-court",
+  "file": "028",
+  "parte": "PART 5"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "NOV. 16, 1976 · PHILLIPPI v. CIA",
+  "valor": "EXPLAIN IT",
+  "px": 230,
+  "texto": "in public, “in as much detail as is possible”",
+  "fonte": "Phillippi v. CIA, 546 F.2d 1009 (D.C. Cir. 1976)",
+  "file": "028",
+  "parte": "PART 5"
+ },
+ {
+  "tipo": "linha",
+  "titulo": "The life of a non-answer",
+  "marcos": [
+   [
+    "1878",
+    "State Dept. order"
+   ],
+   [
+    "1975",
+    "CIA letter"
+   ],
+   [
+    "1976",
+    "Phillippi v. CIA"
+   ],
+   [
+    "1985",
+    "Justice Dept. use upheld"
+   ],
+   [
+    "2013",
+    "ACLU v. CIA"
+   ]
+  ],
+  "fonte": "National Archives; D.C. Circuit; U.S. Department of Justice",
+  "file": "028",
+  "parte": "PART 5"
+ },
+ {
+  "tipo": "citacao",
+  "texto": "…it is neither logical nor plausible for the CIA to maintain that it would reveal anything…",
+  "autor": "Chief Judge Merrick Garland, ACLU v. CIA, D.C. Circuit, March 15, 2013",
+  "px": 64,
+  "file": "028",
+  "parte": "PART 5"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "The two sides of the non-answer",
+  "itens": [
+   [
+    "THE GOVERNMENT",
+    "Protection",
+    "a yes or a no can give a secret away"
+   ],
+   [
+    "THE REQUESTERS",
+    "A closed door",
+    "that won’t admit it’s a door"
+   ]
+  ],
+  "px": 96,
+  "file": "028",
+  "parte": "PART 5"
+ },
+ {
+  "tipo": "broll",
+  "commons": "File:Ex1402-dive01.webm",
+  "inicio": 60,
+  "duracao": 8,
+  "legenda": "The deep sea, still being explored",
+  "file": "028",
+  "parte": "PART 6"
+ },
+ {
+  "tipo": "numero",
+  "foto": "yt-taf028-pacific",
+  "rotulo": "NOV. 19, 2026 · OFF AMERICAN SAMOA",
+  "valor": "FIRST U.S. DEEP-SEA MINING LEASE SALE",
+  "px": 110,
+  "texto": "The same kind of metal-rich nodules. Challenged in court.",
+  "fonte": "AP; U.S. Interior Department, via WorkBoat",
+  "file": "028",
+  "parte": "PART 6"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "THE AMERICAN FILE",
+  "titulo": "A ship that pretended. A sentence that stayed.",
+  "foto": "yt-taf020-capitol-dome",
+  "file": "028",
+  "parte": "PART 6"
+ }
+]
