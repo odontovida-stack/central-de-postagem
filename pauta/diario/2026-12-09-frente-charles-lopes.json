@@ -1,0 +1,101 @@
+{
+ "dia": "09/12/2026",
+ "apurado_em": "2026-12-08",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "frente-a-frente-charles-lopes",
+    "quando": "2026-12-09T19:30:00-03:00",
+    "cards": [
+     {
+      "tipo": "frente",
+      "pilula": "FRENTE A FRENTE",
+      "chamada": "UFC 335 · CINTURÃO BMF · SÁBADO 12/12",
+      "titulo": "Charles x Lopes",
+      "lados": [
+       {
+        "nome": "Charles",
+        "periodo": "dono do cinturão BMF",
+        "cor": "#FFD23F",
+        "grande": "32",
+        "grande_rotulo": "das 37 vitórias antes do fim",
+        "chips_rotulo": "ÚLTIMAS 3 LUTAS",
+        "chips": [
+         "V Holloway",
+         "V Gamrot",
+         "D Topuria"
+        ]
+       },
+       {
+        "nome": "Lopes",
+        "periodo": "estreia no peso-leve",
+        "cor": "#FF5A5F",
+        "grande": "24",
+        "grande_rotulo": "das 28 vitórias antes do fim",
+        "chips_rotulo": "ÚLTIMAS 3 LUTAS",
+        "chips": [
+         "V Garcia",
+         "D Volkanovski",
+         "V Jean Silva"
+        ]
+       }
+      ],
+      "linhas": [
+       [
+        "Cartel",
+        "37-11",
+        "28-8",
+        ""
+       ],
+       [
+        "Finalizações",
+        "22",
+        "12",
+        "a"
+       ],
+       [
+        "Nocautes",
+        "10",
+        "12",
+        "b"
+       ],
+       [
+        "Só no UFC",
+        "25-11",
+        "7-3",
+        ""
+       ],
+       [
+        "Idade",
+        "37",
+        "31",
+        ""
+       ]
+      ],
+      "fonte": "Até 08/12/2026 · UFC.com, ESPN, Cageside Press, AgentMMA, Combat Edge e CBS Sports",
+      "cta": "Arraste →",
+      "alt": "Frente a frente no UFC 335, valendo o cinturão BMF: Charles do Bronx, dono do cinturão, venceu 32 das 37 lutas antes do fim; cartel 37-11, com 22 finalizações e 10 nocautes, 25-11 no UFC, 37 anos; últimas lutas: vitórias sobre Holloway e Gamrot e derrota para Topuria. Diego Lopes, que estreia no peso-leve, venceu 24 das 28 antes do fim; cartel 28-8, com 12 finalizações e 12 nocautes, 7-3 no UFC, 31 anos; últimas lutas: vitória sobre Steve Garcia, derrota para Volkanovski e vitória sobre Jean Silva."
+     },
+     {
+      "tipo": "pergunta",
+      "pilula": "SUA VEZ",
+      "chamada": "FRENTE A FRENTE",
+      "titulo": "Quem leva o cinturão BMF?",
+      "contexto": "Os dois vencem 86% das lutas antes do fim. Sábado (12/12), no UFC 335, em Las Vegas.",
+      "opcoes": [
+       "Charles por finalização",
+       "Charles por nocaute ou pontos",
+       "Lopes por nocaute",
+       "Lopes por finalização ou pontos"
+      ],
+      "fonte": "Até 08/12/2026",
+      "cta": "Responda A, B, C ou D",
+      "alt": "Pergunta: quem leva o cinturão BMF? A, Charles por finalização; B, Charles por nocaute ou pontos; C, Lopes por nocaute; D, Lopes por finalização ou pontos"
+     }
+    ],
+    "legenda": "⚖️ 86% x 86%: Charles do Bronx e Diego Lopes vencem quase sempre antes do fim. Sábado, os dois se encontram valendo o cinturão BMF.\n\n🟡 Charles do Bronx (dono do cinturão BMF)\nCartel 37-11 (1 sem resultado) · 25-11 no UFC\n32 vitórias antes do fim: 22 finalizações e 10 nocautes\nRecordista do UFC em finalizações (17) e vitórias antes do fim (21)\nÚltimas lutas: venceu Holloway (pontos, 7/3) e Gamrot (finalização, out/2025); perdeu para Topuria (jun/2025)\n\n🔴 Diego Lopes (estreia no peso-leve)\nCartel 28-8 · 7-3 no UFC\n24 vitórias antes do fim: 12 nocautes e 12 finalizações\nÚltimas lutas: nocauteou Steve Garcia (14/6), perdeu para Volkanovski nos pontos (jan/2026) e nocauteou Jean Silva (set/2025)\n\n📏 Charles tem 37 anos e 1,88 m de envergadura. Lopes, 31 anos e 1,84 m.\n\n🥊 UFC 335 · sábado, 12/12 · card principal às 23h (Brasília) · Las Vegas\n\n📌 Salve para conferir depois da luta\n📤 Mande para quem assiste UFC com você\n\nQuem leva? Responda A, B, C ou D 👇\n\nNúmeros até 08/12/2026. Fontes: UFC.com, ESPN, Cageside Press, AgentMMA, Combat Edge e CBS Sports.\n\nToda semana tem um novo Frente a Frente. Siga @esportesnatela.\n\n#ufc #ufc335 #charlesdobronx #diegolopes #mma #frenteafrente"
+   }
+  ]
+ }
+}
