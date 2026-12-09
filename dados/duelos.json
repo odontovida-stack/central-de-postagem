@@ -109,6 +109,22 @@
   "total": 0,
   "nome_a": "PC",
   "nome_b": "Console",
-  "contado_em": "2026-12-08T14:19:18+00:00"
+  "contado_em": "2026-12-09T16:32:27+00:00"
+ },
+ "2026-12-08-showsconfirmados-duelo-duelo": {
+  "a": 0,
+  "b": 0,
+  "total": 0,
+  "nome_a": "Sozinho",
+  "nome_b": "Com a galera",
+  "contado_em": "2026-12-09T16:32:27+00:00"
+ },
+ "2026-12-08-tudooqueestreia-duelo-duelo": {
+  "a": 0,
+  "b": 0,
+  "total": 0,
+  "nome_a": "Dublado",
+  "nome_b": "Legendado",
+  "contado_em": "2026-12-09T16:32:27+00:00"
  }
 }
