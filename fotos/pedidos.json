@@ -799,5 +799,9 @@
     "busca": "polymetallic nodules",
     "formato": "paisagem",
     "opcao": 1
+  },
+  {
+    "nome": "ringue-boxe",
+    "busca": "boxing ring empty arena"
   }
 ]

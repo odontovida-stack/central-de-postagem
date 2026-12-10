@@ -1,0 +1,648 @@
+{
+ "semana": "14/12 a 20/12/2026 (estreias: 11/12 a 17/12)",
+ "apurado_em": "2026-12-10",
+ "contas": {
+  "tudooqueestreia": [
+   {
+    "tipo": "carrossel",
+    "quando": "2026-12-11T09:00:00-03:00",
+    "sufixo": "estreias-da-semana",
+    "alt": "Estreias da semana de 11 a 17 de dezembro: 22 estreias, 14 filmes e 8 séries, por plataforma",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "grupo:estreia",
+      "pilula": "11/12–17/12",
+      "chamada": "ESTREIAS DA SEMANA · 11 a 17/12",
+      "grande": "22",
+      "titulo": "estreias esta semana",
+      "caixas": [["Filmes", "14"], ["Séries", "8"]],
+      "nota": "Vingadores e Duna no mesmo dia, quinta, 17/12. Arraste.",
+      "fonte": "Fontes: Omelete · Oficina da Net · DCI · Ingresso.com",
+      "cta": "Arraste →",
+      "alt": "Capa: 22 estreias esta semana, de 11 a 17 de dezembro: 14 filmes e 8 séries; Vingadores e Duna estreiam no mesmo dia, quinta, 17/12"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "11/12–17/12",
+      "chamada": "OS 4 DESTAQUES",
+      "titulo": "Dois gigantes no mesmo dia",
+      "itens": [
+       {"data": "11/12", "sub": "SEX", "titulo": "O Espetáculo Vai Começar", "detalhe": "Netflix · dorama com Gong Yoo e Song Hye-kyo"},
+       {"data": "11/12", "sub": "SEX", "titulo": "TIMBERLAKE", "detalhe": "Apple TV · docussérie em 4 partes"},
+       {"data": "17/12", "sub": "QUI", "titulo": "Vingadores: Doutor Destino", "detalhe": "Cinema · pré-estreias em 16/12"},
+       {"data": "17/12", "sub": "QUI", "titulo": "Duna: Parte 3", "detalhe": "Cinema · sessões antecipadas em 15 e 16/12"}
+      ],
+      "fonte": "Fontes: Omelete · Oficina da Net · Ingresso.com · Legião dos Heróis",
+      "cta": "Arraste →",
+      "alt": "Os 4 destaques: O Espetáculo Vai Começar (Netflix, 11/12), a docussérie TIMBERLAKE (Apple TV, 11/12), Vingadores: Doutor Destino (cinema, 17/12, pré-estreias em 16/12) e Duna: Parte 3 (cinema, 17/12, sessões antecipadas em 15 e 16/12)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "11/12–17/12",
+      "chamada": "NETFLIX",
+      "titulo": "Na Netflix",
+      "itens": [
+       {"data": "11/12", "sub": "SEX", "titulo": "O Espetáculo Vai Começar", "detalhe": "série · 8 episódios; mais em 18 e 25/12"},
+       {"data": "11/12", "sub": "SEX", "titulo": "Jean-Michel Basquiat", "detalhe": "doc · obras inéditas e entrevistas"},
+       {"data": "11/12", "sub": "SEX", "titulo": "Dia Ruim", "detalhe": "filme · comédia com Cameron Diaz"},
+       {"data": "15/12", "sub": "TER", "titulo": "Noites Brutais", "detalhe": "filme · terror com Bill Skarsgård"},
+       {"data": "16/12", "sub": "QUA", "titulo": "Os Crentes", "detalhe": "filme · especial de comédia brasileiro"},
+       {"data": "17/12", "sub": "QUI", "titulo": "Além do que os Olhos Veem", "detalhe": "série · suspense"}
+      ],
+      "fonte": "Fontes: Oficina da Net · Omelete · Einerd",
+      "cta": "Arraste →",
+      "alt": "Netflix: O Espetáculo Vai Começar, o documentário Jean-Michel Basquiat e Dia Ruim (11/12), Noites Brutais (15/12), o especial de comédia Os Crentes (16/12) e a série Além do que os Olhos Veem (17/12)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "11/12–17/12",
+      "chamada": "PRIME VIDEO",
+      "titulo": "No Prime Video",
+      "itens": [
+       {"data": "12/12", "sub": "SÁB", "titulo": "Dia D", "detalhe": "filme · de Steven Spielberg"},
+       {"data": "12/12", "sub": "SÁB", "titulo": "O Convite", "detalhe": "filme · de e com Olivia Wilde"},
+       {"data": "16/12", "sub": "QUA", "titulo": "Beast Games T3", "detalhe": "série · reality"}
+      ],
+      "fonte": "Fontes: Omelete · Oficina da Net",
+      "cta": "Arraste →",
+      "alt": "Prime Video: Dia D, de Steven Spielberg, e O Convite, de Olivia Wilde (12/12), e Beast Games, 3ª temporada (16/12)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "11/12–17/12",
+      "chamada": "DISNEY+ · HBO MAX · APPLE TV · PARAMOUNT+",
+      "titulo": "Mais streaming",
+      "itens": [
+       {"data": "16/12", "sub": "QUA", "titulo": "Os Simpsons T38", "detalhe": "Disney+ · série · parte 1"},
+       {"data": "11/12", "sub": "SEX", "titulo": "O Assobiador", "detalhe": "HBO Max · filme · terror"},
+       {"data": "13/12", "sub": "DOM", "titulo": "Cidade de Deus: A Luta Não Para T2", "detalhe": "HBO Max · série · temporada final"},
+       {"data": "11/12", "sub": "SEX", "titulo": "TIMBERLAKE", "detalhe": "Apple TV · série · documental"},
+       {"data": "11/12", "sub": "SEX", "titulo": "Garfield: Série Animada", "detalhe": "Paramount+ · série"},
+       {"data": "14/12", "sub": "SEG", "titulo": "Sheriff Country T2", "detalhe": "Paramount+ · série"}
+      ],
+      "fonte": "Fontes: Oficina da Net · DCI · Ovicio",
+      "cta": "Arraste →",
+      "alt": "Mais streaming: Os Simpsons, 38ª temporada (Disney+, 16/12); O Assobiador (HBO Max, 11/12); Cidade de Deus: A Luta Não Para, 2ª temporada (HBO Max, 13/12); TIMBERLAKE (Apple TV, 11/12); Garfield: Série Animada (Paramount+, 11/12) e Sheriff Country, 2ª temporada (Paramount+, 14/12)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "11/12–17/12",
+      "chamada": "GLOBOPLAY",
+      "titulo": "No Globoplay",
+      "itens": [
+       {"data": "11/12", "sub": "SEX", "titulo": "Bolão da Firma", "detalhe": "filme · também no Telecine"},
+       {"data": "16/12", "sub": "QUA", "titulo": "Simone Mendes: Minhas Memórias", "detalhe": "filme · especial musical"},
+       {"data": "17/12", "sub": "QUI", "titulo": "Histórias do Porchat", "detalhe": "filme · especial de stand-up"}
+      ],
+      "fonte": "Fonte: Oficina da Net",
+      "cta": "Arraste →",
+      "alt": "Globoplay: Bolão da Firma (11/12), o especial musical Simone Mendes: Minhas Memórias (16/12) e o especial de stand-up Histórias do Porchat (17/12)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "11/12–17/12",
+      "chamada": "CINEMA · QUINTA, 17/12",
+      "titulo": "Nos cinemas",
+      "itens": [
+       {"data": "17/12", "sub": "QUI", "titulo": "Vingadores: Doutor Destino", "detalhe": "filme · dos irmãos Russo"},
+       {"data": "17/12", "sub": "QUI", "titulo": "Duna: Parte 3", "detalhe": "filme · de Denis Villeneuve"},
+       {"data": "17/12", "sub": "QUI", "titulo": "Intervenção", "detalhe": "doc · moradores de SP lutam por urbanização"},
+       {"data": "17/12", "sub": "QUI", "titulo": "Malu Tatu", "detalhe": "filme · animação brasileira"}
+      ],
+      "fonte": "Fontes: Ingresso.com · Omelete",
+      "cta": "Arraste →",
+      "alt": "Cinema na quinta, 17/12: Vingadores: Doutor Destino, dos irmãos Russo, Duna: Parte 3, de Denis Villeneuve, o documentário Intervenção e a animação Malu Tatu"
+     }
+    ],
+    "legenda": "🎬 22 estreias esta semana (11 a 17/12): 14 filmes e 8 séries\n\n🦸 Qui 17/12 · Vingadores: Doutor Destino · cinema · pré-estreias na quarta, 16/12\n🏜️ Qui 17/12 · Duna: Parte 3 · cinema · sessões antecipadas em 15 e 16/12\n🎤 Sex 11/12 · O Espetáculo Vai Começar · Netflix · dorama com Gong Yoo e Song Hye-kyo\n🎶 Sex 11/12 · TIMBERLAKE · Apple TV · docussérie em 4 partes\n🛸 Sáb 12/12 · Dia D, de Spielberg · Prime Video\n🇧🇷 Dom 13/12 · Cidade de Deus: A Luta Não Para, a temporada final · HBO Max\n➡️ A lista completa, por plataforma, está nos slides\n\n📌 Salve para montar a sua semana\n📤 Mande para quem vai ao cinema com você\n\nVingadores ou Duna: qual você vê primeiro? 👇\nSiga @tudooqueestreia para saber tudo o que estreia.\n\nFontes: Omelete, Oficina da Net, Einerd, DCI, Ovicio, Ingresso.com e Legião dos Heróis.\n\n#estreias #vingadores #duna #netflix #primevideo #hbomax #cinema"
+   },
+   {
+    "tipo": "carrossel",
+    "quando": "2026-12-16T20:00:00-03:00",
+    "sufixo": "estreias-mais-esperadas",
+    "alt": "As estreias mais esperadas da semana: Vingadores: Doutor Destino, nos cinemas em 17/12, e o dorama O Espetáculo Vai Começar, na Netflix desde 11/12",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "grupo:estreia",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "CINEMA E NETFLIX · 17/12 E 11/12",
+      "grande": "1 mi",
+      "titulo": "de ingressos vendidos antes da estreia",
+      "caixas": [["No cinema", "Vingadores"], ["No streaming", "Dorama na Netflix"]],
+      "nota": "Pré-venda de Vingadores: Doutor Destino no Brasil. Arraste.",
+      "fonte": "Fontes: Legião dos Heróis (levantamento SEATmio) · Omelete",
+      "cta": "Arraste →",
+      "alt": "Capa: mais de 1 milhão de ingressos vendidos antes da estreia de Vingadores: Doutor Destino no Brasil; no streaming, o dorama O Espetáculo Vai Começar, na Netflix"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "1 · NO CINEMA",
+      "titulo": "Vingadores: Doutor Destino, amanhã",
+      "topicos": [
+       "Nos cinemas na quinta, 17/12, com pré-estreias hoje",
+       "Direção de Anthony e Joe Russo, os de Ultimato",
+       "Robert Downey Jr. volta à Marvel como Victor von Doom",
+       "Cerca de 1,05 milhão de ingressos na pré-venda até 02/11"
+      ],
+      "fonte": "Fontes: Ingresso.com · Legião dos Heróis (SEATmio)",
+      "alt": "Vingadores: Doutor Destino chega aos cinemas na quinta, 17/12, com pré-estreias hoje; direção de Anthony e Joe Russo; Robert Downey Jr. volta à Marvel como Victor von Doom; cerca de 1,05 milhão de ingressos vendidos na pré-venda brasileira até 02/11"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "2 · O ELENCO",
+      "titulo": "Heróis de três universos",
+      "topicos": [
+       "Pedro Pascal e Vanessa Kirby, do Quarteto Fantástico",
+       "Chris Hemsworth de volta como Thor",
+       "Ryan Reynolds e Hugh Jackman",
+       "Patrick Stewart, Ian McKellen e Kelsey Grammer"
+      ],
+      "fonte": "Fontes: Rotten Tomatoes · Ingresso.com",
+      "alt": "Elenco de Vingadores: Doutor Destino: Pedro Pascal e Vanessa Kirby, do Quarteto Fantástico, Chris Hemsworth como Thor, Ryan Reynolds, Hugh Jackman, Patrick Stewart, Ian McKellen e Kelsey Grammer"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "3 · NO STREAMING",
+      "titulo": "O Espetáculo Vai Começar",
+      "texto": "Dorama da Netflix sobre os bastidores da música sul-coreana dos anos 1960 aos 1980. Song Hye-kyo vive uma aspirante a cantora, e Gong Yoo, de Round 6, o amigo de infância que a apoia.",
+      "fonte": "Fonte: Omelete",
+      "alt": "O Espetáculo Vai Começar, dorama da Netflix sobre os bastidores da música sul-coreana dos anos 1960 aos 1980; Song Hye-kyo vive uma aspirante a cantora e Gong Yoo, de Round 6, o amigo de infância que a apoia"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "4 · ONDE E QUANDO",
+      "titulo": "Como assistir",
+      "topicos": [
+       "Dorama: 8 episódios já na Netflix, 7 em 18/12 e 7 em 25/12",
+       "E na quinta também estreia Duna: Parte 3",
+       "Classificação indicativa dos dois filmes: a confirmar",
+       "Na nossa visão: dorama para maratonar, Vingadores para a sala cheia"
+      ],
+      "fonte": "Fontes: Omelete · Ingresso.com · opinião da página",
+      "alt": "O dorama tem 8 episódios já na Netflix, mais 7 em 18/12 e 7 em 25/12; na quinta também estreia Duna: Parte 3; classificação indicativa dos dois filmes a confirmar; na visão da página, o dorama é para maratonar e Vingadores para ver com a sala cheia"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "grupo:estreia",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "RESPONDA",
+      "titulo": "Qual você vai ver primeiro?",
+      "opcoes": ["Vingadores: Doutor Destino", "Duna: Parte 3", "O Espetáculo Vai Começar", "Nenhum"],
+      "cta": "Responda A, B, C ou D",
+      "alt": "Pergunta: qual você vai ver primeiro? A) Vingadores: Doutor Destino, B) Duna: Parte 3, C) O Espetáculo Vai Começar, D) nenhum"
+     }
+    ],
+    "legenda": "🦸 Mais de 1 milhão de ingressos vendidos antes da estreia: Vingadores: Doutor Destino chega amanhã. E a Netflix tem o dorama do ano.\n\n🎬 Vingadores: Doutor Destino · nos cinemas na quinta, 17/12, com pré-estreias hoje\n🎥 Direção dos irmãos Russo, de Ultimato · Robert Downey Jr. volta como Victor von Doom\n🌌 Com Pedro Pascal, Vanessa Kirby, Chris Hemsworth, Ryan Reynolds e Hugh Jackman\n📺 O Espetáculo Vai Começar · Netflix · Gong Yoo e Song Hye-kyo nos bastidores da música coreana\n🗓️ 8 episódios já disponíveis · mais 7 em 18/12 e 7 em 25/12\n🏜️ E na quinta tem também Duna: Parte 3\n🔞 Classificação indicativa dos filmes: a confirmar\n\nA análise nos slides é a visão da página.\n\n📌 Salve para não esquecer\n📤 Mande para quem vai ao cinema com você\n\nQual você vai ver primeiro: A, B, C ou D? 👇\nSiga @tudooqueestreia para saber tudo o que estreia.\n\nFontes: Ingresso.com, Legião dos Heróis (levantamento SEATmio), Rotten Tomatoes e Omelete.\n\n#vingadores #doutordestino #marvel #netflix #dorama #estreias"
+   }
+  ],
+  "lancamentosdegames": [
+   {
+    "tipo": "agenda",
+    "quando": "2026-12-14T09:00:00-03:00",
+    "sufixo": "semana",
+    "pilula": "14–20 DEZ",
+    "chamada": "LANÇAMENTOS DA SEMANA",
+    "titulo": "1 grátis, 1 clássico e 2 DLCs",
+    "itens": [
+     {"data": "14/12", "sub": "SEG", "titulo": "Silver Palace", "detalhe": "PS5 · PC · celular · grátis para jogar", "gratis": true},
+     {"data": "14/12", "sub": "SEG", "titulo": "Frostpunk 2: The Surge", "detalhe": "DLC · PC · preço a confirmar"},
+     {"data": "15/12", "sub": "TER", "titulo": "Sanitarium Enhanced", "detalhe": "Terror de 1998 · PS5 · PS4 · Xbox · PC"},
+     {"data": "17/12", "sub": "QUI", "titulo": "Nioh 3: Bloody Insurrection", "detalhe": "DLC · preço a confirmar"},
+     {"data": "17/12", "sub": "QUI", "titulo": "The Precinct no Switch 2", "detalhe": "Policial em mundo aberto · preço a confirmar"}
+    ],
+    "fonte": "Fontes: Gematsu · PC Gamer · Critical Hits · PS Store",
+    "cta": "Qual você vai jogar?",
+    "alt": "Lançamentos de games de 14 a 20 de dezembro: Silver Palace, grátis para jogar, no PS5, PC e celular (14/12); a DLC Frostpunk 2: The Surge (14/12); Sanitarium Enhanced no PS5, PS4, Xbox e PC (15/12); a DLC Nioh 3: Bloody Insurrection (17/12) e The Precinct no Switch 2 (17/12)",
+    "legenda": "🎮 A semana mais fraca do ano nos games, mas tem 1 jogo de graça (14 a 20/12)\n\n🕵️ Seg 14/12 · Silver Palace · RPG de detetive em mundo aberto · PS5, PC (Epic) e celular · grátis para jogar\n❄️ Seg 14/12 · Frostpunk 2 ganha a DLC The Surge · PC · preço a confirmar\n🧠 Ter 15/12 · Sanitarium Enhanced · o terror psicológico de 1998 chega pela 1ª vez aos consoles · PS5, PS4, Xbox Series e PC\n⚔️ Qui 17/12 · Nioh 3: Bloody Insurrection · DLC em Shimabara, 1638 · preço a confirmar\n🚓 Qui 17/12 · The Precinct chega ao Switch 2 · preço a confirmar\n\n📌 Salve para não perder as datas\n📤 Mande para quem joga com você\n\nQual você vai jogar primeiro? 👇\nSiga @lancamentosdegames para os lançamentos e preços toda semana.\n\nFontes: Gematsu, PC Gamer, Critical Hits e PS Store.\n\n#games #lancamentos #silverpalace #nioh3 #theprecinct #ps5 #nintendoswitch2"
+   },
+   {
+    "tipo": "carrossel",
+    "quando": "2026-12-15T19:00:00-03:00",
+    "sufixo": "game-da-semana",
+    "alt": "O game da semana: Silver Palace, RPG de detetive em mundo aberto, grátis para jogar no PS5, PC e celular desde 14/12",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "grupo:games",
+      "pilula": "O GAME DA SEMANA",
+      "chamada": "PS5 · PC · CELULAR · DESDE 14/12",
+      "grande": "30 mi",
+      "titulo": "de pré-registros. Silver Palace vale o download?",
+      "caixas": [["Preço", "Grátis"], ["Português", "Não tem"]],
+      "nota": "Grátis para jogar, com compras dentro do jogo. Arraste.",
+      "fonte": "Fontes: Critical Hits · Epic Games Store",
+      "cta": "Arraste →",
+      "alt": "Capa: Silver Palace teve mais de 30 milhões de pré-registros; vale o download? É grátis e não tem português"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O GAME DA SEMANA",
+      "chamada": "1 · O ESSENCIAL",
+      "titulo": "Um detetive na era vitoriana",
+      "topicos": [
+       "RPG de ação e investigação em mundo aberto",
+       "Você é detetive em Silvernia, cidade vitoriana",
+       "Parceria com o espólio de Arthur Conan Doyle",
+       "Do Silver Studio, publicado pela Elementa"
+      ],
+      "fonte": "Fontes: Gematsu · Critical Hits",
+      "alt": "Silver Palace é um RPG de ação e investigação em mundo aberto: você é detetive em Silvernia, uma cidade vitoriana; tem parceria com o espólio de Arthur Conan Doyle; é do Silver Studio, publicado pela Elementa"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O GAME DA SEMANA",
+      "chamada": "2 · O QUE TEM DE BOM",
+      "titulo": "Mais de 100 sorteios grátis",
+      "topicos": [
+       "Mais de 100 sorteios (gacha) grátis para quem começa",
+       "Evento de login dá a personagem 5 estrelas Cynthia II",
+       "Dá para investigar, julgar, lutar ou cuidar de um café",
+       "Feito na Unreal Engine 5"
+      ],
+      "fonte": "Fontes: Critical Hits · Gematsu",
+      "alt": "No lançamento, Silver Palace dá mais de 100 sorteios grátis para novos jogadores e a personagem 5 estrelas Cynthia II num evento de login; dá para investigar, julgar, lutar ou cuidar de um café; é feito na Unreal Engine 5"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O GAME DA SEMANA",
+      "chamada": "3 · ONDE JOGAR",
+      "titulo": "PS5, PC e celular",
+      "topicos": [
+       "PS5, com melhorias no PS5 Pro",
+       "PC pela Epic Games Store (não está na Steam)",
+       "iOS e Android",
+       "PC mínimo: i7-8700 ou Ryzen 5 3600, 12 GB de RAM, GTX 1060"
+      ],
+      "fonte": "Fontes: PS Store · Epic Games Store (vistas em 10/12)",
+      "alt": "Silver Palace está no PS5, com melhorias no PS5 Pro, no PC pela Epic Games Store (não está na Steam), no iOS e no Android; no PC, pede no mínimo i7-8700 ou Ryzen 5 3600, 12 GB de RAM e GTX 1060"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O GAME DA SEMANA",
+      "chamada": "4 · A VISÃO DA PÁGINA",
+      "titulo": "O porém: sem português",
+      "texto": "Pela página da Epic, áudio e textos não têm português, e há compras com itens aleatórios. Até 10/12 não havia notas no OpenCritic. Na nossa visão, vale testar porque é grátis, mas controle o gasto.",
+      "fonte": "Fontes: Epic Games Store · OpenCritic · opinião da página",
+      "alt": "Pela página da Epic, Silver Palace não tem áudio nem textos em português e tem compras com itens aleatórios; até 10/12 não havia notas no OpenCritic; na visão da página, vale testar porque é grátis, mas é bom controlar o gasto"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "grupo:games",
+      "pilula": "O GAME DA SEMANA",
+      "chamada": "RESPONDA",
+      "titulo": "Vai baixar?",
+      "opcoes": ["Já estou jogando", "Vou testar", "Sem português, passo", "Não curto gacha"],
+      "cta": "Responda A, B, C ou D",
+      "alt": "Pergunta: vai baixar Silver Palace? A) já estou jogando, B) vou testar, C) sem português, passo, D) não curto gacha"
+     }
+    ],
+    "legenda": "🕵️ 30 milhões de pessoas se pré-registraram. Mas Silver Palace vale o download? O que saber antes de baixar\n\n🎮 RPG de detetive em mundo aberto, numa cidade vitoriana · parceria com o espólio de Arthur Conan Doyle\n🆓 Grátis para jogar desde 14/12 · PS5, PC (Epic) e celular\n🎁 Mais de 100 sorteios grátis para quem começa e a personagem Cynthia II no evento de login\n⚠️ Não tem português e tem compras com itens aleatórios\n⭐ Até 10/12, sem notas no OpenCritic. Na nossa visão, teste porque é grátis, mas controle o gasto.\n\n📌 Salve para lembrar\n📤 Mande para quem curte RPG com você\n\nVai baixar? Responda A, B, C ou D 👇\nSiga @lancamentosdegames para os lançamentos e preços toda semana.\n\nFontes: Gematsu, Critical Hits, Epic Games Store, PS Store e OpenCritic.\n\n#silverpalace #rpg #gacha #ps5 #epicgames #games #gamedasemana"
+   },
+   {
+    "tipo": "destaque",
+    "quando": "2026-12-16T18:00:00-03:00",
+    "sufixo": "nioh3-dlc",
+    "foto": "grupo:games",
+    "pilula": "DLC · NIOH 3",
+    "chamada": "AMANHÃ · QUINTA, 17/12",
+    "grande": "1638",
+    "titulo": "Nioh 3 vai a Shimabara",
+    "caixas": [["DLC", "Bloody Insurrection"], ["Preço", "a confirmar"]],
+    "nota": "Personagens novos, como Amakusa Shiro, e o modo final Battlefield of Carnage.",
+    "fonte": "Fonte: Gematsu",
+    "cta": "Vai jogar?",
+    "alt": "Amanhã, quinta 17/12, sai a DLC Bloody Insurrection de Nioh 3, ambientada em Shimabara em 1638, com personagens novos como Amakusa Shiro e o modo final Battlefield of Carnage; preço a confirmar",
+    "legenda": "⚔️ Nioh 3 ganha a 1ª grande expansão amanhã, quinta (17/12)\n\n🏯 Bloody Insurrection · se passa em Shimabara, em 1638\n👤 Personagens novos, como Amakusa Shiro\n💀 Modo final novo: Battlefield of Carnage\n🎮 Da Team Ninja e da Koei Tecmo · o jogo base saiu para PS5 e PC\n📦 A Complete Edition sai em 28/01/2027, também no Xbox\n💰 Preço em real: a confirmar\n\n📌 Salve para lembrar\n📤 Mande para quem sofre em Nioh com você\n\nVai jogar a DLC ou esperar a Complete Edition? 👇\nSiga @lancamentosdegames para os lançamentos e preços toda semana.\n\nFonte: Gematsu.\n\n#nioh3 #teamninja #koeitecmo #ps5 #games #dlc"
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "agenda",
+    "quando": "2026-12-14T12:00:00-03:00",
+    "sufixo": "semana",
+    "pilula": "14–20 DEZ",
+    "chamada": "JOGOS DA SEMANA · HORÁRIO DE BRASÍLIA",
+    "titulo": "A final do Intercontinental",
+    "itens": [
+     {"data": "15/12", "sub": "TER · 17h", "titulo": "Real Zaragoza x Barcelona", "detalhe": "Copa do Rei · canal a confirmar"},
+     {"data": "16/12", "sub": "QUA · 13h", "titulo": "Final: PSG x Palmeiras ou Sundowns", "detalhe": "Intercontinental · Globo · CazéTV", "gratis": true, "destaque": true},
+     {"data": "19/12", "sub": "SÁB · 14h30", "titulo": "Liverpool x Tottenham", "detalhe": "Premier League · ESPN · Disney+"},
+     {"data": "19/12", "sub": "SÁB · 16h45", "titulo": "Roma x Juventus", "detalhe": "Série A · canal a confirmar"},
+     {"data": "19/12", "sub": "SÁB · 17h", "titulo": "Barcelona x Real Sociedad", "detalhe": "La Liga · CazéTV", "gratis": true},
+     {"data": "20/12", "sub": "DOM · 13h30", "titulo": "Arsenal x Manchester United", "detalhe": "Premier League · ESPN · Disney+"}
+    ],
+    "fonte": "Fontes: FIFA/Máquina do Esporte · LaLiga · Juventus · Trivela · Revista Fórum",
+    "cta": "Salve a agenda",
+    "alt": "Jogos de 14 a 20 de dezembro, horário de Brasília: Real Zaragoza x Barcelona pela Copa do Rei (15/12, 17h, canal a confirmar); final da Copa Intercontinental, PSG x Palmeiras ou Mamelodi Sundowns (16/12, 13h, Globo e CazéTV, grátis); Liverpool x Tottenham pela Premier League (19/12, 14h30, ESPN e Disney+); Roma x Juventus pela Série A (19/12, 16h45, canal a confirmar); Barcelona x Real Sociedad pela La Liga (19/12, 17h, CazéTV, grátis); e Arsenal x Manchester United pela Premier League (20/12, 13h30, ESPN e Disney+)",
+    "legenda": "🏆 Quarta tem final de Intercontinental, de graça na TV, e o fim de semana tem líder contra lanterna na Inglaterra: a semana (horário de Brasília)\n\n⭐ Qua 16/12, 13h · FINAL da Copa Intercontinental · PSG x vencedor de Palmeiras x Mamelodi Sundowns (sáb 12/12) · Al Rayyan, Catar · Globo e CazéTV (grátis), sportv e Globoplay\n🇪🇸 Ter 15/12, 17h · Real Zaragoza x Barcelona · Copa do Rei · canal a confirmar\n🔴 Sáb 19/12, 14h30 · Liverpool x Tottenham · Premier League · ESPN e Disney+\n🇮🇹 Sáb 19/12, 16h45 · Roma x Juventus · Série A · canal a confirmar\n🔵 Sáb 19/12, 17h · Barcelona x Real Sociedad · La Liga · CazéTV (grátis)\n🏴 Dom 20/12, 13h30 · Arsenal x Manchester United · Premier League · ESPN e Disney+\n\n📌 Salve para não perder o horário\n📤 Mande para quem torce com você\n\nQual jogo você não perde: A) a final, B) Barça ou C) Arsenal x United? 👇\nSiga @jogosnatela para a agenda de futebol toda semana.\n\nFontes: FIFA, Máquina do Esporte, Revista Fórum, LaLiga, Juventus, Futbol Total, Trivela e Sport Flash.\n\n#futebol #ondeassistir #copaintercontinental #palmeiras #premierleague #laliga #agendadefutebol"
+   },
+   {
+    "tipo": "carrossel",
+    "quando": "2026-12-18T19:00:00-03:00",
+    "sufixo": "jogo-da-semana",
+    "alt": "O jogo da semana: Arsenal x Manchester United, domingo 20/12, às 13h30 de Brasília, no Emirates, pela Premier League, na ESPN e no Disney+",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "futebol-gramado",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "PREMIER LEAGUE · DOMINGO, 20/12 · 13H30",
+      "grande": "20",
+      "titulo": "pontos separam Arsenal e United",
+      "caixas": [["Arsenal", "1º · 31 pts"], ["Man United", "19º · 11 pts"]],
+      "nota": "Tabela após 14 rodadas. Horário de Brasília. Arraste.",
+      "fonte": "Fontes: Premier League via Vavel · ESPN",
+      "cta": "Arraste →",
+      "alt": "Capa: 20 pontos separavam Arsenal, 1º com 31, e Manchester United, 19º com 11, depois de 14 rodadas; o jogo é domingo, 20/12, às 13h30 de Brasília"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "1 · O ESSENCIAL",
+      "titulo": "Domingo, 13h30, no Emirates",
+      "topicos": [
+       "Arsenal x Manchester United, 16ª rodada",
+       "Emirates Stadium, em Londres",
+       "ESPN e Disney+ (CazéTV: a confirmar)",
+       "O Arsenal não é campeão inglês desde 2004"
+      ],
+      "fonte": "Fontes: Premier League · Trivela · The Star",
+      "alt": "Arsenal x Manchester United, pela 16ª rodada da Premier League, domingo às 13h30 de Brasília, no Emirates Stadium, em Londres; transmissão da ESPN e do Disney+, com CazéTV a confirmar; o Arsenal não é campeão inglês desde 2004"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "2 · O QUE ESTÁ EM JOGO",
+      "titulo": "O topo contra o Z-4",
+      "topicos": [
+       "Arsenal: 9 vitórias, 4 empates e 1 derrota",
+       "United: 2 vitórias, 5 empates e 7 derrotas",
+       "Gols: Arsenal 21 a 11, United 18 a 30",
+       "A Opta dava 39,4% de chance de queda ao United (03/12)"
+      ],
+      "fonte": "Fontes: Vavel (após 14 rodadas) · The Star/Opta",
+      "alt": "Depois de 14 rodadas, o Arsenal tinha 9 vitórias, 4 empates e 1 derrota, com 21 gols marcados e 11 sofridos; o United tinha 2 vitórias, 5 empates e 7 derrotas, com 18 gols marcados e 30 sofridos; em 03/12, a Opta dava 39,4% de chance de rebaixamento ao United"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "3 · OS TÉCNICOS",
+      "titulo": "Arteta x Pochettino",
+      "texto": "Mikel Arteta comanda o líder. Mauricio Pochettino foi anunciado pelo United em 13/11 e tenta tirar o time da zona de rebaixamento.",
+      "fonte": "Fontes: Al Jazeera · The Star",
+      "alt": "Mikel Arteta comanda o Arsenal, líder; Mauricio Pochettino foi anunciado pelo Manchester United em 13/11 e tenta tirar o time da zona de rebaixamento"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "4 · DE OLHO NELES",
+      "titulo": "Quem pode decidir",
+      "topicos": [
+       "Declan Rice (ARS): 6 assistências",
+       "Kai Havertz (ARS): 4 gols",
+       "Bruno Fernandes (MUN): 5 gols e 4 assistências",
+       "Matheus Cunha (MUN): 3 gols e 2 assistências"
+      ],
+      "fonte": "Fonte: ESPN (Premier League 2026/27, até 06/12)",
+      "alt": "Jogadores para ficar de olho na Premier League até 06/12: Declan Rice, do Arsenal, 6 assistências; Kai Havertz, do Arsenal, 4 gols; Bruno Fernandes, do United, 5 gols e 4 assistências; o brasileiro Matheus Cunha, do United, 3 gols e 2 assistências"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "5 · RETROSPECTO",
+      "titulo": "O United venceu o último",
+      "topicos": [
+       "25/01/2026: Arsenal 2 x 3 United",
+       "17/08/2025: United 0 x 1 Arsenal",
+       "09/03/2025: United 1 x 1 Arsenal",
+       "Na nossa visão: Arsenal favorito, mas clássico é clássico"
+      ],
+      "fonte": "Fontes: Sports Mole · opinião da página",
+      "alt": "Retrospecto recente pela Premier League: Arsenal 2 x 3 United em 25/01/2026, United 0 x 1 Arsenal em 17/08/2025 e United 1 x 1 Arsenal em 09/03/2025; na visão da página, o Arsenal é favorito, mas clássico é clássico"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "futebol-gramado",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "SEU PALPITE",
+      "titulo": "Quem vence no Emirates?",
+      "opcoes": ["Arsenal", "Empate", "Manchester United"],
+      "cta": "Responda A, B ou C",
+      "alt": "Pergunta: quem vence no Emirates? A) Arsenal, B) empate, C) Manchester United"
+     }
+    ],
+    "legenda": "🏴 O líder contra o 19º colocado: domingo tem Arsenal x Manchester United\n\n📅 Dom 20/12, 13h30 (Brasília) · Emirates Stadium, Londres · 16ª rodada\n📺 ESPN e Disney+ · CazéTV a confirmar\n📊 Depois de 14 rodadas: Arsenal 1º com 31 pontos, United 19º com 11\n🧑‍💼 Arteta x Pochettino, que chegou ao United em novembro\n🇧🇷 Matheus Cunha: 3 gols e 2 assistências pelo United\n🔁 No último jogo pela Premier League, em janeiro, o United venceu por 3 x 2 no Emirates\n\nA análise nos slides é a visão da página.\n\n📌 Salve para não perder o horário\n📤 Mande para quem torce com você\n\nSeu palpite: A, B ou C? 👇\nSiga @jogosnatela para a agenda de futebol toda semana.\n\nFontes: Vavel, ESPN, The Star (Opta), Al Jazeera, Sports Mole e Trivela.\n\n#premierleague #arsenal #manchesterunited #matheuscunha #futebol #jogodasemana"
+   }
+  ],
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "quando": "2026-12-14T12:30:00-03:00",
+    "sufixo": "semana",
+    "pilula": "14–20 DEZ",
+    "chamada": "ESPORTES DA SEMANA · HORÁRIO DE BRASÍLIA",
+    "titulo": "Brasil no Mundial e 2 cinturões",
+    "itens": [
+     {"data": "15–20", "sub": "DEZ", "titulo": "Mundial de Clubes masculino", "detalhe": "Vôlei · Polônia · Campinas e Cruzeiro · canal a confirmar"},
+     {"data": "18–20", "sub": "DEZ", "titulo": "World Judo Masters", "detalhe": "Judô · Dushanbe · os 36 melhores do ranking"},
+     {"data": "19/12", "sub": "SÁB · 19h", "titulo": "Seahawks x Eagles", "detalhe": "NFL · semana 15 · canal a confirmar"},
+     {"data": "19/12", "sub": "SÁB · 21h", "titulo": "Haney x Paro", "detalhe": "Boxe · 2 cinturões dos meio-médios · DAZN"},
+     {"data": "20/12", "sub": "DOM · 22h20", "titulo": "Lions x Vikings", "detalhe": "NFL · Sunday Night Football · canal a confirmar"}
+    ],
+    "fonte": "Fontes: Lance · IJF · ESPN · Boxing News · SportsGrid",
+    "cta": "Salve a agenda",
+    "alt": "Esportes de 14 a 20 de dezembro, horário de Brasília: Mundial de Clubes masculino de vôlei, na Polônia, com Campinas e Cruzeiro (15 a 20/12, canal a confirmar); World Judo Masters em Dushanbe, com os 36 melhores do ranking (18 a 20/12); Seahawks x Eagles pela NFL (19/12, 19h, canal a confirmar); Devin Haney x Liam Paro, unificação dos meio-médios no boxe (19/12, 21h, DAZN); e Lions x Vikings no Sunday Night Football (20/12, 22h20, canal a confirmar)",
+    "legenda": "🏐 Dois brasileiros no Mundial de vôlei, os melhores do judô e 2 cinturões em jogo: a semana (horário de Brasília)\n\n🏐 15 a 20/12 · Mundial de Clubes masculino de vôlei, na Polônia · Campinas (Vôlei Renata) e Cruzeiro · final dom 20/12 · canal a confirmar\n🥋 18 a 20/12 · World Judo Masters, em Dushanbe (Tadjiquistão) · só os 36 melhores do ranking de cada categoria · vale pontos para LA28\n🏈 Sáb 19/12, 19h · Seahawks x Eagles · NFL, semana 15 · canal a confirmar\n🥊 Sáb 19/12, 21h · Devin Haney x Liam Paro · unificação dos meio-médios (WBO e IBF) · DAZN (pay-per-view)\n🏈 Dom 20/12, 22h20 · Lions x Vikings · Sunday Night Football · canal a confirmar\n\n📌 Salve para não perder nada\n📤 Mande para quem torce com você\n\nQual você vai assistir: A, B, C, D ou E? 👇\nSiga @esportesnatela para todos os esportes.\n\nFontes: Lance, IJF, ESPN, Boxing News e SportsGrid.\n\n#esportes #ondeassistir #volei #mundialdeclubes #judo #nfl #boxe"
+   },
+   {
+    "tipo": "destaque",
+    "quando": "2026-12-15T18:00:00-03:00",
+    "sufixo": "mundial-volei-masculino",
+    "foto": "quadra-volei",
+    "pilula": "VÔLEI · MUNDIAL DE CLUBES MASCULINO",
+    "chamada": "COMEÇA HOJE NA POLÔNIA",
+    "titulo": "Campinas e Cruzeiro contra o campeão Perugia",
+    "linhas": [
+     ["15–17/12", "Fase de grupos", "Sosnowiec (A) e Katowice (B)"],
+     ["17/12", "Campinas x Zawiercie", "Arena Sosnowiec"],
+     ["20/12", "Final e bronze", "DMD Arena, Częstochowa"]
+    ],
+    "fonte": "Fonte: Lance (tabela da FIVB)",
+    "cta": "Quem leva?",
+    "alt": "O Mundial de Clubes masculino de vôlei começa hoje na Polônia, com Campinas e Cruzeiro: fase de grupos de 15 a 17/12 em Sosnowiec e Katowice, Campinas x Zawiercie em 17/12 na Arena Sosnowiec, e final e disputa do bronze em 20/12, na DMD Arena, em Częstochowa",
+    "legenda": "🏐 O Mundial de Clubes masculino começa hoje, na Polônia, e tem 2 brasileiros!\n\n🇧🇷 Campinas (Vôlei Renata) no Grupo A, em Sosnowiec\n🇧🇷 Cruzeiro no Grupo B, em Katowice\n🔥 Qui 17/12 · Campinas x Zawiercie, os donos da casa e campeões poloneses\n🏆 Perugia, da Itália, defende o título\n➡️ Os 2 melhores de cada grupo vão às semifinais\n🥇 Final e bronze no dom 20/12, na DMD Arena, em Częstochowa\n📺 Canal no Brasil: a confirmar\n\n📌 Salve a tabela\n📤 Mande para quem joga vôlei com você\n\nAlgum brasileiro chega à final? Sim ou não 👇\nSiga @esportesnatela para todos os esportes.\n\nFonte: Lance (tabela oficial da FIVB).\n\n#volei #mundialdeclubes #cruzeiro #voleirenata #voleimasculino #esportes"
+   },
+   {
+    "tipo": "destaque",
+    "quando": "2026-12-18T18:00:00-03:00",
+    "sufixo": "haney-paro",
+    "pilula": "BOXE",
+    "chamada": "AMANHÃ · SÁBADO, 19/12 · 21H",
+    "titulo": "Haney x Paro: 2 cinturões numa luta",
+    "caixas": [["Onde ver", "DAZN (PPV)"], ["Local", "Chase Center, EUA"]],
+    "nota": "Unificação dos meio-médios: cinturão WBO de Haney e IBF de Paro. Horário de Brasília.",
+    "fonte": "Fontes: SportsGrid · Boxing News",
+    "cta": "Quem leva?",
+    "alt": "Amanhã, sábado 19/12, às 21h de Brasília, Devin Haney e Liam Paro unificam os cinturões dos meio-médios, WBO e IBF, no Chase Center, em San Francisco, com transmissão da DAZN em pay-per-view",
+    "legenda": "🥊 Dois cinturões, uma luta: amanhã tem Devin Haney x Liam Paro\n\n🏆 Unificação dos meio-médios · cinturão WBO de Haney e IBF de Paro\n📅 Sáb 19/12 · card principal às 21h (Brasília)\n📍 Chase Center, San Francisco (EUA)\n📺 DAZN, em pay-per-view\n\n📌 Salve para não perder o horário\n📤 Mande para quem acompanha boxe com você\n\nQuem leva: Haney ou Paro? 👇\nSiga @esportesnatela para todos os esportes.\n\nFontes: SportsGrid e Boxing News.\n\n#boxe #haney #paro #dazn #lutas #esportes"
+   }
+  ],
+  "showsconfirmados": [
+   {
+    "tipo": "agenda",
+    "quando": "2026-12-14T12:00:00-03:00",
+    "sufixo": "vendas-semana",
+    "pilula": "14/12–20/12",
+    "chamada": "VENDAS DA SEMANA · 14 a 20/12",
+    "titulo": "Anote: abre a venda",
+    "itens": [
+     {"data": "15/12", "sub": "TER · 12h00", "titulo": "The Town 2027 (The Town Card)", "detalhe": "Venda geral · aberta a todos · Ticketmaster"},
+     {"data": "15/12", "sub": "TER · 12h00", "titulo": "Andrea Bocelli", "detalhe": "Venda geral · aberta a todos · Fever"},
+     {"data": "15/12", "sub": "TER · 12h00", "titulo": "Entretempos: Manaus, Campinas e BH", "detalhe": "Pré-venda · clientes Sicoob · Q2 Ingressos"},
+     {"data": "15/12", "sub": "TER · 13h00", "titulo": "Xuxa em Salvador", "detalhe": "Pré-venda · Itaú Private e Personnalité · Eventim"},
+     {"data": "17/12", "sub": "QUI · 12h00", "titulo": "Entretempos: Manaus, Campinas e BH", "detalhe": "Venda geral · aberta a todos · Q2 Ingressos"},
+     {"data": "17/12", "sub": "QUI · 13h00", "titulo": "Xuxa em Salvador", "detalhe": "Venda geral · aberta a todos · Eventim"}
+    ],
+    "fonte": "Fontes: Rolling Stone Brasil · Trambicast · LiveHoje · ViolaShow · Alô Alô Bahia",
+    "cta": "Salve e deixe o login pronto",
+    "alt": "Vendas da semana, de 14 a 20/12: ter 15/12, 12h, venda geral do The Town Card na Ticketmaster, venda geral de Andrea Bocelli na Fever e pré-venda Sicoob da turnê Entretempos em Manaus, Campinas e BH na Q2 Ingressos; ter 15/12, 13h, pré-venda Itaú Private e Personnalité de Xuxa em Salvador na Eventim; qui 17/12, 12h, venda geral da Entretempos em Manaus, Campinas e BH; qui 17/12, 13h, venda geral de Xuxa em Salvador",
+    "legenda": "🎟️ 6 vendas de ingresso abrem nesta semana (14 a 20/12)\n\n🎡 Ter 15/12, 12h · The Town 2027 (com Bon Jovi) · venda geral do The Town Card · só no site da Ticketmaster\n🎻 Ter 15/12, 12h · Andrea Bocelli · venda geral na Fever · Fortaleza, Recife, Curitiba e SP, em novembro de 2027\n🤠 Ter 15/12, 12h · Entretempos (Chitãozinho & Xororó e Jorge & Mateus) em Manaus, Campinas e BH · pré-venda Sicoob, com 20% de desconto · Q2 Ingressos\n🚀 Ter 15/12, 13h · Xuxa na Arena Fonte Nova, Salvador (14/08/2027) · pré-venda Itaú Private e Personnalité · Eventim\n🤠 Qui 17/12, 12h · Entretempos em Manaus, Campinas e BH · venda geral · Q2 Ingressos\n🚀 Qui 17/12, 13h · Xuxa em Salvador · venda geral · Eventim · de R$ 82,50 (meia) a R$ 750 (inteira na pista premium)\n\n🔔 A gente avisa de novo na véspera e no dia\n⚠️ Cuidado com golpe: só compre no site oficial\n\n📌 Salve para não perder a hora\n📤 Mande para quem vai com você\n\nQual dessas você vai tentar? Comenta aí 👇\nSiga @showsconfirmados para saber de todo show confirmado.\n\nFontes: Rolling Stone Brasil, Mix Vale, Trambicast, Diário do Nordeste, LiveHoje, ViolaShow e Alô Alô Bahia.\n\n#ingressos #xuxa #entretempos #andreabocelli #thetown #showsconfirmados"
+   },
+   {
+    "tipo": "agenda",
+    "quando": "2026-12-14T19:00:00-03:00",
+    "sufixo": "semana",
+    "pilula": "14–20 DEZ",
+    "chamada": "SHOWS DA SEMANA",
+    "titulo": "Slayer, Lionel Richie e o adeus da Xuxa",
+    "itens": [
+     {"data": "17/12", "sub": "QUI", "titulo": "Slayer", "detalhe": "Nubank Parque, SP · show único · Livepass"},
+     {"data": "19/12", "sub": "SÁB", "titulo": "Lionel Richie", "detalhe": "Nubank Parque, SP · Eventim"},
+     {"data": "20/12", "sub": "DOM", "titulo": "Lionel Richie", "detalhe": "Sala São Paulo · apresentação especial · Eventim"},
+     {"data": "20/12", "sub": "DOM", "titulo": "Xuxa e Ivete", "detalhe": "Maracanã, Rio · esgotado"}
+    ],
+    "fonte": "Fontes: Exame · Rolling Stone Brasil · O Liberal · Diário do Rio",
+    "cta": "Marque quem vai",
+    "alt": "Shows de 14 a 20 de dezembro: Slayer no Nubank Parque, em São Paulo (17/12, Livepass); Lionel Richie no Nubank Parque (19/12) e na Sala São Paulo (20/12), na Eventim; e Xuxa com Ivete Sangalo no Maracanã (20/12, esgotado)",
+    "legenda": "🎤 Thrash metal, baladas e a despedida da Rainha dos Baixinhos: os shows da semana\n\n🤘 Qui 17/12 · Slayer · Nubank Parque, SP · Reign in Blood na íntegra · Korzus 19h, Kreator 19h50 e Slayer 21h05 · Livepass\n🎹 Sáb 19/12 · Lionel Richie · Nubank Parque, SP · portões às 16h · Eventim\n🎻 Dom 20/12 · Lionel Richie · apresentação especial na Sala São Paulo · Eventim\n🚀 Dom 20/12 · Xuxa, com Ivete Sangalo · Maracanã · o último show da turnê · ESGOTADO\n\n⚠️ Compre só na vendedora oficial. Desconfie de revenda e de Pix para desconhecidos.\n\n📌 Salve para não esquecer\n📤 Mande para quem vai com você\n\nVai em qual? Comenta aí 👇\nSiga @showsconfirmados para saber de todo show confirmado.\n\nFontes: Exame, Rolling Stone Brasil, O Liberal e Diário do Rio.\n\n#shows #showsnobrasil #slayer #lionelrichie #xuxa #showsconfirmados"
+   },
+   {
+    "tipo": "destaque",
+    "quando": "2026-12-16T18:00:00-03:00",
+    "sufixo": "bh-mg",
+    "foto": "grupo:shows",
+    "pilula": "BH E MINAS GERAIS",
+    "chamada": "SHOWS CONFIRMADOS EM BELO HORIZONTE",
+    "titulo": "4 grandes shows em BH",
+    "linhas": [
+     ["01/02", "Rush · Mineirão", "Eventim · venda aberta"],
+     ["18/02", "Foo Fighters · Arena MRV", "Ticketmaster · venda aberta"],
+     ["01/05", "Ney Matogrosso · Mineirão", "Esplanada Norte · Eventim"],
+     ["07/08", "Entretempos · BH", "Q2 · venda geral amanhã"]
+    ],
+    "fonte": "Fontes: Estado de Minas · Folha PE · Itatiaia · LiveHoje",
+    "cta": "Salve e marque quem vai",
+    "alt": "Grandes shows confirmados em Belo Horizonte: Rush no Mineirão (01/02/2027, Eventim), Foo Fighters na Arena MRV (18/02/2027, Ticketmaster), Ney Matogrosso na Esplanada Norte do Mineirão (01/05/2027, Eventim) e a turnê Entretempos (07/08/2027, Q2 Ingressos, venda geral amanhã)",
+    "legenda": "📍 BH vai ter Rush, Foo Fighters e Ney em 2027: os grandes shows confirmados em Minas\n\n🥁 Seg 01/02/2027 · Rush, Fifty Something Tour · Mineirão · Eventim · venda aberta · inteira de R$ 445 a R$ 1.145\n🎸 Qui 18/02/2027 · Foo Fighters · Arena MRV · portões 16h, show 20h · Ticketmaster · meia de R$ 280 a R$ 590\n🪶 Sáb 01/05/2027 · Ney Matogrosso, 85 Anos de Ousadia · Esplanada Norte do Mineirão · Eventim · pista R$ 295 (inteira)\n🤠 Sáb 07/08/2027 · Entretempos (Chitãozinho & Xororó e Jorge & Mateus) · local a confirmar · venda geral amanhã, qui 17/12, 12h, na Q2 Ingressos\n\n⚠️ Compre só na vendedora oficial\n\n📌 Salve para não esquecer\n📤 Mande para quem mora em BH\n\nQual desses você não perde? 👇\nSiga @showsconfirmados para saber de todo show confirmado.\n\nFontes: Estado de Minas, Folha PE, Itatiaia e LiveHoje.\n\n#bh #belohorizonte #rush #foofighters #neymatogrosso #showsconfirmados"
+   },
+   {
+    "tipo": "carrossel",
+    "quando": "2026-12-17T19:00:00-03:00",
+    "sufixo": "show-da-semana",
+    "alt": "O show da semana: Xuxa encerra a turnê O Último Voo da Nave no Maracanã, domingo 20/12, com Ivete Sangalo; ingressos esgotados",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "grupo:shows",
+      "pilula": "O SHOW DA SEMANA",
+      "chamada": "O ÚLTIMO VOO DA NAVE · MARACANÃ",
+      "grande": "20/12",
+      "titulo": "o último voo da Xuxa, com Ivete",
+      "caixas": [["Domingo, 20/12", "ESGOTADO"], ["Data extra", "13/11/2027"]],
+      "nota": "Portões às 16h. Arraste.",
+      "fonte": "Fontes: Diário do Rio · Billboard Brasil",
+      "cta": "Arraste →",
+      "alt": "Capa: domingo, 20/12, Xuxa encerra a turnê O Último Voo da Nave no Maracanã, com Ivete Sangalo; esgotado, com data extra em 13/11/2027; portões às 16h"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O SHOW DA SEMANA",
+      "chamada": "1 · O ESSENCIAL",
+      "titulo": "O último show da turnê",
+      "topicos": [
+       "Domingo, 20/12, no Maracanã, Rio",
+       "Esgotado: abriram data extra em 13/11/2027",
+       "Portões às 16h · horário do show a confirmar",
+       "Ingressos só na Eventim"
+      ],
+      "fonte": "Fontes: Diário do Rio · Billboard Brasil",
+      "alt": "Xuxa no Maracanã no domingo, 20/12: esgotado, com data extra em 13/11/2027; portões às 16h, horário do show a confirmar; ingressos só na Eventim"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O SHOW DA SEMANA",
+      "chamada": "2 · A TURNÊ",
+      "titulo": "Uma viagem pela carreira",
+      "texto": "Não é turnê de disco novo: é uma retrospectiva dos sucessos, com a inédita Pra Sempre Paquitas. Na estreia, 13 Paquitas de várias épocas subiram ao palco. No encerramento, Ivete Sangalo confirmou participação.",
+      "fonte": "Fontes: Billboard Brasil · Folha PE",
+      "alt": "A turnê O Último Voo da Nave é uma retrospectiva dos sucessos de Xuxa, com a inédita Pra Sempre Paquitas; na estreia, 13 Paquitas de várias épocas subiram ao palco, e Ivete Sangalo confirmou participação no encerramento"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O SHOW DA SEMANA",
+      "chamada": "3 · O SETLIST",
+      "titulo": "32 músicas na estreia",
+      "topicos": [
+       "Doce Mel, Xou da Xuxa e Abecedário da Xuxa",
+       "Ilariê, Tindolelê e Lua de Cristal",
+       "Tô de Bem com a Vida e Dança da Xuxa",
+       "No fim: Beijinho Beijinho"
+      ],
+      "fonte": "Fontes: Billboard Brasil · setlist.fm",
+      "alt": "O setlist da estreia teve 32 músicas, entre elas Doce Mel, Xou da Xuxa, Abecedário da Xuxa, Ilariê, Tindolelê, Lua de Cristal, Tô de Bem com a Vida e Dança da Xuxa; no fim, Beijinho Beijinho"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O SHOW DA SEMANA",
+      "chamada": "4 · OS SETORES",
+      "titulo": "Quanto custou (meia e inteira)",
+      "topicos": [
+       "Superiores: R$ 97,50 e R$ 195",
+       "Pista: R$ 197,50 e R$ 395",
+       "Inferior Leste e Oeste: R$ 232,50 e R$ 465",
+       "Pista Premium e camarotes: R$ 347,50 e R$ 695"
+      ],
+      "fonte": "Fonte: Billboard Brasil (preços da venda)",
+      "alt": "Preços do show de 20/12, meia e inteira: setores superiores R$ 97,50 e R$ 195; pista R$ 197,50 e R$ 395; inferior leste e oeste R$ 232,50 e R$ 465; pista premium e camarotes R$ 347,50 e R$ 695"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O SHOW DA SEMANA",
+      "chamada": "5 · ALERTA DE GOLPE",
+      "titulo": "Esgotado: cuidado redobrado",
+      "texto": "Com tudo vendido, aparece revenda falsa. Compre só na Eventim e nunca pague por Pix a desconhecidos. Na nossa visão, é o fim de uma era da TV brasileira.",
+      "fonte": "Fontes: Eventim · opinião da página",
+      "alt": "Alerta de golpe: com o show esgotado, aparecem revendas falsas; compre só na Eventim e nunca pague por Pix a desconhecidos; na visão da página, é o fim de uma era da TV brasileira"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "grupo:shows",
+      "pilula": "O SHOW DA SEMANA",
+      "chamada": "RESPONDA",
+      "titulo": "Você vai?",
+      "opcoes": ["Vou no domingo", "Vou na data extra", "Queria, mas não vou", "Vou ver pelas redes"],
+      "cta": "Responda A, B, C ou D",
+      "alt": "Pergunta: você vai ao show da Xuxa? A) vou no domingo, B) vou na data extra, C) queria, mas não vou, D) vou ver pelas redes"
+     }
+    ],
+    "legenda": "🚀 Maracanã esgotado para o último voo da nave: Xuxa fecha a turnê no domingo, com Ivete\n\n🎤 O Último Voo da Nave · o show de encerramento da turnê\n📅 Dom 20/12 · portões às 16h · horário do show a confirmar\n📍 Maracanã, Rio de Janeiro\n🎟️ ESGOTADO · data extra no Maracanã em 13/11/2027, na Eventim\n🎶 Na estreia foram 32 músicas: Ilariê, Lua de Cristal, Tindolelê, Dança da Xuxa…\n⚠️ Cuidado com golpe: nada de revenda nem Pix para desconhecidos\n\nA análise nos slides é a visão da página.\n\n📌 Salve para não esquecer\n📤 Mande para quem cresceu vendo a Xuxa com você\n\nVocê vai? Responda A, B, C ou D 👇\nSiga @showsconfirmados para saber de todo show confirmado.\n\nFontes: Diário do Rio, Billboard Brasil, Folha PE e setlist.fm.\n\n#xuxa #ultimovoodanave #maracana #ivetesangalo #shows #showsconfirmados"
+   }
+  ]
+ }
+}
