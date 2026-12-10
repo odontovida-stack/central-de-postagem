@@ -1239,5 +1239,13 @@
    "#FFFFFF"
   ],
   "texto": "#FFFFFF"
+ },
+ "Toluca": {
+  "sigla": "TOL",
+  "cores": [
+   "#D2122E",
+   "#FFFFFF"
+  ],
+  "texto": "#FFFFFF"
  }
 }

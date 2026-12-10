@@ -1,0 +1,449 @@
+{
+ "dia": "10/12/2026",
+ "apurado_em": "2026-12-10",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-12-10T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de quinta-feira, 10/12, com horários de Brasília e onde assistir",
+    "legenda": "📺 Agenda esportiva de quinta-feira, 10/12 (horário de Brasília)\n\n🏐 17h00 e 20h30 · Sesi Bauru x VakifBank e Osasco x NEC no Mundial de Clubes: o Osasco joga pela vaga na semifinal · ge TV 🆓, sportv2 e VBTV\n🏄 15h00 · Pipeline pode decidir o título mundial de surfe, com Medina na liderança (se houver chamada) · sportv3 e WSL 🆓\n🏈 22h15 · Patriots x Vikings no Thursday Night Football · ge TV 🆓 e sportv\n⚽ 19h00 · São Paulo x Palmeiras na semifinal do Paulistão Feminino · CazéTV 🆓, Record News 🆓 e sportv\n🏀 16h45 · Paris x Real Madrid na Euroliga · XSports 🆓\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Antenados na TV, Álvaro Maia, Bolavip, Webvolei e Olimpíada Todo Dia.\n\n#agendaesportiva #ondeassistir #esportesnatela #volei #mundialdeclubes #surfe #nfl #nba",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Quinta-feira, 10/12",
+      "linhas": [
+       {
+        "hora": "10h00",
+        "esporte": "futebol",
+        "competicao": "Mundial Sub-17 · semifinal",
+        "jogo": "Espanha x Senegal",
+        "canal": "CazéTV · sportv 3",
+        "gratis": true
+       },
+       {
+        "hora": "10h00",
+        "esporte": "volei",
+        "competicao": "Mundial de Clubes Fem.",
+        "jogo": "Zhetysu x Al Ahly",
+        "canal": "sportv2 · VBTV"
+       },
+       {
+        "hora": "10h00",
+        "esporte": "tenis",
+        "competicao": "ATP Next Gen Finals",
+        "jogo": "Sakamoto x Basile",
+        "canal": "ESPN 3 · Disney+"
+       },
+       {
+        "hora": "12h00",
+        "esporte": "futebol",
+        "competicao": "Mundial Sub-17 · semifinal",
+        "jogo": "França x Itália",
+        "canal": "CazéTV · sportv 3",
+        "gratis": true
+       },
+       {
+        "hora": "12h00",
+        "esporte": "outros",
+        "competicao": "Vela · SSL",
+        "jogo": "SSL Copa do Mundo",
+        "canal": "YouTube do Lance!",
+        "gratis": true
+       },
+       {
+        "hora": "12h00",
+        "esporte": "basquete",
+        "competicao": "FIBA Europe Cup",
+        "jogo": "Gençlik x Rilski Sportist",
+        "canal": "YouTube FIBA",
+        "gratis": true
+       },
+       {
+        "hora": "14h45",
+        "esporte": "futebol",
+        "competicao": "Liga Europa",
+        "jogo": "Hapoel Be'er Sheva x Juventus",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "15h00",
+        "esporte": "surfe",
+        "competicao": "WSL · se houver chamada",
+        "jogo": "Pipeline: decisão do título",
+        "canal": "sportv3 · WSL",
+        "gratis": true
+       },
+       {
+        "hora": "15h30",
+        "esporte": "tenis",
+        "competicao": "ATP Next Gen Finals",
+        "jogo": "Cinà x Schwärzler",
+        "canal": "ESPN 3 · Disney+"
+       },
+       {
+        "hora": "16h45",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Paris x Real Madrid",
+        "canal": "XSports",
+        "gratis": true
+       },
+       {
+        "hora": "17h00",
+        "esporte": "volei",
+        "competicao": "Mundial de Clubes Fem.",
+        "jogo": "Sesi Bauru x VakifBank",
+        "canal": "ge TV · sportv2 · VBTV",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 10/12 à 1h · Antenados na TV, Álvaro Maia, Bolavip, Webvolei",
+      "cta": "Arraste →",
+      "alt": "Agenda de quinta-feira, 10/12, parte 1 de 3: Espanha x Senegal às 10h00 (Mundial Sub-17 · semifinal, CazéTV · sportv 3, grátis); Zhetysu x Al Ahly às 10h00 (Mundial de Clubes Fem., sportv2 · VBTV); Sakamoto x Basile às 10h00 (ATP Next Gen Finals, ESPN 3 · Disney+); França x Itália às 12h00 (Mundial Sub-17 · semifinal, CazéTV · sportv 3, grátis); SSL Copa do Mundo às 12h00 (Vela · SSL, YouTube do Lance!, grátis); Gençlik x Rilski Sportist às 12h00 (FIBA Europe Cup, YouTube FIBA, grátis); Hapoel Be'er Sheva x Juventus às 14h45 (Liga Europa, CazéTV, grátis); Pipeline: decisão do título às 15h00 (WSL · se houver chamada, sportv3 · WSL, grátis); Cinà x Schwärzler às 15h30 (ATP Next Gen Finals, ESPN 3 · Disney+); Paris x Real Madrid às 16h45 (Euroliga, XSports, grátis); Sesi Bauru x VakifBank às 17h00 (Mundial de Clubes Fem., ge TV · sportv2 · VBTV, grátis)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "2/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Quinta-feira, 10/12",
+      "linhas": [
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Liga Europa",
+        "jogo": "Milan x Sunderland",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Liga Europa",
+        "jogo": "Leverkusen x Besiktas",
+        "canal": "CNN Esportes · YouTube Itatiaia",
+        "gratis": true
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Conference League",
+        "jogo": "Brighton x Monaco",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "19h00",
+        "esporte": "futebol",
+        "competicao": "Paulistão Fem. · semifinal",
+        "jogo": "São Paulo x Palmeiras",
+        "canal": "CazéTV · Record News · sportv",
+        "gratis": true
+       },
+       {
+        "hora": "19h30",
+        "esporte": "volei",
+        "competicao": "Superliga Masculina",
+        "jogo": "Cruzeiro x Goiás",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "19h30",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Unifacisa x Brasília",
+        "canal": "YouTube Unifacisa",
+        "gratis": true
+       },
+       {
+        "hora": "20h00",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Mogi x Flamengo",
+        "canal": "sportv"
+       },
+       {
+        "hora": "20h00",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Osasco x Caxias",
+        "canal": "Canais do NBB"
+       },
+       {
+        "hora": "20h30",
+        "esporte": "volei",
+        "competicao": "Mundial de Clubes Fem.",
+        "jogo": "Osasco x NEC Red Rockets",
+        "canal": "ge TV · sportv2 · VBTV",
+        "gratis": true
+       },
+       {
+        "hora": "21h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Hornets x Knicks",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "76ers x Pistons",
+        "canal": "NBA League Pass"
+       }
+      ],
+      "fonte": "Conferido em 10/12 à 1h · Antenados na TV, Álvaro Maia, Bolavip, Webvolei",
+      "cta": "Arraste →",
+      "alt": "Agenda de quinta-feira, 10/12, parte 2 de 3: Milan x Sunderland às 17h00 (Liga Europa, CazéTV, grátis); Leverkusen x Besiktas às 17h00 (Liga Europa, CNN Esportes · YouTube Itatiaia, grátis); Brighton x Monaco às 17h00 (Conference League, a confirmar); São Paulo x Palmeiras às 19h00 (Paulistão Fem. · semifinal, CazéTV · Record News · sportv, grátis); Cruzeiro x Goiás às 19h30 (Superliga Masculina, sportv2); Unifacisa x Brasília às 19h30 (NBB, YouTube Unifacisa, grátis); Mogi x Flamengo às 20h00 (NBB, sportv); Osasco x Caxias às 20h00 (NBB, Canais do NBB); Osasco x NEC Red Rockets às 20h30 (Mundial de Clubes Fem., ge TV · sportv2 · VBTV, grátis); Hornets x Knicks às 21h00 (NBA, NBA League Pass); 76ers x Pistons às 21h00 (NBA, NBA League Pass)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "3/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Quinta-feira, 10/12",
+      "linhas": [
+       {
+        "hora": "21h00",
+        "esporte": "outros",
+        "competicao": "Hóquei · NHL",
+        "jogo": "Panthers x Penguins",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "21h10",
+        "esporte": "basquete",
+        "competicao": "BCL Américas",
+        "jogo": "Peñarol x Minas",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "21h30",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Heat x Cavaliers",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "22h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Bucks x Raptors",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "22h10",
+        "esporte": "basquete",
+        "competicao": "BCL Américas",
+        "jogo": "Franca x Aguada",
+        "canal": "YouTube FIBA",
+        "gratis": true
+       },
+       {
+        "hora": "22h15",
+        "esporte": "nfl",
+        "competicao": "NFL · Thursday Night",
+        "jogo": "Patriots x Vikings",
+        "canal": "ge TV · sportv",
+        "gratis": true
+       },
+       {
+        "hora": "23h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Suns x Thunder",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "23h00",
+        "esporte": "futebol",
+        "competicao": "Mexicano · final (ida)",
+        "jogo": "Cruz Azul x Chivas",
+        "canal": "SportyNet (YouTube)",
+        "gratis": true
+       },
+       {
+        "hora": "23h30",
+        "esporte": "outros",
+        "competicao": "Hóquei · NHL",
+        "jogo": "Kraken x Capitals",
+        "canal": "Disney+ Premium"
+       }
+      ],
+      "fonte": "Conferido em 10/12 à 1h · Antenados na TV, Álvaro Maia, Bolavip, Webvolei",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de quinta-feira, 10/12, parte 3 de 3: Panthers x Penguins às 21h00 (Hóquei · NHL, ESPN 2); Peñarol x Minas às 21h10 (BCL Américas, a confirmar); Heat x Cavaliers às 21h30 (NBA, NBA League Pass); Bucks x Raptors às 22h00 (NBA, NBA League Pass); Franca x Aguada às 22h10 (BCL Américas, YouTube FIBA, grátis); Patriots x Vikings às 22h15 (NFL · Thursday Night, ge TV · sportv, grátis); Suns x Thunder às 23h00 (NBA, NBA League Pass); Cruz Azul x Chivas às 23h00 (Mexicano · final (ida), SportyNet (YouTube), grátis); Kraken x Capitals às 23h30 (Hóquei · NHL, Disney+ Premium)"
+     }
+    ]
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-12-10T07:30:00-03:00",
+    "alt": "Resultados de ontem e jogos de hoje, quinta-feira, 10/12",
+    "legenda": "🔥 O Real Madrid fez 4 no Arsenal em Londres, e o Palmeiras passou pelo Toluca no Catar\n\n📊 Ontem na Champions: Arsenal 2 x 4 Real Madrid; Liverpool 1 x 2 Porto; Dortmund 2 x 1 Inter; PSV 1 x 1 Atlético de Madrid; Betis 0 x 0 Como\n🏆 Intercontinental: Palmeiras 2 x 1 Toluca, e sábado tem Mamelodi Sundowns\n⚽ Copinha Feminina: Internacional 1 x 2 Fluminense, e o Flu vai à final\n\n📺 Hoje (horário de Brasília):\n★ 19h00 · São Paulo x Palmeiras, semifinal do Paulistão Feminino · CazéTV 🆓, Record News 🆓 e sportv\n🆓 10h00 · Espanha x Senegal, semifinal do Mundial Sub-17 · CazéTV e sportv 3\n🆓 14h45 · Hapoel Be'er Sheva x Juventus, Liga Europa · CazéTV\n🆓 17h00 · Milan x Sunderland, Liga Europa · CazéTV\n🆓 17h00 · Leverkusen x Besiktas, Liga Europa · CNN Esportes e YouTube da Itatiaia\n🆓 23h00 · Cruz Azul x Chivas, ida da final do Mexicano · SportyNet (YouTube)\n\n📌 Salve para ver mais tarde\n📤 Mande para quem torce com você\n\nQual jogo você vai ver hoje? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: Gazeta Esportiva, UEFA, Fluminense, Antenados na TV, Álvaro Maia e Bolavip.\n\n#futebol #ondeassistir #championsleague #ligaeuropa #palmeiras #realmadrid #jogosnatela",
+    "cards": [
+     {
+      "tipo": "placar",
+      "pilula": "QUA 09/12",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {
+        "competicao": "Copa Intercontinental",
+        "jogos": [
+         {
+          "casa": "Palmeiras",
+          "gc": 2,
+          "fora": "Toluca",
+          "gf": 1
+         }
+        ]
+       },
+       {
+        "competicao": "Champions League · 6ª rodada",
+        "jogos": [
+         {
+          "casa": "Arsenal",
+          "gc": 2,
+          "fora": "Real Madrid",
+          "gf": 4
+         },
+         {
+          "casa": "Liverpool",
+          "gc": 1,
+          "fora": "Porto",
+          "gf": 2
+         },
+         {
+          "casa": "Dortmund",
+          "gc": 2,
+          "fora": "Inter",
+          "gf": 1
+         },
+         {
+          "casa": "PSV",
+          "gc": 1,
+          "fora": "Atlético de Madrid",
+          "gf": 1
+         },
+         {
+          "casa": "Betis",
+          "gc": 0,
+          "fora": "Como",
+          "gf": 0
+         }
+        ]
+       }
+      ],
+      "destaque": "Real Madrid 4 × 2 Arsenal, em Londres",
+      "destaque_rotulo": "DESTAQUE DO DIA",
+      "fonte": "Conferido em 10/12 à 1h · Gazeta Esportiva, UEFA",
+      "cta": "Arraste →",
+      "alt": "Resultados de ontem, quarta-feira, 09/12. Copa Intercontinental: Palmeiras 2 x 1 Toluca. Champions League, 6ª rodada: Arsenal 2 x 4 Real Madrid, Liverpool 1 x 2 Porto, Dortmund 2 x 1 Inter, PSV 1 x 1 Atlético de Madrid e Betis 0 x 0 Como. Destaque: o Real Madrid venceu o Arsenal por 4 a 2 em Londres"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "QUI 10/12",
+      "chamada": "JOGOS DE HOJE · HORÁRIO DE BRASÍLIA",
+      "titulo": "Onde assistir",
+      "itens": [
+       {
+        "data": "10/12",
+        "sub": "QUI · 19h00",
+        "titulo": "São Paulo x Palmeiras",
+        "detalhe": "Paulistão Fem. · CazéTV · Record News · sportv",
+        "destaque": true,
+        "gratis": true
+       },
+       {
+        "data": "10/12",
+        "sub": "QUI · 10h00",
+        "titulo": "Espanha x Senegal",
+        "detalhe": "Mundial Sub-17 · CazéTV · sportv 3",
+        "gratis": true
+       },
+       {
+        "data": "10/12",
+        "sub": "QUI · 14h45",
+        "titulo": "Hapoel Be'er Sheva x Juventus",
+        "detalhe": "Liga Europa · CazéTV",
+        "gratis": true
+       },
+       {
+        "data": "10/12",
+        "sub": "QUI · 17h00",
+        "titulo": "Milan x Sunderland",
+        "detalhe": "Liga Europa · CazéTV",
+        "gratis": true
+       },
+       {
+        "data": "10/12",
+        "sub": "QUI · 17h00",
+        "titulo": "Leverkusen x Besiktas",
+        "detalhe": "Liga Europa · CNN Esportes · YouTube Itatiaia",
+        "gratis": true
+       },
+       {
+        "data": "10/12",
+        "sub": "QUI · 23h00",
+        "titulo": "Cruz Azul x Chivas",
+        "detalhe": "Final do Mexicano · SportyNet (YouTube)",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 10/12 à 1h · Antenados na TV, Álvaro Maia, Bolavip",
+      "cta": "Salve e compartilhe",
+      "alt": "Jogos de hoje, quinta-feira, 10/12, horário de Brasília. Jogo do dia: São Paulo x Palmeiras às 19h, semifinal do Paulistão Feminino, na CazéTV e na Record News (grátis) e no sportv. Às 10h, Espanha x Senegal, semifinal do Mundial Sub-17, na CazéTV (grátis) e no sportv 3. Pela Liga Europa: Hapoel Be'er Sheva x Juventus às 14h45 na CazéTV (grátis); às 17h, Milan x Sunderland na CazéTV (grátis) e Leverkusen x Besiktas na CNN Esportes e no YouTube da Itatiaia (grátis). Às 23h, Cruz Azul x Chivas, ida da final do Mexicano, na SportyNet (grátis no YouTube)"
+     }
+    ]
+   }
+  ],
+  "lancamentosdegames": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "gratis",
+    "quando": "2026-12-10T14:00:00-03:00",
+    "alt": "Tudo grátis agora #10 na Epic Games Store",
+    "cards": [
+     {
+      "tipo": "agenda",
+      "pilula": "QUI 10/12",
+      "chamada": "TUDO GRÁTIS AGORA #10",
+      "titulo": "Resgate antes que acabe",
+      "itens": [
+       {
+        "data": "17/12",
+        "sub": "QUI · 13h",
+        "titulo": "Jogo misterioso 1 da Epic",
+        "detalhe": "Epic · acaba em 167h · qui 17/12, 13h"
+       }
+      ],
+      "fonte": "Conferido em 10/12 à 1h · Epic Games Store, Notebookcheck, Digital Citizen",
+      "cta": "Arraste →",
+      "alt": "Tudo grátis agora #10: o jogo misterioso 1 da Promoção de Fim de Ano da Epic Games Store, revelado hoje às 13h, fica grátis até quinta, 17/12, às 13h de Brasília"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "PASSO A PASSO",
+      "chamada": "COMO RESGATAR",
+      "titulo": "Leva 1 minuto",
+      "topicos": [
+       "Entre na Epic Games Store com a sua conta",
+       "Abra a página do jogo e toque em \"Obter\"",
+       "Pronto: o jogo fica na sua biblioteca para sempre"
+      ],
+      "fonte": "Conferido em 10/12 à 1h · Epic Games Store",
+      "cta": "Salve e mande",
+      "alt": "Como resgatar: entre na Epic Games Store com a sua conta, toque em Obter na página do jogo e ele fica na sua biblioteca para sempre."
+     }
+    ],
+    "legenda": "⏰ Você tem 167h para pegar o 1º jogo misterioso da Epic (até quinta, 17/12, às 13h)!\n\n🎁 TUDO GRÁTIS AGORA #10\n❓ Jogo misterioso 1 · revelado hoje às 13h, no começo da Promoção de Fim de Ano da Epic · PC · grátis até 17/12\n\n📌 Salve para não perder o prazo\n📤 Mande para quem joga no PC\n\nQual jogo você acha que é? 👇\nSiga @lancamentosdegames para não perder os próximos grátis.\n\nFontes: Epic Games Store, Notebookcheck e Digital Citizen.\n\n#jogosgratis #epicgames #pcgamer #games #gamer"
+   }
+  ]
+ }
+}
