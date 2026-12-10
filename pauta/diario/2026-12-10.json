@@ -1,0 +1,224 @@
+{
+ "dia": "10/12/2026",
+ "apurado_em": "2026-12-10",
+ "contas": {
+  "showsconfirmados": [
+   {
+    "tipo": "agenda",
+    "sufixo": "pre-venda",
+    "quando": "2026-12-10T08:00:00-03:00",
+    "pilula": "QUI 10/12",
+    "chamada": "VENDAS DE HOJE",
+    "titulo": "Alarme ligado",
+    "itens": [
+     {
+      "data": "10/12",
+      "sub": "QUI · 12h",
+      "titulo": "The Town 2027",
+      "detalhe": "Pré The Town Club · 12h · geral 15/12 · Ticketmaster"
+     },
+     {
+      "data": "10/12",
+      "sub": "QUI · 14h",
+      "titulo": "Bruno & Marrone",
+      "detalhe": "Venda geral · 14h · Eventim · 8 capitais"
+     },
+     {
+      "data": "10/12",
+      "sub": "QUI · 15h",
+      "titulo": "Lulu Santos",
+      "detalhe": "Pré clientes Itaú · 15h · geral 11/12 · Eventim"
+     }
+    ],
+    "fonte": "Conferido em 10/12 à 1h · NSC Total, Billboard Brasil, O Tempo, Eventim, Terra",
+    "cta": "Salve e compartilhe",
+    "alt": "Vendas de hoje, quinta-feira, 10/12: The Town 2027, pré-venda para o The Town Club às 12h na Ticketmaster, com venda geral em 15/12; Bruno & Marrone, venda geral da turnê de 40 anos às 14h na Eventim, em 8 capitais; Lulu Santos, pré-venda para os clientes Itaú às 15h na Eventim, com venda geral em 11/12",
+    "legenda": "⏰ Hoje tem 3 vendas de ingresso: a primeira abre ao meio-dia\n\n🎸 The Town 2027 · 4, 5, 6, 11 e 12/09/2027\n🎟️ Pré-venda: hoje, qui 10/12, às 12h · membros do The Town Club (CPF cadastrado) · Ticketmaster\n🎟️ Venda geral: ter 15/12, às 12h\n📍 Cidades: São Paulo (Autódromo de Interlagos)\n\n🤠 Bruno & Marrone · turnê Inseparáveis, 40 anos\n🎟️ Pré-venda: encerrada (clientes Itaú)\n🎟️ Venda geral: hoje, qui 10/12, às 14h · Eventim\n📍 Cidades: SP, Porto Alegre, Curitiba, Recife, BH, Brasília, Rio e Florianópolis (2027)\n\n🎶 Lulu Santos\n🎟️ Pré-venda: hoje, qui 10/12, às 15h · clientes Itaú (só online) · Eventim\n🎟️ Venda geral: sex 11/12, às 15h\n📍 Cidades: São Paulo (22/05) e Rio (19/06/2027)\n\n⚠️ Cuidado com golpe: só o link oficial\n📤 Mande para quem vai com você\n\nQual você vai tentar? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: NSC Total, Billboard Brasil, O Tempo, Eventim e Terra.\n\n#thetown #brunoemarrone #lulusantos #ingressos #shows #showsconfirmados"
+   },
+   {
+    "tipo": "destaque",
+    "sufixo": "venda-amanha",
+    "quando": "2026-12-10T18:00:00-03:00",
+    "foto": "show-plateia",
+    "pilula": "SEX 11/12",
+    "chamada": "VENDA ABRE AMANHÃ",
+    "grande": "15h",
+    "titulo": "Lulu Santos",
+    "caixas": [
+     [
+      "🎟️ Pré-venda",
+      "até sex 11/12 às 15h · clientes Itaú"
+     ],
+     [
+      "🎟️ Venda geral",
+      "sex 11/12 às 15h (bilheteria às 16h)"
+     ],
+     [
+      "📍 Cidades",
+      "São Paulo (22/05) e Rio (19/06/2027)"
+     ]
+    ],
+    "nota": "Só compre no site oficial: Eventim",
+    "fonte": "Conferido em 10/12 à 1h · Terra, O Tempo",
+    "cta": "Salve e mande",
+    "alt": "Venda abre amanhã: Lulu Santos. A venda geral abre sexta-feira, 11/12, às 15h na Eventim, e às 16h nas bilheterias. A pré-venda para clientes Itaú vai até sexta às 15h. Shows em São Paulo, em 22/05, e no Rio, em 19/06/2027",
+    "legenda": "⏰ Amanhã às 15h: abre a venda geral de Lulu Santos\n\n🎟️ Pré-venda: clientes Itaú, até sex 11/12 às 15h (só online)\n🎟️ Venda geral: sex 11/12, às 15h na Eventim (bilheteria às 16h)\n📍 Cidades: São Paulo, no Nubank Parque (22/05), e Rio, na Farmasi Arena (19/06/2027)\n\n🔔 Salve este post e deixe a conta da tiqueteira pronta (login e cartão cadastrados)\n⚠️ Cuidado com golpe: só o link oficial\n📤 Mande para quem vai com você\n\nVai? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Terra e O Tempo.\n\n#lulusantos #ingressos #shows #mpb #showsconfirmados"
+   }
+  ],
+  "lancamentosdegames": [
+   {
+    "tipo": "destaque",
+    "sufixo": "sai-hoje",
+    "quando": "2026-12-10T10:00:00-03:00",
+    "foto": "game-controle",
+    "pilula": "QUI 10/12",
+    "chamada": "SAI HOJE",
+    "grande": "HOJE",
+    "titulo": "Professor Layton and the New World of Steam",
+    "caixas": [
+     [
+      "🎮 Plataformas",
+      "PS5, Switch 2, Switch e PC (Steam)"
+     ],
+     [
+      "💰 Preço",
+      "R$ 296,50 na PS Store (PS5) · preço em 10/12"
+     ]
+    ],
+    "nota": "O professor e Luke voltam em uma nova aventura de quebra-cabeças",
+    "fonte": "Conferido em 10/12 à 1h · PS Store, Critical Hits, Gematsu",
+    "cta": "Mande para quem é fã de Layton",
+    "alt": "Sai hoje, quinta-feira, 10/12: Professor Layton and the New World of Steam, para PS5, Switch 2, Switch e PC pela Steam. Preço: R$ 296,50 na PS Store, versão de PS5, preço em 10/12",
+    "legenda": "🎩 O Professor Layton está de volta: New World of Steam sai hoje!\n\n🎮 Professor Layton and the New World of Steam\n🕹️ PS5, Switch 2, Switch e PC (Steam)\n💰 R$ 296,50 na PS Store (PS5) · preço em 10/12\n🧩 Uma nova aventura de quebra-cabeças com o professor e o Luke\n\n📌 Salve para lembrar\n📤 Mande para quem é fã de Layton\n\nVai jogar? 👇\nSiga @lancamentosdegames para saber tudo o que sai.\n\nFontes: PS Store, Critical Hits e Gematsu.\n\n#professorlayton #lancamento #ps5 #nintendoswitch #games #lancamentosdegames"
+   },
+   {
+    "tipo": "duelo",
+    "sufixo": "duelo",
+    "quando": "2026-12-10T20:00:00-03:00",
+    "pilula": "DUELO",
+    "chamada": "VOCÊ ESCOLHE",
+    "pergunta": "Quem leva o Jogo do Ano?",
+    "a": {
+     "nome": "GTA VI",
+     "detalhe": "8 indicações no Game Awards"
+    },
+    "b": {
+     "nome": "RE Requiem",
+     "detalhe": "6 indicações no Game Awards"
+    },
+    "fonte": "Responda nos comentários",
+    "cta": "Comente A ou B",
+    "alt": "Duelo: quem leva o Jogo do Ano no The Game Awards? A: GTA VI, com 8 indicações. B: Resident Evil Requiem, com 6 indicações",
+    "legenda": "🏆 Hoje tem The Game Awards: quem leva o Jogo do Ano?\n\n🅰️ GTA VI\n🅱️ RE Requiem\n\n🎮 GTA VI lidera com 8 indicações; Resident Evil Requiem tem 6\n📺 Cerimônia às 22h (pré-show às 21h30), grátis no YouTube, na Twitch e no Disney+\n\n💬 Comente A ou B: amanhã sai o resultado\nSiga @lancamentosdegames para saber tudo o que sai.\n\n#thegameawards #gta6 #residentevil #games #lancamentosdegames"
+   }
+  ],
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-10T11:00:00-03:00",
+    "pilula": "QUI 10/12",
+    "chamada": "HOJE TEM",
+    "titulo": "Não perca",
+    "itens": [
+     {
+      "data": "10/12",
+      "sub": "QUI · 15h00",
+      "titulo": "Pipeline: decisão do título",
+      "detalhe": "Surfe · Medina lidera · se houver chamada · sportv3 · WSL",
+      "gratis": true
+     },
+     {
+      "data": "10/12",
+      "sub": "QUI · 17h00",
+      "titulo": "Sesi Bauru x VakifBank",
+      "detalhe": "Vôlei · Mundial de Clubes · ge TV · sportv2",
+      "gratis": true
+     },
+     {
+      "data": "10/12",
+      "sub": "QUI · 20h30",
+      "titulo": "Osasco x NEC Red Rockets",
+      "detalhe": "Vôlei · vaga na semi do Mundial · ge TV · sportv2",
+      "gratis": true
+     },
+     {
+      "data": "10/12",
+      "sub": "QUI · 22h15",
+      "titulo": "Patriots x Vikings",
+      "detalhe": "NFL · Thursday Night Football · ge TV · sportv",
+      "gratis": true
+     }
+    ],
+    "fonte": "Conferido em 10/12 à 1h · Antenados na TV, Webvolei, Olimpíada Todo Dia",
+    "cta": "Salve e compartilhe",
+    "alt": "Hoje tem, quinta-feira, 10/12, horário de Brasília: às 15h, a etapa de Pipeline pode decidir o título mundial de surfe, com Gabriel Medina na liderança, se houver chamada, no sportv3 e grátis na WSL; às 17h, Sesi Bauru x VakifBank no Mundial de Clubes de vôlei; às 20h30, Osasco x NEC Red Rockets, valendo vaga na semifinal, os dois grátis na ge TV e no sportv2; às 22h15, Patriots x Vikings na NFL, grátis na ge TV e no sportv",
+    "legenda": "🏐 O Osasco joga pela vaga na semifinal do Mundial, e Pipeline pode decidir o título do surfe: hoje tem!\n\n🏄 15h00 · Pipeline, a etapa que decide o título mundial de surfe, com Medina na liderança (se houver chamada; o mar decide por volta das 14h30) · sportv3 e WSL 🆓\n🏐 17h00 · Sesi Bauru x VakifBank, Mundial de Clubes: as duas já estão na semi e brigam pelo 1º lugar do grupo · ge TV 🆓, sportv2 e VBTV\n🏐 20h30 · Osasco x NEC Red Rockets: quem vencer fica com a última vaga na semifinal · ge TV 🆓, sportv2 e VBTV\n🏈 22h15 · Patriots x Vikings, Thursday Night Football · ge TV 🆓 e sportv\n\n📌 Salve para não perder o horário\n📤 Mande para quem assiste com você\n\nQual você vai ver? 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: Antenados na TV, Webvolei e Olimpíada Todo Dia.\n\n#volei #mundialdeclubes #osasco #surfe #pipeline #nfl #esportesnatela"
+   },
+   {
+    "tipo": "pergunta",
+    "sufixo": "palpite",
+    "quando": "2026-12-10T18:30:00-03:00",
+    "foto": "quadra-volei",
+    "pilula": "PALPITE",
+    "chamada": "MUNDIAL DE CLUBES · 20H30",
+    "titulo": "Osasco x NEC: quem vai à semifinal?",
+    "contexto": "Hoje às 20h30, em SP, na ge TV · o Osasco perdeu ontem para o Eczacibasi por 3 x 0",
+    "opcoes": [
+     "Osasco",
+     "NEC Red Rockets"
+    ],
+    "fonte": "Conferido em 10/12 à 1h · Webvolei, No Ataque, Lance!",
+    "cta": "Responda A ou B",
+    "alt": "Palpite: Osasco x NEC Red Rockets, hoje às 20h30, em São Paulo, pelo Mundial de Clubes de vôlei feminino. Quem vencer vai à semifinal. A: Osasco. B: NEC Red Rockets",
+    "legenda": "🏐 Osasco x NEC daqui a 2 horas, e quem vencer vai à semifinal do Mundial: qual é o seu palpite?\n\n🅰️ Osasco\n🅱️ NEC Red Rockets\n\n🕣 20h30 · Ginásio Wlamir Marques, no Parque São Jorge, em SP\n📺 ge TV 🆓, sportv2 e VBTV\n📉 Ontem o Osasco perdeu para o Eczacibasi por 3 x 0, num jogo sem o desafio de vídeo\n\n📤 Mande para quem torce com você\n\nResponda A ou B 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: Webvolei, No Ataque e Lance!.\n\n#volei #mundialdeclubes #osasco #palpite #esportesnatela"
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "pergunta",
+    "sufixo": "o-que-achou",
+    "quando": "2026-12-10T12:00:00-03:00",
+    "foto": "futebol-gramado",
+    "pilula": "O QUE ACHOU?",
+    "chamada": "INTERCONTINENTAL",
+    "titulo": "Palmeiras 2 x 1 Toluca: o que achou?",
+    "contexto": "Flaco López e Ramón Sosa marcaram no Catar · sábado, às 14h, tem Mamelodi Sundowns",
+    "opcoes": [
+     "Jogou bem e mereceu",
+     "Venceu, mas sofreu",
+     "Precisa melhorar muito"
+    ],
+    "fonte": "Conferido em 10/12 à 1h · Gazeta Esportiva, Placar, Itatiaia",
+    "cta": "Responda A, B ou C",
+    "alt": "O que achou? Palmeiras 2 x 1 Toluca, ontem, pela Copa Intercontinental, no Catar, com gols de Flaco López e Ramón Sosa. Sábado, às 14h, o Palmeiras enfrenta o Mamelodi Sundowns. A: jogou bem e mereceu. B: venceu, mas sofreu. C: precisa melhorar muito",
+    "legenda": "🟢 Palmeiras 2 x 1 Toluca no Catar: o que você achou do Verdão?\n\n🅰️ Jogou bem e mereceu\n🅱️ Venceu, mas sofreu\n©️ Precisa melhorar muito\n\n⚽ Flaco López abriu aos 13', Nicolás Castro empatou aos 18' e Ramón Sosa decidiu aos 81'\n🧤 Carlos Miguel fez 5 defesas\n➡️ Sábado, 12/12, às 14h: Palmeiras x Mamelodi Sundowns, valendo vaga na final contra o PSG · Globo 🆓, CazéTV 🆓 e ge TV 🆓\n\n📤 Mande para quem torce com você\n\nResponda A, B ou C 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: Gazeta Esportiva, Placar e Itatiaia.\n\n#palmeiras #intercontinental #toluca #futebol #verdao #jogosnatela"
+   },
+   {
+    "tipo": "destaque",
+    "sufixo": "noticia",
+    "quando": "2026-12-10T15:00:00-03:00",
+    "foto": "estadio-maracana",
+    "pilula": "FATO CURIOSO",
+    "chamada": "CHAMPIONS LEAGUE",
+    "grande": "1ª vez",
+    "titulo": "Porto vence o Liverpool em Anfield",
+    "caixas": [
+     [
+      "📊 Placar",
+      "Liverpool 1 x 2 Porto, gol da virada aos 89'"
+     ],
+     [
+      "📜 Histórico",
+      "1ª vitória do Porto sobre o Liverpool em 11 jogos"
+     ]
+    ],
+    "nota": "E a 1ª vitória do Porto fora de casa na Inglaterra em jogos da UEFA",
+    "fonte": "Conferido em 10/12 à 1h · UEFA",
+    "cta": "Mande para quem torce para o Porto",
+    "alt": "Fato curioso: pela primeira vez, o Porto venceu o Liverpool. Foi 2 a 1 em Anfield, ontem, pela Champions League, com o gol da virada aos 89 minutos. Era o 11º jogo entre os dois, e é a primeira vitória do Porto fora de casa na Inglaterra em jogos da UEFA",
+    "legenda": "😮 Depois de 10 tentativas, o Porto finalmente venceu o Liverpool, e foi em Anfield!\n\n📊 Liverpool 1 x 2 Porto, ontem, pela 6ª rodada da Champions\n⚽ Wirtz abriu o placar, o Porto empatou com um chute de Pepê desviado e Borja Sainz virou aos 89'\n📜 1ª vitória do Porto sobre o Liverpool em 11 jogos\n🏴 E a 1ª vitória do Porto fora de casa na Inglaterra em jogos da UEFA\n\n📌 Salve esta curiosidade\n📤 Mande para quem torce para o Porto\n\nVocê viu esse jogo? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFonte: UEFA.\n\n#championsleague #porto #liverpool #futebol #fatocurioso #jogosnatela"
+   }
+  ]
+ }
+}
