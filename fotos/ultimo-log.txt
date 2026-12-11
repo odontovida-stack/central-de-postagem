@@ -7,6 +7,5 @@ NADA para futsal-ginasio (indoor futsal court arena empty)
 NADA para ufc-octogono (empty MMA octagon cage arena)
 NADA para game-setup-rgb (gaming setup RGB lights desk)
 NADA para luta-tatame (judo tatami mat empty)
-OK yt-taf028-nodules: Foto: Hannes Grobe · CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Manganese-nodule-07_hg.jpg)
-Wikimedia falhou para ringue-boxe: HTTP Error 429: Too Many Requests
 NADA para ringue-boxe (boxing ring empty arena)
+NADA para basquete-parquet (basketball hoop indoor court hardwood floor)
