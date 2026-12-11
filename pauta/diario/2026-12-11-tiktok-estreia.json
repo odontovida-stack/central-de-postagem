@@ -1,0 +1,108 @@
+{
+  "dia": "11/12/2026",
+  "apurado_em": "2026-12-11",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-maratona",
+        "redes": ["tiktok"],
+        "quando": "2026-12-11T19:00:00-03:00",
+        "alt": "Maratona do fim de semana, 11 a 13 de dezembro: Percy Jackson no Disney+, Orgulho e Preconceito na Netflix, Sócrates Brasileiro no Globoplay e Eu & Você na Toscana no Prime Video",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "MARATONA DO FIM DE SEMANA",
+            "chamada": "SEXTA A DOMINGO, 11 A 13/12",
+            "titulo": "4 títulos para não sair do sofá",
+            "caixas": [
+              ["Neste post", "3 séries e 1 filme"],
+              ["Plataformas", "Disney+, Netflix, Globoplay, Prime"]
+            ],
+            "nota": "Tem temporada completa, Jane Austen, futebol e romance na Itália. Sem spoiler.",
+            "fonte": "Conferido em 11/12 às 12h · Omelete, Critical Hits, Folha PE, Showmetech",
+            "cta": "Arraste →",
+            "alt": "Capa: maratona do fim de semana, 11 a 13/12: 4 títulos para não sair do sofá, 3 séries e 1 filme no Disney+, na Netflix, no Globoplay e no Prime Video"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "1/4 · DISNEY+",
+            "chamada": "FANTASIA · TEMPORADA COMPLETA",
+            "titulo": "Percy Jackson: 3ª temporada",
+            "texto": "Os episódios 7 e 8 chegam hoje, 11/12, e fecham a temporada. Dá para ver tudo de uma vez no fim de semana.",
+            "topicos": [
+              "8 episódios, adapta A Maldição do Titã",
+              "Com Walker Scobell e Leah Sava Jeffries",
+              "Baseada nos livros de Rick Riordan"
+            ],
+            "fonte": "Conferido em 11/12 às 12h · Omelete, Critical Hits",
+            "cta": "Arraste →",
+            "alt": "1 de 4: Percy Jackson e os Olimpianos, 3ª temporada, no Disney+. Os episódios 7 e 8 chegam hoje, 11/12, e fecham a temporada de 8 episódios, que adapta A Maldição do Titã. Com Walker Scobell e Leah Sava Jeffries"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "2/4 · NETFLIX",
+            "chamada": "ROMANCE DE ÉPOCA · MINISSÉRIE",
+            "titulo": "Orgulho e Preconceito",
+            "texto": "Nova versão do clássico de Jane Austen, com Elizabeth Bennet e Mr. Darcy. Na Netflix desde 03/12.",
+            "topicos": [
+              "6 episódios",
+              "Emma Corrin e Jack Lowden",
+              "Olivia Colman como Mrs. Bennet"
+            ],
+            "fonte": "Conferido em 11/12 às 12h · Critical Hits, Omelete",
+            "cta": "Arraste →",
+            "alt": "2 de 4: Orgulho e Preconceito, minissérie de época na Netflix desde 03/12. Nova versão do clássico de Jane Austen, em 6 episódios, com Emma Corrin, Jack Lowden e Olivia Colman"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "3/4 · GLOBOPLAY",
+            "chamada": "SÉRIE DOCUMENTAL · BRASILEIRA",
+            "titulo": "Sócrates Brasileiro",
+            "texto": "A vida do craque do Corinthians e da Seleção, da Medicina à Democracia Corinthiana e à Copa de 1982.",
+            "topicos": [
+              "5 episódios, desde 04/12",
+              "Direção de Walter Salles",
+              "Imagens de arquivo e entrevistas"
+            ],
+            "fonte": "Conferido em 11/12 às 12h · Folha PE, NC News",
+            "cta": "Arraste →",
+            "alt": "3 de 4: Sócrates Brasileiro, série documental no Globoplay desde 04/12. A vida do craque do Corinthians e da Seleção, da Medicina à Democracia Corinthiana e à Copa de 1982. São 5 episódios, com direção de Walter Salles"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "4/4 · PRIME VIDEO",
+            "chamada": "COMÉDIA ROMÂNTICA · FILME",
+            "titulo": "Eu & Você na Toscana",
+            "texto": "Anna finge ser noiva de um italiano para a família dele, e a mentira se complica numa vila na Toscana.",
+            "topicos": [
+              "Na assinatura a partir de domingo, 13/12",
+              "Halle Bailey e Regé-Jean Page",
+              "Direção de Kat Coiro"
+            ],
+            "fonte": "Conferido em 11/12 às 12h · Showmetech, AdoroCinema",
+            "cta": "Arraste →",
+            "alt": "4 de 4: Eu & Você na Toscana, comédia romântica no Prime Video a partir de domingo, 13/12. Anna finge ser noiva de um italiano para a família dele, e a mentira se complica numa vila na Toscana. Com Halle Bailey e Regé-Jean Page, direção de Kat Coiro"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "MARATONA DO FIM DE SEMANA",
+            "chamada": "RESPONDA",
+            "titulo": "Qual vai ser o seu primeiro play?",
+            "opcoes": [
+              "Percy Jackson",
+              "Orgulho e Preconceito",
+              "Sócrates Brasileiro",
+              "Eu & Você na Toscana"
+            ],
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual vai ser o seu primeiro play? A) Percy Jackson, B) Orgulho e Preconceito, C) Sócrates Brasileiro, D) Eu & Você na Toscana"
+          }
+        ],
+        "legenda": "🛋️ Fim de semana chegou: 4 títulos para não sair do sofá 👇\n\n⚡ Percy Jackson T3 · Disney+ · temporada completa hoje\n💌 Orgulho e Preconceito · Netflix · 6 episódios\n⚽ Sócrates Brasileiro · Globoplay · doc de Walter Salles\n🇮🇹 Eu & Você na Toscana · Prime Video · a partir de domingo\n\nQual vai ser o primeiro? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#series #filmes #oquever #maratona #streaming"
+      }
+    ]
+  }
+}
