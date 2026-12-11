@@ -807,5 +807,35 @@
   {
     "nome": "basquete-parquet",
     "busca": "basketball hoop indoor court hardwood floor"
+  },
+  {
+    "nome": "jeri-duna",
+    "busca": "Jericoacoara dunes",
+    "opcao": 1
+  },
+  {
+    "nome": "jeri-praia",
+    "busca": "Jericoacoara beach",
+    "opcao": 1
+  },
+  {
+    "nome": "jeri-pedra-furada",
+    "busca": "Pedra Furada Jericoacoara",
+    "opcao": 1
+  },
+  {
+    "nome": "rio-lagoa",
+    "busca": "Lagoa Rodrigo de Freitas Rio de Janeiro",
+    "opcao": 1
+  },
+  {
+    "nome": "estrada-brasil",
+    "busca": "highway road landscape Brazil",
+    "opcao": 1
+  },
+  {
+    "nome": "natal-luzes",
+    "busca": "Christmas lights Curitiba",
+    "opcao": 1
   }
 ]
