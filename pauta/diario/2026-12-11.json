@@ -1,0 +1,215 @@
+{
+ "dia": "11/12/2026",
+ "apurado_em": "2026-12-11",
+ "contas": {
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "evento",
+    "quando": "2026-12-11T09:00:00-03:00",
+    "alt": "Sorteio dos grupos da Copa do Mundo Feminina 2027, hoje às 13h30, no Rio",
+    "legenda": "🌎 Hoje às 13h30 o Brasil conhece os rivais da Copa do Mundo Feminina 2027, a 1ª Copa feminina na América do Sul, e o sorteio é no Rio\n\n📍 MAM Rio, no Parque do Flamengo\n📺 Globo 🆓, getv 🆓, CazéTV 🆓, sportv e Globoplay\n🇧🇷 Como país-sede, o Brasil já está no Grupo A, na posição A1\n🗓️ Jogos do Brasil na 1ª fase: 24/06 no Maracanã, 29/06 na Neo Química Arena e 04/07 no Mané Garrincha, em Brasília\n\n📌 Salve para ver o sorteio\n📤 Mande para quem torce pela Seleção\n\nQuem você quer que caia no grupo do Brasil? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: Revista Oeste, Diário do Rio e Antenados na TV.\n\n#copadomundofeminina #selecaofeminina #sorteio #futebolfeminino #jogosnatela",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "estadio-maracana",
+      "pilula": "SEX 11/12",
+      "chamada": "SORTEIO DA COPA FEMININA 2027",
+      "grande": "13h30",
+      "titulo": "O Brasil conhece os rivais hoje",
+      "caixas": [
+       [
+        "📍 Local",
+        "MAM Rio, no Parque do Flamengo"
+       ],
+       [
+        "📺 Onde assistir",
+        "Globo, getv e CazéTV (grátis) e sportv"
+       ]
+      ],
+      "nota": "O Brasil, país-sede, já está no Grupo A",
+      "fonte": "Conferido em 11/12 à 1h · Revista Oeste, Diário do Rio, Antenados na TV",
+      "cta": "Arraste →",
+      "alt": "Sorteio dos grupos da Copa do Mundo Feminina 2027, hoje, sexta-feira, 11/12, às 13h30, no MAM Rio, no Parque do Flamengo. Passa na Globo, na getv e na CazéTV, de graça, e no sportv. O Brasil, país-sede, já está no Grupo A"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "SELEÇÃO",
+      "chamada": "O CAMINHO DO BRASIL",
+      "titulo": "Grupo A, posição A1",
+      "topicos": [
+       "Estreia em 24/06/2027, no Maracanã",
+       "2º jogo em 29/06, na Neo Química Arena",
+       "3º jogo em 04/07, no Mané Garrincha",
+       "Quem você quer que caia no grupo do Brasil?"
+      ],
+      "fonte": "Conferido em 11/12 à 1h · Revista Oeste",
+      "cta": "Comente o rival 👇",
+      "alt": "O caminho do Brasil na Copa do Mundo Feminina 2027: Grupo A, posição A1. Estreia em 24 de junho de 2027, no Maracanã; segundo jogo em 29 de junho, na Neo Química Arena; terceiro jogo em 4 de julho, no Mané Garrincha, em Brasília. Quem você quer que caia no grupo do Brasil?"
+     }
+    ]
+   }
+  ],
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-11T11:00:00-03:00",
+    "pilula": "SEX 11/12",
+    "chamada": "HOJE TEM",
+    "titulo": "Não perca",
+    "itens": [
+     {
+      "data": "11/12",
+      "sub": "SEX · 20h00",
+      "titulo": "Brasil x Uruguai",
+      "detalhe": "Handebol fem. · Sul-Centro-Am. · YouTube Time Brasil",
+      "gratis": true
+     },
+     {
+      "data": "11/12",
+      "sub": "SEX · 20h00",
+      "titulo": "Fury x Joshua",
+      "detalhe": "Boxe · card principal em Cardiff · Netflix"
+     },
+     {
+      "data": "11/12",
+      "sub": "SEX · 22h00",
+      "titulo": "Spurs x Celtics",
+      "detalhe": "Basquete · final da NBA Cup · Prime Video"
+     }
+    ],
+    "fonte": "Conferido em 11/12 à 1h · Antenados na TV, Netflix, NBC Sports",
+    "cta": "Salve e compartilhe",
+    "alt": "Hoje tem, sexta-feira, 11/12, horário de Brasília: às 20h, Brasil x Uruguai no Sul-Centro-Americano de handebol feminino, grátis no YouTube do Time Brasil; às 20h, começa o card principal de Tyson Fury x Anthony Joshua, em Cardiff, na Netflix; às 22h, Spurs x Celtics na final da NBA Cup, no Prime Video",
+    "legenda": "🥊 Fury x Joshua finalmente acontece, e a NBA Cup tem final às 22h: hoje tem!\n\n🤾 20h00 · Brasil x Uruguai, Sul-Centro-Americano de handebol feminino · YouTube Time Brasil 🆓\n🥊 20h00 · Card principal de Tyson Fury x Anthony Joshua, em Cardiff, com Wilder x Bakole no card · Netflix (a luta principal deve começar entre 22h e 23h)\n🏀 22h00 · Spurs x Celtics, a final da NBA Cup, em Indianápolis · Prime Video\n\n🆓 = transmissão grátis\n📌 Salve para não esquecer\n📤 Mande para quem assiste com você\n\nQual você vai ver? 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: Antenados na TV, Netflix Tudum e NBC Sports.\n\n#hojetem #boxe #furyjoshua #nbacup #handebol #esportesnatela"
+   },
+   {
+    "tipo": "pergunta",
+    "sufixo": "palpite",
+    "quando": "2026-12-11T20:00:00-03:00",
+    "pilula": "PALPITE",
+    "chamada": "FINAL DA NBA CUP · 22H",
+    "titulo": "Spurs x Celtics: quem leva a NBA Cup?",
+    "contexto": "Hoje às 22h, no Prime Video · nas semis, Spurs 109 x 91 Grizzlies e Celtics 111 x 97 Hawks",
+    "opcoes": [
+     "Spurs",
+     "Celtics"
+    ],
+    "fonte": "Conferido em 11/12 à 1h · NBC Sports, Antenados na TV",
+    "cta": "Responda A ou B",
+    "alt": "Palpite: Spurs x Celtics, hoje às 22h, na final da NBA Cup, em Indianápolis, no Prime Video. Nas semifinais, os Spurs venceram os Grizzlies por 109 a 91 e os Celtics venceram os Hawks por 111 a 97. A: Spurs. B: Celtics",
+    "legenda": "🏀 Daqui a 2 horas tem final da NBA Cup: Spurs ou Celtics?\n\n🅰️ Spurs\n🅱️ Celtics\n\n🕙 22h00 · em Indianápolis\n📺 Prime Video\n📊 Nas semis: Spurs 109 x 91 Grizzlies e Celtics 111 x 97 Hawks\n\n📤 Mande para quem acompanha NBA com você\n\nResponda A ou B 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: NBC Sports e Antenados na TV.\n\n#nba #nbacup #spurs #celtics #esportesnatela"
+   }
+  ],
+  "lancamentosdegames": [
+   {
+    "tipo": "destaque",
+    "sufixo": "sai-hoje",
+    "quando": "2026-12-11T10:00:00-03:00",
+    "foto": "grupo:games",
+    "pilula": "SEX 11/12",
+    "chamada": "SAI HOJE",
+    "grande": "16h",
+    "titulo": "Path of Exile 2 · versão 1.0",
+    "caixas": [
+     [
+      "🎮 Plataformas",
+      "PC (Steam), PS5 e Xbox Series"
+     ],
+     [
+      "💰 Preço",
+      "grátis (free-to-play) · preço em 11/12"
+     ]
+    ],
+    "nota": "Sai do acesso antecipado com as classes Shadow e Duelist",
+    "fonte": "Conferido em 11/12 à 1h · KeenGamer, Push Square, Adrenaline",
+    "cta": "Mande para quem joga RPG de ação",
+    "alt": "Sai hoje, sexta-feira, 11/12, às 16h de Brasília: Path of Exile 2, versão 1.0, para PC pela Steam, PS5 e Xbox Series. O jogo sai do acesso antecipado e fica grátis para jogar, com as classes Shadow e Duelist",
+    "legenda": "🔥 Path of Exile 2 sai do acesso antecipado hoje, às 16h, e passa a ser grátis para jogar\n\n🎮 Path of Exile 2 · versão 1.0\n🕓 Hoje, sex 11/12, às 16h (horário de Brasília); os servidores ficam fora do ar desde as 4h para a atualização\n🕹️ PC (Steam, inclusive Mac), PS5 e Xbox Series\n💰 Grátis (free-to-play)\n⚔️ Chegam as classes Shadow e Duelist e os atos finais\n💾 Reserve cerca de 150 GB\n\n📌 Salve para lembrar\n📤 Mande para quem joga RPG de ação\n\nVai baixar? 👇\nSiga @lancamentosdegames para saber tudo o que sai.\n\nFontes: KeenGamer, Push Square, gHacks e Adrenaline.\n\n#pathofexile2 #poe2 #freetoplay #games #lancamentosdegames"
+   }
+  ],
+  "tudooqueestreia": [
+   {
+    "tipo": "pergunta",
+    "sufixo": "o-que-achou",
+    "quando": "2026-12-11T20:00:00-03:00",
+    "foto": "grupo:estreia",
+    "pilula": "O QUE ACHOU?",
+    "chamada": "DISNEY+ · 6ª TEMPORADA",
+    "titulo": "Já viu Only Murders 6? O que achou?",
+    "contexto": "A 6ª temporada estreou na terça, com o trio investigando em Londres",
+    "opcoes": [
+     "Amei",
+     "Gostei",
+     "Não curti",
+     "Ainda não vi"
+    ],
+    "fonte": "Sem spoiler nos comentários!",
+    "cta": "Responda A, B, C ou D",
+    "alt": "O que achou? A 6ª temporada de Only Murders in the Building estreou na terça-feira no Disney+, com o trio investigando um assassinato em Londres. A: amei. B: gostei. C: não curti. D: ainda não vi",
+    "legenda": "🔎 Only Murders in the Building foi a Londres: já viu a 6ª temporada? O que achou?\n\n🅰️ Amei\n🅱️ Gostei\n©️ Não curti\n🇩 Ainda não vi\n\n📺 Disney+ · estreou na terça, 08/12, com 2 episódios\n🗓️ Episódio novo toda terça\n\n🤐 Sem spoiler nos comentários!\n📤 Mande para quem assiste com você\n\nResponda A, B, C ou D 👇\nSiga @tudooqueestreia para saber tudo o que estreia.\n\n#onlymurdersinthebuilding #disneyplus #series #tudooqueestreia"
+   }
+  ],
+  "showsconfirmados": [
+   {
+    "tipo": "destaque",
+    "sufixo": "pre-venda",
+    "quando": "2026-12-11T08:00:00-03:00",
+    "foto": "grupo:shows",
+    "pilula": "SEX 11/12",
+    "chamada": "VENDA GERAL HOJE",
+    "grande": "15h",
+    "titulo": "Lulu Santos",
+    "caixas": [
+     [
+      "🎟️ Pré-venda",
+      "clientes Itaú, até hoje às 15h"
+     ],
+     [
+      "🎟️ Venda geral",
+      "hoje, sex 11/12, às 15h (bilheteria às 16h)"
+     ],
+     [
+      "📍 Cidades",
+      "São Paulo (22/05) e Rio (19/06/2027)"
+     ]
+    ],
+    "nota": "Só compre no site oficial: Eventim",
+    "fonte": "Conferido em 11/12 à 1h · Billboard Brasil, Rolling Stone Brasil",
+    "cta": "Salve e mande",
+    "alt": "Venda geral hoje: Lulu Santos. A venda geral abre hoje, sexta-feira, 11/12, às 15h na Eventim, e às 16h nas bilheterias. A pré-venda para clientes Itaú vai até hoje às 15h. Shows em São Paulo, no Nubank Parque, em 22/05, e no Rio, na Farmasi Arena, em 19/06/2027",
+    "legenda": "⏰ Hoje às 15h abre a venda geral de Lulu Santos, que volta aos palcos depois de quase 3 anos\n\n🎟️ Pré-venda: clientes Itaú, até hoje às 15h (só online)\n🎟️ Venda geral: hoje, sex 11/12, às 15h na Eventim (bilheteria às 16h)\n📍 Cidades: São Paulo, no Nubank Parque (22/05), e Rio, na Farmasi Arena (19/06/2027)\n\n⚠️ Cuidado com golpe: só o link oficial\n📌 Salve para não perder o horário\n📤 Mande para quem vai com você\n\nVai? Comente SP ou RIO 👇\nSiga @showsconfirmados para saber de todo show antes de esgotar.\n\nFontes: Billboard Brasil e Rolling Stone Brasil.\n\n#lulusantos #ingressos #showsconfirmados #nubankparque #farmasiarena #shows"
+   },
+   {
+    "tipo": "destaque",
+    "sufixo": "anunciado",
+    "quando": "2026-12-11T10:00:00-03:00",
+    "foto": "grupo:shows",
+    "pilula": "NOVO SHOW",
+    "chamada": "SHOW ANUNCIADO",
+    "grande": "18/11",
+    "titulo": "Alanis Morissette",
+    "caixas": [
+     [
+      "📅 Datas",
+      "qui 18/11/2027 · show único"
+     ],
+     [
+      "📍 Cidades",
+      "São Paulo · Nubank Parque"
+     ],
+     [
+      "🎟️ Vendas",
+      "pré Itaú 14 e 15/12 às 10h · geral 16/12 às 10h"
+     ]
+    ],
+    "nota": "Fonte oficial: 30e · ingressos só na Eventim",
+    "fonte": "Conferido em 11/12 à 1h · Tenho Mais Discos Que Amigos!",
+    "cta": "Salve e mande",
+    "alt": "Show anunciado: Alanis Morissette faz show único no Brasil, em São Paulo, no Nubank Parque, na quinta-feira, 18 de novembro de 2027. Pré-venda para clientes Itaú em 14 e 15/12, às 10h, e venda geral em 16/12, às 10h, na Eventim. Produção da 30e",
+    "legenda": "🎤 Alanis Morissette volta ao Brasil em 2027, 30 anos depois do 1º show aqui, e é show único\n\n📅 Data: quinta, 18/11/2027 (portões às 17h)\n📍 Cidade: São Paulo, no Nubank Parque\n🎟️ Vendas: pré-venda Itaú Personnalité e Private em 14/12 às 10h, demais clientes Itaú em 15/12 às 10h, e venda geral em 16/12 às 10h, na Eventim\n💰 De R$ 247,50 (meia, cadeira superior) a R$ 995 (inteira, Pista Premium e Hot Seat)\n\n🔔 Siga e ative as notificações: a gente avisa na véspera e no dia da venda\n⚠️ Cuidado com golpe: só o link oficial\n📤 Mande para quem cantava Ironic com você\n\nVai? 👇\nSiga @showsconfirmados para saber de todo show antes de esgotar.\n\nFonte: Tenho Mais Discos Que Amigos! (produção 30e).\n\n#alanismorissette #showsconfirmados #nubankparque #ingressos #shows"
+   }
+  ]
+ }
+}
