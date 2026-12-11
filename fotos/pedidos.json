@@ -803,5 +803,9 @@
   {
     "nome": "ringue-boxe",
     "busca": "boxing ring empty arena"
+  },
+  {
+    "nome": "basquete-parquet",
+    "busca": "basketball hoop indoor court hardwood floor"
   }
 ]
