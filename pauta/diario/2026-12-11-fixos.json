@@ -1,0 +1,384 @@
+{
+ "dia": "11/12/2026",
+ "apurado_em": "2026-12-11",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-12-11T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de sexta-feira, 11/12, com horários de Brasília e onde assistir",
+    "legenda": "📺 Agenda esportiva de sexta-feira, 11/12 (horário de Brasília)\n\n🏀 22h00 · Spurs x Celtics, a final da NBA Cup · Prime Video\n🥊 20h00 · Card principal de Tyson Fury x Anthony Joshua, em Cardiff · Netflix\n⚽ 13h30 · Sorteio dos grupos da Copa do Mundo Feminina 2027, com o Brasil no A1 · Globo 🆓, getv 🆓 e CazéTV 🆓\n🤾 20h00 · Brasil x Uruguai no Sul-Centro-Americano de handebol feminino · YouTube Time Brasil 🆓\n🏐 21h00 · Monte Carmelo x Sesi Bauru, Superliga Masculina · getv 🆓\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Antenados na TV, Webvolei, ATP, Netflix, NBC Sports e Tomada de Tempo.\n\n#agendaesportiva #ondeassistir #esportesnatela #nba #boxe #volei #handebol #stockcar",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Sexta-feira, 11/12",
+      "linhas": [
+       {
+        "hora": "07h45",
+        "esporte": "futebol",
+        "competicao": "A-League",
+        "jogo": "Perth Glory x Melbourne City",
+        "canal": "YouTube A-Leagues",
+        "gratis": true
+       },
+       {
+        "hora": "09h00",
+        "esporte": "outros",
+        "competicao": "Futsal · Espanhol",
+        "jogo": "Palma x Barcelona",
+        "canal": "Canal GOL (YouTube)",
+        "gratis": true
+       },
+       {
+        "hora": "09h00",
+        "esporte": "volei",
+        "competicao": "Vôlei de praia · Itapema",
+        "jogo": "Circuito Mundial: grupos",
+        "canal": "VBTV"
+       },
+       {
+        "hora": "10h00",
+        "esporte": "tenis",
+        "competicao": "ATP Next Gen Finals",
+        "jogo": "Kumstat x Basile",
+        "canal": "ESPN 3"
+       },
+       {
+        "hora": "10h35",
+        "esporte": "automobilismo",
+        "competicao": "Stock Car · Interlagos",
+        "jogo": "Superfinal: treino livre 1",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "11h50",
+        "esporte": "futebol",
+        "competicao": "Campeonato Saudita",
+        "jogo": "Al Kholood x Al Hilal",
+        "canal": "GOAT · BandSports",
+        "gratis": true
+       },
+       {
+        "hora": "12h00",
+        "esporte": "lutas",
+        "competicao": "PFL MENA",
+        "jogo": "Zouad x Diani",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "13h00",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Dubai x Besiktas",
+        "canal": "BasquetPass"
+       },
+       {
+        "hora": "13h30",
+        "esporte": "futebol",
+        "competicao": "Copa do Mundo Fem. 2027",
+        "jogo": "Sorteio dos grupos",
+        "canal": "Globo · getv · CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "14h30",
+        "esporte": "volei",
+        "competicao": "Superliga Masculina",
+        "jogo": "Vôlei Renata x Praia Clube",
+        "canal": "getv",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 11/12 à 1h · Antenados na TV, Webvolei, ATP, Netflix, NBC Sports",
+      "cta": "Arraste →",
+      "alt": "Agenda de sexta-feira, 11/12, parte 1 de 3: Perth Glory x Melbourne City às 07h45 (A-League, YouTube A-Leagues, grátis); Palma x Barcelona às 09h00 (Futsal · Espanhol, Canal GOL (YouTube), grátis); Circuito Mundial: grupos às 09h00 (Vôlei de praia · Itapema, VBTV); Kumstat x Basile às 10h00 (ATP Next Gen Finals, ESPN 3); Superfinal: treino livre 1 às 10h35 (Stock Car · Interlagos, a confirmar); Al Kholood x Al Hilal às 11h50 (Campeonato Saudita, GOAT · BandSports, grátis); Zouad x Diani às 12h00 (PFL MENA, Disney+); Dubai x Besiktas às 13h00 (Euroliga, BasquetPass); Sorteio dos grupos às 13h30 (Copa do Mundo Fem. 2027, Globo · getv · CazéTV, grátis); Vôlei Renata x Praia Clube às 14h30 (Superliga Masculina, getv, grátis)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "2/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Sexta-feira, 11/12",
+      "linhas": [
+       {
+        "hora": "14h30",
+        "esporte": "futebol",
+        "competicao": "Campeonato Saudita",
+        "jogo": "Al Ittihad x Al Ahli",
+        "canal": "GOAT · XSports",
+        "gratis": true
+       },
+       {
+        "hora": "15h30",
+        "esporte": "tenis",
+        "competicao": "ATP Next Gen Finals",
+        "jogo": "Landaluce x Cinà",
+        "canal": "ESPN 3"
+       },
+       {
+        "hora": "16h00",
+        "esporte": "futebol",
+        "competicao": "Inglês Feminino",
+        "jogo": "Everton x Arsenal",
+        "canal": "YouTube WSL",
+        "gratis": true
+       },
+       {
+        "hora": "16h15",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Panathinaikos x Olympiacos",
+        "canal": "XSports",
+        "gratis": true
+       },
+       {
+        "hora": "16h30",
+        "esporte": "futebol",
+        "competicao": "Bundesliga",
+        "jogo": "Hamburgo x Schalke",
+        "canal": "SportyNet · sportv3",
+        "gratis": true
+       },
+       {
+        "hora": "16h30",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Virtus Bologna x Maccabi",
+        "canal": "BasquetPass"
+       },
+       {
+        "hora": "16h45",
+        "esporte": "futebol",
+        "competicao": "Ligue 1",
+        "jogo": "Auxerre x Toulouse",
+        "canal": "CazéTV · CNN Esportes",
+        "gratis": true
+       },
+       {
+        "hora": "16h45",
+        "esporte": "futebol",
+        "competicao": "Serie A",
+        "jogo": "Udinese x Frosinone",
+        "canal": "ESPN 4 · Disney+"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "LaLiga",
+        "jogo": "Elche x Sevilla",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "17h30",
+        "esporte": "outros",
+        "competicao": "Futevôlei · Liga Nacional",
+        "jogo": "Atlético-MG x Internacional",
+        "canal": "sportv"
+       }
+      ],
+      "fonte": "Conferido em 11/12 à 1h · Antenados na TV, Webvolei, ATP, Netflix, NBC Sports",
+      "cta": "Arraste →",
+      "alt": "Agenda de sexta-feira, 11/12, parte 2 de 3: Al Ittihad x Al Ahli às 14h30 (Campeonato Saudita, GOAT · XSports, grátis); Landaluce x Cinà às 15h30 (ATP Next Gen Finals, ESPN 3); Everton x Arsenal às 16h00 (Inglês Feminino, YouTube WSL, grátis); Panathinaikos x Olympiacos às 16h15 (Euroliga, XSports, grátis); Hamburgo x Schalke às 16h30 (Bundesliga, SportyNet · sportv3, grátis); Virtus Bologna x Maccabi às 16h30 (Euroliga, BasquetPass); Auxerre x Toulouse às 16h45 (Ligue 1, CazéTV · CNN Esportes, grátis); Udinese x Frosinone às 16h45 (Serie A, ESPN 4 · Disney+); Elche x Sevilla às 17h00 (LaLiga, CazéTV, grátis); Atlético-MG x Internacional às 17h30 (Futevôlei · Liga Nacional, sportv)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "3/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Sexta-feira, 11/12",
+      "linhas": [
+       {
+        "hora": "18h30",
+        "esporte": "volei",
+        "competicao": "Superliga Masculina",
+        "jogo": "Montes Claros x Itambé Minas",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "20h00",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Corinthians x Bauru",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "20h00",
+        "esporte": "outros",
+        "competicao": "Handebol Fem. · Sul-Centro-Am.",
+        "jogo": "Brasil x Uruguai",
+        "canal": "YouTube Time Brasil",
+        "gratis": true
+       },
+       {
+        "hora": "20h00",
+        "esporte": "lutas",
+        "competicao": "Boxe · card principal",
+        "jogo": "Fury x Joshua",
+        "canal": "Netflix"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "volei",
+        "competicao": "Superliga Masculina",
+        "jogo": "Monte Carmelo x Sesi Bauru",
+        "canal": "getv",
+        "gratis": true
+       },
+       {
+        "hora": "21h00",
+        "esporte": "volei",
+        "competicao": "Superliga Masculina",
+        "jogo": "Suzano x Norde",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "outros",
+        "competicao": "NHL",
+        "jogo": "Red Wings x Rangers",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "22h00",
+        "esporte": "basquete",
+        "competicao": "NBA Cup · final",
+        "jogo": "Spurs x Celtics",
+        "canal": "Prime Video"
+       },
+       {
+        "hora": "23h00",
+        "esporte": "lutas",
+        "competicao": "Gamebred FC",
+        "jogo": "Miami Mayhem",
+        "canal": "DAZN"
+       }
+      ],
+      "fonte": "Conferido em 11/12 à 1h · Antenados na TV, Webvolei, ATP, Netflix, NBC Sports",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de sexta-feira, 11/12, parte 3 de 3: Montes Claros x Itambé Minas às 18h30 (Superliga Masculina, sportv2); Corinthians x Bauru às 20h00 (NBB, ESPN 2); Brasil x Uruguai às 20h00 (Handebol Fem. · Sul-Centro-Am., YouTube Time Brasil, grátis); Fury x Joshua às 20h00 (Boxe · card principal, Netflix); Monte Carmelo x Sesi Bauru às 21h00 (Superliga Masculina, getv, grátis); Suzano x Norde às 21h00 (Superliga Masculina, sportv2); Red Wings x Rangers às 21h00 (NHL, Disney+); Spurs x Celtics às 22h00 (NBA Cup · final, Prime Video); Miami Mayhem às 23h00 (Gamebred FC, DAZN)"
+     }
+    ]
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-12-11T07:30:00-03:00",
+    "alt": "Resultados de ontem e jogos de hoje, sexta-feira, 11/12",
+    "legenda": "⚽ A Juventus fez 5 fora de casa, e o São Paulo saiu na frente do Palmeiras no clássico feminino\n\n📊 Ontem na Liga Europa: Hapoel Be'er Sheva 1 x 5 Juventus; Milan 3 x 0 Sunderland; Leverkusen 4 x 0 Beşiktaş; Benfica 6 x 1 OFI Creta\n👟 Paulistão Feminino: São Paulo 1 x 0 Palmeiras, e a volta é domingo\n🌍 Mundial Sub-17: Espanha passa por Senegal nos pênaltis (4 x 2) e Itália faz 3 x 0 na França\n\n📺 Hoje (horário de Brasília), tudo grátis:\n★ 17h00 · Elche x Sevilla, LaLiga · CazéTV 🆓\n🆓 11h50 · Al Kholood x Al Hilal, Saudita · GOAT e BandSports\n🆓 14h30 · Al Ittihad x Al Ahli, Saudita · GOAT e XSports\n🆓 16h00 · Everton x Arsenal, Inglês Feminino · YouTube da WSL\n🆓 16h30 · Hamburgo x Schalke, Bundesliga · SportyNet e sportv3\n🆓 16h45 · Auxerre x Toulouse, Ligue 1 · CazéTV e CNN Esportes\n🗓️ E às 13h30 tem o sorteio da Copa do Mundo Feminina 2027 · Globo 🆓 e CazéTV 🆓\n\n📌 Salve para ver mais tarde\n📤 Mande para quem torce com você\n\nQual jogo você vai ver hoje? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: UEFA, Terra, ESPN, Antenados na TV e O Povo.\n\n#futebol #ondeassistir #ligaeuropa #juventus #laliga #jogosnatela",
+    "cards": [
+     {
+      "tipo": "placar",
+      "pilula": "QUI 10/12",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {
+        "competicao": "Liga Europa · 6ª rodada",
+        "jogos": [
+         {
+          "casa": "Hapoel",
+          "gc": 1,
+          "fora": "Juventus",
+          "gf": 5
+         },
+         {
+          "casa": "Milan",
+          "gc": 3,
+          "fora": "Sunderland",
+          "gf": 0
+         },
+         {
+          "casa": "Leverkusen",
+          "gc": 4,
+          "fora": "Beşiktaş",
+          "gf": 0
+         },
+         {
+          "casa": "Benfica",
+          "gc": 6,
+          "fora": "OFI Creta",
+          "gf": 1
+         }
+        ]
+       },
+       {
+        "competicao": "Paulistão Fem. · semi",
+        "jogos": [
+         {
+          "casa": "São Paulo",
+          "gc": 1,
+          "fora": "Palmeiras",
+          "gf": 0
+         }
+        ]
+       }
+      ],
+      "destaque": "Juventus 5 × 1 no Hapoel Be'er Sheva, fora de casa",
+      "destaque_rotulo": "DESTAQUE DO DIA",
+      "fonte": "Conferido em 11/12 à 1h · UEFA, Terra, ESPN",
+      "cta": "Arraste →",
+      "alt": "Resultados de ontem, quinta-feira, 10/12. Liga Europa, 6ª rodada: Hapoel Be'er Sheva 1 x 5 Juventus, Milan 3 x 0 Sunderland, Leverkusen 4 x 0 Beşiktaş e Benfica 6 x 1 OFI Creta. Paulistão Feminino, semifinal de ida: São Paulo 1 x 0 Palmeiras. Destaque: a Juventus fez 5 a 1 no Hapoel Be'er Sheva, fora de casa"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "SEX 11/12",
+      "chamada": "JOGOS DE HOJE · HORÁRIO DE BRASÍLIA",
+      "titulo": "Onde assistir",
+      "itens": [
+       {
+        "data": "11/12",
+        "sub": "SEX · 17h00",
+        "titulo": "Elche x Sevilla",
+        "detalhe": "LaLiga · CazéTV",
+        "destaque": true,
+        "gratis": true
+       },
+       {
+        "data": "11/12",
+        "sub": "SEX · 11h50",
+        "titulo": "Al Kholood x Al Hilal",
+        "detalhe": "Saudita · GOAT · BandSports",
+        "gratis": true
+       },
+       {
+        "data": "11/12",
+        "sub": "SEX · 14h30",
+        "titulo": "Al Ittihad x Al Ahli",
+        "detalhe": "Saudita · GOAT · XSports",
+        "gratis": true
+       },
+       {
+        "data": "11/12",
+        "sub": "SEX · 16h00",
+        "titulo": "Everton x Arsenal",
+        "detalhe": "Inglês Feminino · YouTube WSL",
+        "gratis": true
+       },
+       {
+        "data": "11/12",
+        "sub": "SEX · 16h30",
+        "titulo": "Hamburgo x Schalke",
+        "detalhe": "Bundesliga · SportyNet · sportv3",
+        "gratis": true
+       },
+       {
+        "data": "11/12",
+        "sub": "SEX · 16h45",
+        "titulo": "Auxerre x Toulouse",
+        "detalhe": "Ligue 1 · CazéTV · CNN Esportes",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 11/12 à 1h · Antenados na TV, O Povo",
+      "cta": "Salve e compartilhe",
+      "alt": "Jogos de hoje, sexta-feira, 11/12, horário de Brasília, todos com transmissão grátis. Jogo do dia: Elche x Sevilla às 17h, pela LaLiga, na CazéTV. Às 11h50, Al Kholood x Al Hilal, pelo Campeonato Saudita, no GOAT e no BandSports. Às 14h30, Al Ittihad x Al Ahli, no GOAT e no XSports. Às 16h, Everton x Arsenal, pelo Inglês Feminino, no YouTube da WSL. Às 16h30, Hamburgo x Schalke, pela Bundesliga, no SportyNet e no sportv3. Às 16h45, Auxerre x Toulouse, pela Ligue 1, na CazéTV e na CNN Esportes"
+     }
+    ]
+   }
+  ]
+ }
+}
