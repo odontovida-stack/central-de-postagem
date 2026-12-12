@@ -1,0 +1,93 @@
+{
+  "dia": "12/12/2026",
+  "apurado_em": "2026-12-12",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-escondido",
+        "redes": ["tiktok"],
+        "quando": "2026-12-12T19:00:00-03:00",
+        "alt": "Escondido no streaming: 3 séries completas que quase ninguém viu. Godless na Netflix, Tales from the Loop no Prime Video e The Leftovers na HBO Max",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "ESCONDIDO NO STREAMING",
+            "chamada": "QUASE NINGUÉM FALA DESTAS 3",
+            "titulo": "3 séries completas que quase ninguém viu",
+            "caixas": [
+              ["Neste post", "faroeste, ficção e drama"],
+              ["Plataformas", "Netflix, Prime, HBO Max"]
+            ],
+            "nota": "Todas já terminaram: dá para ver do começo ao fim, sem esperar temporada nova. Sem spoiler.",
+            "fonte": "Conferido em 12/12 às 11h · Netflix, Prime Video, AdoroCinema, A Tarde",
+            "cta": "Arraste →",
+            "alt": "Capa: escondido no streaming, 3 séries completas que quase ninguém viu, um faroeste, uma ficção científica e um drama, na Netflix, no Prime Video e na HBO Max"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "1/3 · NETFLIX",
+            "chamada": "FAROESTE · 7 EPISÓDIOS",
+            "titulo": "Godless",
+            "texto": "Um bandido implacável cruza o Velho Oeste atrás de um ex-parceiro que se esconde numa cidade onde só vivem mulheres.",
+            "topicos": [
+              "3 prêmios Emmy, um para Jeff Daniels",
+              "Com Michelle Dockery e Jack O'Connell",
+              "Para quem gosta de faroeste com tensão"
+            ],
+            "fonte": "Conferido em 12/12 às 11h · Netflix, AdoroCinema, A Tarde",
+            "cta": "Arraste →",
+            "alt": "1 de 3: Godless, minissérie de faroeste na Netflix, 7 episódios. Um bandido cruza o Velho Oeste atrás de um ex-parceiro escondido numa cidade só de mulheres. Ganhou 3 Emmys, um para Jeff Daniels. Com Michelle Dockery e Jack O'Connell"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "2/3 · PRIME VIDEO",
+            "chamada": "FICÇÃO CIENTÍFICA · 8 EPISÓDIOS",
+            "titulo": "Tales from the Loop",
+            "texto": "Os moradores de uma cidadezinha vivem em cima de uma máquina criada para desvendar os mistérios do universo.",
+            "topicos": [
+              "Inspirada nas pinturas de Simon Stålenhag",
+              "Com Rebecca Hall e Jonathan Pryce",
+              "Para quem curte ficção calma e bonita"
+            ],
+            "fonte": "Conferido em 12/12 às 11h · Prime Video, AdoroCinema",
+            "cta": "Arraste →",
+            "alt": "2 de 3: Tales from the Loop, ficção científica no Prime Video, 8 episódios. Moradores de uma cidadezinha vivem em cima de uma máquina criada para desvendar os mistérios do universo. Inspirada nas pinturas de Simon Stålenhag, com Rebecca Hall e Jonathan Pryce"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "3/3 · HBO MAX",
+            "chamada": "DRAMA · 3 TEMPORADAS",
+            "titulo": "The Leftovers",
+            "texto": "Centenas de pessoas somem do mundo de uma hora para outra. Anos depois, quem ficou tenta seguir a vida.",
+            "topicos": [
+              "28 episódios, série completa",
+              "Roteiro de Damon Lindelof, de Lost",
+              "Com Justin Theroux e Liv Tyler"
+            ],
+            "fonte": "Conferido em 12/12 às 11h · AdoroCinema",
+            "cta": "Arraste →",
+            "alt": "3 de 3: The Leftovers, drama na HBO Max, 3 temporadas e 28 episódios. Centenas de pessoas somem do mundo e quem ficou tenta seguir a vida. Roteiro de Damon Lindelof, de Lost, com Justin Theroux e Liv Tyler"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "ESCONDIDO NO STREAMING",
+            "chamada": "RESPONDA",
+            "titulo": "Qual você já conhecia?",
+            "opcoes": [
+              "Godless",
+              "Tales from the Loop",
+              "The Leftovers",
+              "Nenhuma: vou ver agora"
+            ],
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual você já conhecia? A) Godless, B) Tales from the Loop, C) The Leftovers, D) Nenhuma, vou ver agora"
+          }
+        ],
+        "legenda": "🤫 3 séries completas que quase ninguém viu 👇\n\n🤠 Godless · Netflix · faroeste com 3 Emmys, 7 episódios\n🤖 Tales from the Loop · Prime Video · ficção científica, 8 episódios\n🌫️ The Leftovers · HBO Max · drama de Damon Lindelof, 3 temporadas\n🤐 Tudo sem spoiler\n\nQual você já conhecia? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#series #oquever #netflix #hbomax #streaming"
+      }
+    ]
+  }
+}
