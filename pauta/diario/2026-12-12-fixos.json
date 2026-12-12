@@ -1,0 +1,420 @@
+{
+ "dia": "12/12/2026",
+ "apurado_em": "2026-12-12",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-12-12T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de sábado, 12/12, com horários de Brasília e onde assistir",
+    "legenda": "📺 Agenda esportiva de sábado, 12/12 (horário de Brasília)\n\n🏐 16h00 e 20h00 · Bauru e Osasco nas semifinais do Mundial de Clubes, em São Paulo · getv 🆓\n🥊 23h00 · UFC 335: Charles do Bronx x Diego Lopes · Paramount+\n🏁 12h40 · Corrida sprint da Stock Car em Interlagos · Band 🆓\n🎾 16h00 · Alcaraz x Guto Miguel no Super Match São Paulo · CazéTV 🆓\n⚽ 14h00 · Palmeiras x Mamelodi Sundowns, Copa Intercontinental · Globo 🆓 e CazéTV 🆓\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Antenados na TV, Lance e WebVôlei.\n\n#agendaesportiva #ondeassistir #esportesnatela #volei #ufc #stockcar #tenis #nba",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/4",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Sábado, 12/12",
+      "linhas": [
+       {
+        "hora": "08h15",
+        "esporte": "automobilismo",
+        "competicao": "Stock Car · Interlagos",
+        "jogo": "Superfinal: classificação",
+        "canal": "Band · YouTube Stock Car",
+        "gratis": true
+       },
+       {
+        "hora": "09h30",
+        "esporte": "automobilismo",
+        "competicao": "Fórmula 4 Brasil",
+        "jogo": "Interlagos: corrida 1",
+        "canal": "Esporte na Band · BandSports",
+        "gratis": true
+       },
+       {
+        "hora": "10h00",
+        "esporte": "tenis",
+        "competicao": "Next Gen ATP Finals",
+        "jogo": "Jogos do dia",
+        "canal": "ESPN 3"
+       },
+       {
+        "hora": "10h00",
+        "esporte": "tenis",
+        "competicao": "UTS · Suécia",
+        "jogo": "Finais",
+        "canal": "getv · sportv3",
+        "gratis": true
+       },
+       {
+        "hora": "11h00",
+        "esporte": "futebol",
+        "competicao": "Paulistão Fem. · semi",
+        "jogo": "Ferroviária x RB Bragantino",
+        "canal": "CazéTV · Record News",
+        "gratis": true
+       },
+       {
+        "hora": "11h00",
+        "esporte": "outros",
+        "competicao": "Skate · SLS",
+        "jogo": "Etapa de São Paulo",
+        "canal": "getv · sportv2",
+        "gratis": true
+       },
+       {
+        "hora": "11h00",
+        "esporte": "rugby",
+        "competicao": "Supercopa Europeia",
+        "jogo": "Brussels x Bohemia",
+        "canal": "YouTube Rugby Europe",
+        "gratis": true
+       },
+       {
+        "hora": "12h00",
+        "esporte": "futebol",
+        "competicao": "Premier League",
+        "jogo": "Liverpool x Leeds",
+        "canal": "ESPN"
+       },
+       {
+        "hora": "12h00",
+        "esporte": "outros",
+        "competicao": "Vela · SSL Copa do Mundo",
+        "jogo": "Semifinal",
+        "canal": "YouTube Lance!",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 12/12 à 1h · Antenados na TV, Lance, WebVôlei",
+      "cta": "Arraste →",
+      "alt": "Agenda de sábado, 12/12, parte 1 de 4: Superfinal: classificação às 08h15 (Stock Car · Interlagos, Band · YouTube Stock Car, grátis); Interlagos: corrida 1 às 09h30 (Fórmula 4 Brasil, Esporte na Band · BandSports, grátis); Jogos do dia às 10h00 (Next Gen ATP Finals, ESPN 3); Finais às 10h00 (UTS · Suécia, getv · sportv3, grátis); Ferroviária x RB Bragantino às 11h00 (Paulistão Fem. · semi, CazéTV · Record News, grátis); Etapa de São Paulo às 11h00 (Skate · SLS, getv · sportv2, grátis); Brussels x Bohemia às 11h00 (Supercopa Europeia, YouTube Rugby Europe, grátis); Liverpool x Leeds às 12h00 (Premier League, ESPN); Semifinal às 12h00 (Vela · SSL Copa do Mundo, YouTube Lance!, grátis)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "2/4",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Sábado, 12/12",
+      "linhas": [
+       {
+        "hora": "12h40",
+        "esporte": "automobilismo",
+        "competicao": "Stock Car · Interlagos",
+        "jogo": "Corrida sprint",
+        "canal": "Band · BandSports",
+        "gratis": true
+       },
+       {
+        "hora": "13h15",
+        "esporte": "lutas",
+        "competicao": "Boxe",
+        "jogo": "Bivol x Smith",
+        "canal": "DAZN"
+       },
+       {
+        "hora": "14h00",
+        "esporte": "futebol",
+        "competicao": "Copa Intercontinental",
+        "jogo": "Palmeiras x Mamelodi Sundowns",
+        "canal": "Globo · CazéTV · getv",
+        "gratis": true
+       },
+       {
+        "hora": "14h00",
+        "esporte": "automobilismo",
+        "competicao": "Stock Light · Interlagos",
+        "jogo": "Corrida 1",
+        "canal": "Esporte na Band · BandSports",
+        "gratis": true
+       },
+       {
+        "hora": "14h00",
+        "esporte": "nfl",
+        "competicao": "Futebol americano univ.",
+        "jogo": "Celebration Bowl",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "14h30",
+        "esporte": "futebol",
+        "competicao": "Premier League",
+        "jogo": "Manchester City x Chelsea",
+        "canal": "ESPN"
+       },
+       {
+        "hora": "14h30",
+        "esporte": "futebol",
+        "competicao": "LaLiga",
+        "jogo": "Málaga x Barcelona",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "15h00",
+        "esporte": "automobilismo",
+        "competicao": "Turismo Nacional",
+        "jogo": "3 Horas de São Paulo",
+        "canal": "YouTube Turismo Nacional",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 12/12 à 1h · Antenados na TV, Lance, WebVôlei",
+      "cta": "Arraste →",
+      "alt": "Agenda de sábado, 12/12, parte 2 de 4: Corrida sprint às 12h40 (Stock Car · Interlagos, Band · BandSports, grátis); Bivol x Smith às 13h15 (Boxe, DAZN); Palmeiras x Mamelodi Sundowns às 14h00 (Copa Intercontinental, Globo · CazéTV · getv, grátis); Corrida 1 às 14h00 (Stock Light · Interlagos, Esporte na Band · BandSports, grátis); Celebration Bowl às 14h00 (Futebol americano univ., ESPN 2); Manchester City x Chelsea às 14h30 (Premier League, ESPN); Málaga x Barcelona às 14h30 (LaLiga, CazéTV, grátis); 3 Horas de São Paulo às 15h00 (Turismo Nacional, YouTube Turismo Nacional, grátis)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "3/4",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Sábado, 12/12",
+      "linhas": [
+       {
+        "hora": "16h00",
+        "esporte": "volei",
+        "competicao": "Mundial de Clubes Fem. · semi",
+        "jogo": "Eczacibasi x Sesi Bauru",
+        "canal": "getv · sportv2 · VBTV",
+        "gratis": true
+       },
+       {
+        "hora": "16h00",
+        "esporte": "tenis",
+        "competicao": "Super Match São Paulo",
+        "jogo": "Alcaraz x Guto Miguel",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "16h00",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "São José x Flamengo",
+        "canal": "XSports · TV Flamengo",
+        "gratis": true
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Copinha Fem. · final",
+        "jogo": "Fluminense x Ferroviária",
+        "canal": "CazéTV · TV Brasil",
+        "gratis": true
+       },
+       {
+        "hora": "18h30",
+        "esporte": "outros",
+        "competicao": "Futsal · LNF · final",
+        "jogo": "Joinville x Sorocaba",
+        "canal": "XSports · LNF TV",
+        "gratis": true
+       },
+       {
+        "hora": "18h30",
+        "esporte": "volei",
+        "competicao": "Superliga Masculina",
+        "jogo": "Guarulhos x São José",
+        "canal": "sportv"
+       },
+       {
+        "hora": "19h00",
+        "esporte": "futebol",
+        "competicao": "Argentino · final",
+        "jogo": "Rosario Central x River",
+        "canal": "ESPN 4"
+       },
+       {
+        "hora": "19h00",
+        "esporte": "lutas",
+        "competicao": "UFC 335",
+        "jogo": "Card preliminar",
+        "canal": "Paramount+ · Pluto TV",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 12/12 à 1h · Antenados na TV, Lance, WebVôlei",
+      "cta": "Arraste →",
+      "alt": "Agenda de sábado, 12/12, parte 3 de 4: Eczacibasi x Sesi Bauru às 16h00 (Mundial de Clubes Fem. · semi, getv · sportv2 · VBTV, grátis); Alcaraz x Guto Miguel às 16h00 (Super Match São Paulo, CazéTV, grátis); São José x Flamengo às 16h00 (NBB, XSports · TV Flamengo, grátis); Fluminense x Ferroviária às 17h00 (Copinha Fem. · final, CazéTV · TV Brasil, grátis); Joinville x Sorocaba às 18h30 (Futsal · LNF · final, XSports · LNF TV, grátis); Guarulhos x São José às 18h30 (Superliga Masculina, sportv); Rosario Central x River às 19h00 (Argentino · final, ESPN 4); Card preliminar às 19h00 (UFC 335, Paramount+ · Pluto TV, grátis)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "4/4",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Sábado, 12/12",
+      "linhas": [
+       {
+        "hora": "19h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Grizzlies x Bucks",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "20h00",
+        "esporte": "volei",
+        "competicao": "Mundial de Clubes Fem. · semi",
+        "jogo": "VakifBank x Osasco",
+        "canal": "getv · sportv2 · VBTV",
+        "gratis": true
+       },
+       {
+        "hora": "20h00",
+        "esporte": "outros",
+        "competicao": "Handebol fem. · Sul-Centro-Am.",
+        "jogo": "Brasil x Argentina",
+        "canal": "YouTube Time Brasil",
+        "gratis": true
+       },
+       {
+        "hora": "20h00",
+        "esporte": "lutas",
+        "competicao": "Jungle Fight 158",
+        "jogo": "Weslley Álec x Vinicius Mamute",
+        "canal": "sportv3 · Combate"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "volei",
+        "competicao": "Superliga Feminina",
+        "jogo": "Pinheiros x Minas",
+        "canal": "sportv"
+       },
+       {
+        "hora": "22h30",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Heat x Knicks",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "23h00",
+        "esporte": "lutas",
+        "competicao": "UFC 335 · card principal",
+        "jogo": "Charles do Bronx x Diego Lopes",
+        "canal": "Paramount+"
+       },
+       {
+        "hora": "23h00",
+        "esporte": "lutas",
+        "competicao": "Boxe",
+        "jogo": "Erislandy Lara x Tim Tszyu",
+        "canal": "ESPN 4 · DAZN"
+       }
+      ],
+      "fonte": "Conferido em 12/12 à 1h · Antenados na TV, Lance, WebVôlei",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de sábado, 12/12, parte 4 de 4: Grizzlies x Bucks às 19h00 (NBA, ESPN 2); VakifBank x Osasco às 20h00 (Mundial de Clubes Fem. · semi, getv · sportv2 · VBTV, grátis); Brasil x Argentina às 20h00 (Handebol fem. · Sul-Centro-Am., YouTube Time Brasil, grátis); Weslley Álec x Vinicius Mamute às 20h00 (Jungle Fight 158, sportv3 · Combate); Pinheiros x Minas às 21h00 (Superliga Feminina, sportv); Heat x Knicks às 22h30 (NBA, ESPN 2); Charles do Bronx x Diego Lopes às 23h00 (UFC 335 · card principal, Paramount+); Erislandy Lara x Tim Tszyu às 23h00 (Boxe, ESPN 4 · DAZN)"
+     }
+    ]
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-12-12T07:30:00-03:00",
+    "alt": "Resultados de ontem e jogos de hoje, sábado, 12/12",
+    "legenda": "⚽ Sábado tem Palmeiras na Copa Intercontinental, City x Chelsea e final na Argentina\n\n📊 Ontem: Hamburgo 1 x 3 Schalke (Bundesliga); Elche 0 x 0 Sevilla (LaLiga); Auxerre 1 x 1 Toulouse (Ligue 1)\n\n📺 Hoje (horário de Brasília):\n★ 14h00 · Palmeiras x Mamelodi Sundowns, Copa Intercontinental, em Doha · Globo 🆓, CazéTV 🆓 e getv 🆓\n12h00 · Liverpool x Leeds, Premier League · ESPN\n🆓 13h15 · PSG x Paris FC, Ligue 1 · CazéTV e XSports\n14h30 · Manchester City x Chelsea, Premier League · ESPN\n🆓 14h30 · Málaga x Barcelona, LaLiga · CazéTV\n19h00 · Rosario Central x River, final do Argentino · ESPN 4\n\n📌 Salve para ver mais tarde\n📤 Mande para quem torce com você\n\nQual jogo você vai ver hoje? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: AP, Gazeta Esportiva, Record, Lance e Antenados na TV.\n\n#futebol #ondeassistir #palmeiras #copaintercontinental #premierleague #jogosnatela",
+    "cards": [
+     {
+      "tipo": "placar",
+      "pilula": "SEX 11/12",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {
+        "competicao": "Bundesliga",
+        "jogos": [
+         {
+          "casa": "Hamburgo",
+          "gc": 1,
+          "fora": "Schalke",
+          "gf": 3
+         }
+        ]
+       },
+       {
+        "competicao": "LaLiga",
+        "jogos": [
+         {
+          "casa": "Elche",
+          "gc": 0,
+          "fora": "Sevilla",
+          "gf": 0
+         }
+        ]
+       },
+       {
+        "competicao": "Ligue 1",
+        "jogos": [
+         {
+          "casa": "Auxerre",
+          "gc": 1,
+          "fora": "Toulouse",
+          "gf": 1
+         }
+        ]
+       }
+      ],
+      "destaque": "Schalke 3 × 1 no Hamburgo, fora de casa",
+      "destaque_rotulo": "DESTAQUE DO DIA",
+      "fonte": "Conferido em 12/12 à 1h · AP, Gazeta Esportiva, Record",
+      "cta": "Arraste →",
+      "alt": "Resultados de ontem, sexta-feira, 11/12. Bundesliga: Hamburgo 1 x 3 Schalke. LaLiga: Elche 0 x 0 Sevilla. Ligue 1: Auxerre 1 x 1 Toulouse. Destaque: o Schalke venceu o Hamburgo por 3 a 1, fora de casa"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "SÁB 12/12",
+      "chamada": "JOGOS DE HOJE · HORÁRIO DE BRASÍLIA",
+      "titulo": "Onde assistir",
+      "itens": [
+       {
+        "data": "12/12",
+        "sub": "SÁB · 14h00",
+        "titulo": "Palmeiras x Mamelodi Sundowns",
+        "detalhe": "Copa Intercontinental · Globo · CazéTV · getv",
+        "destaque": true,
+        "gratis": true
+       },
+       {
+        "data": "12/12",
+        "sub": "SÁB · 12h00",
+        "titulo": "Liverpool x Leeds",
+        "detalhe": "Premier League · ESPN"
+       },
+       {
+        "data": "12/12",
+        "sub": "SÁB · 13h15",
+        "titulo": "PSG x Paris FC",
+        "detalhe": "Ligue 1 · CazéTV · XSports",
+        "gratis": true
+       },
+       {
+        "data": "12/12",
+        "sub": "SÁB · 14h30",
+        "titulo": "Manchester City x Chelsea",
+        "detalhe": "Premier League · ESPN"
+       },
+       {
+        "data": "12/12",
+        "sub": "SÁB · 14h30",
+        "titulo": "Málaga x Barcelona",
+        "detalhe": "LaLiga · CazéTV",
+        "gratis": true
+       },
+       {
+        "data": "12/12",
+        "sub": "SÁB · 19h00",
+        "titulo": "Rosario Central x River",
+        "detalhe": "Final do Argentino · ESPN 4"
+       }
+      ],
+      "fonte": "Conferido em 12/12 à 1h · Lance, Antenados na TV",
+      "cta": "Salve e compartilhe",
+      "alt": "Jogos de hoje, sábado, 12/12, horário de Brasília. Jogo do dia: Palmeiras x Mamelodi Sundowns às 14h, pela Copa Intercontinental, em Doha, na Globo, na CazéTV e na getv, grátis. Às 12h, Liverpool x Leeds, Premier League, na ESPN. Às 13h15, PSG x Paris FC, Ligue 1, na CazéTV e na XSports, grátis. Às 14h30, Manchester City x Chelsea, Premier League, na ESPN. Às 14h30, Málaga x Barcelona, LaLiga, na CazéTV, grátis. Às 19h, Rosario Central x River, final do Campeonato Argentino, na ESPN 4"
+     }
+    ]
+   }
+  ]
+ }
+}
