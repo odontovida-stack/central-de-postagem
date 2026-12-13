@@ -1,7 +1,7 @@
 {
   "canal": "taf",
   "formato": "short",
-  "status": "aprovado",
+  "status": "agendado",
   "titulo": "The White House wanted rate cuts. The Fed just did the opposite. #shorts",
   "quando": "2026-12-16T12:00:00-03:00",
   "tags": [
@@ -26,5 +26,8 @@
     "similarity_boost": 0.8,
     "style": 0.2
   },
-  "_como_aprovar": "Short semanal (notícia da semana + paralelo histórico), montado pelo Craudio em 13/12/2026. Final em loop (sem longo diretamente relacionado). Ao fazer merge, o robô narra, monta e agenda para 'quando'."
+  "_como_aprovar": "Short semanal (notícia da semana + paralelo histórico), montado pelo Craudio em 13/12/2026. Final em loop (sem longo diretamente relacionado). Ao fazer merge, o robô narra, monta e agenda para 'quando'.",
+  "video_id": "eYmthJ1AnSM",
+  "short_id": "eYmthJ1AnSM",
+  "meta_hash": "8c508c55b8b65f0f"
 }
