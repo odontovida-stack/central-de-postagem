@@ -1,0 +1,30 @@
+{
+  "canal": "taf",
+  "formato": "short",
+  "status": "aprovado",
+  "titulo": "Congress hasn't funded the government on time in 30 years. #shorts",
+  "quando": "2026-12-18T12:00:00-03:00",
+  "tags": [
+    "government shutdown",
+    "continuing resolution",
+    "stopgap bill",
+    "appropriations",
+    "federal budget",
+    "congress",
+    "1996",
+    "spending bills",
+    "military budget",
+    "the american file",
+    "shorts"
+  ],
+  "categoria": "27",
+  "idioma": "en",
+  "voz": "cCYjmrGZaI86GUJ7F2Nn",
+  "modelo": "eleven_multilingual_v2",
+  "ajustes_voz": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.2
+  },
+  "_como_aprovar": "Short semanal (notícia da semana + paralelo histórico), montado pelo Craudio em 13/12/2026. Alimenta o longo 001-orcamento-militar. Ao fazer merge, o robô narra, monta e agenda para 'quando'."
+}

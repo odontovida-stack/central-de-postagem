@@ -1,0 +1,110 @@
+[
+ {
+  "tipo": "capa",
+  "titulo": "30 years late.",
+  "sub": "When Congress last funded the government on time",
+  "px": 140,
+  "stamp": "FILE #031",
+  "stamp_top": 150,
+  "file": "031"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "U.S. SENATE · DECEMBER 11, 2026",
+  "valor": "82–14",
+  "px": 240,
+  "texto": "Another stopgap, passed with less than three hours to the deadline",
+  "fonte": "Courthouse News; The Fiscal Times, Dec. 11, 2026",
+  "file": "031"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "What it buys",
+  "itens": [
+   [
+    "MOST AGENCIES",
+    "Mar. 19",
+    "Funded only until then"
+   ],
+   [
+    "FULL YEAR",
+    "A few parts",
+    "VA, military construction, Congress"
+   ]
+  ],
+  "px": 100,
+  "fonte": "CRFB; The Fiscal Times, Dec. 2026",
+  "file": "031"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "THE REAL DEADLINE",
+  "valor": "Oct. 1",
+  "px": 260,
+  "texto": "12 spending bills are supposed to be law by the start of the fiscal year",
+  "fonte": "Pew Research Center",
+  "file": "031"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "HOW OFTEN IT WORKS",
+  "titulo": "4 times in 50 years.",
+  "file": "031"
+ },
+ {
+  "tipo": "lista",
+  "titulo": "All bills on time",
+  "itens": [
+   "Fiscal year 1977",
+   "Fiscal year 1989",
+   "Fiscal year 1995",
+   "Fiscal year 1997: the last one"
+  ],
+  "fonte": "Pew Research Center, 2025",
+  "file": "031"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "SEPTEMBER 30, 1996",
+  "valor": "1 day early",
+  "px": 230,
+  "texto": "The final bills became law the day before the fiscal year began",
+  "fonte": "Pew Research Center; AIP FYI, Oct. 1996",
+  "file": "031"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "SINCE 1996",
+  "valor": "≤ 5 of 12",
+  "px": 230,
+  "texto": "The most bills Congress has passed on time in any year",
+  "fonte": "Pew Research Center, 2025",
+  "file": "031"
+ },
+ {
+  "tipo": "linha",
+  "titulo": "The pattern",
+  "marcos": [
+   [
+    "1996",
+    "Last on-time year"
+   ],
+   [
+    "2025",
+    "43-day shutdown"
+   ],
+   [
+    "DEC. 2026",
+    "Stopgap to March"
+   ]
+  ],
+  "fonte": "Pew; Courthouse News",
+  "file": "031"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "FULL FILE ON THE CHANNEL",
+  "titulo": "The trillion-dollar military budget.",
+  "file": "031"
+ }
+]
