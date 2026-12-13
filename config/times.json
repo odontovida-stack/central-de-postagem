@@ -1247,5 +1247,29 @@
    "#FFFFFF"
   ],
   "texto": "#FFFFFF"
+ },
+ "Mamelodi Sundowns": {
+  "sigla": "SUN",
+  "cores": [
+   "#FFD100",
+   "#0033A0"
+  ],
+  "texto": "#0033A0"
+ },
+ "Brentford": {
+  "sigla": "BRE",
+  "cores": [
+   "#E30613",
+   "#FFFFFF"
+  ],
+  "texto": "#FFFFFF"
+ },
+ "Ipswich": {
+  "sigla": "IPS",
+  "cores": [
+   "#0044A9",
+   "#FFFFFF"
+  ],
+  "texto": "#FFFFFF"
  }
 }

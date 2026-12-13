@@ -1,0 +1,443 @@
+{
+ "dia": "13/12/2026",
+ "apurado_em": "2026-12-13",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-12-13T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de domingo, 13/12, com horários de Brasília e onde assistir",
+    "legenda": "📺 Agenda esportiva de domingo, 13/12 (horário de Brasília)\n\n🏐 16h00 e 20h00 · Osasco x Sesi Bauru pelo bronze e VakifBank x Eczacibasi na final do Mundial de Clubes · getv 🆓\n🛹 11h10 e 14h00 · Finais do SLS de skate em São Paulo · Globo 🆓 e getv 🆓\n🏁 12h15 · Stock Car em Interlagos · Band 🆓\n🏈 18h25 · 49ers x Rams e Seahawks x Giants na NFL · ESPN 2 e getv 🆓\n⚽ 08h30 · Lazio x Roma, o clássico de Roma · ESPN\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Antenados na TV, O Povo e Gazeta Esportiva.\n\n#agendaesportiva #ondeassistir #esportesnatela #volei #skate #stockcar #nfl",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/4",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Domingo, 13/12",
+      "linhas": [
+       {
+        "hora": "08h00",
+        "esporte": "automobilismo",
+        "competicao": "Fórmula 4 Brasil · Interlagos",
+        "jogo": "Corrida 2",
+        "canal": "Esporte na Band · BandSports",
+        "gratis": true
+       },
+       {
+        "hora": "08h30",
+        "esporte": "futebol",
+        "competicao": "Serie A · clássico",
+        "jogo": "Lazio x Roma",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "09h00",
+        "esporte": "volei",
+        "competicao": "Vôlei de praia · Circuito Mundial",
+        "jogo": "Etapa de Itapema",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "10h00",
+        "esporte": "rugby",
+        "competicao": "Supercopa Europeia",
+        "jogo": "Delta x Lusitanos",
+        "canal": "YouTube Rugby Europe",
+        "gratis": true
+       },
+       {
+        "hora": "10h00",
+        "esporte": "tenis",
+        "competicao": "UTS · Suécia",
+        "jogo": "Finais",
+        "canal": "sportv3"
+       },
+       {
+        "hora": "11h00",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Pato x Osasco",
+        "canal": "YouTube NBB",
+        "gratis": true
+       },
+       {
+        "hora": "11h00",
+        "esporte": "futebol",
+        "competicao": "Premier League",
+        "jogo": "Arsenal x Bournemouth",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "11h10",
+        "esporte": "outros",
+        "competicao": "Skate · SLS São Paulo",
+        "jogo": "Final feminina",
+        "canal": "Globo · getv · sportv",
+        "gratis": true
+       },
+       {
+        "hora": "12h00",
+        "esporte": "outros",
+        "competicao": "Vela · SSL Copa do Mundo",
+        "jogo": "Final",
+        "canal": "YouTube Lance!",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 13/12 à 1h · Antenados na TV, O Povo, Gazeta Esportiva",
+      "cta": "Arraste →",
+      "alt": "Agenda de domingo, 13/12, parte 1 de 4: Corrida 2 às 08h00 (Fórmula 4 Brasil · Interlagos, Esporte na Band · BandSports, grátis); Lazio x Roma às 08h30 (Serie A · clássico, ESPN · Disney+); Etapa de Itapema às 09h00 (Vôlei de praia · Circuito Mundial, sportv2); Delta x Lusitanos às 10h00 (Supercopa Europeia, YouTube Rugby Europe, grátis); Finais às 10h00 (UTS · Suécia, sportv3); Pato x Osasco às 11h00 (NBB, YouTube NBB, grátis); Arsenal x Bournemouth às 11h00 (Premier League, CazéTV, grátis); Final feminina às 11h10 (Skate · SLS São Paulo, Globo · getv · sportv, grátis); Final às 12h00 (Vela · SSL Copa do Mundo, YouTube Lance!, grátis)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "2/4",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Domingo, 13/12",
+      "linhas": [
+       {
+        "hora": "12h15",
+        "esporte": "automobilismo",
+        "competicao": "Stock Car · Interlagos",
+        "jogo": "Corrida",
+        "canal": "Band · BandSports",
+        "gratis": true
+       },
+       {
+        "hora": "13h00",
+        "esporte": "futebol",
+        "competicao": "Mundial Sub-17 · final",
+        "jogo": "Espanha x Itália",
+        "canal": "CazéTV · sportv2",
+        "gratis": true
+       },
+       {
+        "hora": "13h00",
+        "esporte": "tenis",
+        "competicao": "Next Gen ATP Finals",
+        "jogo": "Jogos do dia",
+        "canal": "ESPN 3"
+       },
+       {
+        "hora": "13h30",
+        "esporte": "futebol",
+        "competicao": "Bundesliga",
+        "jogo": "Hoffenheim x Bayern",
+        "canal": "CazéTV · XSports",
+        "gratis": true
+       },
+       {
+        "hora": "14h00",
+        "esporte": "outros",
+        "competicao": "Skate · SLS São Paulo",
+        "jogo": "Final masculina",
+        "canal": "getv · sportv",
+        "gratis": true
+       },
+       {
+        "hora": "14h00",
+        "esporte": "automobilismo",
+        "competicao": "Stock Light · Interlagos",
+        "jogo": "Corridas 2 e 3",
+        "canal": "Esporte na Band · BandSports",
+        "gratis": true
+       },
+       {
+        "hora": "15h00",
+        "esporte": "volei",
+        "competicao": "Vôlei de praia · Circuito Mundial",
+        "jogo": "Itapema: 3º lugar",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "15h00",
+        "esporte": "nfl",
+        "competicao": "NFL",
+        "jogo": "Commanders x Texans",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "15h00",
+        "esporte": "nfl",
+        "competicao": "NFL",
+        "jogo": "Bengals x Chiefs",
+        "canal": "sportv3"
+       }
+      ],
+      "fonte": "Conferido em 13/12 à 1h · Antenados na TV, O Povo, Gazeta Esportiva",
+      "cta": "Arraste →",
+      "alt": "Agenda de domingo, 13/12, parte 2 de 4: Corrida às 12h15 (Stock Car · Interlagos, Band · BandSports, grátis); Espanha x Itália às 13h00 (Mundial Sub-17 · final, CazéTV · sportv2, grátis); Jogos do dia às 13h00 (Next Gen ATP Finals, ESPN 3); Hoffenheim x Bayern às 13h30 (Bundesliga, CazéTV · XSports, grátis); Final masculina às 14h00 (Skate · SLS São Paulo, getv · sportv, grátis); Corridas 2 e 3 às 14h00 (Stock Light · Interlagos, Esporte na Band · BandSports, grátis); Itapema: 3º lugar às 15h00 (Vôlei de praia · Circuito Mundial, sportv2); Commanders x Texans às 15h00 (NFL, ESPN 2); Bengals x Chiefs às 15h00 (NFL, sportv3)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "3/4",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Domingo, 13/12",
+      "linhas": [
+       {
+        "hora": "15h00",
+        "esporte": "surfe",
+        "competicao": "Circuito Mundial",
+        "jogo": "Pipeline",
+        "canal": "getv",
+        "gratis": true
+       },
+       {
+        "hora": "15h30",
+        "esporte": "automobilismo",
+        "competicao": "Fórmula 4 Brasil · Interlagos",
+        "jogo": "Corrida 3",
+        "canal": "Esporte na Band · BandSports",
+        "gratis": true
+       },
+       {
+        "hora": "16h00",
+        "esporte": "volei",
+        "competicao": "Mundial de Clubes Fem. · 3º lugar",
+        "jogo": "Osasco x Sesi Bauru",
+        "canal": "getv",
+        "gratis": true
+       },
+       {
+        "hora": "16h00",
+        "esporte": "futebol",
+        "competicao": "Paulistão Fem. · semi",
+        "jogo": "Palmeiras x São Paulo",
+        "canal": "CazéTV · Record News · sportv",
+        "gratis": true
+       },
+       {
+        "hora": "16h45",
+        "esporte": "futebol",
+        "competicao": "Serie A",
+        "jogo": "Napoli x Milan",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "16h45",
+        "esporte": "futebol",
+        "competicao": "Ligue 1",
+        "jogo": "Lyon x Marseille",
+        "canal": "CazéTV · XSports",
+        "gratis": true
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "LaLiga",
+        "jogo": "Real Madrid x Osasuna",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "17h00",
+        "esporte": "volei",
+        "competicao": "Vôlei de praia · Circuito Mundial",
+        "jogo": "Itapema: finais",
+        "canal": "sportv2"
+       }
+      ],
+      "fonte": "Conferido em 13/12 à 1h · Antenados na TV, O Povo, Gazeta Esportiva",
+      "cta": "Arraste →",
+      "alt": "Agenda de domingo, 13/12, parte 3 de 4: Pipeline às 15h00 (Circuito Mundial, getv, grátis); Corrida 3 às 15h30 (Fórmula 4 Brasil · Interlagos, Esporte na Band · BandSports, grátis); Osasco x Sesi Bauru às 16h00 (Mundial de Clubes Fem. · 3º lugar, getv, grátis); Palmeiras x São Paulo às 16h00 (Paulistão Fem. · semi, CazéTV · Record News · sportv, grátis); Napoli x Milan às 16h45 (Serie A, ESPN · Disney+); Lyon x Marseille às 16h45 (Ligue 1, CazéTV · XSports, grátis); Real Madrid x Osasuna às 17h00 (LaLiga, CazéTV, grátis); Itapema: finais às 17h00 (Vôlei de praia · Circuito Mundial, sportv2)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "4/4",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Domingo, 13/12",
+      "linhas": [
+       {
+        "hora": "18h00",
+        "esporte": "outros",
+        "competicao": "Futevôlei · Liga Nacional",
+        "jogo": "Semifinais",
+        "canal": "sportv"
+       },
+       {
+        "hora": "18h25",
+        "esporte": "nfl",
+        "competicao": "NFL",
+        "jogo": "49ers x Rams",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "18h25",
+        "esporte": "nfl",
+        "competicao": "NFL",
+        "jogo": "Seahawks x Giants",
+        "canal": "getv · sportv3",
+        "gratis": true
+       },
+       {
+        "hora": "19h00",
+        "esporte": "basquete",
+        "competicao": "Basquete 3x3 · FIBA World Tour",
+        "jogo": "Semifinais e final",
+        "canal": "XSports"
+       },
+       {
+        "hora": "20h00",
+        "esporte": "volei",
+        "competicao": "Mundial de Clubes Fem. · final",
+        "jogo": "VakifBank x Eczacibasi",
+        "canal": "getv · sportv2",
+        "gratis": true
+       },
+       {
+        "hora": "21h10",
+        "esporte": "basquete",
+        "competicao": "BCL Américas",
+        "jogo": "Pinheiros x Gimnasia",
+        "canal": "YouTube FIBA",
+        "gratis": true
+       },
+       {
+        "hora": "22h00",
+        "esporte": "outros",
+        "competicao": "Futevôlei · Liga Nacional",
+        "jogo": "Final",
+        "canal": "sportv"
+       },
+       {
+        "hora": "22h20",
+        "esporte": "nfl",
+        "competicao": "NFL",
+        "jogo": "Packers x Bills",
+        "canal": "sportv2"
+       }
+      ],
+      "fonte": "Conferido em 13/12 à 1h · Antenados na TV, O Povo, Gazeta Esportiva",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de domingo, 13/12, parte 4 de 4: Semifinais às 18h00 (Futevôlei · Liga Nacional, sportv); 49ers x Rams às 18h25 (NFL, ESPN 2); Seahawks x Giants às 18h25 (NFL, getv · sportv3, grátis); Semifinais e final às 19h00 (Basquete 3x3 · FIBA World Tour, XSports); VakifBank x Eczacibasi às 20h00 (Mundial de Clubes Fem. · final, getv · sportv2, grátis); Pinheiros x Gimnasia às 21h10 (BCL Américas, YouTube FIBA, grátis); Final às 22h00 (Futevôlei · Liga Nacional, sportv); Packers x Bills às 22h20 (NFL, sportv2)"
+     }
+    ]
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-12-13T07:30:00-03:00",
+    "alt": "Resultados de ontem e jogos de hoje, domingo, 13/12",
+    "legenda": "⚽ Palmeiras fora nos pênaltis em Doha, e domingo tem clássico de Roma às 8h30\n\n📊 Ontem: Palmeiras 0 x 0 Mamelodi Sundowns (4 x 5 nos pênaltis, Copa Intercontinental); Manchester City 3 x 3 Chelsea; Liverpool 0 x 0 Leeds; Málaga 0 x 6 Barcelona\n\n📺 Hoje (horário de Brasília):\n★ 08h30 · Lazio x Roma, Serie A · ESPN e Disney+\n🆓 11h00 · Arsenal x Bournemouth, Premier League · CazéTV\n🆓 13h30 · Hoffenheim x Bayern, Bundesliga · CazéTV e XSports\n🆓 16h00 · Palmeiras x São Paulo, semi do Paulistão Feminino · CazéTV e Record News\n16h45 · Napoli x Milan, Serie A · ESPN e Disney+\n🆓 17h00 · Real Madrid x Osasuna, LaLiga · CazéTV\n\n📌 Salve para ver mais tarde\n📤 Mande para quem torce com você\n\nQual jogo você vai ver hoje? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: Folha Vitória, AsiaOne/Reuters, FC Barcelona, O Povo e Antenados na TV.\n\n#futebol #ondeassistir #palmeiras #lazioroma #premierleague #jogosnatela",
+    "cards": [
+     {
+      "tipo": "placar",
+      "pilula": "SÁB 12/12",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {
+        "competicao": "Copa Intercontinental",
+        "jogos": [
+         {
+          "casa": "Palmeiras",
+          "gc": 0,
+          "fora": "Mamelodi Sundowns",
+          "gf": 0,
+          "pc": 4,
+          "pf": 5,
+          "avanca": "fora"
+         }
+        ]
+       },
+       {
+        "competicao": "Premier League",
+        "jogos": [
+         {
+          "casa": "Liverpool",
+          "gc": 0,
+          "fora": "Leeds",
+          "gf": 0
+         },
+         {
+          "casa": "Manchester City",
+          "gc": 3,
+          "fora": "Chelsea",
+          "gf": 3
+         },
+         {
+          "casa": "Fulham",
+          "gc": 0,
+          "fora": "Brentford",
+          "gf": 2
+         }
+        ]
+       },
+       {
+        "competicao": "LaLiga",
+        "jogos": [
+         {
+          "casa": "Málaga",
+          "gc": 0,
+          "fora": "Barcelona",
+          "gf": 6
+         }
+        ]
+       }
+      ],
+      "destaque": "Palmeiras cai nos pênaltis em Doha",
+      "destaque_rotulo": "DESTAQUE DO DIA",
+      "fonte": "Conferido em 13/12 à 1h · Folha Vitória, Reuters, FC Barcelona",
+      "cta": "Arraste →",
+      "alt": "Resultados de ontem, sábado, 12/12. Copa Intercontinental, semifinal: Palmeiras 0 x 0 Mamelodi Sundowns, e o Mamelodi avançou nos pênaltis por 5 a 4. Premier League: Liverpool 0 x 0 Leeds; Manchester City 3 x 3 Chelsea; Fulham 0 x 2 Brentford.  LaLiga: Málaga 0 x 6 Barcelona. Destaque: o Palmeiras foi eliminado nos pênaltis, em Doha"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "DOM 13/12",
+      "chamada": "JOGOS DE HOJE · HORÁRIO DE BRASÍLIA",
+      "titulo": "Onde assistir",
+      "itens": [
+       {
+        "data": "13/12",
+        "sub": "DOM · 08h30",
+        "titulo": "Lazio x Roma",
+        "detalhe": "Serie A · clássico · ESPN · Disney+",
+        "destaque": true
+       },
+       {
+        "data": "13/12",
+        "sub": "DOM · 11h00",
+        "titulo": "Arsenal x Bournemouth",
+        "detalhe": "Premier League · CazéTV",
+        "gratis": true
+       },
+       {
+        "data": "13/12",
+        "sub": "DOM · 13h30",
+        "titulo": "Hoffenheim x Bayern",
+        "detalhe": "Bundesliga · CazéTV · XSports",
+        "gratis": true
+       },
+       {
+        "data": "13/12",
+        "sub": "DOM · 16h00",
+        "titulo": "Palmeiras x São Paulo",
+        "detalhe": "Paulistão Fem. · semi · CazéTV · Record News",
+        "gratis": true
+       },
+       {
+        "data": "13/12",
+        "sub": "DOM · 16h45",
+        "titulo": "Napoli x Milan",
+        "detalhe": "Serie A · ESPN · Disney+"
+       },
+       {
+        "data": "13/12",
+        "sub": "DOM · 17h00",
+        "titulo": "Real Madrid x Osasuna",
+        "detalhe": "LaLiga · CazéTV",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 13/12 à 1h · O Povo, Antenados na TV",
+      "cta": "Salve e compartilhe",
+      "alt": "Jogos de hoje, domingo, 13/12, horário de Brasília. Jogo do dia: Lazio x Roma, o clássico de Roma, às 8h30, pela Serie A, na ESPN e no Disney+. Às 11h, Arsenal x Bournemouth, Premier League, na CazéTV, grátis. Às 13h30, Hoffenheim x Bayern, Bundesliga, na CazéTV, grátis, e na XSports. Às 16h, Palmeiras x São Paulo, semifinal do Paulistão Feminino, na CazéTV e na Record News, grátis. Às 16h45, Napoli x Milan, Serie A, na ESPN e no Disney+. Às 17h, Real Madrid x Osasuna, LaLiga, na CazéTV, grátis"
+     }
+    ]
+   }
+  ]
+ }
+}
