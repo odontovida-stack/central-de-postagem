@@ -1,0 +1,181 @@
+{
+ "dia": "13/12/2026",
+ "apurado_em": "2026-12-13",
+ "contas": {
+  "jogosnatela": [
+   {
+    "tipo": "destaque",
+    "sufixo": "jogo-do-dia",
+    "quando": "2026-12-13T08:00:00-03:00",
+    "foto": "futebol-gramado",
+    "pilula": "DOM 13/12",
+    "chamada": "JOGO DO DIA",
+    "grande": "8h30",
+    "titulo": "Lazio x Roma",
+    "caixas": [
+     [
+      "📺 Onde assistir",
+      "ESPN e Disney+"
+     ],
+     [
+      "🏆 Competição",
+      "Serie A · clássico de Roma"
+     ]
+    ],
+    "nota": "O dérbi da capital italiana abre o domingo",
+    "fonte": "Conferido em 13/12 à 1h · O Povo, Antenados na TV",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Jogo do dia: Lazio x Roma, o clássico de Roma, hoje, domingo, 13/12, às 8h30 de Brasília, pela Serie A. Passa na ESPN e no Disney+",
+    "legenda": "🇮🇹 Daqui a meia hora tem o clássico de Roma: Lazio x Roma é o jogo do dia!\n\n⚽ Lazio x Roma\n🕣 08h30 (Brasília)\n🏆 Serie A, o dérbi da capital\n📺 ESPN e Disney+\n\n📌 Salve para lembrar dos próximos clássicos\n📤 Mande para quem acorda cedo para ver futebol\n\nQuanto vai ser? Deixa seu placar 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: O Povo e Antenados na TV.\n\n#lazio #roma #seriea #derby #futebol #jogosnatela"
+   },
+   {
+    "tipo": "pergunta",
+    "sufixo": "o-que-achou",
+    "quando": "2026-12-13T12:00:00-03:00",
+    "foto": "estadio-maracana",
+    "pilula": "O QUE ACHOU?",
+    "chamada": "COPA INTERCONTINENTAL",
+    "titulo": "Palmeiras fora nos pênaltis: o que pesou mais?",
+    "contexto": "Ontem, em Doha: 0 x 0 e 4 x 5 nos pênaltis contra o Mamelodi Sundowns",
+    "opcoes": [
+     "Os pênaltis perdidos",
+     "Duas bolas na trave",
+     "Faltou ataque",
+     "Mérito do Mamelodi"
+    ],
+    "fonte": "Conferido em 13/12 à 1h · Folha Vitória",
+    "cta": "Responda A, B, C ou D",
+    "alt": "Pergunta: o Palmeiras empatou por 0 a 0 com o Mamelodi Sundowns ontem, em Doha, e perdeu nos pênaltis por 5 a 4, na semifinal da Copa Intercontinental. O que pesou mais? A: os pênaltis perdidos. B: duas bolas na trave. C: faltou ataque. D: mérito do Mamelodi",
+    "legenda": "😮 Duas bolas na trave e 3 pênaltis perdidos: o Palmeiras está fora da Copa Intercontinental. O que pesou mais?\n\n🅰️ Os pênaltis perdidos\n🅱️ Duas bolas na trave\n©️ Faltou ataque\n🇩 Mérito do Mamelodi\n\n⚽ Palmeiras 0 x 0 Mamelodi Sundowns (4 x 5 nos pênaltis), ontem, em Doha\n🧤 O goleiro Williams defendeu a cobrança de Felipe Anderson, a última da série; Gustavo Gómez e Arthur Salles também erraram\n🏆 Na final, quarta (16/12), o Mamelodi pega o PSG\n\n📤 Mande para quem torce com você\n\nResponda A, B, C ou D 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFonte: Folha Vitória.\n\n#palmeiras #copaintercontinental #mamelodisundowns #futebol #jogosnatela"
+   }
+  ],
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-13T08:00:00-03:00",
+    "pilula": "DOM 13/12",
+    "chamada": "HOJE TEM · HORÁRIO DE BRASÍLIA",
+    "titulo": "Final do Mundial e skate em SP",
+    "itens": [
+     {
+      "data": "13/12",
+      "sub": "DOM · 11h10",
+      "titulo": "Final feminina do SLS",
+      "detalhe": "Skate · São Paulo · Globo · getv",
+      "gratis": true
+     },
+     {
+      "data": "13/12",
+      "sub": "DOM · 12h15",
+      "titulo": "Stock Car em Interlagos",
+      "detalhe": "Automobilismo · Band · BandSports",
+      "gratis": true
+     },
+     {
+      "data": "13/12",
+      "sub": "DOM · 16h00",
+      "titulo": "Osasco x Sesi Bauru",
+      "detalhe": "Vôlei · bronze do Mundial de Clubes · getv",
+      "gratis": true
+     },
+     {
+      "data": "13/12",
+      "sub": "DOM · 18h25",
+      "titulo": "49ers x Rams",
+      "detalhe": "NFL · ESPN 2"
+     },
+     {
+      "data": "13/12",
+      "sub": "DOM · 20h00",
+      "titulo": "VakifBank x Eczacibasi",
+      "detalhe": "Vôlei · final do Mundial de Clubes · getv",
+      "gratis": true
+     }
+    ],
+    "fonte": "Conferido em 13/12 à 1h · Antenados na TV, Gazeta Esportiva",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Hoje tem, domingo, 13/12: final feminina do SLS de skate em São Paulo às 11h10, na Globo e na getv, grátis; Stock Car em Interlagos às 12h15, na Band, grátis, e no BandSports; Osasco x Sesi Bauru, disputa do bronze do Mundial de Clubes de vôlei feminino, às 16h, na getv, grátis; 49ers x Rams, NFL, às 18h25, na ESPN 2; e a final do Mundial de Clubes, VakifBank x Eczacibasi, às 20h, na getv, grátis",
+    "legenda": "🏐 Clássico brasileiro pelo bronze e final turca no Mundial de Clubes, em São Paulo: hoje tem!\n\n🛹 11h10 · Final feminina do SLS de skate, em São Paulo · Globo 🆓 e getv 🆓\n🏁 12h15 · Stock Car em Interlagos · Band 🆓 e BandSports\n🏐 16h00 · Osasco x Sesi Bauru, disputa do bronze do Mundial · getv 🆓\n🏈 18h25 · 49ers x Rams, NFL · ESPN 2\n🏐 20h00 · VakifBank x Eczacibasi, final do Mundial · getv 🆓 e sportv2\n\n🆓 = transmissão grátis\n📌 Salve para não perder\n📤 Mande para quem vai ver com você\n\nQual você não perde? 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: Antenados na TV e Gazeta Esportiva.\n\n#volei #mundialdeclubes #skate #stockcar #nfl #esportesnatela"
+   },
+   {
+    "tipo": "duelo",
+    "sufixo": "duelo",
+    "quando": "2026-12-13T20:00:00-03:00",
+    "pilula": "DUELO",
+    "chamada": "VOCÊ ESCOLHE",
+    "pergunta": "Vôlei de quadra ou de praia?",
+    "a": {
+     "nome": "Quadra",
+     "detalhe": "Seis de cada lado, ginásio lotado"
+    },
+    "b": {
+     "nome": "Praia",
+     "detalhe": "Dupla na areia, sol e vento"
+    },
+    "fonte": "Responda nos comentários",
+    "cta": "Comente A ou B",
+    "alt": "Duelo: vôlei de quadra ou de praia? A: quadra, seis de cada lado, ginásio lotado. B: praia, dupla na areia, sol e vento",
+    "legenda": "🏐 Domingo teve final do Mundial de Clubes na quadra e Circuito Mundial na areia de Itapema: qual vôlei é o seu?\n\n🅰️ Quadra\n🅱️ Praia\n\n💬 Comente A ou B: amanhã sai o resultado\nSiga @esportesnatela para todos os esportes, todo dia.\n\n#volei #voleidepraia #superliga #esportes #esportesnatela"
+   }
+  ],
+  "tudooqueestreia": [
+   {
+    "tipo": "destaque",
+    "sufixo": "hoje",
+    "quando": "2026-12-13T12:00:00-03:00",
+    "foto": "grupo:estreia",
+    "pilula": "DOM 13/12",
+    "chamada": "ESTREIA HOJE",
+    "grande": "HOJE",
+    "titulo": "Cidade de Deus: A Luta Não Para",
+    "caixas": [
+     [
+      "📺 Onde",
+      "HBO Max"
+     ],
+     [
+      "🎬 O que é",
+      "episódio final da 2ª temporada"
+     ]
+    ],
+    "nota": "Horário de liberação a confirmar",
+    "fonte": "Conferido em 13/12 à 1h · Omelete",
+    "cta": "Mande para quem está vendo",
+    "alt": "Estreia hoje: o episódio final da segunda temporada de Cidade de Deus: A Luta Não Para, no HBO Max, domingo, 13/12. Horário de liberação a confirmar",
+    "legenda": "🎬 Hoje acaba a 2ª temporada de Cidade de Deus: A Luta Não Para\n\n📺 HBO Max\n🗓️ Domingo, 13/12: vai ao ar o episódio final da temporada\n⏰ Horário de liberação a confirmar\n\n📌 Salve para não esquecer\n📤 Mande para quem está acompanhando com você\n\nVocê está em dia com a série? Responda SIM ou NÃO 👇\nSiga @tudooqueestreia para saber tudo o que estreia, toda semana.\n\nFonte: Omelete.\n\n#cidadededeus #hbomax #seriebrasileira #series #estreias #tudooqueestreia"
+   }
+  ],
+  "showsconfirmados": [
+   {
+    "tipo": "destaque",
+    "sufixo": "venda-amanha",
+    "quando": "2026-12-13T19:00:00-03:00",
+    "foto": "show-palco-luzes",
+    "pilula": "SEG 14/12",
+    "chamada": "VENDA ABRE AMANHÃ",
+    "grande": "10h",
+    "titulo": "Alanis Morissette",
+    "caixas": [
+     [
+      "🎟️ Pré-venda",
+      "seg 14/12 às 10h · Itaú Personnalité e Private"
+     ],
+     [
+      "🎟️ Venda geral",
+      "qua 16/12 às 10h"
+     ],
+     [
+      "📍 Cidades",
+      "São Paulo · Nubank Parque, 18/11/2027"
+     ]
+    ],
+    "nota": "Só compre no site oficial: Eventim",
+    "fonte": "Conferido em 13/12 à 1h · Vagalume",
+    "cta": "Mande para quem vai com você",
+    "alt": "Venda abre amanhã: Alanis Morissette. A pré-venda para clientes Itaú Personnalité e Private abre na segunda, 14/12, às 10h. Demais clientes Itaú na terça, 15/12, às 10h. Venda geral na quarta, 16/12, às 10h. Show único em São Paulo, no Nubank Parque, em 18/11/2027. Só compre no site oficial: Eventim",
+    "legenda": "⏰ Amanhã às 10h: abre a pré-venda de Alanis Morissette\n\n🎟️ Pré-venda: seg 14/12 às 10h · clientes Itaú Personnalité e Private (demais clientes Itaú: ter 15/12 às 10h)\n🎟️ Venda geral: qua 16/12 às 10h, na Eventim (bilheteria do estádio às 11h)\n📍 Cidades: só São Paulo, no Nubank Parque, qui 18/11/2027 (show único)\n💰 De R$ 247,50 (meia, cadeira superior) a R$ 995 (inteira, Pista Premium e Hot Seat)\n\n🔔 Salve este post e deixe a conta da tiqueteira pronta (login e cartão cadastrados)\n⚠️ Cuidado com golpe: só o link oficial\n📤 Mande para quem vai com você\n\nVai tentar na pré-venda? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Vagalume e Portal Hortolândia (realização 30e).\n\n#alanismorissette #ingressos #nubankparque #shows #showsconfirmados"
+   }
+  ]
+ }
+}
