@@ -1,0 +1,94 @@
+{
+  "dia": "13/12/2026",
+  "apurado_em": "2026-12-13",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-top3",
+        "redes": ["tiktok"],
+        "quando": "2026-12-13T19:00:00-03:00",
+        "alt": "Top 3 da semana: a série brasileira Rauls na Netflix, C.B. Strike: The Running Grave no HBO Max e a temporada final de Maxton Hall no Prime Video",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "TOP 3 DA SEMANA",
+            "chamada": "AS 3 MAIORES ESTREIAS · 7 A 13/12",
+            "titulo": "Golpe digital, seita e o fim de Maxton Hall",
+            "caixas": [
+              ["Netflix", "Rauls"],
+              ["HBO Max e Prime", "Strike e Maxton"]
+            ],
+            "nota": "Uma delas termina amanhã. Sem spoiler.",
+            "fonte": "Conferido em 13/12 às 10h · Omelete, Amazon, Critical Hits",
+            "cta": "Arraste →",
+            "alt": "Capa: top 3 da semana, as 3 maiores estreias de 7 a 13 de dezembro: Rauls na Netflix, C.B. Strike no HBO Max e Maxton Hall no Prime Video. Uma delas termina amanhã"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "1/3 · NETFLIX",
+            "chamada": "SÉRIE BRASILEIRA · 8 EPISÓDIOS · DESDE 09/12",
+            "titulo": "Rauls",
+            "texto": "Na periferia de São Paulo, Biel e a Tropa dos 7 veem nos golpes virtuais um atalho para dinheiro e status.",
+            "topicos": [
+              "Das produtoras de Sintonia: KondZilla e LB",
+              "Bruno Gagliasso faz um falso empresário e coach",
+              "MC Dricka e MC Chaverin no elenco"
+            ],
+            "fonte": "Conferido em 13/12 às 10h · Netflix, Omelete, O Povo",
+            "cta": "Arraste →",
+            "alt": "1 de 3: Rauls, série brasileira da Netflix desde 09/12, com 8 episódios. Na periferia de São Paulo, Biel e a Tropa dos 7 veem nos golpes virtuais um atalho para dinheiro e status. Das produtoras de Sintonia, KondZilla e LB Entertainment, com Bruno Gagliasso como um falso empresário e coach"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "2/3 · HBO MAX",
+            "chamada": "SÉRIE POLICIAL · 5 EPISÓDIOS · DESDE 07/12",
+            "titulo": "C.B. Strike: The Running Grave",
+            "texto": "Os detetives Strike e Robin investigam uma seita que afastou um jovem da família.",
+            "topicos": [
+              "Dos livros de J.K. Rowling, como Robert Galbraith",
+              "Tom Burke e Holliday Grainger",
+              "Os 3 últimos episódios saem amanhã, 14/12, às 22h"
+            ],
+            "fonte": "Conferido em 13/12 às 10h · Critical Hits, Seat42F, Overdrive",
+            "cta": "Arraste →",
+            "alt": "2 de 3: C.B. Strike: The Running Grave, série policial do HBO Max desde 07/12, com 5 episódios. Os detetives Strike e Robin investigam uma seita que afastou um jovem da família. Baseada nos livros de J.K. Rowling, sob o pseudônimo Robert Galbraith, com Tom Burke e Holliday Grainger. Os 3 últimos episódios saem amanhã, 14/12, às 22h"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "3/3 · PRIME VIDEO",
+            "chamada": "TEMPORADA FINAL · 6 EPISÓDIOS · DESDE 09/12",
+            "titulo": "Maxton Hall: Um Mundo Entre Nós",
+            "texto": "Ruby é suspensa do colégio e o sonho de Oxford fica em risco. Agora ela e James lutam para provar a inocência dela.",
+            "topicos": [
+              "3ª e última temporada, dos livros de Mona Kasten",
+              "2 episódios por semana",
+              "O final chega em 23/12"
+            ],
+            "fonte": "Conferido em 13/12 às 10h · Amazon, Einerd, Omelete",
+            "cta": "Arraste →",
+            "alt": "3 de 3: Maxton Hall: Um Mundo Entre Nós, 3ª e última temporada no Prime Video desde 09/12, com 6 episódios. Ruby é suspensa do colégio e o sonho de Oxford fica em risco; ela e James lutam para provar a inocência dela. Baseada nos livros de Mona Kasten, com 2 episódios por semana e final em 23/12"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "TOP 3 DA SEMANA",
+            "chamada": "RESPONDA",
+            "titulo": "Qual você vai ver primeiro?",
+            "opcoes": [
+              "Rauls",
+              "C.B. Strike",
+              "Maxton Hall",
+              "Já estou vendo as três"
+            ],
+            "fonte": "Conferido em 13/12 às 10h",
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual você vai ver primeiro? A) Rauls, B) C.B. Strike, C) Maxton Hall, D) Já estou vendo as três"
+          }
+        ],
+        "legenda": "🏆 Golpe digital, seita e o fim de Maxton Hall: as 3 maiores estreias da semana 👇\n\n🇧🇷 Rauls · Netflix · série brasileira das produtoras de Sintonia\n🕵️ C.B. Strike · HBO Max · final amanhã, 14/12, às 22h\n💔 Maxton Hall · Prime Video · temporada final, termina em 23/12\n🤐 Tudo sem spoiler\n\nQual você vai ver primeiro? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#series #netflix #maxtonhall #rauls #oquever"
+      }
+    ]
+  }
+}
