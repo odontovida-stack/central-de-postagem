@@ -1,0 +1,117 @@
+[
+ {
+  "tipo": "capa",
+  "titulo": "Five votes.",
+  "sub": "The House just voted on the Iran war. It isn't the closest war vote ever.",
+  "px": 150,
+  "stamp": "FILE #030",
+  "stamp_top": 150,
+  "file": "030"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "U.S. HOUSE · ROLL CALL 354 · DEC. 10, 2026",
+  "valor": "213–208",
+  "px": 240,
+  "texto": "Directing the president to remove U.S. forces from hostilities with Iran",
+  "fonte": "Office of the Clerk, U.S. House",
+  "file": "030"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "Where it stands",
+  "itens": [
+   [
+    "HOUSE PASSAGES",
+    "4th",
+    "Similar measures since the war began"
+   ],
+   [
+    "NEXT STEP",
+    "Senate",
+    "It still needs a vote there"
+   ]
+  ],
+  "px": 110,
+  "fonte": "Al Jazeera; American Tribune, Dec. 2026",
+  "file": "030"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "THE CLOSEST?",
+  "titulo": "Not even close.",
+  "file": "030"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "U.S. HOUSE · AUGUST 12, 1941",
+  "valor": "203–202",
+  "px": 240,
+  "texto": "Keeping draftees in the Army beyond 12 months of service",
+  "fonte": "Voteview, 77th Congress, House roll call 63",
+  "file": "030"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "THE MARGIN",
+  "valor": "1 vote",
+  "px": 260,
+  "texto": "Without it, the new army could start going home",
+  "fonte": "American Heritage; U.S. Capitol Visitor Center",
+  "file": "030"
+ },
+ {
+  "tipo": "linha",
+  "titulo": "1941",
+  "marcos": [
+   [
+    "AUG. 12",
+    "House: 203–202"
+   ],
+   [
+    "AUG. 18",
+    "Extension signed"
+   ],
+   [
+    "DEC. 7",
+    "Pearl Harbor"
+   ]
+  ],
+  "fonte": "American Heritage; Voteview",
+  "file": "030"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "Then and now",
+  "itens": [
+   [
+    "1941",
+    "1 vote",
+    "Keep the army together"
+   ],
+   [
+    "2026",
+    "5 votes",
+    "Bring forces home from Iran"
+   ]
+  ],
+  "px": 110,
+  "fonte": "Voteview; Office of the Clerk",
+  "file": "030"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "LAST DECLARATION OF WAR",
+  "valor": "1942",
+  "px": 260,
+  "texto": "No formal declaration of war by Congress since then",
+  "fonte": "U.S. Senate, Official declarations of war",
+  "file": "030"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "FULL FILE ON THE CHANNEL",
+  "titulo": "The 1973 law meant to fix that.",
+  "file": "030"
+ }
+]
