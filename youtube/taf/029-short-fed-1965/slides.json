@@ -1,0 +1,107 @@
+[
+ {
+  "tipo": "capa",
+  "titulo": "They asked for cuts.",
+  "sub": "The Fed raised rates instead. It has happened before.",
+  "px": 130,
+  "stamp": "FILE #029",
+  "stamp_top": 150,
+  "file": "029"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "FEDERAL RESERVE · DECEMBER 9, 2026",
+  "valor": "4%–4.25%",
+  "px": 220,
+  "texto": "Federal funds target range after a quarter-point hike",
+  "fonte": "Federal Reserve FOMC statement, Dec. 9, 2026",
+  "file": "029"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "The decision",
+  "itens": [
+   [
+    "THE VOTE",
+    "12–0",
+    "Unanimous, no dissents"
+   ],
+   [
+    "2027 OUTLOOK",
+    "More hikes",
+    "Officials project two more"
+   ]
+  ],
+  "px": 110,
+  "fonte": "Federal Reserve; AP; NPR, Dec. 9, 2026",
+  "file": "029"
+ },
+ {
+  "tipo": "citacao",
+  "texto": "Rather than raising Rates, they should lower them.",
+  "autor": "THE PRESIDENT, ON SOCIAL MEDIA, DEC. 2026 (VIA AP)",
+  "px": 70,
+  "file": "029"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "WHEN A FED CHAIR SAYS NO",
+  "titulo": "December 1965.",
+  "file": "029"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "FEDERAL RESERVE BOARD · DECEMBER 3, 1965",
+  "valor": "4% → 4.5%",
+  "px": 220,
+  "texto": "The discount rate goes up, on a 4–3 vote",
+  "fonte": "Richmond Fed, Econ Focus 2016",
+  "file": "029"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "LBJ RANCH, TEXAS · TWO DAYS LATER",
+  "valor": "Summoned",
+  "px": 230,
+  "texto": "Johnson, recovering from surgery, calls the Fed chair to his ranch",
+  "fonte": "Richmond Fed, Econ Focus 2016",
+  "file": "029"
+ },
+ {
+  "tipo": "citacao",
+  "texto": "By some accounts the encounter got physical.",
+  "autor": "PAUL VOLCKER, MEMOIR (2018)",
+  "px": 70,
+  "file": "029"
+ },
+ {
+  "tipo": "linha",
+  "titulo": "How it ended",
+  "marcos": [
+   [
+    "DEC. 3, 1965",
+    "Fed raises rates 4–3"
+   ],
+   [
+    "DEC. 1965",
+    "Showdown at the ranch"
+   ],
+   [
+    "AFTER",
+    "The hike stays"
+   ],
+   [
+    "2026",
+    "Fed raises again"
+   ]
+  ],
+  "fonte": "Richmond Fed; Federal Reserve",
+  "file": "029"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "61 YEARS LATER",
+  "titulo": "They asked for cuts. Again.",
+  "file": "029"
+ }
+]
