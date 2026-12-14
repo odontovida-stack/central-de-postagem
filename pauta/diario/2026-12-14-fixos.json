@@ -1,0 +1,370 @@
+{
+ "dia": "14/12/2026",
+ "apurado_em": "2026-12-14",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-12-14T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de segunda-feira, 14/12, com horários de Brasília e onde assistir",
+    "legenda": "📺 Agenda esportiva de segunda-feira, 14/12 (horário de Brasília)\n\n🏄 14h30 · Chamada do Pipe Masters, a etapa que decide o título mundial de surfe, com Yago Dora, Medina e Italo na briga · sportv3 e YouTube da WSL 🆓\n🏐 21h00 · Sesc RJ Flamengo x Praia Clube, clássico da Superliga Feminina · sportv2\n🏈 22h15 · Steelers x Jaguars no Monday Night Football · ESPN 2 e Disney+\n🏀 21h00 · Magic x 76ers na NBA · ESPN 4\n⚽ 16h45 e 17h00 · Juventus x Monza e Espanyol x Celta · CazéTV 🆓\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Antenados na TV, Mantos do Futebol, WebVôlei e NFL.\n\n#agendaesportiva #ondeassistir #esportesnatela #surfe #pipemasters #volei #nfl #nba",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Segunda-feira, 14/12",
+      "linhas": [
+       {
+        "hora": "10h00",
+        "esporte": "basquete",
+        "competicao": "Liga Africana Feminina (FIBA)",
+        "jogo": "AGO x MFM",
+        "canal": "YouTube FIBA",
+        "gratis": true
+       },
+       {
+        "hora": "10h30",
+        "esporte": "futebol",
+        "competicao": "Superliga Indiana",
+        "jogo": "Kerala Blasters x Punjab",
+        "canal": "YouTube ISL",
+        "gratis": true
+       },
+       {
+        "hora": "12h30",
+        "esporte": "basquete",
+        "competicao": "Liga Africana Feminina (FIBA)",
+        "jogo": "APR x F.A.P.",
+        "canal": "YouTube FIBA",
+        "gratis": true
+       },
+       {
+        "hora": "13h30",
+        "esporte": "volei",
+        "competicao": "Liga Polonesa feminina",
+        "jogo": "Stal Mielec x Mogilno",
+        "canal": "VBTV"
+       },
+       {
+        "hora": "14h00",
+        "esporte": "futebol",
+        "competicao": "Campeonato Turco",
+        "jogo": "Gaziantep x Besiktas",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "14h30",
+        "esporte": "futebol",
+        "competicao": "Serie A",
+        "jogo": "Atalanta x Genoa",
+        "canal": "YouTube SportyNet · Disney+",
+        "gratis": true
+       },
+       {
+        "hora": "14h30",
+        "esporte": "surfe",
+        "competicao": "WSL · Pipe Masters, decide o título",
+        "jogo": "Chamada do dia (se houver onda)",
+        "canal": "sportv3 · Globoplay · YouTube WSL",
+        "gratis": true
+       },
+       {
+        "hora": "15h00",
+        "esporte": "volei",
+        "competicao": "Liga Polonesa feminina",
+        "jogo": "Chemik Police x Bydgoszcz",
+        "canal": "VBTV"
+       },
+       {
+        "hora": "16h00",
+        "esporte": "outros",
+        "competicao": "Mundial de Dardos PDC",
+        "jogo": "Sessão da noite",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "16h00",
+        "esporte": "outros",
+        "competicao": "Hóquei · NHL",
+        "jogo": "Sabres x Senators",
+        "canal": "Disney+"
+       }
+      ],
+      "fonte": "Conferido em 14/12 à 1h · Antenados na TV, Mantos do Futebol, WebVôlei, NFL",
+      "cta": "Arraste →",
+      "alt": "Agenda de segunda-feira, 14/12, parte 1 de 3: AGO x MFM às 10h00 (Liga Africana Feminina (FIBA), YouTube FIBA, grátis); Kerala Blasters x Punjab às 10h30 (Superliga Indiana, YouTube ISL, grátis); APR x F.A.P. às 12h30 (Liga Africana Feminina (FIBA), YouTube FIBA, grátis); Stal Mielec x Mogilno às 13h30 (Liga Polonesa feminina, VBTV); Gaziantep x Besiktas às 14h00 (Campeonato Turco, Disney+); Atalanta x Genoa às 14h30 (Serie A, YouTube SportyNet · Disney+, grátis); Chamada do dia (se houver onda) às 14h30 (WSL · Pipe Masters, decide o título, sportv3 · Globoplay · YouTube WSL, grátis); Chemik Police x Bydgoszcz às 15h00 (Liga Polonesa feminina, VBTV); Sessão da noite às 16h00 (Mundial de Dardos PDC, a confirmar); Sabres x Senators às 16h00 (Hóquei · NHL, Disney+)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "2/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Segunda-feira, 14/12",
+      "linhas": [
+       {
+        "hora": "16h30",
+        "esporte": "volei",
+        "competicao": "Liga Polonesa masculina",
+        "jogo": "Stilon Gorzów x GKS Katowice",
+        "canal": "VBTV"
+       },
+       {
+        "hora": "16h45",
+        "esporte": "futebol",
+        "competicao": "Serie A",
+        "jogo": "Juventus x Monza",
+        "canal": "CazéTV · Disney+",
+        "gratis": true
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Premier League",
+        "jogo": "Hull City x Tottenham",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "LaLiga",
+        "jogo": "Espanyol x Celta",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "17h15",
+        "esporte": "futebol",
+        "competicao": "Liga Portugal",
+        "jogo": "Benfica x Braga",
+        "canal": "ESPN 4 · Disney+"
+       },
+       {
+        "hora": "18h30",
+        "esporte": "volei",
+        "competicao": "Superliga Feminina",
+        "jogo": "Fluminense x Brasília",
+        "canal": "YouTube ge tv",
+        "gratis": true
+       },
+       {
+        "hora": "19h30",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Caxias do Sul x União Corinthians",
+        "canal": "Canal do NBB"
+       },
+       {
+        "hora": "19h30",
+        "esporte": "volei",
+        "competicao": "Superliga B Masculina",
+        "jogo": "Vôlei Mania Itaquá x Brasília",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "volei",
+        "competicao": "Superliga Feminina",
+        "jogo": "Sesc RJ Flamengo x Praia Clube",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Magic x 76ers",
+        "canal": "ESPN 4"
+       }
+      ],
+      "fonte": "Conferido em 14/12 à 1h · Antenados na TV, Mantos do Futebol, WebVôlei, NFL",
+      "cta": "Arraste →",
+      "alt": "Agenda de segunda-feira, 14/12, parte 2 de 3: Stilon Gorzów x GKS Katowice às 16h30 (Liga Polonesa masculina, VBTV); Juventus x Monza às 16h45 (Serie A, CazéTV · Disney+, grátis); Hull City x Tottenham às 17h00 (Premier League, ESPN · Disney+); Espanyol x Celta às 17h00 (LaLiga, CazéTV, grátis); Benfica x Braga às 17h15 (Liga Portugal, ESPN 4 · Disney+); Fluminense x Brasília às 18h30 (Superliga Feminina, YouTube ge tv, grátis); Caxias do Sul x União Corinthians às 19h30 (NBB, Canal do NBB); Vôlei Mania Itaquá x Brasília às 19h30 (Superliga B Masculina, a confirmar); Sesc RJ Flamengo x Praia Clube às 21h00 (Superliga Feminina, sportv2); Magic x 76ers às 21h00 (NBA, ESPN 4)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "3/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Segunda-feira, 14/12",
+      "linhas": [
+       {
+        "hora": "21h00",
+        "esporte": "outros",
+        "competicao": "Hóquei · NHL",
+        "jogo": "Panthers x Flyers",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "21h10",
+        "esporte": "basquete",
+        "competicao": "Champions League Américas",
+        "jogo": "Biguá x Gimnasia",
+        "canal": "YouTube BCL Américas",
+        "gratis": true
+       },
+       {
+        "hora": "21h30",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Celtics x Wizards",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "22h00",
+        "esporte": "futebol",
+        "competicao": "Liga MX Feminina · semifinal",
+        "jogo": "América x Pumas",
+        "canal": "YouTube Liga MX",
+        "gratis": true
+       },
+       {
+        "hora": "22h15",
+        "esporte": "nfl",
+        "competicao": "NFL · Monday Night Football",
+        "jogo": "Steelers x Jaguars",
+        "canal": "ESPN 2 · Disney+"
+       },
+       {
+        "hora": "22h30",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Rockets x Knicks",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "23h00",
+        "esporte": "outros",
+        "competicao": "Hóquei · NHL",
+        "jogo": "Mammoth x Avalanche",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "00h00",
+        "esporte": "basquete",
+        "competicao": "NBA · madrugada de terça",
+        "jogo": "Lakers x Pelicans",
+        "canal": "NBA League Pass"
+       }
+      ],
+      "fonte": "Conferido em 14/12 à 1h · Antenados na TV, Mantos do Futebol, WebVôlei, NFL",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de segunda-feira, 14/12, parte 3 de 3: Panthers x Flyers às 21h00 (Hóquei · NHL, Disney+); Biguá x Gimnasia às 21h10 (Champions League Américas, YouTube BCL Américas, grátis); Celtics x Wizards às 21h30 (NBA, NBA League Pass); América x Pumas às 22h00 (Liga MX Feminina · semifinal, YouTube Liga MX, grátis); Steelers x Jaguars às 22h15 (NFL · Monday Night Football, ESPN 2 · Disney+); Rockets x Knicks às 22h30 (NBA, NBA League Pass); Mammoth x Avalanche às 23h00 (Hóquei · NHL, Disney+); Lakers x Pelicans às 00h00 (NBA · madrugada de terça, NBA League Pass)"
+     }
+    ]
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-12-14T07:30:00-03:00",
+    "alt": "Resultados de domingo e jogos de segunda, 14/12, com onde assistir",
+    "legenda": "⚽ Lazio leva o clássico de Roma, Aston Villa faz 6 fora de casa e hoje tem Benfica x Braga\n\n📊 Ontem: Lazio 2 x 1 Roma; Arsenal 4 x 1 Bournemouth, com gol de Bruno Guimarães; Coventry 0 x 6 Aston Villa; Real Madrid 5 x 0 Osasuna, com gol de Vinícius Jr.; Hoffenheim 3 x 1 Bayern; Palmeiras na final do Paulistão Feminino, nos pênaltis\n\n📺 Hoje (horário de Brasília):\n★ 17h15 · Benfica x Braga, Liga Portugal · ESPN 4 e Disney+\n🆓 14h30 · Atalanta x Genoa, Serie A · YouTube SportyNet\n🆓 16h45 · Juventus x Monza, Serie A · CazéTV\n17h00 · Hull City x Tottenham, Premier League · ESPN e Disney+\n🆓 17h00 · Espanyol x Celta, LaLiga · CazéTV\n\n📌 Salve para ver mais tarde\n📤 Mande para quem torce com você\n\nQual jogo você vai ver hoje? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: ESPN, Yahoo Sports, Aston Villa, Arquibancada Tricolor, LiveScores, Antenados na TV e Mantos do Futebol.\n\n#futebol #ondeassistir #lazioroma #premierleague #benfica #juventus #jogosnatela",
+    "cards": [
+     {
+      "tipo": "placar",
+      "pilula": "DOM 13/12",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {
+        "competicao": "Serie A",
+        "jogos": [
+         {
+          "casa": "Lazio",
+          "gc": 2,
+          "fora": "Roma",
+          "gf": 1
+         },
+         {
+          "casa": "Napoli",
+          "gc": 1,
+          "fora": "Milan",
+          "gf": 1
+         }
+        ]
+       },
+       {
+        "competicao": "Premier League",
+        "jogos": [
+         {
+          "casa": "Arsenal",
+          "gc": 4,
+          "fora": "Bournemouth",
+          "gf": 1
+         },
+         {
+          "casa": "Coventry",
+          "gc": 0,
+          "fora": "Aston Villa",
+          "gf": 6
+         }
+        ]
+       },
+       {
+        "competicao": "LaLiga",
+        "jogos": [
+         {
+          "casa": "Real Madrid",
+          "gc": 5,
+          "fora": "Osasuna",
+          "gf": 0
+         }
+        ]
+       }
+      ],
+      "destaque": "Lazio 2 × 1 Roma: a líder leva o clássico",
+      "destaque_rotulo": "DESTAQUE DO DIA",
+      "fonte": "Conferido em 14/12 à 1h · ESPN, Yahoo Sports, Aston Villa",
+      "cta": "Arraste →",
+      "alt": "Resultados de domingo: Lazio 2 x 1 Roma e Napoli 1 x 1 Milan pela Serie A; Arsenal 4 x 1 Bournemouth e Coventry 0 x 6 Aston Villa pela Premier League; Real Madrid 5 x 0 Osasuna pela LaLiga"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "SEG 14/12",
+      "chamada": "JOGOS DE HOJE · HORÁRIO DE BRASÍLIA",
+      "titulo": "Onde assistir",
+      "itens": [
+       {
+        "data": "14/12",
+        "sub": "SEG · 17h15",
+        "titulo": "Benfica x Braga",
+        "detalhe": "Liga Portugal · ESPN 4 · Disney+",
+        "destaque": true
+       },
+       {
+        "data": "14/12",
+        "sub": "SEG · 14h30",
+        "titulo": "Atalanta x Genoa",
+        "detalhe": "Serie A · YouTube SportyNet · Disney+",
+        "gratis": true
+       },
+       {
+        "data": "14/12",
+        "sub": "SEG · 16h45",
+        "titulo": "Juventus x Monza",
+        "detalhe": "Serie A · CazéTV · Disney+",
+        "gratis": true
+       },
+       {
+        "data": "14/12",
+        "sub": "SEG · 17h00",
+        "titulo": "Hull City x Tottenham",
+        "detalhe": "Premier League · ESPN · Disney+"
+       },
+       {
+        "data": "14/12",
+        "sub": "SEG · 17h00",
+        "titulo": "Espanyol x Celta",
+        "detalhe": "LaLiga · CazéTV",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 14/12 à 1h · Antenados na TV, Mantos do Futebol",
+      "cta": "Salve e compartilhe",
+      "alt": "Jogos de hoje, segunda 14/12, horário de Brasília: jogo do dia Benfica x Braga às 17h15 (Liga Portugal, ESPN 4 e Disney+); Atalanta x Genoa às 14h30 (Serie A, YouTube SportyNet, grátis, e Disney+); Juventus x Monza às 16h45 (Serie A, CazéTV, grátis); Hull City x Tottenham às 17h (Premier League, ESPN e Disney+); Espanyol x Celta às 17h (LaLiga, CazéTV, grátis)"
+     }
+    ]
+   }
+  ]
+ }
+}

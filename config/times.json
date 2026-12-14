@@ -1271,5 +1271,37 @@
    "#FFFFFF"
   ],
   "texto": "#FFFFFF"
+ },
+ "Bournemouth": {
+  "sigla": "BOU",
+  "cores": [
+   "#DA291C",
+   "#000000"
+  ],
+  "texto": "#FFFFFF"
+ },
+ "Hoffenheim": {
+  "sigla": "HOF",
+  "cores": [
+   "#1961B5",
+   "#FFFFFF"
+  ],
+  "texto": "#FFFFFF"
+ },
+ "Osasuna": {
+  "sigla": "OSA",
+  "cores": [
+   "#D91A21",
+   "#0A346F"
+  ],
+  "texto": "#FFFFFF"
+ },
+ "Coventry": {
+  "sigla": "COV",
+  "cores": [
+   "#59CBE8",
+   "#FFFFFF"
+  ],
+  "texto": "#0B1F3A"
  }
 }
