@@ -1,0 +1,96 @@
+{
+  "dia": "14/12/2026",
+  "apurado_em": "2026-12-14",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-top10",
+        "redes": ["tiktok"],
+        "quando": "2026-12-14T19:00:00-03:00",
+        "alt": "Top 10 da Netflix no Brasil na semana de 30 de novembro a 6 de dezembro: Ilhados com a Sogra lidera as séries pela 2ª semana, Trinity estreia em 2º, Galinha Pintadinha completa 137 semanas no top 10 e Rio 2 e Rio lideram os filmes",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "SEMANA DE 30/11 A 06/12",
+            "titulo": "Um desenho brasileiro há 137 semanas no top 10",
+            "caixas": [
+              ["Séries · Nº 1", "Ilhados com a Sogra"],
+              ["Filmes · Nº 1", "Rio 2"]
+            ],
+            "nota": "Ranking oficial da Netflix. Qual é o desenho? Está no slide 3.",
+            "fonte": "Conferido em 14/12 às 10h · Netflix Top 10 (Tudum), Exame",
+            "cta": "Arraste →",
+            "alt": "Capa: top 10 da Netflix no Brasil, semana de 30/11 a 06/12. Um desenho brasileiro está há 137 semanas no top 10. Nº 1 das séries: Ilhados com a Sogra. Nº 1 dos filmes: Rio 2"
+          },
+          {
+            "tipo": "agenda",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "SÉRIES · SEMANA DE 30/11 A 06/12",
+            "titulo": "Do 1º ao 5º",
+            "itens": [
+              {"data": "1º", "sub": "T4", "titulo": "Ilhados com a Sogra", "detalhe": "Reality brasileiro: 2ª semana no topo"},
+              {"data": "2º", "sub": "T1", "titulo": "Trinity", "detalhe": "Suspense político com Richard Madden"},
+              {"data": "3º", "sub": "MINI", "titulo": "Orgulho e Preconceito", "detalhe": "Jane Austen com Emma Corrin"},
+              {"data": "4º", "sub": "T1", "titulo": "Power", "detalhe": "Crime em Nova York, com 50 Cent na produção"},
+              {"data": "5º", "sub": "T1", "titulo": "O Corpo", "detalhe": "Terror teen: 4ª semana no top"}
+            ],
+            "fonte": "Conferido em 14/12 às 10h · Netflix Top 10 (Tudum), Exame",
+            "cta": "Arraste →",
+            "alt": "Séries do 1º ao 5º: o reality brasileiro Ilhados com a Sogra temporada 4, em 2ª semana no topo; Trinity, suspense político com Richard Madden; a minissérie Orgulho e Preconceito, com Emma Corrin; Power, série policial em Nova York com 50 Cent na produção; e O Corpo, terror teen na 4ª semana no top"
+          },
+          {
+            "tipo": "agenda",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "SÉRIES · SEMANA DE 30/11 A 06/12",
+            "titulo": "Do 6º ao 10º",
+            "itens": [
+              {"data": "6º", "sub": "MINI", "titulo": "Toos", "detalhe": "Holandesa: um sequestro real de 1982"},
+              {"data": "7º", "sub": "T1", "titulo": "Os 12 Jogos de Natal de Salish", "detalhe": "Reality com provas de fim de ano"},
+              {"data": "8º", "sub": "T1", "titulo": "Pronto-Socorro", "detalhe": "Norueguesa: uma cirurgiã num PS lotado"},
+              {"data": "9º", "sub": "T1", "titulo": "Casadas e Caçadoras", "detalhe": "Suspense americano: 2ª semana no top"},
+              {"data": "10º", "sub": "T2", "titulo": "Galinha Pintadinha", "detalhe": "137 semanas no top 10 do Brasil"}
+            ],
+            "fonte": "Conferido em 14/12 às 10h · Netflix Top 10 (Tudum), Exame, Salada de Cinema",
+            "cta": "Arraste →",
+            "alt": "Séries do 6º ao 10º: Toos, minissérie holandesa sobre um sequestro real de 1982; o reality Os 12 Jogos de Natal de Salish; a norueguesa Pronto-Socorro; o suspense americano Casadas e Caçadoras; e Galinha Pintadinha temporada 2, há 137 semanas no top 10 do Brasil"
+          },
+          {
+            "tipo": "agenda",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "FILMES · SEMANA DE 30/11 A 06/12",
+            "titulo": "Rio dobrado no topo",
+            "itens": [
+              {"data": "1º", "sub": "ANIM", "titulo": "Rio 2", "detalhe": "Do brasileiro Carlos Saldanha: Blu na Amazônia"},
+              {"data": "2º", "sub": "ANIM", "titulo": "Rio", "detalhe": "O original: Blu chega ao Rio de Janeiro"},
+              {"data": "3º", "sub": "AÇÃO", "titulo": "Gigantes de Aço", "detalhe": "Hugh Jackman e lutas de robôs"},
+              {"data": "4º", "sub": "ROM", "titulo": "Um Sonho de Férias", "detalhe": "Comédia romântica de Natal"}
+            ],
+            "fonte": "Conferido em 14/12 às 10h · Exame, Recorte Lírico",
+            "cta": "Arraste →",
+            "alt": "Filmes do 1º ao 4º: as animações Rio 2 e Rio, do brasileiro Carlos Saldanha; Gigantes de Aço, com Hugh Jackman e lutas de robôs; e a comédia romântica de Natal Um Sonho de Férias"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "RESPONDA",
+            "titulo": "Qual desse top 10 você já viu?",
+            "opcoes": [
+              "Ilhados com a Sogra",
+              "Trinity",
+              "Rio 2",
+              "Nenhum (conta o que você vê!)"
+            ],
+            "fonte": "Conferido em 14/12 às 10h",
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual desse top 10 você já viu? A) Ilhados com a Sogra, B) Trinity, C) Rio 2, D) Nenhum"
+          }
+        ],
+        "legenda": "🐔 Um desenho brasileiro está há 137 semanas no top 10 da Netflix 👇\n\n🏝️ 1º Ilhados com a Sogra · 2ª semana seguida no topo\n🕵️ 2º Trinity · suspense político com Richard Madden\n🦜 Filmes: Rio 2 e Rio, de Carlos Saldanha, em 1º e 2º\n🍿 Ranking oficial da Netflix, semana de 30/11 a 06/12\n\nQual você já viu? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#filmes #series #netflix #top10 #oquever"
+      }
+    ]
+  }
+}
