@@ -1,0 +1,326 @@
+{
+ "dia": "14/12/2026",
+ "apurado_em": "2026-12-14",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "campeao",
+    "quando": "2026-12-14T08:00:00-03:00",
+    "alt": "Campeão: Felipe Fraga, da Eurofarma RC, é tricampeão da Stock Car, com títulos em 2016, 2025 e 2026",
+    "cards": [
+     {
+      "tipo": "campeao",
+      "pilula": "CAMPEÃO",
+      "chamada": "STOCK CAR 2026",
+      "time": "Felipe Fraga",
+      "sigla": "FF",
+      "titulo": "Felipe Fraga é tri",
+      "numero": "3º",
+      "numero_rotulo": "título da Stock Car",
+      "decisao": "Título garantido no sábado, em Interlagos",
+      "caixas": [
+       [
+        "🏁 Equipe",
+        "Eurofarma RC"
+       ],
+       [
+        "🏆 Títulos",
+        "2016, 2025 e 2026"
+       ],
+       [
+        "🥇 Corrida final",
+        "Guilherme Salas"
+       ],
+       [
+        "⭐ Em 2016",
+        "o campeão mais jovem, aos 21"
+       ]
+      ],
+      "fonte": "Conferido em 14/12 à 1h · Autoracing, Terra, Rádio Rock",
+      "cta": "Arraste →",
+      "alt": "Felipe Fraga, da Eurofarma RC, é campeão da Stock Car 2026. É o terceiro título dele: 2016, 2025 e 2026. Garantiu o título no sábado, em Interlagos. Guilherme Salas venceu a corrida final. Em 2016 Fraga foi o campeão mais jovem da categoria, aos 21 anos"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "CAMPEÃO",
+      "chamada": "COMO FOI A DECISÃO",
+      "titulo": "Bastava chegar em 18º",
+      "topicos": [
+       "Fraga chegou a Interlagos com 124 pontos de vantagem",
+       "No sábado, o 8º lugar na Sprint (vencida por Felipe Massa) fechou a conta",
+       "No domingo, Guilherme Salas venceu da pole; Di Mauro foi 2º e Massa, 3º",
+       "Fraga estourou um pneu e terminou em 24º, já campeão"
+      ],
+      "fonte": "Conferido em 14/12 à 1h · Autoracing, Rádio Rock",
+      "cta": "Arraste →",
+      "alt": "Como foi a decisão: Fraga chegou a Interlagos com 124 pontos de vantagem; no sábado, o 8º lugar na Sprint vencida por Felipe Massa garantiu o título; no domingo Guilherme Salas venceu da pole, com Di Mauro em 2º e Massa em 3º; Fraga estourou um pneu e terminou em 24º, já campeão"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "formula1-pista",
+      "pilula": "SUA VEZ",
+      "chamada": "STOCK CAR 2026",
+      "titulo": "Quem foi o melhor do ano?",
+      "contexto": "Fraga tri, Salas venceu a última e Massa ganhou a Sprint",
+      "opcoes": [
+       "Felipe Fraga",
+       "Guilherme Salas",
+       "Felipe Massa"
+      ],
+      "fonte": "Responda nos comentários",
+      "cta": "Responda A, B ou C",
+      "alt": "Pergunta: quem foi o melhor da Stock Car 2026? A: Felipe Fraga. B: Guilherme Salas. C: Felipe Massa"
+     }
+    ],
+    "legenda": "🏆 FELIPE FRAGA É TRICAMPEÃO DA STOCK CAR!\n\n🏁 Pela Eurofarma RC, garantiu o título no sábado, em Interlagos, com o 8º lugar na Sprint\n🏆 3º título: 2016, 2025 e 2026\n📊 Chegou à etapa final com 124 pontos de vantagem: bastava terminar em 18º\n🥇 No domingo, Guilherme Salas venceu da pole; Di Mauro foi 2º e Felipe Massa, 3º\n⭐ Em 2016, Fraga foi o campeão mais jovem da história da categoria, aos 21 anos\n\n💬 Comente 🏆 se você torceu\n📤 Mande para quem acompanha a Stock Car com você\n\nQuem foi o melhor do ano? A, B ou C 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: Autoracing, Terra, Band e Rádio Rock.\n\n#stockcar #felipefraga #automobilismo #interlagos #esportesnatela"
+   },
+   {
+    "tipo": "carrossel",
+    "sufixo": "campeao-volei",
+    "quando": "2026-12-14T09:00:00-03:00",
+    "alt": "Campeão: o VakifBank venceu o Eczacibasi por 3 a 0 na final do Mundial de Clubes feminino de vôlei, em São Paulo, e é pentacampeão",
+    "cards": [
+     {
+      "tipo": "campeao",
+      "pilula": "CAMPEÃO",
+      "chamada": "MUNDIAL DE CLUBES DE VÔLEI 2026",
+      "time": "VakifBank",
+      "sigla": "VAK",
+      "cores": [
+       "#FFC20E",
+       "#111111"
+      ],
+      "texto": "#111111",
+      "titulo": "VakifBank é penta",
+      "numero": "5º",
+      "numero_rotulo": "título mundial de clubes",
+      "decisao": "Final: VakifBank 3 × 0 Eczacibasi",
+      "caixas": [
+       [
+        "🏐 Parciais",
+        "25/18, 25/22 e 25/19"
+       ],
+       [
+        "⭐ MVP",
+        "Marina Markova"
+       ],
+       [
+        "🏆 Títulos",
+        "2013, 17, 18, 21 e 26"
+       ],
+       [
+        "🥉 Bronze",
+        "Osasco 3 × 0 Sesi Bauru"
+       ]
+      ],
+      "fonte": "Conferido em 14/12 à 1h · O Tempo, Olimpíada Todo Dia, Volleyball World",
+      "cta": "Arraste →",
+      "alt": "VakifBank, da Turquia, campeão do Mundial de Clubes feminino de vôlei 2026, em São Paulo: 3 a 0 no Eczacibasi, com parciais de 25/18, 25/22 e 25/19. É o quinto título: 2013, 2017, 2018, 2021 e 2026. MVP: Marina Markova. O bronze ficou com o Osasco, 3 a 0 no Sesi Bauru"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "CAMPEÃO",
+      "chamada": "COMO FOI EM SÃO PAULO",
+      "titulo": "Final turca e bronze brasileiro",
+      "topicos": [
+       "Markova fez 20 pontos na final e foi eleita a MVP",
+       "O Osasco venceu o Sesi Bauru por 3 × 0 (28/26, 30/28 e 25/14) e repetiu o bronze de 2025",
+       "A líbero Marcelle, do Osasco, foi a única brasileira na seleção do torneio",
+       "O Eczacibasi, vice, segue com 3 títulos"
+      ],
+      "fonte": "Conferido em 14/12 à 1h · O Tempo, Olimpíada Todo Dia, Volleyball World",
+      "cta": "Arraste →",
+      "alt": "Como foi em São Paulo: Markova fez 20 pontos na final e foi a MVP; o Osasco venceu o Sesi Bauru por 3 a 0 (28/26, 30/28 e 25/14) e repetiu o bronze de 2025; a líbero Marcelle, do Osasco, foi a única brasileira na seleção do torneio; o Eczacibasi, vice, segue com 3 títulos"
+     },
+     {
+      "tipo": "pergunta",
+      "pilula": "SUA VEZ",
+      "chamada": "MUNDIAL DE CLUBES 2026",
+      "titulo": "Quem foi o destaque do Mundial?",
+      "contexto": "VakifBank penta e Osasco bronze, em São Paulo",
+      "opcoes": [
+       "Markova (VakifBank)",
+       "Marcelle (Osasco)",
+       "Stysiak (Osasco)",
+       "Antropova (Eczacibasi)"
+      ],
+      "fonte": "Responda nos comentários",
+      "cta": "Responda A, B, C ou D",
+      "alt": "Pergunta: quem foi o destaque do Mundial de Clubes? A: Markova, do VakifBank. B: Marcelle, do Osasco. C: Stysiak, do Osasco. D: Antropova, do Eczacibasi"
+     }
+    ],
+    "legenda": "🏆 O VAKIFBANK É PENTACAMPEÃO MUNDIAL DE CLUBES, em São Paulo!\n\n🏐 Final: VakifBank 3 x 0 Eczacibasi (25/18, 25/22 e 25/19), no ginásio Wlamir Marques\n🏆 5º título: 2013, 2017, 2018, 2021 e 2026\n⭐ Marina Markova fez 20 pontos na final e foi a MVP\n🥉 O Osasco bateu o Sesi Bauru por 3 x 0 e repetiu o bronze de 2025\n🇧🇷 A líbero Marcelle, do Osasco, entrou na seleção do torneio\n\n💬 Comente 🏆 se você assistiu\n📤 Mande para quem joga vôlei com você\n\nQuem foi o destaque? A, B, C ou D 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: O Tempo, Olimpíada Todo Dia e Volleyball World.\n\n#volei #mundialdeclubes #vakifbank #osasco #voleifeminino #esportesnatela"
+   },
+   {
+    "tipo": "destaque",
+    "sufixo": "noticia",
+    "quando": "2026-12-14T10:30:00-03:00",
+    "pilula": "LÍDER",
+    "chamada": "ESQUI ALPINO · COPA DO MUNDO",
+    "grande": "580",
+    "titulo": "Lucas Pinheiro lidera a Copa do Mundo",
+    "caixas": [
+     [
+      "🥇 Sábado",
+      "venceu o slalom gigante em Val d'Isère"
+     ],
+     [
+      "🥇 Domingo",
+      "venceu o slalom, no mesmo lugar"
+     ]
+    ],
+    "nota": "580 pontos na geral, contra 412 de Odermatt e 300 de Meillard · 1ª vez que ele vence 2 provas no mesmo fim de semana",
+    "fonte": "Conferido em 14/12 à 1h · O Povo, O Tempo",
+    "cta": "Mande para quem torce pelo Lucas",
+    "alt": "Lucas Pinheiro Braathen lidera a Copa do Mundo de esqui alpino com 580 pontos: venceu o slalom gigante no sábado e o slalom no domingo, em Val d'Isère, na França. Odermatt tem 412 e Meillard 300",
+    "legenda": "⛷️ Duas vitórias em dois dias: Lucas Pinheiro Braathen lidera a Copa do Mundo de esqui!\n\n🥇 Sábado: venceu o slalom gigante em Val d'Isère, na França\n🥇 Domingo: venceu o slalom, no mesmo lugar, 0s80 à frente de Azzolin\n🔝 Geral: 580 pontos, contra 412 de Marco Odermatt e 300 de Loïc Meillard\n📜 É a 1ª vez que ele vence duas provas no mesmo fim de semana\n🏅 Lucas é o campeão olímpico do slalom gigante de 2026\n\n📌 Salve para acompanhar a temporada\n📤 Mande para quem torce pelo Lucas\n\nEle termina a temporada em 1º? Sim ou não 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: O Povo e O Tempo.\n\n#esqui #lucaspinheiro #copadomundo #esportesdeinverno #brasil #esportesnatela"
+   },
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-14T11:00:00-03:00",
+    "pilula": "SEG 14/12",
+    "chamada": "HOJE TEM · HORÁRIO DE BRASÍLIA",
+    "titulo": "Surfe, Superliga e NFL",
+    "itens": [
+     {
+      "data": "14/12",
+      "sub": "SEG · 14h30",
+      "titulo": "Pipe Masters: a etapa do título",
+      "detalhe": "Surfe · chamada, se houver onda · sportv3 · YouTube WSL",
+      "gratis": true
+     },
+     {
+      "data": "14/12",
+      "sub": "SEG · 21h00",
+      "titulo": "Sesc RJ Flamengo x Praia Clube",
+      "detalhe": "Vôlei · Superliga Feminina · sportv2"
+     },
+     {
+      "data": "14/12",
+      "sub": "SEG · 22h15",
+      "titulo": "Steelers x Jaguars",
+      "detalhe": "NFL · Monday Night Football · ESPN 2 · Disney+"
+     }
+    ],
+    "fonte": "Conferido em 14/12 à 1h · Antenados na TV, WebVôlei, Waves, NFL",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Hoje tem, segunda 14/12, horário de Brasília: 14h30, chamada do Pipe Masters, a etapa que decide o título mundial de surfe, se houver onda (sportv3 e YouTube da WSL, grátis); 21h, Sesc RJ Flamengo x Praia Clube pela Superliga Feminina (sportv2); 22h15, Steelers x Jaguars no Monday Night Football (ESPN 2 e Disney+)",
+    "legenda": "🏄 4 brasileiros brigam pelo título mundial de surfe em Pipeline, e a noite tem clássico da Superliga e NFL: hoje tem!\n\n🏄 14h30 · Chamada do Pipe Masters, a etapa que decide o título · Yago Dora (líder), Medina, Italo e Miguel Pupo na briga · sportv3 e YouTube da WSL 🆓 (só tem bateria se o mar ajudar)\n🏐 21h00 · Sesc RJ Flamengo x Praia Clube, Superliga Feminina · sportv2\n🏈 22h15 · Steelers x Jaguars, Monday Night Football · ESPN 2 e Disney+\n\n🆓 = transmissão grátis\n📌 Salve para não perder\n📤 Mande para quem vai ver com você\n\nQual você não perde? 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: Antenados na TV, WebVôlei, Waves, Atleta Pro e NFL.\n\n#surfe #pipemasters #volei #superliga #nfl #esportesnatela"
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "pergunta",
+    "sufixo": "enquete",
+    "quando": "2026-12-14T20:00:00-03:00",
+    "foto": "futebol-gramado",
+    "pilula": "ENQUETE",
+    "chamada": "FIM DE SEMANA NA EUROPA",
+    "titulo": "Quem foi o melhor time do fim de semana?",
+    "contexto": "Três goleadas de 5 ou mais e a líder Lazio no clássico",
+    "opcoes": [
+     "Barcelona (6 × 0 Málaga)",
+     "Aston Villa (6 × 0 Coventry)",
+     "Real Madrid (5 × 0 Osasuna)",
+     "Lazio (2 × 1 Roma)"
+    ],
+    "fonte": "Conferido em 14/12 à 1h · beIN Sports, Aston Villa, ESPN, Yahoo Sports",
+    "cta": "Responda A, B, C ou D",
+    "alt": "Enquete: quem foi o melhor time do fim de semana? A: Barcelona, 6 a 0 no Málaga. B: Aston Villa, 6 a 0 no Coventry. C: Real Madrid, 5 a 0 no Osasuna. D: Lazio, 2 a 1 na Roma",
+    "legenda": "⚽ Três goleadas de 5 ou mais e um clássico decidido de pênalti: quem foi o melhor time do fim de semana?\n\n🅰️ Barcelona · 6 x 0 no Málaga, fora de casa, com 2 de Gabriel Jesus\n🅱️ Aston Villa · 6 x 0 no Coventry, com hat-trick de Nicolas Jackson\n©️ Real Madrid · 5 x 0 no Osasuna, com golaço de Vinícius Jr.\n🇩 Lazio · 2 x 1 na Roma, e segue líder da Serie A\n\n📤 Mande para quem torce com você\n\nResponda A, B, C ou D 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: beIN Sports, Aston Villa, 101 Great Goals, ESPN e Yahoo Sports.\n\n#futebol #barcelona #astonvilla #realmadrid #lazio #jogosnatela"
+   }
+  ],
+  "lancamentosdegames": [
+   {
+    "tipo": "duelo",
+    "sufixo": "duelo",
+    "quando": "2026-12-14T20:00:00-03:00",
+    "pilula": "DUELO",
+    "chamada": "VOCÊ ESCOLHE",
+    "pergunta": "Grátis ou pago?",
+    "a": {
+     "nome": "Grátis",
+     "detalhe": "Free-to-play, com compras no jogo"
+    },
+    "b": {
+     "nome": "Pago",
+     "detalhe": "Paga uma vez e leva o jogo todo"
+    },
+    "fonte": "Responda nos comentários",
+    "cta": "Comente A ou B",
+    "alt": "Duelo: grátis ou pago? A: grátis, free-to-play com compras no jogo. B: pago, paga uma vez e leva o jogo todo",
+    "legenda": "🎮 Silver Palace saiu hoje de graça, mas com compras dentro do jogo: você prefere qual modelo?\n\n🅰️ Grátis\n🅱️ Pago\n\n💬 Comente A ou B: amanhã sai o resultado\nSiga @lancamentosdegames para os lançamentos e preços toda semana.\n\n#games #freetoplay #silverpalace #gamer #lancamentosdegames"
+   }
+  ],
+  "showsconfirmados": [
+   {
+    "tipo": "destaque",
+    "sufixo": "pre-venda",
+    "quando": "2026-12-14T08:00:00-03:00",
+    "pilula": "SEG 14/12",
+    "chamada": "PRÉ-VENDA HOJE",
+    "grande": "10h",
+    "titulo": "Alanis Morissette",
+    "caixas": [
+     [
+      "🎟️ Pré-venda",
+      "hoje às 10h · Itaú Private e Personnalité"
+     ],
+     [
+      "🎟️ Venda geral",
+      "qua 16/12 às 10h"
+     ],
+     [
+      "📍 Cidades",
+      "São Paulo · Nubank Parque, 18/11/2027"
+     ]
+    ],
+    "nota": "Só compre no site oficial: Eventim",
+    "fonte": "Conferido em 14/12 à 1h · Itaú, Omelete",
+    "cta": "Salve e mande",
+    "alt": "Pré-venda hoje: Alanis Morissette, às 10h, para clientes Itaú Private e Personnalité, na Eventim. Venda geral na quarta, 16/12, às 10h. Show único em São Paulo, no Nubank Parque, em 18/11/2027",
+    "legenda": "🎟️ Hoje às 10h abre a pré-venda de Alanis Morissette\n\n🎟️ Pré-venda: hoje, seg 14/12, às 10h (até 9h59 de terça) · clientes Itaú Private e Personnalité · demais clientes Itaú: ter 15/12 às 10h\n🎟️ Venda geral: qua 16/12 às 10h, na Eventim (bilheteria do Nubank Parque às 11h)\n📍 Cidades: só São Paulo, no Nubank Parque, qui 18/11/2027\n💳 Até 4 ingressos por CPF na pré-venda\n\n⚠️ Cuidado com golpe: só o link oficial\n📌 Salve para não perder a hora\n📤 Mande para quem vai com você\n\nVai tentar hoje? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Itaú e Omelete.\n\n#alanismorissette #ingressos #nubankparque #shows #showsconfirmados"
+   },
+   {
+    "tipo": "agenda",
+    "sufixo": "venda-amanha",
+    "quando": "2026-12-14T19:00:00-03:00",
+    "pilula": "TER 15/12",
+    "chamada": "VENDAS DE AMANHÃ",
+    "titulo": "Deixe a conta pronta",
+    "itens": [
+     {
+      "data": "15/12",
+      "sub": "TER · 10h",
+      "titulo": "Alanis Morissette",
+      "detalhe": "pré-venda (demais clientes Itaú) · 10h · Eventim"
+     },
+     {
+      "data": "15/12",
+      "sub": "TER · 12h",
+      "titulo": "The Town 2027",
+      "detalhe": "venda geral do The Town Card · 12h · Ticketmaster"
+     },
+     {
+      "data": "15/12",
+      "sub": "TER · 12h",
+      "titulo": "Andrea Bocelli",
+      "detalhe": "venda geral · 12h (Curitiba) · Fever"
+     },
+     {
+      "data": "15/12",
+      "sub": "TER · 13h",
+      "titulo": "Xuxa em Salvador",
+      "detalhe": "pré-venda Itaú Private e Personnalité · 13h · Eventim"
+     }
+    ],
+    "fonte": "Conferido em 14/12 à 1h · Itaú, Band, Tribuna PR, Correio",
+    "cta": "Salve e mande",
+    "alt": "Vendas que abrem amanhã, terça 15/12: Alanis Morissette, pré-venda para os demais clientes Itaú às 10h na Eventim; The Town 2027, venda geral do The Town Card às 12h na Ticketmaster; Andrea Bocelli, venda geral na Fever, às 12h para Curitiba; Xuxa em Salvador, pré-venda Itaú Private e Personnalité às 13h na Eventim",
+    "legenda": "⏰ Amanhã abrem 4 vendas de ingresso: Alanis, The Town, Bocelli e Xuxa\n\n🎟️ 10h · Alanis Morissette · pré-venda para os demais clientes Itaú · Eventim · SP, 18/11/2027\n🎟️ 12h · The Town 2027 · venda geral do The Town Card (vale 1 dos 5 dias, em setembro de 2027) · Ticketmaster\n🎟️ 12h · Andrea Bocelli · venda geral · Fever · Fortaleza, Recife, Curitiba e SP, em novembro de 2027 (12h confirmado para Curitiba)\n🎟️ 13h · Xuxa na Arena Fonte Nova, Salvador (14/08/2027) · pré-venda Itaú Private e Personnalité · Eventim\n📍 Venda geral da Alanis: qua 16/12 às 10h · da Xuxa em Salvador: qui 17/12\n\n🔔 Salve este post e deixe a conta da tiqueteira pronta (login e cartão cadastrados)\n⚠️ Cuidado com golpe: só o link oficial\n📤 Mande para quem vai com você\n\nQual você vai tentar? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Itaú, Band, Tribuna PR, Diário do Nordeste, Correio e BP Money.\n\n#ingressos #alanismorissette #thetown #andreabocelli #xuxa #showsconfirmados"
+   }
+  ]
+ }
+}
