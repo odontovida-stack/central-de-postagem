@@ -1,0 +1,44 @@
+{
+  "conta": "esportesnatela",
+  "tipo": "carrossel",
+  "redes": [
+    "instagram",
+    "facebook"
+  ],
+  "quando": "2026-12-15T12:20:00-03:00",
+  "status": "aprovado",
+  "midias": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "textos_alternativos": [
+    "Capa: 4 achados para a semana de boxe e NFL. Links na bio ou comente LINK",
+    "Os achados: Luva de boxe Everlast, para o treino de saco; Bola Wilson da NFL, para o passe no parque; Garrafa Stanley: água gelada o treino inteiro; Smart band Xiaomi: conta passos, sono e batimentos",
+    "Como pegar o link: comente LINK que a gente manda no direct, ou toque no link da bio. Como Associado da Amazon, ganho com compras qualificadas.",
+    "Siga @esportesnatela e ative as notificações para não perder os próximos posts"
+  ],
+  "legenda": "🥊 Haney x Paro no sábado, NFL no fim de semana e Mundial de vôlei: 4 achados para quem também treina.\n\n🥊 Luva de boxe Everlast\n🏈 Bola de futebol americano Wilson\n🥤 Garrafa térmica Stanley\n⌚ Smart band Xiaomi\n\n🔗 Comente LINK que a gente te manda no direct (ou toque no link da bio)\nComo Associado da Amazon, ganho com compras qualificadas.\n\nSiga @esportesnatela para os achados toda semana.\n\n#boxe #nfl #volei #esportes #achadosamazon\n\n📷 Foto: Abigail Keenan · CC0, Wikimedia Commons",
+  "links": [
+    {
+      "titulo": "Luva de boxe Everlast",
+      "url": "https://www.amazon.com.br/s?k=luva+de+boxe+everlast+pro+style&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Bola de futebol americano Wilson",
+      "url": "https://www.amazon.com.br/s?k=bola+futebol+americano+wilson+nfl&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Garrafa térmica Stanley",
+      "url": "https://www.amazon.com.br/s?k=garrafa+termica+stanley+quencher&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Smart band Xiaomi",
+      "url": "https://www.amazon.com.br/s?k=xiaomi+smart+band+9&tag=llshop0d-20"
+    }
+  ],
+  "fotos": [
+    "futebol-americano-campo"
+  ]
+}

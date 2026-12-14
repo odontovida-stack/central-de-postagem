@@ -1,0 +1,44 @@
+{
+  "conta": "lancamentosdegames",
+  "tipo": "carrossel",
+  "redes": [
+    "instagram",
+    "facebook"
+  ],
+  "quando": "2026-12-15T12:30:00-03:00",
+  "status": "aprovado",
+  "midias": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "textos_alternativos": [
+    "Capa: 4 achados para a semana do DLC de Nioh 3. Links na bio ou comente LINK",
+    "Os achados: Nioh 3, em mídia física para PS5; Controle DualSense: vibração que sente cada golpe; Headset HyperX: ouve o inimigo chegando; Cartão PlayStation: créditos para o DLC e mais jogos",
+    "Como pegar o link: comente LINK que a gente manda no direct, ou toque no link da bio. Como Associado da Amazon, ganho com compras qualificadas.",
+    "Siga @lancamentosdegames e ative as notificações para não perder os próximos posts"
+  ],
+  "legenda": "⚔️ O DLC de Nioh 3 sai na quinta: 4 achados para a semana gamer.\n\n⚔️ Nioh 3 (PS5)\n🎮 Controle DualSense\n🎧 Headset HyperX Cloud\n🎁 Cartão presente PlayStation\n\n🔗 Comente LINK que a gente te manda no direct (ou toque no link da bio)\nComo Associado da Amazon, ganho com compras qualificadas.\n\nSiga @lancamentosdegames para os achados toda semana.\n\n#nioh3 #ps5 #games #gamer #achadosamazon\n\n📷 Foto: George Becker · CC0, Wikimedia Commons",
+  "links": [
+    {
+      "titulo": "Nioh 3 (PS5)",
+      "url": "https://www.amazon.com.br/s?k=nioh+3+ps5+midia+fisica&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Controle DualSense",
+      "url": "https://www.amazon.com.br/s?k=controle+dualsense+ps5&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Headset HyperX Cloud",
+      "url": "https://www.amazon.com.br/s?k=headset+hyperx+cloud+stinger+2&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Cartão presente PlayStation",
+      "url": "https://www.amazon.com.br/s?k=cartao+presente+playstation+store&tag=llshop0d-20"
+    }
+  ],
+  "fotos": [
+    "game-arcade"
+  ]
+}
