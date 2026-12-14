@@ -1,0 +1,45 @@
+{
+  "conta": "jogosnatela",
+  "tipo": "carrossel",
+  "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+  ],
+  "quando": "2026-12-15T12:15:00-03:00",
+  "status": "aprovado",
+  "midias": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "textos_alternativos": [
+    "Capa: 4 achados para a semana da final no Catar. Links na bio ou comente LINK",
+    "Os achados: Camisa do Arsenal, para o líder contra o United; Bola Nike da Premier League, a dos jogos de domingo; Chuteira society Adidas: firme na grama sintética; Xiaomi TV Stick: CazéTV e Globoplay em qualquer TV",
+    "Como pegar o link: comente LINK que a gente manda no direct, ou toque no link da bio. Como Associado da Amazon, ganho com compras qualificadas.",
+    "Siga @jogosnatela e ative as notificações para não perder os próximos posts"
+  ],
+  "legenda": "⚽ Final do Intercontinental na quarta e Arsenal x United no domingo: 4 achados para a semana do futebol.\n\n👕 Camisa oficial do Arsenal\n⚽ Bola Nike da Premier League\n👟 Chuteira society Adidas Predator\n📺 Xiaomi TV Stick 4K\n\n🔗 Comente LINK que a gente te manda no direct (ou toque no link da bio)\nComo Associado da Amazon, ganho com compras qualificadas.\n\nSiga @jogosnatela para os achados toda semana.\n\n#copaintercontinental #premierleague #arsenal #futebol #achadosamazon\n\n📷 Foto: Leandro Neumann Ciuffo · CC BY 2.0, Wikimedia Commons",
+  "links": [
+    {
+      "titulo": "Camisa oficial do Arsenal",
+      "url": "https://www.amazon.com.br/s?k=camisa+arsenal+adidas+home+torcedor&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Bola Nike da Premier League",
+      "url": "https://www.amazon.com.br/s?k=bola+nike+premier+league+flight+campo&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Chuteira society Adidas Predator",
+      "url": "https://www.amazon.com.br/s?k=chuteira+society+adidas+predator&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Xiaomi TV Stick 4K",
+      "url": "https://www.amazon.com.br/s?k=xiaomi+tv+stick+4k&tag=llshop0d-20"
+    }
+  ],
+  "fotos": [
+    "estadio-maracana"
+  ]
+}

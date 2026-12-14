@@ -1,0 +1,45 @@
+{
+  "conta": "tudooqueestreia",
+  "tipo": "carrossel",
+  "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+  ],
+  "quando": "2026-12-15T12:25:00-03:00",
+  "status": "aprovado",
+  "midias": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "textos_alternativos": [
+    "Capa: 4 achados para a semana de Duna e Vingadores. Links na bio ou comente LINK",
+    "Os achados: Messias de Duna, o livro que virou a Parte 3; Kindle: leia a saga de Duna antes de quinta; Soundbar Samsung: som de cinema na sala; Pipoqueira elétrica: pipoca sem óleo para a sessão",
+    "Como pegar o link: comente LINK que a gente manda no direct, ou toque no link da bio. Como Associado da Amazon, ganho com compras qualificadas.",
+    "Siga @tudooqueestreia e ative as notificações para não perder os próximos posts"
+  ],
+  "legenda": "🏜️ Duna: Parte 3 e Vingadores estreiam na quinta: 4 achados para chegar no clima.\n\n📖 Livro Messias de Duna\n📱 Kindle\n🔊 Soundbar Samsung\n🍿 Pipoqueira elétrica Mondial\n\n🔗 Comente LINK que a gente te manda no direct (ou toque no link da bio)\nComo Associado da Amazon, ganho com compras qualificadas.\n\nSiga @tudooqueestreia para os achados toda semana.\n\n#duna #dunaparte3 #vingadores #cinema #achadosamazon\n\n📷 Foto: Cindy Funk · CC BY 2.0, Wikimedia Commons",
+  "links": [
+    {
+      "titulo": "Livro Messias de Duna",
+      "url": "https://www.amazon.com.br/s?k=messias+de+duna+frank+herbert+aleph&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Kindle",
+      "url": "https://www.amazon.com.br/s?k=kindle+11+geracao+amazon&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Soundbar Samsung",
+      "url": "https://www.amazon.com.br/s?k=soundbar+samsung+hw+c450&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Pipoqueira elétrica Mondial",
+      "url": "https://www.amazon.com.br/s?k=pipoqueira+eletrica+mondial&tag=llshop0d-20"
+    }
+  ],
+  "fotos": [
+    "cinema-drive-in"
+  ]
+}
