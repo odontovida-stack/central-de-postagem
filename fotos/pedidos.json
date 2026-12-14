@@ -807,5 +807,13 @@
   {
     "nome": "basquete-parquet",
     "busca": "basketball hoop indoor court hardwood floor"
+  },
+  {
+    "nome": "esqui-pista-neve",
+    "busca": "alpine ski slope race gates snow"
+  },
+  {
+    "nome": "surfe-onda",
+    "busca": "surfing wave ocean Pipeline Hawaii"
   }
 ]
