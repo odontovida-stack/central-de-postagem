@@ -6,7 +6,7 @@
     "facebook"
   ],
   "quando": "2026-12-15T12:35:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "midias": [
     "01.jpg",
     "02.jpg",
@@ -40,5 +40,10 @@
   ],
   "fotos": [
     "show-microfone"
-  ]
+  ],
+  "publicado_em": "2026-12-15T15:38:31+00:00",
+  "resultado": {
+    "instagram": "17873678685663429",
+    "facebook": "1198133490049538_122131512831365966"
+  }
 }
