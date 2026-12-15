@@ -1,0 +1,429 @@
+{
+ "dia": "15/12/2026",
+ "apurado_em": "2026-12-15",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-12-15T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de terça-feira, 15/12, com horários de Brasília e onde assistir",
+    "legenda": "📺 Agenda esportiva de terça-feira, 15/12 (horário de Brasília)\n\n🏐 12h00 · Mundial de Clubes de vôlei começa com brasileiro: Vôlei Renata x Ziraat Bankkart · sportv2\n🏐 16h30 · Sada Cruzeiro encara o Perugia, atual campeão · sportv2 e ge tv 🆓\n⚽ 17h00 · Real Zaragoza x Barcelona na Copa do Rei · ESPN e Disney+\n🏀 20h00 · Flamengo x Corinthians no NBB · ESPN 2\n🏀 22h00 · Cavaliers x Spurs na NBA · Prime Video\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Antenados na TV, Mantos do Futebol, O Universo da TV e Olimpíada Todo Dia.\n\n#agendaesportiva #ondeassistir #esportesnatela #volei #mundialdeclubes #nbb #nba",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/4",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Terça-feira, 15/12",
+      "linhas": [
+       {
+        "hora": "07h00",
+        "esporte": "volei",
+        "competicao": "Liga Sul-Coreana masculina",
+        "jogo": "Hyundai Capital x Woori Card",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "07h30",
+        "esporte": "basquete",
+        "competicao": "Liga Africana Feminina (FIBA)",
+        "jogo": "Fireball x KPA",
+        "canal": "YouTube FIBA",
+        "gratis": true
+       },
+       {
+        "hora": "09h30",
+        "esporte": "outros",
+        "competicao": "Mundial de Dardos PDC",
+        "jogo": "Sessão da tarde",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "10h00",
+        "esporte": "basquete",
+        "competicao": "Liga Africana Feminina (FIBA)",
+        "jogo": "C.N.S.S. x FBA",
+        "canal": "YouTube FIBA",
+        "gratis": true
+       },
+       {
+        "hora": "11h00",
+        "esporte": "outros",
+        "competicao": "Handebol · Euro feminino",
+        "jogo": "Romênia x Espanha",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "11h50",
+        "esporte": "futebol",
+        "competicao": "Campeonato Saudita",
+        "jogo": "Al Hazem x Al Qadsiah",
+        "canal": "Canal GOAT",
+        "gratis": true
+       },
+       {
+        "hora": "12h00",
+        "esporte": "volei",
+        "competicao": "Mundial de Clubes masculino",
+        "jogo": "Vôlei Renata x Ziraat Bankkart",
+        "canal": "sportv2 · Globoplay"
+       },
+       {
+        "hora": "12h30",
+        "esporte": "basquete",
+        "competicao": "Liga Africana Feminina (FIBA)",
+        "jogo": "REG x Ferroviário de Maputo",
+        "canal": "YouTube FIBA",
+        "gratis": true
+       },
+       {
+        "hora": "13h00",
+        "esporte": "volei",
+        "competicao": "Champions League feminina",
+        "jogo": "Galatasaray x Voluntari",
+        "canal": "YouTube XSports",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 15/12 à 1h · Antenados na TV, Mantos do Futebol, O Universo da TV, Olimpíada Todo Dia",
+      "cta": "Arraste →",
+      "alt": "Agenda de terça-feira, 15/12, parte 1 de 4: Hyundai Capital x Woori Card às 07h00 (Liga Sul-Coreana masculina, a confirmar); Fireball x KPA às 07h30 (Liga Africana Feminina (FIBA), YouTube FIBA, grátis); Sessão da tarde às 09h30 (Mundial de Dardos PDC, a confirmar); C.N.S.S. x FBA às 10h00 (Liga Africana Feminina (FIBA), YouTube FIBA, grátis); Romênia x Espanha às 11h00 (Handebol · Euro feminino, a confirmar); Al Hazem x Al Qadsiah às 11h50 (Campeonato Saudita, Canal GOAT, grátis); Vôlei Renata x Ziraat Bankkart às 12h00 (Mundial de Clubes masculino, sportv2 · Globoplay); REG x Ferroviário de Maputo às 12h30 (Liga Africana Feminina (FIBA), YouTube FIBA, grátis); Galatasaray x Voluntari às 13h00 (Champions League feminina, YouTube XSports, grátis)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "2/4",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Terça-feira, 15/12",
+      "linhas": [
+       {
+        "hora": "13h30",
+        "esporte": "outros",
+        "competicao": "Handebol · Euro feminino",
+        "jogo": "Montenegro x Dinamarca",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "14h00",
+        "esporte": "basquete",
+        "competicao": "FIBA Europe Cup",
+        "jogo": "Yukatel Denizli x Landau Lions",
+        "canal": "YouTube FIBA",
+        "gratis": true
+       },
+       {
+        "hora": "14h30",
+        "esporte": "outros",
+        "competicao": "Futsal · Liga Espanhola",
+        "jogo": "Barcelona x Jaén",
+        "canal": "Canal GOL Brasil",
+        "gratis": true
+       },
+       {
+        "hora": "14h30",
+        "esporte": "futebol",
+        "competicao": "Campeonato Saudita",
+        "jogo": "Al Ahli x Al Ettifaq",
+        "canal": "Canal GOAT · sportv",
+        "gratis": true
+       },
+       {
+        "hora": "14h30",
+        "esporte": "volei",
+        "competicao": "Champions League feminina",
+        "jogo": "Vasas Óbuda x Levallois",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "14h30",
+        "esporte": "surfe",
+        "competicao": "WSL · Pipe Masters, decide o título",
+        "jogo": "Chamada do dia (se houver onda)",
+        "canal": "sportv · Globoplay · WSL",
+        "gratis": true
+       },
+       {
+        "hora": "15h00",
+        "esporte": "futebol",
+        "competicao": "Copa do Rei",
+        "jogo": "Zamora x Betis",
+        "canal": "ESPN 2 · Disney+"
+       },
+       {
+        "hora": "16h00",
+        "esporte": "outros",
+        "competicao": "Handebol · Euro feminino",
+        "jogo": "Hungria x Noruega",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "16h00",
+        "esporte": "outros",
+        "competicao": "Mundial de Dardos PDC",
+        "jogo": "Sessão da noite",
+        "canal": "a confirmar"
+       }
+      ],
+      "fonte": "Conferido em 15/12 à 1h · Antenados na TV, Mantos do Futebol, O Universo da TV, Olimpíada Todo Dia",
+      "cta": "Arraste →",
+      "alt": "Agenda de terça-feira, 15/12, parte 2 de 4: Montenegro x Dinamarca às 13h30 (Handebol · Euro feminino, a confirmar); Yukatel Denizli x Landau Lions às 14h00 (FIBA Europe Cup, YouTube FIBA, grátis); Barcelona x Jaén às 14h30 (Futsal · Liga Espanhola, Canal GOL Brasil, grátis); Al Ahli x Al Ettifaq às 14h30 (Campeonato Saudita, Canal GOAT · sportv, grátis); Vasas Óbuda x Levallois às 14h30 (Champions League feminina, a confirmar); Chamada do dia (se houver onda) às 14h30 (WSL · Pipe Masters, decide o título, sportv · Globoplay · WSL, grátis); Zamora x Betis às 15h00 (Copa do Rei, ESPN 2 · Disney+); Hungria x Noruega às 16h00 (Handebol · Euro feminino, a confirmar); Sessão da noite às 16h00 (Mundial de Dardos PDC, a confirmar)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "3/4",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Terça-feira, 15/12",
+      "linhas": [
+       {
+        "hora": "16h15",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Fenerbahçe x Hapoel Tel Aviv",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "16h30",
+        "esporte": "volei",
+        "competicao": "Mundial de Clubes masculino",
+        "jogo": "Perugia x Sada Cruzeiro",
+        "canal": "sportv2 · ge tv",
+        "gratis": true
+       },
+       {
+        "hora": "16h30",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Valencia x Dubai",
+        "canal": "YouTube XSports",
+        "gratis": true
+       },
+       {
+        "hora": "16h45",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Paris x Olympiacos",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Copa do Rei",
+        "jogo": "Real Zaragoza x Barcelona",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Copa da Liga Inglesa · quartas",
+        "jogo": "Manchester City x Bradford",
+        "canal": "ESPN 4 · Disney+"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Copa da Itália · oitavas",
+        "jogo": "Bologna x Palermo",
+        "canal": "YouTube SportyNet",
+        "gratis": true
+       },
+       {
+        "hora": "18h45",
+        "esporte": "volei",
+        "competicao": "Superliga B masculina",
+        "jogo": "Jaraguá x JF",
+        "canal": "Canal Vôlei Brasil",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 15/12 à 1h · Antenados na TV, Mantos do Futebol, O Universo da TV, Olimpíada Todo Dia",
+      "cta": "Arraste →",
+      "alt": "Agenda de terça-feira, 15/12, parte 3 de 4: Fenerbahçe x Hapoel Tel Aviv às 16h15 (Euroliga, a confirmar); Perugia x Sada Cruzeiro às 16h30 (Mundial de Clubes masculino, sportv2 · ge tv, grátis); Valencia x Dubai às 16h30 (Euroliga, YouTube XSports, grátis); Paris x Olympiacos às 16h45 (Euroliga, a confirmar); Real Zaragoza x Barcelona às 17h00 (Copa do Rei, ESPN · Disney+); Manchester City x Bradford às 17h00 (Copa da Liga Inglesa · quartas, ESPN 4 · Disney+); Bologna x Palermo às 17h00 (Copa da Itália · oitavas, YouTube SportyNet, grátis); Jaraguá x JF às 18h45 (Superliga B masculina, Canal Vôlei Brasil, grátis)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "4/4",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Terça-feira, 15/12",
+      "linhas": [
+       {
+        "hora": "19h00",
+        "esporte": "volei",
+        "competicao": "Superliga Feminina",
+        "jogo": "Londrina x Mackenzie",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "19h30",
+        "esporte": "nfl",
+        "competicao": "Futebol americano universitário",
+        "jogo": "Kennesaw State x Tulsa",
+        "canal": "ESPN 3"
+       },
+       {
+        "hora": "20h00",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Flamengo x Corinthians",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "20h00",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Botafogo x Paulistano",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "20h00",
+        "esporte": "outros",
+        "competicao": "Futsal · Gaúcho, final (volta)",
+        "jogo": "Atlântico x Ibira",
+        "canal": "YouTube Gaúcha Esportes",
+        "gratis": true
+       },
+       {
+        "hora": "20h00",
+        "esporte": "futebol",
+        "competicao": "Supercopa Sub-17",
+        "jogo": "Corinthians x Athletico-PR",
+        "canal": "sportv"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "outros",
+        "competicao": "Hóquei · NHL",
+        "jogo": "Devils x Rangers",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "22h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Cavaliers x Spurs",
+        "canal": "Prime Video"
+       }
+      ],
+      "fonte": "Conferido em 15/12 à 1h · Antenados na TV, Mantos do Futebol, O Universo da TV, Olimpíada Todo Dia",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de terça-feira, 15/12, parte 4 de 4: Sancor Londrina x Batavo Mackenzie às 19h00 (Superliga Feminina, sportv2); Kennesaw State x Tulsa às 19h30 (Futebol americano universitário, ESPN 3); Flamengo x Corinthians às 20h00 (NBB, ESPN 2); Botafogo x Paulistano às 20h00 (NBB, a confirmar); Atlântico x Ibira às 20h00 (Futsal · Gaúcho, final (volta), YouTube Gaúcha Esportes, grátis); Corinthians x Athletico-PR às 20h00 (Supercopa Sub-17, sportv); Devils x Rangers às 21h00 (Hóquei · NHL, Disney+); Cavaliers x Spurs às 22h00 (NBA, Prime Video)"
+     }
+    ]
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-12-15T07:30:00-03:00",
+    "redes": [
+     "tiktok"
+    ],
+    "alt": "Resultados de segunda e jogos de terça, 15/12, com onde assistir",
+    "legenda": "⚽ A Juventus dominou, chutou mais e perdeu em casa para o Monza. E hoje o Barça joga fora pela Copa do Rei\n\n📊 Ontem: Juventus 1 x 2 Monza, com virada nos 10 minutos finais; Hull City 2 x 0 Tottenham; Atalanta 3 x 0 Genoa; Benfica 3 x 2 Braga, com gol de Palhinha aos 50 do 2º tempo\n\n📺 Hoje (horário de Brasília):\n★ 17h00 · Real Zaragoza x Barcelona, Copa do Rei · ESPN e Disney+\n🆓 14h30 · Al Ahli x Al Ettifaq, Campeonato Saudita · Canal GOAT (e sportv)\n15h00 · Zamora x Betis, Copa do Rei · ESPN 2 e Disney+\n17h00 · Manchester City x Bradford, Copa da Liga Inglesa · ESPN 4 e Disney+\n🆓 17h00 · Bologna x Palermo, Copa da Itália · YouTube SportyNet\n\n🏆 Amanhã, 13h: final do Intercontinental, PSG x Mamelodi Sundowns, na Globo e na CazéTV 🆓\n\n📌 Salve para ver mais tarde\n📤 Mande para quem torce com você\n\nQual jogo você vai ver hoje? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: Flashscore, Fox Sports, Sky Sports, ESPN, Antenados na TV, Mantos do Futebol e CNN Brasil.\n\n#futebol #ondeassistir #copadorei #barcelona #juventus #premierleague #jogosnatela",
+    "cards": [
+     {
+      "tipo": "placar",
+      "pilula": "SEG 14/12",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {
+        "competicao": "Serie A",
+        "jogos": [
+         {
+          "casa": "Atalanta",
+          "gc": 3,
+          "fora": "Genoa",
+          "gf": 0
+         },
+         {
+          "casa": "Juventus",
+          "gc": 1,
+          "fora": "Monza",
+          "gf": 2
+         }
+        ]
+       },
+       {
+        "competicao": "Premier League",
+        "jogos": [
+         {
+          "casa": "Hull City",
+          "gc": 2,
+          "fora": "Tottenham",
+          "gf": 0
+         }
+        ]
+       },
+       {
+        "competicao": "Liga Portugal",
+        "jogos": [
+         {
+          "casa": "Benfica",
+          "gc": 3,
+          "fora": "Braga",
+          "gf": 2
+         }
+        ]
+       }
+      ],
+      "destaque": "Juventus 1 × 2 Monza: virada nos minutos finais",
+      "destaque_rotulo": "DESTAQUE DO DIA",
+      "fonte": "Conferido em 15/12 à 1h · Flashscore, Fox Sports, Sky Sports, ESPN",
+      "cta": "Arraste →",
+      "redes": [
+       "tiktok"
+      ],
+      "alt": "Resultados de segunda: Atalanta 3 x 0 Genoa e Juventus 1 x 2 Monza pela Serie A; Hull City 2 x 0 Tottenham pela Premier League; Benfica 3 x 2 Braga pela Liga Portugal"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "TER 15/12",
+      "chamada": "JOGOS DE HOJE · HORÁRIO DE BRASÍLIA",
+      "titulo": "Onde assistir",
+      "itens": [
+       {
+        "data": "15/12",
+        "sub": "TER · 17h00",
+        "titulo": "Real Zaragoza x Barcelona",
+        "detalhe": "Copa do Rei · ESPN · Disney+",
+        "destaque": true
+       },
+       {
+        "data": "15/12",
+        "sub": "TER · 14h30",
+        "titulo": "Al Ahli x Al Ettifaq",
+        "detalhe": "Campeonato Saudita · Canal GOAT · sportv",
+        "gratis": true
+       },
+       {
+        "data": "15/12",
+        "sub": "TER · 15h00",
+        "titulo": "Zamora x Betis",
+        "detalhe": "Copa do Rei · ESPN 2 · Disney+"
+       },
+       {
+        "data": "15/12",
+        "sub": "TER · 17h00",
+        "titulo": "Manchester City x Bradford",
+        "detalhe": "Copa da Liga Inglesa · ESPN 4 · Disney+"
+       },
+       {
+        "data": "15/12",
+        "sub": "TER · 17h00",
+        "titulo": "Bologna x Palermo",
+        "detalhe": "Copa da Itália · YouTube SportyNet",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 15/12 à 1h · Antenados na TV, Mantos do Futebol, ESPN",
+      "cta": "Salve e compartilhe",
+      "redes": [
+       "tiktok"
+      ],
+      "alt": "Jogos de hoje, terça 15/12, horário de Brasília: jogo do dia Real Zaragoza x Barcelona às 17h (Copa do Rei, ESPN e Disney+); Al Ahli x Al Ettifaq às 14h30 (Campeonato Saudita, Canal GOAT, grátis, e sportv); Zamora x Betis às 15h (Copa do Rei, ESPN 2 e Disney+); Manchester City x Bradford às 17h (Copa da Liga Inglesa, ESPN 4 e Disney+); Bologna x Palermo às 17h (Copa da Itália, YouTube SportyNet, grátis)"
+     }
+    ]
+   }
+  ]
+ }
+}

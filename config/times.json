@@ -1303,5 +1303,13 @@
    "#FFFFFF"
   ],
   "texto": "#0B1F3A"
+ },
+ "Braga": {
+  "sigla": "SCB",
+  "cores": [
+   "#E2001A",
+   "#FFFFFF"
+  ],
+  "texto": "#FFFFFF"
  }
 }
