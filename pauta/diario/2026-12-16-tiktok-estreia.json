@@ -1,0 +1,97 @@
+{
+  "dia": "16/12/2026",
+  "apurado_em": "2026-12-16",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-chega-amanha",
+        "redes": ["tiktok"],
+        "quando": "2026-12-16T19:00:00-03:00",
+        "alt": "Chega amanhã nos cinemas: 3 filmes brasileiros estreiam na quinta, 17/12, longe dos blockbusters: o documentário premiado Filhas da Noite, o documentário Intervenção e a animação goiana Malu Tatu",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "CHEGA AMANHÃ NOS CINEMAS",
+            "chamada": "QUINTA, 17/12 · CINEMA BRASILEIRO",
+            "titulo": "3 filmes brasileiros premiados chegam amanhã",
+            "caixas": [
+              ["Estreias", "3 nacionais"],
+              ["Prêmios", "3 festivais"]
+            ],
+            "nota": "Fora do circuito dos blockbusters. Sem spoiler.",
+            "fonte": "Conferido em 16/12 às 11h · Ingresso.com, AdoroCinema, Folha de Pernambuco, Mais Goiás",
+            "cta": "Arraste →",
+            "alt": "Capa: chega amanhã nos cinemas. Na quinta, 17/12, 3 filmes brasileiros premiados estreiam, fora do circuito dos blockbusters"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "1/3 · DOCUMENTÁRIO",
+            "chamada": "FILHAS DA NOITE",
+            "titulo": "Melhor Filme no Festival de Brasília",
+            "texto": "Seis artistas trans e travestis com mais de 50 anos contam suas histórias na noite do Recife.",
+            "topicos": [
+              "Direção: Henrique Arruda e Sylara Silvério",
+              "Tema: memória e o direito de envelhecer",
+              "Troféu Candango na Mostra Caleidoscópio",
+              "Estreia só nos cinemas, na quinta, 17/12"
+            ],
+            "fonte": "Conferido em 16/12 às 11h · Ingresso.com, Folha de Pernambuco, ABC do ABC",
+            "cta": "Arraste →",
+            "alt": "1 de 3, documentário Filhas da Noite: seis artistas trans e travestis com mais de 50 anos contam suas histórias na noite do Recife. Direção de Henrique Arruda e Sylara Silvério. Ganhou o Troféu Candango de Melhor Filme da Mostra Caleidoscópio no Festival de Brasília. Estreia só nos cinemas, na quinta, 17/12"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "2/3 · DOCUMENTÁRIO",
+            "chamada": "INTERVENÇÃO",
+            "titulo": "Premiado na Mostra de São Paulo",
+            "texto": "Moradores de duas favelas e um conjunto habitacional da Vila Leopoldina, em São Paulo, lutam pela urbanização do bairro.",
+            "topicos": [
+              "Direção: Gustavo Ribeiro, de Todos os Paulos",
+              "Filmado ao longo de 4 anos",
+              "Prêmio Abraccine na 48ª Mostra de SP",
+              "Estreia só nos cinemas, na quinta, 17/12"
+            ],
+            "fonte": "Conferido em 16/12 às 11h · Ingresso.com, Mostra Internacional de Cinema de SP",
+            "cta": "Arraste →",
+            "alt": "2 de 3, documentário Intervenção: moradores de duas favelas e um conjunto habitacional da Vila Leopoldina, em São Paulo, lutam pela urbanização do bairro. Direção de Gustavo Ribeiro, filmado ao longo de 4 anos, prêmio Abraccine na 48ª Mostra de São Paulo. Estreia só nos cinemas, na quinta, 17/12"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "3/3 · ANIMAÇÃO",
+            "chamada": "MALU TATU",
+            "titulo": "Uma tatu-mulita contra a seca",
+            "texto": "Malu sonha em ser construtora e propõe um plano para salvar a comunidade da seca no Cerrado.",
+            "topicos": [
+              "Animação goiana, com a voz de Tainá Müller",
+              "Direção: Carol Sakura e Iuri Moreno",
+              "Classificação: 6 anos",
+              "Em Goiânia, no Cine Cultura, a partir de 17/12"
+            ],
+            "fonte": "Conferido em 16/12 às 11h · Mais Goiás, O Hoje, AdoroCinema",
+            "cta": "Responda no próximo →",
+            "alt": "3 de 3, animação Malu Tatu: a tatu-mulita Malu sonha em ser construtora e propõe um plano para salvar a comunidade da seca no Cerrado. Animação goiana com a voz de Tainá Müller, direção de Carol Sakura e Iuri Moreno, classificação 6 anos. Em Goiânia, no Cine Cultura, a partir de 17/12"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "CHEGA AMANHÃ NOS CINEMAS",
+            "chamada": "RESPONDA",
+            "titulo": "Qual você veria no cinema?",
+            "opcoes": [
+              "Filhas da Noite",
+              "Intervenção",
+              "Malu Tatu",
+              "Só vou de blockbuster"
+            ],
+            "fonte": "Conferido em 16/12 às 11h",
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual você veria no cinema? A) Filhas da Noite, B) Intervenção, C) Malu Tatu, D) Só vou de blockbuster"
+          }
+        ],
+        "legenda": "🇧🇷 3 filmes brasileiros premiados chegam amanhã aos cinemas, e quase ninguém está falando deles 👇\n\n🌙 Filhas da Noite · documentário premiado no Festival de Brasília\n🏘️ Intervenção · documentário premiado na Mostra de SP\n🐾 Malu Tatu · animação goiana com Tainá Müller\n📅 Tudo na quinta, 17/12 · sem spoiler\n\nQual você veria? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#filmes #cinema #cinemanacional #estreias #oquever"
+      }
+    ]
+  }
+}
