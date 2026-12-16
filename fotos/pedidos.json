@@ -815,5 +815,35 @@
   {
     "nome": "surfe-onda",
     "busca": "surfing wave ocean Pipeline Hawaii"
+  },
+  {
+    "nome": "yt-taf032-eccles-building",
+    "busca": "Marriner S. Eccles Federal Reserve Board Building",
+    "formato": "paisagem",
+    "opcao": 1
+  },
+  {
+    "nome": "yt-taf032-lbj-ranch",
+    "busca": "LBJ Ranch Texas White House",
+    "formato": "paisagem",
+    "opcao": 1
+  },
+  {
+    "nome": "yt-taf032-tape-recorder",
+    "busca": "reel-to-reel tape recorder",
+    "formato": "paisagem",
+    "opcao": 1
+  },
+  {
+    "nome": "yt-taf032-white-house-library",
+    "busca": "White House Library room",
+    "formato": "paisagem",
+    "opcao": 1
+  },
+  {
+    "nome": "yt-taf032-currency",
+    "busca": "United States dollar banknotes",
+    "formato": "paisagem",
+    "opcao": 1
   }
 ]
