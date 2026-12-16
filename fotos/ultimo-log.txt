@@ -14,9 +14,5 @@ Wikimedia falhou para esqui-pista-neve: HTTP Error 429: Too Many Requests
 NADA para esqui-pista-neve (alpine ski slope race gates snow)
 Wikimedia falhou para yt-taf032-eccles-building: HTTP Error 429: Too Many Requests
 NADA para yt-taf032-eccles-building (Marriner S. Eccles Federal Reserve Board Building)
-Wikimedia falhou para yt-taf032-lbj-ranch: HTTP Error 429: Too Many Requests
 NADA para yt-taf032-lbj-ranch (LBJ Ranch Texas White House)
-Wikimedia falhou para yt-taf032-tape-recorder: HTTP Error 429: Too Many Requests
 NADA para yt-taf032-tape-recorder (reel-to-reel tape recorder)
-OK yt-taf032-white-house-library: Foto: National Archives and Records Administration · CC0 (https://www.rawpixel.com/image/4051000/image-public-domain-living-room)
-OK yt-taf032-currency: Foto: autor desconhecido · CC0 (https://www.rawpixel.com/image/8718548/photo-image-vintage-public-domain-money)
