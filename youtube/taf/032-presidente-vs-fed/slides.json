@@ -1,0 +1,448 @@
+[
+ {
+  "tipo": "capa",
+  "foto": "yt-taf001-white-house",
+  "titulo": "The President vs. the Fed",
+  "sub": "Five rooms. Five presidents. One fight over the price of money.",
+  "linha_riscada": "“…not to raise interest rates before the election.”",
+  "px": 128,
+  "stamp": "FILE #032",
+  "file": "032"
+ },
+ {
+  "tipo": "citacao",
+  "foto": "yt-taf032-white-house-library",
+  "texto": "The president is ordering you not to raise interest rates before the election.",
+  "autor": "White House Chief of Staff James Baker to Fed Chair Paul Volcker, summer 1984 (Volcker's memoir)",
+  "px": 70,
+  "file": "032"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "THE FED CHAIRMAN'S REPLY",
+  "valor": "0 WORDS",
+  "px": 260,
+  "texto": "“I walked out without saying a word.” — Paul Volcker",
+  "fonte": "Paul Volcker with Christine Harper, Keeping At It (2018)",
+  "file": "032"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "DEC. 9, 2026 · THE WHITE HOUSE ASKED FOR CUTS",
+  "valor": "RATES UP",
+  "px": 250,
+  "texto": "to 4%–4.25%, the second hike of 2026. Unanimous.",
+  "fonte": "NPR, Dec. 9, 2026",
+  "file": "032"
+ },
+ {
+  "tipo": "lista",
+  "titulo": "The file in five rooms",
+  "itens": [
+   "The White House · 1951",
+   "A ranch in Texas · 1965",
+   "The Oval Office · 1971",
+   "The White House library · 1984",
+   "The Supreme Court · 2026"
+  ],
+  "file": "032"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "THE RULES",
+  "titulo": "What the law actually says",
+  "foto": "yt-taf020-capitol-dome",
+  "parte": "PART 1",
+  "file": "032"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "TERM OF A FED GOVERNOR",
+  "valor": "14 YEARS",
+  "px": 250,
+  "texto": "“…unless sooner removed for cause by the President”",
+  "fonte": "Federal Reserve Act, Section 10 (12 U.S.C. 242)",
+  "parte": "PART 1",
+  "file": "032"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "Who does what",
+  "itens": [
+   [
+    "THE PRESIDENT",
+    "Nominates",
+    "the governors and the chair"
+   ],
+   [
+    "THE SENATE",
+    "Confirms",
+    "every nominee"
+   ],
+   [
+    "THE FED",
+    "Votes",
+    "on interest rates"
+   ]
+  ],
+  "px": 90,
+  "fonte": "Federal Reserve Act",
+  "parte": "PART 1",
+  "file": "032"
+ },
+ {
+  "tipo": "broll",
+  "commons": "File:Time Lapse of Capitol Rotunda Preparations for Capitol Dome Project.webm",
+  "inicio": 2,
+  "duracao": 10,
+  "legenda": "Washington: where the rules were written",
+  "parte": "PART 1",
+  "file": "032"
+ },
+ {
+  "tipo": "numero",
+  "foto": "yt-taf024-treasury",
+  "rotulo": "1942–1951 · AT THE TREASURY'S REQUEST",
+  "valor": "2.5%",
+  "px": 280,
+  "texto": "the effective cap on long-term government bond yields",
+  "fonte": "Federal Reserve History, The Treasury-Fed Accord",
+  "parte": "PART 1",
+  "file": "032"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "ROOM 1",
+  "titulo": "The White House · January 31, 1951",
+  "foto": "yt-taf001-white-house",
+  "parte": "PART 2",
+  "file": "032"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "BY FEBRUARY 1951 · KOREAN WAR",
+  "valor": "21%",
+  "px": 300,
+  "texto": "annualized consumer price inflation",
+  "fonte": "Federal Reserve History, The Treasury-Fed Accord",
+  "parte": "PART 2",
+  "file": "032"
+ },
+ {
+  "tipo": "citacao",
+  "texto": "…pledged its support to President Truman to maintain the stability of Government securities as long as the emergency lasts.",
+  "autor": "White House statement after the Jan. 31, 1951 meeting",
+  "px": 60,
+  "parte": "PART 2",
+  "file": "032"
+ },
+ {
+  "tipo": "numero",
+  "foto": "yt-taf020-archives",
+  "rotulo": "THE FED'S OWN ACCOUNT, RELEASED BY GOV. MARRINER ECCLES",
+  "valor": "“NO SUCH PLEDGE”",
+  "px": 150,
+  "texto": "“The fat was in the fire.” — Eccles, in his memoir",
+  "fonte": "Federal Reserve History, The Treasury-Fed Accord",
+  "parte": "PART 2",
+  "file": "032"
+ },
+ {
+  "tipo": "linha",
+  "titulo": "From the cap to the Accord",
+  "marcos": [
+   [
+    "APRIL 1942",
+    "Wartime rate peg"
+   ],
+   [
+    "JAN. 31, 1951",
+    "Truman meets the FOMC"
+   ],
+   [
+    "FEB. 1951",
+    "Eccles releases the Fed's account"
+   ],
+   [
+    "MARCH 4, 1951",
+    "“Full accord”"
+   ]
+  ],
+  "fonte": "Federal Reserve History; Brookings",
+  "parte": "PART 2",
+  "file": "032"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "ROOM 2",
+  "titulo": "A ranch in Texas · December 1965",
+  "parte": "PART 3",
+  "file": "032"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "DEC. 3, 1965 · FED BOARD VOTE",
+  "valor": "4–3",
+  "px": 320,
+  "texto": "to raise the discount rate from 4% to 4.5%",
+  "fonte": "Federal Reserve Bank of Richmond, Econ Focus (2016)",
+  "parte": "PART 3",
+  "file": "032"
+ },
+ {
+  "tipo": "citacao",
+  "texto": "You took advantage of me and I just want you to know that's a despicable thing to do.",
+  "autor": "President Lyndon Johnson to Fed Chair William McChesney Martin, December 1965 (per biographer Robert Bremner)",
+  "px": 64,
+  "parte": "PART 3",
+  "file": "032"
+ },
+ {
+  "tipo": "citacao",
+  "texto": "This is one of those few occasions where the Federal Reserve Board decision has to be final.",
+  "autor": "Fed Chair William McChesney Martin, December 1965",
+  "px": 66,
+  "parte": "PART 3",
+  "file": "032"
+ },
+ {
+  "tipo": "numero",
+  "foto": "yt-taf032-tape-recorder",
+  "rotulo": "COMING UP",
+  "valor": "?",
+  "px": 340,
+  "texto": "One president got the rates he wanted. His own tapes show how.",
+  "parte": "PART 3",
+  "file": "032"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "ROOM 3",
+  "titulo": "The Oval Office · 1971",
+  "foto": "yt-taf032-tape-recorder",
+  "parte": "PART 4",
+  "file": "032"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "FEB. 1970 · NEW FED CHAIR",
+  "valor": "ARTHUR BURNS",
+  "px": 200,
+  "texto": "previously counselor to President Nixon",
+  "fonte": "Federal Reserve History; Gerald R. Ford Presidential Library",
+  "parte": "PART 4",
+  "file": "032"
+ },
+ {
+  "tipo": "citacao",
+  "texto": "You can lead 'em. … Just kick 'em in the rump a little.",
+  "autor": "President Nixon to Fed Chair Arthur Burns, phone call, Dec. 10, 1971 (White House tapes)",
+  "px": 72,
+  "parte": "PART 4",
+  "file": "032"
+ },
+ {
+  "tipo": "linha",
+  "titulo": "The tapes, 1971–1972",
+  "marcos": [
+   [
+    "OCT. 10, 1971",
+    "Oval Office meeting"
+   ],
+   [
+    "NOV. 10, 1971",
+    "“We are reducing the discount rate”"
+   ],
+   [
+    "DEC. 10, 1971",
+    "“Kick 'em in the rump”"
+   ],
+   [
+    "1972",
+    "Economy grows 7.7%"
+   ],
+   [
+    "NOV. 1972",
+    "Nixon re-elected"
+   ]
+  ],
+  "fonte": "Burton Abrams, Journal of Economic Perspectives (2006)",
+  "parte": "PART 4",
+  "file": "032"
+ },
+ {
+  "tipo": "barras",
+  "titulo": "Consumer price inflation",
+  "barras": [
+   [
+    "1974",
+    11.8,
+    "11.8%"
+   ],
+   [
+    "1973",
+    9.6,
+    "9.6%"
+   ],
+   [
+    "1972",
+    3.6,
+    "3.6%"
+   ],
+   [
+    "1971",
+    3.3,
+    "3.3%"
+   ]
+  ],
+  "fonte": "Abrams (2006), Table 3 · wage and price controls began Aug. 1971",
+  "parte": "PART 4",
+  "file": "032"
+ },
+ {
+  "tipo": "citacao",
+  "texto": "Monetary policy is too important to be left to the discretion of central bankers, who may be subject to errors in economic judgment or to manipulation by politicians.",
+  "autor": "Economist Burton Abrams, Journal of Economic Perspectives, 2006",
+  "px": 56,
+  "parte": "PART 4",
+  "file": "032"
+ },
+ {
+  "tipo": "broll",
+  "commons": "File:Washington Monument flags 2022-03-28 18-48-12 1.webm",
+  "inicio": 0,
+  "duracao": 10,
+  "legenda": "Washington, D.C.",
+  "parte": "PART 5",
+  "file": "032"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "1982–1983 · AFTER THE VOLCKER RATE HIKES",
+  "valor": "10 MONTHS",
+  "px": 240,
+  "texto": "of unemployment above 10%",
+  "fonte": "Burton Abrams, Journal of Economic Perspectives (2006)",
+  "parte": "PART 5",
+  "file": "032"
+ },
+ {
+  "tipo": "numero",
+  "foto": "yt-taf032-white-house-library",
+  "rotulo": "SUMMER 1984 · NOT THE OVAL OFFICE",
+  "valor": "THE LIBRARY",
+  "px": 230,
+  "texto": "a room that “probably lacked a taping system”",
+  "fonte": "Paul Volcker, Keeping At It (2018)",
+  "parte": "PART 5",
+  "file": "032"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "One order, two silences",
+  "itens": [
+   [
+    "JAMES BAKER",
+    "The order",
+    "“not to raise interest rates before the election”"
+   ],
+   [
+    "PRESIDENT REAGAN",
+    "Silence",
+    "“He didn't say a word.”"
+   ],
+   [
+    "PAUL VOLCKER",
+    "Silence",
+    "walked out “without saying a word”"
+   ]
+  ],
+  "px": 80,
+  "fonte": "Paul Volcker, Keeping At It (2018)",
+  "parte": "PART 5",
+  "file": "032"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "ROOM 5",
+  "titulo": "The Supreme Court · 2026",
+  "foto": "yt-taf016-supreme-court",
+  "parte": "PART 6",
+  "file": "032"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "2026, three dates",
+  "itens": [
+   [
+    "MAY 22",
+    "Warsh",
+    "sworn in as Fed chair"
+   ],
+   [
+    "SEPT. 16",
+    "3.75%–4%",
+    "first hike since 2023"
+   ],
+   [
+    "DEC. 9",
+    "4%–4.25%",
+    "second hike, unanimous"
+   ]
+  ],
+  "px": 84,
+  "fonte": "Federal Reserve; Axios; NPR",
+  "parte": "PART 6",
+  "file": "032"
+ },
+ {
+  "tipo": "numero",
+  "foto": "yt-taf016-supreme-court",
+  "rotulo": "JUNE 29, 2026 · TRUMP v. COOK",
+  "valor": "5–4",
+  "px": 320,
+  "texto": "A Fed governor the president tried to fire keeps her seat while her case goes on",
+  "fonte": "SCOTUSblog; Boston Globe",
+  "parte": "PART 6",
+  "file": "032"
+ },
+ {
+  "tipo": "citacao",
+  "texto": "Not only the fact of independence but also the appearance of independence is key to the Federal Reserve's design.",
+  "autor": "Chief Justice John Roberts, Trump v. Cook, June 29, 2026",
+  "px": 64,
+  "parte": "PART 6",
+  "file": "032"
+ },
+ {
+  "tipo": "lista",
+  "titulo": "The scorecard",
+  "itens": [
+   "1951 · Truman wanted the cap. The Fed won independence.",
+   "1965 · Johnson wanted no hike. The hike stood.",
+   "1971 · Nixon wanted easy money. He got it.",
+   "1984 · An order came. It was never tested.",
+   "2026 · The White House asked for cuts. Rates rose."
+  ],
+  "parte": "PART 7",
+  "file": "032"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "A PRESIDENT'S TERM vs. A FED GOVERNOR'S TERM",
+  "valor": "4 vs. 14",
+  "px": 280,
+  "texto": "Two Democrats, three Republicans. Every one pushed for lower rates.",
+  "fonte": "U.S. Constitution; Federal Reserve Act, Section 10",
+  "parte": "PART 7",
+  "file": "032"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "THE AMERICAN FILE",
+  "titulo": "Five rooms. One gap.",
+  "foto": "yt-taf020-capitol-dome",
+  "parte": "PART 7",
+  "file": "032"
+ }
+]
