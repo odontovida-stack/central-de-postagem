@@ -8,11 +8,5 @@ NADA para ufc-octogono (empty MMA octagon cage arena)
 NADA para game-setup-rgb (gaming setup RGB lights desk)
 NADA para luta-tatame (judo tatami mat empty)
 NADA para ringue-boxe (boxing ring empty arena)
-Wikimedia falhou para basquete-parquet: HTTP Error 429: Too Many Requests
 NADA para basquete-parquet (basketball hoop indoor court hardwood floor)
-Wikimedia falhou para esqui-pista-neve: HTTP Error 429: Too Many Requests
 NADA para esqui-pista-neve (alpine ski slope race gates snow)
-Wikimedia falhou para yt-taf032-eccles-building: HTTP Error 429: Too Many Requests
-NADA para yt-taf032-eccles-building (Federal Reserve building Washington)
-OK yt-taf032-lbj-ranch: Foto: autor desconhecido · CC0 (https://www.rawpixel.com/image/6050498/free-public-domain-cc0-photo)
-OK yt-taf032-tape-recorder: Foto: Markus Spiske · CC0 (https://stocksnap.io/photo/tape-music-37J8B98RQG)
