@@ -1,0 +1,206 @@
+{
+ "dia": "17/12/2026",
+ "apurado_em": "2026-12-17",
+ "contas": {
+  "jogosnatela": [
+   {
+    "tipo": "pergunta",
+    "sufixo": "o-que-achou",
+    "quando": "2026-12-17T12:00:00-03:00",
+    "redes": [
+     "tiktok"
+    ],
+    "foto": "futebol-gramado",
+    "pilula": "O QUE ACHOU",
+    "chamada": "FINAL DO INTERCONTINENTAL",
+    "titulo": "PSG bicampeão: o que achou da final?",
+    "contexto": "PSG 2 × 0 Mamelodi Sundowns, gols de Ferran Torres e Ndjantou",
+    "opcoes": [
+     "O PSG sobrou",
+     "O Sundowns vendeu caro",
+     "Final morna",
+     "Não assisti"
+    ],
+    "fonte": "Conferido em 17/12 à 1h · ESPN, Euronews",
+    "cta": "Responda A, B, C ou D",
+    "alt": "Pergunta: o PSG é bicampeão do Intercontinental com 2 a 0 no Mamelodi Sundowns, gols de Ferran Torres e Ndjantou. O que achou da final? A: o PSG sobrou. B: o Sundowns vendeu caro. C: final morna. D: não assisti",
+    "legenda": "🏆 PSG 2 x 0 Mamelodi Sundowns: o PSG é bicampeão do Intercontinental. O que você achou da final?\n\n⚽ Ferran Torres abriu aos 44' (seu 100º gol por clubes) e Ndjantou fechou aos 87'\n🌍 O Sundowns tinha eliminado o Palmeiras nos pênaltis na semifinal\n\n🅰️ O PSG sobrou\n🅱️ O Sundowns vendeu caro\n©️ Final morna\n🇩 Não assisti\n\n📤 Mande para quem viu o jogo com você\n\nResponda A, B, C ou D 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: ESPN e Euronews.\n\n#psg #mamelodisundowns #intercontinental #fifa #futebol #jogosnatela"
+   }
+  ],
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-17T11:00:00-03:00",
+    "pilula": "QUI 17/12",
+    "chamada": "HOJE TEM",
+    "titulo": "Não perca",
+    "itens": [
+     {
+      "data": "17/12",
+      "sub": "QUI · 13h00",
+      "titulo": "Sada Cruzeiro x Al Ahly",
+      "detalhe": "Vôlei · Mundial de Clubes · vitória vale a semi · sportv2"
+     },
+     {
+      "data": "17/12",
+      "sub": "QUI · 22h15",
+      "titulo": "49ers x Chargers",
+      "detalhe": "NFL · Thursday Night Football · Prime Video"
+     }
+    ],
+    "fonte": "Conferido em 17/12 à 1h · Web Vôlei, O Tempo, Chargers",
+    "cta": "Salve e compartilhe",
+    "alt": "Hoje tem, quinta 17/12, horário de Brasília: às 13h, Sada Cruzeiro x Al Ahly pelo Mundial de Clubes de vôlei, em que a vitória leva o Cruzeiro à semifinal, no sportv2; às 22h15, 49ers x Chargers no Thursday Night Football da NFL, no Prime Video",
+    "legenda": "🔥 Hoje tem Cruzeiro valendo vaga na semi do Mundial e NFL de quinta à noite\n\n🏐 13h00 · Sada Cruzeiro x Al Ahly · Mundial de Clubes de vôlei, na Polônia\n✅ Se vencer, o Cruzeiro vai à semifinal (semis no sábado, final no domingo)\n📺 sportv2 e VBTV\n\n🏈 22h15 · 49ers x Chargers · Thursday Night Football\n📺 Prime Video\n\n📌 Salve para não esquecer o horário\n📤 Mande para quem vai assistir com você\n\nQual dos dois você vai ver? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Web Vôlei, O Tempo e Chargers.\n\n#volei #mundialdeclubes #sadacruzeiro #nfl #49ers #chargers #esportesnatela"
+   }
+  ],
+  "tudooqueestreia": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-17T12:00:00-03:00",
+    "pilula": "QUI 17/12",
+    "chamada": "ESTREIA HOJE",
+    "titulo": "Para ver hoje",
+    "itens": [
+     {
+      "data": "17/12",
+      "sub": "QUI · HOJE",
+      "titulo": "Duna: Parte Três",
+      "detalhe": "Cinemas · de Denis Villeneuve · estreia oficial"
+     },
+     {
+      "data": "17/12",
+      "sub": "QUI · HOJE",
+      "titulo": "Além do que os Olhos Veem",
+      "detalhe": "Netflix · série de suspense"
+     },
+     {
+      "data": "17/12",
+      "sub": "QUI · HOJE",
+      "titulo": "Filhas da Noite",
+      "detalhe": "Cinemas · documentário premiado em Brasília"
+     },
+     {
+      "data": "17/12",
+      "sub": "QUI · HOJE",
+      "titulo": "Intervenção",
+      "detalhe": "Cinemas · documentário, prêmio Abraccine"
+     }
+    ],
+    "fonte": "Conferido em 17/12 à 1h · Warner Bros. (via Deu Bom Brasília), Ingresso.com, AdoroCinema, Oficina da Net",
+    "cta": "Mande para quem vai com você",
+    "alt": "Estreia hoje, quinta 17/12: Duna: Parte Três, de Denis Villeneuve, nos cinemas, na estreia oficial; Além do que os Olhos Veem, série de suspense da Netflix; e os documentários brasileiros Filhas da Noite, premiado no Festival de Brasília, e Intervenção, prêmio Abraccine, nos cinemas",
+    "legenda": "🎬 Duna: Parte Três estreia hoje oficialmente nos cinemas, e já liderou a bilheteria nas sessões antecipadas\n\n🏜️ Duna: Parte Três · cinemas · de Denis Villeneuve\n📺 Além do que os Olhos Veem · Netflix · série de suspense sobre uma jornalista que investiga um assassinato numa cidade pequena (horário de liberação a confirmar)\n🎥 Filhas da Noite · cinemas · documentário, Troféu Candango no Festival de Brasília\n🎥 Intervenção · cinemas · documentário, prêmio Abraccine na Mostra de São Paulo\n🦸 E Vingadores: Doutor Destino segue em cartaz desde ontem\n\n📌 Salve para não esquecer\n📤 Mande para quem vai com você\n\nQual você vai ver primeiro? 👇\nSiga @tudooqueestreia para saber tudo o que estreia, toda semana.\n\nFontes: Warner Bros. (via Deu Bom Brasília), Ingresso.com, AdoroCinema e Oficina da Net.\n\n#duna #dunaparte3 #netflix #cinema #estreias #tudooqueestreia"
+   }
+  ],
+  "showsconfirmados": [
+   {
+    "tipo": "agenda",
+    "sufixo": "pre-venda",
+    "quando": "2026-12-17T08:00:00-03:00",
+    "pilula": "QUI 17/12",
+    "chamada": "VENDAS DE HOJE",
+    "titulo": "Alarme ligado",
+    "itens": [
+     {
+      "data": "17/12",
+      "sub": "QUI · 10h",
+      "titulo": "Alanis Morissette",
+      "detalhe": "Pré Itaú Private e Personnalité · show extra · Eventim"
+     },
+     {
+      "data": "17/12",
+      "sub": "QUI · 12h",
+      "titulo": "Titãs Encontro",
+      "detalhe": "Venda geral · 10 cidades em 2027 · Eventim"
+     },
+     {
+      "data": "17/12",
+      "sub": "QUI · 12h",
+      "titulo": "Jão",
+      "detalhe": "Venda geral · Fortaleza e Rio · Eventim"
+     },
+     {
+      "data": "17/12",
+      "sub": "QUI · 12h",
+      "titulo": "Santana",
+      "detalhe": "Pré demais clientes Itaú · SP e Rio · Eventim"
+     },
+     {
+      "data": "17/12",
+      "sub": "QUI · 13h",
+      "titulo": "Xuxa",
+      "detalhe": "Geral Salvador 13h e SP 15h · pré Brasília 16h"
+     }
+    ],
+    "fonte": "Conferido em 17/12 à 1h · Rolling Stone, Billboard Brasil, Exame, BP Money",
+    "cta": "Salve e compartilhe",
+    "alt": "Vendas de hoje, quinta 17/12: Alanis Morissette, pré-venda Itaú Private e Personnalité do show extra às 10h; Titãs Encontro, venda geral às 12h; Jão, venda geral dos shows de Fortaleza e Rio às 12h; Santana, pré-venda para os demais clientes Itaú às 12h; Xuxa, venda geral em Salvador às 13h e em São Paulo às 15h e pré-venda de Brasília às 16h. Todas na Eventim",
+    "legenda": "⏰ Hoje abrem vendas de Alanis, Titãs, Jão, Santana e Xuxa: a primeira é às 10h\n\n🎤 Alanis Morissette · show extra em SP, 19/11/2027, Nubank Parque\n🎟️ Pré-venda: hoje às 10h · Itaú Private e Personnalité · Eventim\n\n🎸 Titãs Encontro, Acústico 30 Anos · 10 cidades em 2027\n🎟️ Venda geral: hoje às 12h · Eventim\n\n🎤 Jão, turnê Memórias Póstumas · Fortaleza (06/03/2027) e Rio (13/03/2027)\n🎟️ Venda geral: hoje às 12h · Eventim\n\n🎸 Santana · SP (31/08/2027) e Rio (01/09/2027)\n🎟️ Pré-venda: hoje às 12h · demais clientes Itaú · Eventim\n🎟️ Venda geral: sex 18/12 às 14h\n\n🚀 Xuxa, O Último Voo da Nave\n🎟️ Salvador (14/08/2027): venda geral hoje às 13h\n🎟️ São Paulo (04/09/2027): venda geral hoje às 15h\n🎟️ Brasília (25/09/2027): pré-venda demais clientes Itaú hoje às 16h · venda geral sex 18/12 às 17h\n📍 Tudo na Eventim\n\n🤠 E mais: Entretempos (Chitãozinho & Xororó e Jorge & Mateus), venda geral hoje às 12h na Q2 Ingressos; Festival Planeta Brasil 2027 (BH), venda geral hoje às 12h na Ticketmaster\n\n⚠️ Cuidado com golpe: só o link oficial\n📌 Salve para não perder a hora\n📤 Mande para quem vai com você\n\nQual você vai tentar? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Rolling Stone, Billboard Brasil, Exame, BP Money, O Tempo e BHAZ.\n\n#ingressos #alanismorissette #titas #jao #santana #xuxa #showsconfirmados"
+   },
+   {
+    "tipo": "destaque",
+    "sufixo": "atualizacao",
+    "quando": "2026-12-17T09:00:00-03:00",
+    "foto": "grupo:shows",
+    "pilula": "QUI 17/12",
+    "chamada": "ATUALIZAÇÃO",
+    "grande": "19/11",
+    "titulo": "Alanis Morissette",
+    "caixas": [
+     [
+      "❌ Esgotou",
+      "Show de 18/11/2027"
+     ],
+     [
+      "📅 Data extra",
+      "19/11/2027 · Nubank Parque, SP"
+     ],
+     [
+      "🎟️ Pré-venda",
+      "Hoje às 10h · Itaú Private"
+     ]
+    ],
+    "nota": "Só compre no site oficial: Eventim",
+    "fonte": "Conferido em 17/12 à 1h · Rolling Stone, O Tempo, Terra",
+    "cta": "Mande para quem ficou sem ingresso",
+    "alt": "Atualização: o show de Alanis Morissette em 18/11/2027 no Nubank Parque, em São Paulo, esgotou, e ela ganhou data extra em 19/11/2027, no mesmo local. A pré-venda Itaú Private e Personnalité abre hoje às 10h na Eventim",
+    "legenda": "🚨 Esgotou o show da Alanis Morissette em São Paulo, e ela ganhou data extra\n\n❌ 18/11/2027 · Nubank Parque · ESGOTADO\n📅 Data extra: 19/11/2027 · Nubank Parque, SP\n🎟️ Pré-venda: hoje às 10h · Itaú Private e Personnalité · Eventim\n🎟️ Demais clientes Itaú: sex 18/12 às 10h\n🎟️ Venda geral: seg 21/12 às 10h\n\n⚠️ Cuidado com golpe: só o link oficial\n📌 Salve para não perder a hora\n📤 Mande para quem ficou sem ingresso\n\nVai tentar desta vez? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Rolling Stone, O Tempo e Terra.\n\n#alanismorissette #ingressos #shows #saopaulo #showsconfirmados"
+   },
+   {
+    "tipo": "agenda",
+    "sufixo": "venda-amanha",
+    "quando": "2026-12-17T18:30:00-03:00",
+    "pilula": "SEX 18/12",
+    "chamada": "VENDAS DE AMANHÃ",
+    "titulo": "Deixe a conta pronta",
+    "itens": [
+     {
+      "data": "18/12",
+      "sub": "SEX · 10h",
+      "titulo": "Alanis Morissette",
+      "detalhe": "pré-venda demais clientes Itaú · 10h · Eventim"
+     },
+     {
+      "data": "18/12",
+      "sub": "SEX · 14h",
+      "titulo": "Santana",
+      "detalhe": "venda geral · 14h · Eventim"
+     },
+     {
+      "data": "18/12",
+      "sub": "SEX · 17h",
+      "titulo": "Xuxa em Brasília",
+      "detalhe": "venda geral · 17h · Eventim"
+     }
+    ],
+    "fonte": "Conferido em 17/12 à 1h · Rolling Stone, O Tempo, Exame, Mais Goiás",
+    "cta": "Salve e mande",
+    "alt": "Vendas que abrem amanhã, sexta 18/12: Alanis Morissette, pré-venda do show extra para os demais clientes Itaú às 10h; Santana, venda geral às 14h; Xuxa em Brasília, venda geral às 17h. Todas na Eventim",
+    "legenda": "⏰ Amanhã às 10h: abre a pré-venda do show extra da Alanis Morissette. E tem Santana e Xuxa na sexta\n\n🎤 Alanis Morissette · show extra\n🎟️ Pré-venda: sex 18/12 às 10h · demais clientes Itaú · Eventim\n🎟️ Venda geral: seg 21/12 às 10h\n📍 Cidades: São Paulo, 19/11/2027, Nubank Parque\n\n🎸 Santana\n🎟️ Pré-venda: hoje (17/12) às 12h · demais clientes Itaú\n🎟️ Venda geral: sex 18/12 às 14h · Eventim\n📍 Cidades: SP (31/08/2027, Nubank Parque) e Rio (01/09/2027, Qualistage)\n\n🚀 Xuxa, O Último Voo da Nave\n🎟️ Pré-venda: hoje (17/12) às 16h · demais clientes Itaú\n🎟️ Venda geral: sex 18/12 às 17h · Eventim\n📍 Cidades: Brasília, 25/09/2027, Arena BRB Mané Garrincha\n\n🔔 Salve este post e deixe a conta da tiqueteira pronta (login e cartão cadastrados)\n⚠️ Cuidado com golpe: só o link oficial\n📤 Mande para quem vai com você\n\nQual você vai tentar? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Rolling Stone, O Tempo, Exame e Mais Goiás.\n\n#ingressos #alanismorissette #santana #xuxa #showsconfirmados"
+   }
+  ]
+ }
+}
