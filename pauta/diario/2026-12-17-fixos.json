@@ -1,0 +1,430 @@
+{
+ "dia": "17/12/2026",
+ "apurado_em": "2026-12-17",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-12-17T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de quinta-feira, 17/12, com horários de Brasília e onde assistir",
+    "legenda": "📺 Agenda esportiva de quinta-feira, 17/12 (horário de Brasília)\n\n🏐 13h00 · Sada Cruzeiro x Al Ahly: vitória leva à semi do Mundial de Clubes · sportv2\n🏐 15h30 · Vôlei Renata se despede do Mundial contra o Zawiercie · ge tv 🆓\n⚽ 17h00 · Real Ávila x Real Madrid, pela Copa do Rei · ESPN e Disney+\n🏈 22h15 · 49ers x Chargers no Thursday Night Football · Prime Video\n🏀 23h00 · Nuggets x Hawks na NBA · Prime Video\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Mantos do Futebol, Web Vôlei, Goal, NBA e Chargers.\n\n#agendaesportiva #ondeassistir #esportesnatela #volei #mundialdeclubes #nfl #nba",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Quinta-feira, 17/12",
+      "linhas": [
+       {
+        "hora": "09h30",
+        "esporte": "outros",
+        "competicao": "Dardos · Mundial PDC",
+        "jogo": "Sessão da tarde (4 jogos)",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "12h00",
+        "esporte": "volei",
+        "competicao": "Mundial de Clubes masculino",
+        "jogo": "Ziraat Bankkart x Foolad Sirjan",
+        "canal": "VBTV"
+       },
+       {
+        "hora": "13h00",
+        "esporte": "volei",
+        "competicao": "Mundial de Clubes masculino",
+        "jogo": "Sada Cruzeiro x Al Ahly",
+        "canal": "sportv2 · VBTV"
+       },
+       {
+        "hora": "13h00",
+        "esporte": "volei",
+        "competicao": "Champions League feminina",
+        "jogo": "VakifBank x Uni Opole",
+        "canal": "EuroVolleyTV"
+       },
+       {
+        "hora": "14h00",
+        "esporte": "volei",
+        "competicao": "Champions League feminina",
+        "jogo": "Eczacibasi x Scandicci",
+        "canal": "EuroVolleyTV"
+       },
+       {
+        "hora": "14h30",
+        "esporte": "futebol",
+        "competicao": "Campeonato Saudita",
+        "jogo": "Al Hilal x Abha",
+        "canal": "Canal GOAT · Xsports",
+        "gratis": true
+       },
+       {
+        "hora": "15h00",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Hapoel Tel Aviv x Zalgiris",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "15h30",
+        "esporte": "volei",
+        "competicao": "Mundial de Clubes masculino",
+        "jogo": "Zawiercie x Vôlei Renata",
+        "canal": "ge tv · sportv2",
+        "gratis": true
+       },
+       {
+        "hora": "16h00",
+        "esporte": "outros",
+        "competicao": "Dardos · Mundial PDC",
+        "jogo": "Sessão da noite (4 jogos)",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "16h00",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Fenerbahçe x Maccabi Tel Aviv",
+        "canal": "a confirmar"
+       }
+      ],
+      "fonte": "Conferido em 17/12 à 1h · Mantos do Futebol, Web Vôlei, Goal, NBA, Chargers",
+      "cta": "Arraste →",
+      "alt": "Agenda de quinta-feira, 17/12, parte 1 de 3: Sessão da tarde (4 jogos) às 09h30 (Dardos · Mundial PDC, a confirmar); Ziraat Bankkart x Foolad Sirjan às 12h00 (Mundial de Clubes masculino, VBTV); Sada Cruzeiro x Al Ahly às 13h00 (Mundial de Clubes masculino, sportv2 · VBTV); VakifBank x Uni Opole às 13h00 (Champions League feminina, EuroVolleyTV); Eczacibasi x Scandicci às 14h00 (Champions League feminina, EuroVolleyTV); Al Hilal x Abha às 14h30 (Campeonato Saudita, Canal GOAT · Xsports, grátis); Hapoel Tel Aviv x Zalgiris às 15h00 (Euroliga, a confirmar); Zawiercie x Vôlei Renata às 15h30 (Mundial de Clubes masculino, ge tv · sportv2, grátis); Sessão da noite (4 jogos) às 16h00 (Dardos · Mundial PDC, a confirmar); Fenerbahçe x Maccabi Tel Aviv às 16h00 (Euroliga, a confirmar)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "2/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Quinta-feira, 17/12",
+      "linhas": [
+       {
+        "hora": "16h00",
+        "esporte": "futebol",
+        "competicao": "Taça de Portugal · oitavas",
+        "jogo": "União de Leiria x Porto",
+        "canal": "YouTube UOL Esporte",
+        "gratis": true
+       },
+       {
+        "hora": "16h30",
+        "esporte": "volei",
+        "competicao": "Mundial de Clubes masculino",
+        "jogo": "Perugia x Jakarta Bhayangkara",
+        "canal": "VBTV"
+       },
+       {
+        "hora": "16h30",
+        "esporte": "volei",
+        "competicao": "Champions League feminina",
+        "jogo": "Milão x Fenerbahçe",
+        "canal": "EuroVolleyTV"
+       },
+       {
+        "hora": "16h45",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Real Madrid x Valencia",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Copa do Rei",
+        "jogo": "Real Ávila x Real Madrid",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Copa da Liga Inglesa · quartas",
+        "jogo": "Fleetwood x Everton",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Conference League",
+        "jogo": "Panathinaikos x Brighton",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Conference League",
+        "jogo": "Ajax x Getafe",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "17h45",
+        "esporte": "futebol",
+        "competicao": "Taça de Portugal · oitavas",
+        "jogo": "Benfica x Tondela",
+        "canal": "YouTube UOL Esporte",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 17/12 à 1h · Mantos do Futebol, Web Vôlei, Goal, NBA, Chargers",
+      "cta": "Arraste →",
+      "alt": "Agenda de quinta-feira, 17/12, parte 2 de 3: União de Leiria x Porto às 16h00 (Taça de Portugal · oitavas, YouTube UOL Esporte, grátis); Perugia x Jakarta Bhayangkara às 16h30 (Mundial de Clubes masculino, VBTV); Milão x Fenerbahçe às 16h30 (Champions League feminina, EuroVolleyTV); Real Madrid x Valencia às 16h45 (Euroliga, a confirmar); Real Ávila x Real Madrid às 17h00 (Copa do Rei, ESPN · Disney+); Fleetwood x Everton às 17h00 (Copa da Liga Inglesa · quartas, ESPN · Disney+); Panathinaikos x Brighton às 17h00 (Conference League, CazéTV, grátis); Ajax x Getafe às 17h00 (Conference League, CazéTV, grátis); Benfica x Tondela às 17h45 (Taça de Portugal · oitavas, YouTube UOL Esporte, grátis)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "3/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Quinta-feira, 17/12",
+      "linhas": [
+       {
+        "hora": "18h30",
+        "esporte": "volei",
+        "competicao": "Superliga Masculina",
+        "jogo": "Sesi Bauru x Suzano",
+        "canal": "ge tv",
+        "gratis": true
+       },
+       {
+        "hora": "18h30",
+        "esporte": "volei",
+        "competicao": "Superliga Masculina",
+        "jogo": "Norde x Praia Clube",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "19h00",
+        "esporte": "volei",
+        "competicao": "Superliga B Feminina",
+        "jogo": "Renasce Sorocaba x BNB Fortaleza",
+        "canal": "YouTube Vôlei Brasil",
+        "gratis": true
+       },
+       {
+        "hora": "20h00",
+        "esporte": "futebol",
+        "competicao": "Copa Maria Bonita · feminino",
+        "jogo": "Ceará x ABC/União",
+        "canal": "YouTube Canal GOL",
+        "gratis": true
+       },
+       {
+        "hora": "21h00",
+        "esporte": "volei",
+        "competicao": "Superliga Masculina",
+        "jogo": "Saneago Goiás x Sil Guarulhos",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "76ers x Mavericks",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Pacers x Trail Blazers",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "22h15",
+        "esporte": "nfl",
+        "competicao": "NFL · Thursday Night Football",
+        "jogo": "49ers x Chargers",
+        "canal": "Prime Video"
+       },
+       {
+        "hora": "23h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Nuggets x Hawks",
+        "canal": "Prime Video"
+       }
+      ],
+      "fonte": "Conferido em 17/12 à 1h · Mantos do Futebol, Web Vôlei, Goal, NBA, Chargers",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de quinta-feira, 17/12, parte 3 de 3: Sesi Bauru x Suzano às 18h30 (Superliga Masculina, ge tv, grátis); Norde x Praia Clube às 18h30 (Superliga Masculina, sportv2); Renasce Sorocaba x BNB Fortaleza às 19h00 (Superliga B Feminina, YouTube Vôlei Brasil, grátis); Ceará x ABC/União às 20h00 (Copa Maria Bonita · feminino, YouTube Canal GOL, grátis); Saneago Goiás x Sil Guarulhos às 21h00 (Superliga Masculina, sportv2); 76ers x Mavericks às 21h00 (NBA, a confirmar); Pacers x Trail Blazers às 21h00 (NBA, a confirmar); 49ers x Chargers às 22h15 (NFL · Thursday Night Football, Prime Video); Nuggets x Hawks às 23h00 (NBA, Prime Video)"
+     }
+    ]
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-12-17T07:30:00-03:00",
+    "redes": [
+     "tiktok"
+    ],
+    "alt": "Resultados de quarta e jogos de quinta, 17/12, com onde assistir",
+    "legenda": "🏆 O PSG é bicampeão do Intercontinental: 2 a 0 no Mamelodi Sundowns. Hoje, 17h, o Real Madrid estreia na Copa do Rei\n\n📊 Ontem: PSG 2 x 0 Mamelodi Sundowns, na final do Intercontinental; Liverpool 4 x 2 Bournemouth e Crystal Palace 1 x 0 Sunderland, pela Copa da Liga Inglesa; Napoli 1 x 1 Fiorentina (5 x 6 nos pênaltis), pela Copa da Itália; Palmeiras 1 x 1 Ferroviária, na ida da final do Paulistão Feminino\n\n📺 Hoje (horário de Brasília):\n★ 17h00 · Real Ávila x Real Madrid, Copa do Rei · ESPN e Disney+\n🆓 16h00 · União de Leiria x Porto, Taça de Portugal · YouTube UOL Esporte\n17h00 · Fleetwood x Everton, Copa da Liga Inglesa · ESPN e Disney+\n🆓 17h00 · Panathinaikos x Brighton, Conference League · CazéTV\n🆓 17h00 · Ajax x Getafe, Conference League · CazéTV\n🆓 17h45 · Benfica x Tondela, Taça de Portugal · YouTube UOL Esporte\n\n📌 Salve para ver mais tarde\n📤 Mande para quem torce com você\n\nQual jogo você vai ver hoje? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: ESPN, Euronews, Sky Sports, Napoli Magazine, Metrópoles, Goal e Mantos do Futebol.\n\n#futebol #ondeassistir #intercontinental #psg #realmadrid #copadorei #conferenceleague #jogosnatela",
+    "cards": [
+     {
+      "tipo": "placar",
+      "pilula": "QUA 16/12",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {
+        "competicao": "Intercontinental",
+        "jogos": [
+         {
+          "casa": "PSG",
+          "gc": 2,
+          "fora": "Mamelodi Sundowns",
+          "gf": 0
+         }
+        ]
+       },
+       {
+        "competicao": "Copa da Liga Inglesa",
+        "jogos": [
+         {
+          "casa": "Crystal Palace",
+          "gc": 1,
+          "fora": "Sunderland",
+          "gf": 0
+         },
+         {
+          "casa": "Liverpool",
+          "gc": 4,
+          "fora": "Bournemouth",
+          "gf": 2
+         }
+        ]
+       },
+       {
+        "competicao": "Copa da Itália",
+        "jogos": [
+         {
+          "casa": "Napoli",
+          "gc": 1,
+          "fora": "Fiorentina",
+          "gf": 1,
+          "pc": 5,
+          "pf": 6,
+          "avanca": "fora"
+         }
+        ]
+       }
+      ],
+      "destaque": "PSG bicampeão do Intercontinental",
+      "destaque_rotulo": "DESTAQUE DO DIA",
+      "fonte": "Conferido em 17/12 à 1h · ESPN, Euronews, Sky Sports, Napoli Magazine",
+      "cta": "Arraste →",
+      "redes": [
+       "tiktok"
+      ],
+      "alt": "Resultados de quarta: PSG 2 x 0 Mamelodi Sundowns na final do Intercontinental; Crystal Palace 1 x 0 Sunderland e Liverpool 4 x 2 Bournemouth pela Copa da Liga Inglesa; e Napoli 1 x 1 Fiorentina, com a Fiorentina classificada nos pênaltis por 6 x 5, pela Copa da Itália"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "QUI 17/12",
+      "chamada": "JOGOS DE HOJE · HORÁRIO DE BRASÍLIA",
+      "titulo": "Onde assistir",
+      "itens": [
+       {
+        "data": "17/12",
+        "sub": "QUI · 17h00",
+        "titulo": "Real Ávila x Real Madrid",
+        "detalhe": "Copa do Rei · ESPN · Disney+",
+        "destaque": true
+       },
+       {
+        "data": "17/12",
+        "sub": "QUI · 16h00",
+        "titulo": "União de Leiria x Porto",
+        "detalhe": "Taça de Portugal · YouTube UOL",
+        "gratis": true
+       },
+       {
+        "data": "17/12",
+        "sub": "QUI · 17h00",
+        "titulo": "Fleetwood x Everton",
+        "detalhe": "Copa da Liga Inglesa · ESPN · Disney+"
+       },
+       {
+        "data": "17/12",
+        "sub": "QUI · 17h00",
+        "titulo": "Panathinaikos x Brighton",
+        "detalhe": "Conference League · CazéTV",
+        "gratis": true
+       },
+       {
+        "data": "17/12",
+        "sub": "QUI · 17h00",
+        "titulo": "Ajax x Getafe",
+        "detalhe": "Conference League · CazéTV",
+        "gratis": true
+       },
+       {
+        "data": "17/12",
+        "sub": "QUI · 17h45",
+        "titulo": "Benfica x Tondela",
+        "detalhe": "Taça de Portugal · YouTube UOL",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 17/12 à 1h · Goal, Mantos do Futebol, ESPN, Revista Oeste",
+      "cta": "Salve e compartilhe",
+      "redes": [
+       "tiktok"
+      ],
+      "alt": "Jogos de hoje, quinta 17/12, horário de Brasília: jogo do dia Real Ávila x Real Madrid às 17h, pela Copa do Rei, na ESPN e no Disney+; União de Leiria x Porto às 16h (Taça de Portugal, YouTube UOL Esporte, grátis); Fleetwood x Everton às 17h (Copa da Liga Inglesa, ESPN e Disney+); Panathinaikos x Brighton às 17h (Conference League, CazéTV, grátis); Ajax x Getafe às 17h (Conference League, CazéTV, grátis); Benfica x Tondela às 17h45 (Taça de Portugal, YouTube UOL Esporte, grátis)"
+     }
+    ]
+   }
+  ],
+  "lancamentosdegames": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "gratis",
+    "quando": "2026-12-17T14:00:00-03:00",
+    "alt": "Tudo grátis agora #11: Epic Games Store e Prime Gaming",
+    "cards": [
+     {
+      "tipo": "agenda",
+      "pilula": "QUI 17/12",
+      "chamada": "TUDO GRÁTIS AGORA #11",
+      "titulo": "Resgate antes que acabe",
+      "itens": [
+       {
+        "data": "18/12",
+        "sub": "SEX · 13h",
+        "titulo": "Jogo misterioso 2 da Epic",
+        "detalhe": "Epic · acaba em 23h · sex 18/12, 13h"
+       },
+       {
+        "data": "17/12",
+        "sub": "QUI · HOJE",
+        "titulo": "The Coma 2B: Catacomb",
+        "detalhe": "Prime Gaming · código na Epic · prazo a confirmar"
+       }
+      ],
+      "fonte": "Conferido em 17/12 à 1h · Critical Hits, Notebookcheck, Amazon (via Worthplaying)",
+      "cta": "Arraste →",
+      "alt": "Tudo grátis agora #11: o jogo misterioso 2 da Promoção de Fim de Ano da Epic Games Store, revelado hoje às 13h, fica grátis só até sexta, 18/12, às 13h de Brasília; e The Coma 2B: Catacomb chega hoje ao Prime Gaming, com resgate na Epic, prazo a confirmar"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "PASSO A PASSO",
+      "chamada": "COMO RESGATAR",
+      "titulo": "Leva 1 minuto",
+      "topicos": [
+       "Entre na Epic Games Store com a sua conta",
+       "Abra a página do jogo e toque em \"Obter\"",
+       "Pronto: o jogo fica na sua biblioteca para sempre"
+      ],
+      "fonte": "Conferido em 17/12 à 1h · Epic Games Store",
+      "cta": "Salve e mande",
+      "alt": "Como resgatar: entre na Epic Games Store com a sua conta, toque em Obter na página do jogo e ele fica na sua biblioteca para sempre."
+     }
+    ],
+    "legenda": "⏰ Você tem 23h para pegar o 2º jogo misterioso da Epic (até sexta, 18/12, às 13h)!\n\n🎁 TUDO GRÁTIS AGORA #11\n❓ Jogo misterioso 2 · revelado hoje às 13h, na Promoção de Fim de Ano da Epic · PC · grátis por 24 horas\n🎮 The Coma 2B: Catacomb · chega hoje ao Prime Gaming, com resgate na Epic · prazo a confirmar\n\n📌 Salve para não perder o prazo\n📤 Mande para quem joga no PC\n\nQual jogo você acha que é o misterioso? 👇\nSiga @lancamentosdegames para não perder os próximos grátis.\n\nFontes: Critical Hits, Notebookcheck e Amazon (via Worthplaying).\n\n#jogosgratis #epicgames #primegaming #pcgamer #games #gamer"
+   }
+  ]
+ }
+}
