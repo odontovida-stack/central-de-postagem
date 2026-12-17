@@ -1,10 +1,20 @@
 {
   "conta": "brasil2359",
   "tipo": "carrossel",
-  "redes": ["instagram", "facebook", "tiktok"],
+  "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+  ],
   "quando": "2026-12-17T19:00:00-03:00",
-  "status": "aprovado",
-  "midias": ["01.jpg", "02.jpg", "03.jpg", "04.jpg", "05.jpg"],
+  "status": "publicado",
+  "midias": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
   "textos_alternativos": [
     "Capa do carrossel Entenda o número: desemprego. A taxa de desocupação foi de 5,1% no trimestre de agosto a outubro de 2026, segundo a PNAD Contínua do IBGE. Este post não mexe no relógio.",
     "O que é a taxa de desemprego: a parte de quem quer trabalhar que procurou vaga e não achou. O IBGE mede todo mês na PNAD Contínua, visitando 211 mil domicílios a cada trimestre, e conta trabalho com e sem carteira.",
@@ -12,5 +22,11 @@
     "Agosto a outubro de 2026: 5,6 milhões sem trabalho e 103,7 milhões trabalhando. Taxa de 5,1%, igual à menor da série (out-dez/2025); era 5,3% em mai-jul/2026 e 5,4% um ano antes. Há 14,5 milhões de subutilizados e 13,7 milhões de empregados do setor privado sem carteira.",
     "Como o desemprego mexe no relógio: taxa e renda média real, melhorou −5 s, piorou +5 s, melhor ou pior da série ±10 s. Em 27/11/2026, a taxa de 5,1% deu −10 s e a renda, −5 s. Próxima divulgação: 29/12/2026. Este post não mexe no relógio."
   ],
-  "legenda": "Entenda o número #5: desemprego, quem procura trabalho e não acha.\nO IBGE mede todo mês, na PNAD Contínua, visitando 211 mil domicílios. No trimestre de agosto a outubro de 2026, a taxa foi de 5,1%, igual à menor da série: 5,6 milhões de pessoas sem trabalho e 103,7 milhões trabalhando.\nO outro lado: 14,5 milhões de subutilizados e 2,4 milhões que desistiram de procurar. Arraste para ver como isso chega ao seu bolso e ao relógio.\nEste post não mexe no relógio.\n\n📊 Fonte: IBGE, PNAD Contínua de ago–out/2026 (divulgada em 27/11/2026)\nTodas as fontes clicáveis: link na bio\n\n#brasil2359 #desemprego #ibge #pnad #dadosoficiais"
+  "legenda": "Entenda o número #5: desemprego, quem procura trabalho e não acha.\nO IBGE mede todo mês, na PNAD Contínua, visitando 211 mil domicílios. No trimestre de agosto a outubro de 2026, a taxa foi de 5,1%, igual à menor da série: 5,6 milhões de pessoas sem trabalho e 103,7 milhões trabalhando.\nO outro lado: 14,5 milhões de subutilizados e 2,4 milhões que desistiram de procurar. Arraste para ver como isso chega ao seu bolso e ao relógio.\nEste post não mexe no relógio.\n\n📊 Fonte: IBGE, PNAD Contínua de ago–out/2026 (divulgada em 27/11/2026)\nTodas as fontes clicáveis: link na bio\n\n#brasil2359 #desemprego #ibge #pnad #dadosoficiais",
+  "publicado_em": "2026-12-17T22:03:02+00:00",
+  "resultado": {
+    "instagram": "18123345232974136",
+    "facebook": "1340041825868177_122118194091521412",
+    "tiktok": "RASCUNHO no TikTok (p_inbox_url~v2.7720397029948704774): abra o app, confira e toque em Publicar"
+  }
 }

@@ -5,7 +5,7 @@
     "tiktok"
   ],
   "quando": "2026-12-17T19:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "midias": [
     "01.jpg",
     "02.jpg",
@@ -24,5 +24,9 @@
   "fotos": [
     "cinema-rolo",
     "cinema-sala"
-  ]
+  ],
+  "publicado_em": "2026-12-17T22:03:02+00:00",
+  "resultado": {
+    "tiktok": "MANUAL: suba as imagens pelo app do TikTok com a mesma legenda (o envio automático falhou: invalid_params: The request post info is empty or incorrect)"
+  }
 }
