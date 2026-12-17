@@ -1,0 +1,81 @@
+{
+  "dia": "17/12/2026",
+  "apurado_em": "2026-12-17",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-estreou-hoje",
+        "redes": ["tiktok"],
+        "quando": "2026-12-17T19:00:00-03:00",
+        "alt": "Estreou hoje, quinta 17/12, na Netflix: a série japonesa Quiztopia, sobre um programa de perguntas que manda no país, e Terra Descansada, drama com Freida Pinto baseado no livro de Jhumpa Lahiri",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "ESTREOU HOJE",
+            "chamada": "QUINTA, 17/12 · NETFLIX",
+            "titulo": "Um quiz que manda no Japão estreou hoje",
+            "caixas": [
+              ["Séries novas", "2 na Netflix"],
+              ["Episódios", "8 em cada"]
+            ],
+            "nota": "Uma distopia japonesa e um drama de família. Sem spoiler.",
+            "fonte": "Conferido em 17/12 às 10h · What's on Netflix, TV Guide, Tá Pipocando, Cinema e Afins",
+            "cta": "Arraste →",
+            "alt": "Capa: estreou hoje, quinta 17/12, na Netflix. Um quiz que manda no Japão estreou hoje. São 2 séries novas na Netflix, com 8 episódios cada: uma distopia japonesa e um drama de família"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "1/2 · SÉRIE JAPONESA",
+            "chamada": "QUIZTOPIA",
+            "titulo": "Errou a pergunta? Paga caro",
+            "texto": "Num Japão alternativo, um programa de perguntas na TV vira lei. Quem ganha tem um desejo realizado; quem perde pode acabar no trabalho forçado.",
+            "topicos": [
+              "Baseada num mangá japonês de 1993",
+              "Com Takayuki Yamada como apresentador",
+              "Direção: Teruyuki Yoshida",
+              "8 episódios, na Netflix"
+            ],
+            "fonte": "Conferido em 17/12 às 10h · What's on Netflix, TV Guide, Screen Rant",
+            "cta": "Arraste →",
+            "alt": "1 de 2, série japonesa Quiztopia, na Netflix: num Japão alternativo, um programa de perguntas na TV vira lei. Quem ganha tem um desejo realizado, quem perde pode acabar no trabalho forçado. Baseada num mangá japonês de 1993, com Takayuki Yamada como apresentador, direção de Teruyuki Yoshida, 8 episódios"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "2/2 · DRAMA",
+            "chamada": "TERRA DESCANSADA",
+            "titulo": "Freida Pinto e um amor antigo",
+            "texto": "Parul volta de Mumbai para Cambridge, nos EUA, com a família e reencontra um antigo amor. A volta mexe com toda a comunidade.",
+            "topicos": [
+              "Baseada no livro de Jhumpa Lahiri",
+              "Com Freida Pinto e Siddharth",
+              "Criação: Madhuri Shekar",
+              "8 episódios, na Netflix"
+            ],
+            "fonte": "Conferido em 17/12 às 10h · Tá Pipocando, Cinema e Afins, Urban Asian",
+            "cta": "Responda no próximo →",
+            "alt": "2 de 2, Terra Descansada, drama da Netflix: Parul volta de Mumbai para Cambridge, nos Estados Unidos, com a família e reencontra um antigo amor, e a volta mexe com toda a comunidade. Baseada no livro de Jhumpa Lahiri, com Freida Pinto e Siddharth, criação de Madhuri Shekar, 8 episódios"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "ESTREOU HOJE",
+            "chamada": "RESPONDA",
+            "titulo": "Qual você vai dar o play hoje?",
+            "opcoes": [
+              "Quiztopia",
+              "Terra Descansada",
+              "As duas",
+              "Nenhuma, vou ao cinema"
+            ],
+            "fonte": "Conferido em 17/12 às 10h",
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual você vai dar o play hoje? A) Quiztopia, B) Terra Descansada, C) As duas, D) Nenhuma, vou ao cinema"
+          }
+        ],
+        "legenda": "🇯🇵 Errou a pergunta, pode acabar no trabalho forçado: essa série japonesa estreou hoje na Netflix 👇\n\n❓ Quiztopia · um quiz de TV que manda no país · 8 episódios\n💔 Terra Descansada · Freida Pinto num drama baseado em Jhumpa Lahiri · 8 episódios\n📺 As duas na Netflix, desde hoje, 17/12\n🤐 Tudo sem spoiler\n\nQual você vai dar o play? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#series #netflix #doramas #estreia #oquever"
+      }
+    ]
+  }
+}
