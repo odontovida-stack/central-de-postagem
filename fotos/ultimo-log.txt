@@ -8,18 +8,13 @@ NADA para ufc-octogono (empty MMA octagon cage arena)
 NADA para game-setup-rgb (gaming setup RGB lights desk)
 NADA para luta-tatame (judo tatami mat empty)
 NADA para ringue-boxe (boxing ring empty arena)
-Openverse falhou para basquete-parquet: HTTP Error 429: Too Many Requests
 Wikimedia falhou para basquete-parquet: HTTP Error 429: Too Many Requests
 NADA para basquete-parquet (basketball hoop indoor court hardwood floor)
-Openverse falhou para esqui-pista-neve: HTTP Error 429: Too Many Requests
 Wikimedia falhou para esqui-pista-neve: HTTP Error 429: Too Many Requests
 NADA para esqui-pista-neve (alpine ski slope race gates snow)
-Openverse falhou para ilhagrande-lopes-mendes: HTTP Error 429: Too Many Requests
 Wikimedia falhou para ilhagrande-lopes-mendes: HTTP Error 429: Too Many Requests
 NADA para ilhagrande-lopes-mendes (Lopes Mendes Ilha Grande)
-Openverse falhou para ilhagrande-abraao: HTTP Error 429: Too Many Requests
 Wikimedia falhou para ilhagrande-abraao: HTTP Error 429: Too Many Requests
 NADA para ilhagrande-abraao (Abraão Ilha Grande)
-Openverse falhou para ilhagrande-praia: HTTP Error 429: Too Many Requests
 Wikimedia falhou para ilhagrande-praia: HTTP Error 429: Too Many Requests
 NADA para ilhagrande-praia (Ilha Grande Angra dos Reis beach)
