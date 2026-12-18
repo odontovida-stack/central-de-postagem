@@ -1,0 +1,109 @@
+{
+  "dia": "18/12/2026",
+  "apurado_em": "2026-12-18",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-maratona",
+        "redes": ["tiktok"],
+        "quando": "2026-12-18T19:00:00-03:00",
+        "alt": "Maratona do fim de semana, 18 a 20/12: 4 títulos para não sair do sofá, no Paramount+, na Netflix e na HBO Max",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "MARATONA DO FIM DE SEMANA",
+            "chamada": "SEXTA A DOMINGO, 18 A 20/12",
+            "titulo": "4 títulos para não sair do sofá",
+            "caixas": [
+              ["Neste post", "3 séries e 1 filme"],
+              ["Plataformas", "Paramount+, Netflix, HBO Max"]
+            ],
+            "nota": "Tem Samuel L. Jackson gângster, os Andes, um final de temporada e uma festa que deu errado. Sem spoiler.",
+            "fonte": "Conferido em 18/12 às 11h · Overdrive, Legião dos Heróis, Netflix, Oficina da Net, Trecobox, BNews, Omelete",
+            "cta": "Arraste →",
+            "alt": "Capa: maratona do fim de semana, 18 a 20/12: 4 títulos para não sair do sofá, 3 séries e 1 filme no Paramount+, na Netflix e na HBO Max"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "1/4 · PARAMOUNT+",
+            "chamada": "CRIME · ESTREIA HOJE",
+            "titulo": "Frisco King",
+            "texto": "Lee Washington, gângster de Nova Orleans, chega a Frisco, no Texas, e vê no subúrbio a chance de montar um império do crime.",
+            "topicos": [
+              "Derivada de Tulsa King",
+              "Com Samuel L. Jackson",
+              "Roteiro de Taylor Sheridan",
+              "2 episódios hoje, 1 por sexta"
+            ],
+            "fonte": "Conferido em 18/12 às 11h · Overdrive, Legião dos Heróis",
+            "cta": "Arraste →",
+            "alt": "1 de 4: Frisco King, série de crime no Paramount+, estreia hoje, 18/12. Lee Washington, gângster de Nova Orleans, chega a Frisco, no Texas, e vê no subúrbio a chance de montar um império do crime. Derivada de Tulsa King, com Samuel L. Jackson e roteiro de Taylor Sheridan. 2 episódios hoje e 1 novo por sexta"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "2/4 · NETFLIX",
+            "chamada": "SÉRIE DOCUMENTAL · 3 EPISÓDIOS",
+            "titulo": "Além da Sociedade",
+            "texto": "Viu A Sociedade da Neve? Aqui, sobreviventes e famílias contam como foram os 50 anos depois da tragédia nos Andes, em 1972.",
+            "topicos": [
+              "Criada por J. A. Bayona e Carlos Torres",
+              "Dá para ver numa tarde",
+              "Na Netflix desde hoje, 18/12"
+            ],
+            "fonte": "Conferido em 18/12 às 11h · Netflix, Oficina da Net, Trecobox, Ei Nerd",
+            "cta": "Arraste →",
+            "alt": "2 de 4: Além da Sociedade, série documental da Netflix, desde hoje, 18/12. Sobreviventes e famílias contam como foram os 50 anos depois da tragédia nos Andes, em 1972, a história de A Sociedade da Neve. Criada por J. A. Bayona e Carlos Torres, 3 episódios"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "3/4 · HBO MAX",
+            "chamada": "DRAMA DE ÉPOCA · FINAL DA 4ª TEMPORADA",
+            "titulo": "A Idade Dourada",
+            "texto": "O 8º e último episódio da temporada sai no domingo, 20/12, às 22h. Dá para pôr os 7 primeiros em dia antes.",
+            "topicos": [
+              "8 episódios na 4ª temporada",
+              "Domingo, 22h, na HBO e na HBO Max",
+              "Do criador de Downton Abbey"
+            ],
+            "fonte": "Conferido em 18/12 às 11h · BNews, Omelete, Oficina da Net",
+            "cta": "Arraste →",
+            "alt": "3 de 4: A Idade Dourada, drama de época na HBO Max. O 8º e último episódio da 4ª temporada sai no domingo, 20/12, às 22h, na HBO e na HBO Max. Dá para pôr os 7 primeiros em dia antes"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "4/4 · NETFLIX",
+            "chamada": "COMÉDIA ARGENTINA · FILME",
+            "titulo": "Felicidades",
+            "texto": "A festa foi cancelada, mas os convidados aparecem mesmo assim. Para rir no sábado à noite.",
+            "topicos": [
+              "Com Adrián Suar e Griselda Siciliani",
+              "Na Netflix desde hoje, 18/12"
+            ],
+            "fonte": "Conferido em 18/12 às 11h · Oficina da Net, Trecobox",
+            "cta": "Responda no próximo →",
+            "alt": "4 de 4: Felicidades, comédia argentina na Netflix desde hoje, 18/12. A festa foi cancelada, mas os convidados aparecem mesmo assim. Com Adrián Suar e Griselda Siciliani"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "MARATONA DO FIM DE SEMANA",
+            "chamada": "RESPONDA",
+            "titulo": "Qual vai ser o seu primeiro play?",
+            "opcoes": [
+              "Frisco King",
+              "Além da Sociedade",
+              "A Idade Dourada",
+              "Felicidades"
+            ],
+            "fonte": "Conferido em 18/12 às 11h",
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual vai ser o seu primeiro play? A) Frisco King, B) Além da Sociedade, C) A Idade Dourada, D) Felicidades"
+          }
+        ],
+        "legenda": "🕴️ Samuel L. Jackson virou gângster no Texas, e isso é só o começo do seu fim de semana 👇\n\n🔫 Frisco King · Paramount+ · estreia hoje, derivada de Tulsa King\n🏔️ Além da Sociedade · Netflix · os 50 anos depois de A Sociedade da Neve\n👒 A Idade Dourada · HBO Max · final da 4ª temporada no domingo, 22h\n🎉 Felicidades · Netflix · comédia argentina com Adrián Suar\n\nQual vai ser o primeiro? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#series #filmes #oquever #maratona #streaming"
+      }
+    ]
+  }
+}
