@@ -815,5 +815,20 @@
   {
     "nome": "surfe-onda",
     "busca": "surfing wave ocean Pipeline Hawaii"
+  },
+  {
+    "nome": "ilhagrande-lopes-mendes",
+    "busca": "Lopes Mendes Ilha Grande",
+    "opcao": 1
+  },
+  {
+    "nome": "ilhagrande-abraao",
+    "busca": "Abraão Ilha Grande",
+    "opcao": 1
+  },
+  {
+    "nome": "ilhagrande-praia",
+    "busca": "Ilha Grande Angra dos Reis beach",
+    "opcao": 1
   }
 ]
