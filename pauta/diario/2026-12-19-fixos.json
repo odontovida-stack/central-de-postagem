@@ -1,0 +1,412 @@
+{
+ "dia": "19/12/2026",
+ "apurado_em": "2026-12-19",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-12-19T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de sábado, 19/12, com horários de Brasília e onde assistir",
+    "legenda": "📺 Agenda esportiva de sábado, 19/12 (horário de Brasília)\n\n🏄 14h30 · Gabriel Medina enfrenta Ethan Ewing nas quartas do Pipe Masters: se vencer, é tetracampeão mundial · ge tv 🆓, sportv3 e Globoplay\n🥋 09h00 · Finais do World Masters de judô, com Rafaela Silva e Daniel Cargnin · CazéTV 🆓\n⚽ 16h45 · Roma x Juventus, e às 17h00 Barcelona x Real Sociedad · CazéTV 🆓\n🏈 19h00 · Eagles x Seahawks na NFL · sportv\n🏀 23h00 · Nuggets x Lakers na NBA · ESPN 2\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Antenados na TV, Olimpíada Todo Dia, CNN Brasil, Waves, Corte dos Esportes, O Povo e Boxing News.\n\n#agendaesportiva #ondeassistir #esportesnatela #surfe #medina #judo #nfl #nba",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Sábado, 19/12",
+      "linhas": [
+       {
+        "hora": "08h00",
+        "esporte": "outros",
+        "competicao": "Esqui alpino · Copa do Mundo",
+        "jogo": "Descida masculina em Val Gardena",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "08h00",
+        "esporte": "lutas",
+        "competicao": "MMA · NAIZA 87",
+        "jogo": "Card principal do NAIZA 87",
+        "canal": "DAZN"
+       },
+       {
+        "hora": "09h00",
+        "esporte": "lutas",
+        "competicao": "Judô · World Masters · finais",
+        "jogo": "Rafaela Silva e Cargnin",
+        "canal": "CazéTV · sportv",
+        "gratis": true
+       },
+       {
+        "hora": "09h30",
+        "esporte": "outros",
+        "competicao": "Dardos · Mundial PDC",
+        "jogo": "Sessão da tarde (4 jogos)",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "10h00",
+        "esporte": "futebol",
+        "competicao": "Campeonato Espanhol",
+        "jogo": "Sevilla x Racing Santander",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "11h00",
+        "esporte": "volei",
+        "competicao": "Mundial de Clubes masculino",
+        "jogo": "1ª semifinal",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "12h00",
+        "esporte": "futebol",
+        "competicao": "Campeonato Inglês",
+        "jogo": "Manchester City x Hull City",
+        "canal": "CazéTV · Disney+",
+        "gratis": true
+       },
+       {
+        "hora": "13h00",
+        "esporte": "futebol",
+        "competicao": "Supercopa Saudita · semifinal",
+        "jogo": "Al Qadsiah x Al Ahli",
+        "canal": "Band · GOAT",
+        "gratis": true
+       },
+       {
+        "hora": "14h00",
+        "esporte": "futebol",
+        "competicao": "Campeonato Italiano",
+        "jogo": "Milan x Como",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "14h00",
+        "esporte": "outros",
+        "competicao": "Hóquei · NHL",
+        "jogo": "Devils x Bruins",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "14h10",
+        "esporte": "nfl",
+        "competicao": "Futebol americano universitário",
+        "jogo": "Tennessee x Iowa",
+        "canal": "ESPN 3"
+       }
+      ],
+      "fonte": "Conferido em 19/12 à 1h · Antenados na TV, Olimpíada Todo Dia, CNN Brasil",
+      "cta": "Arraste →",
+      "alt": "Agenda de sábado, 19/12, parte 1 de 3: Descida masculina em Val Gardena às 08h00 (Esqui alpino · Copa do Mundo, a confirmar); Card principal do NAIZA 87 às 08h00 (MMA · NAIZA 87, DAZN); Rafaela Silva e Cargnin às 09h00 (Judô · World Masters · finais, CazéTV · sportv, grátis); Sessão da tarde (4 jogos) às 09h30 (Dardos · Mundial PDC, a confirmar); Sevilla x Racing Santander às 10h00 (Campeonato Espanhol, CazéTV, grátis); 1ª semifinal às 11h00 (Mundial de Clubes masculino, sportv2); Manchester City x Hull City às 12h00 (Campeonato Inglês, CazéTV · Disney+, grátis); Al Qadsiah x Al Ahli às 13h00 (Supercopa Saudita · semifinal, Band · GOAT, grátis); Milan x Como às 14h00 (Campeonato Italiano, a confirmar); Devils x Bruins às 14h00 (Hóquei · NHL, Disney+); Tennessee x Iowa às 14h10 (Futebol americano universitário, ESPN 3)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "2/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Sábado, 19/12",
+      "linhas": [
+       {
+        "hora": "14h30",
+        "esporte": "surfe",
+        "competicao": "WSL · Pipe Masters · quartas",
+        "jogo": "Medina x Ewing: se vencer, é tetra",
+        "canal": "ge tv · sportv3",
+        "gratis": true
+       },
+       {
+        "hora": "14h30",
+        "esporte": "volei",
+        "competicao": "Mundial de Clubes masculino",
+        "jogo": "2ª semifinal",
+        "canal": "ge tv · sportv2",
+        "gratis": true
+       },
+       {
+        "hora": "14h30",
+        "esporte": "futebol",
+        "competicao": "Campeonato Inglês",
+        "jogo": "Liverpool x Tottenham",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "14h30",
+        "esporte": "futebol",
+        "competicao": "Campeonato Alemão",
+        "jogo": "RB Leipzig x Borussia Dortmund",
+        "canal": "Xsports",
+        "gratis": true
+       },
+       {
+        "hora": "15h30",
+        "esporte": "tenis",
+        "competicao": "Tênis · evento especial",
+        "jogo": "One Last Backhand",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "16h00",
+        "esporte": "outros",
+        "competicao": "Dardos · Mundial PDC",
+        "jogo": "Sessão da noite (4 jogos)",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "16h30",
+        "esporte": "volei",
+        "competicao": "Superliga feminina",
+        "jogo": "Mackenzie x Fluminense",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "16h45",
+        "esporte": "futebol",
+        "competicao": "Campeonato Italiano",
+        "jogo": "Roma x Juventus",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Caxias do Sul x São José",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Campeonato Espanhol",
+        "jogo": "Barcelona x Real Sociedad",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "17h00",
+        "esporte": "lutas",
+        "competicao": "MMA · PFL",
+        "jogo": "PFL Lyon",
+        "canal": "ESPN 4"
+       }
+      ],
+      "fonte": "Conferido em 19/12 à 1h · Antenados na TV, CNN Brasil, Waves, O Povo",
+      "cta": "Arraste →",
+      "alt": "Agenda de sábado, 19/12, parte 2 de 3: Medina x Ewing: se vencer, é tetra às 14h30 (WSL · Pipe Masters · quartas, ge tv · sportv3, grátis); 2ª semifinal às 14h30 (Mundial de Clubes masculino, ge tv · sportv2, grátis); Liverpool x Tottenham às 14h30 (Campeonato Inglês, ESPN · Disney+); RB Leipzig x Borussia Dortmund às 14h30 (Campeonato Alemão, Xsports, grátis); One Last Backhand às 15h30 (Tênis · evento especial, ESPN 2); Sessão da noite (4 jogos) às 16h00 (Dardos · Mundial PDC, a confirmar); Mackenzie x Fluminense às 16h30 (Superliga feminina, sportv2); Roma x Juventus às 16h45 (Campeonato Italiano, ESPN · Disney+); Caxias do Sul x São José às 17h00 (NBB, a confirmar); Barcelona x Real Sociedad às 17h00 (Campeonato Espanhol, CazéTV, grátis); PFL Lyon às 17h00 (MMA · PFL, ESPN 4)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "3/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Sábado, 19/12",
+      "linhas": [
+       {
+        "hora": "17h30",
+        "esporte": "outros",
+        "competicao": "Hóquei · NHL",
+        "jogo": "Oilers x Utah Mammoth",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "17h40",
+        "esporte": "nfl",
+        "competicao": "Futebol americano universitário",
+        "jogo": "Texas x Boise State",
+        "canal": "ESPN 3"
+       },
+       {
+        "hora": "18h30",
+        "esporte": "volei",
+        "competicao": "Superliga feminina",
+        "jogo": "Brusque x Sesc Flamengo",
+        "canal": "ge tv",
+        "gratis": true
+       },
+       {
+        "hora": "19h00",
+        "esporte": "nfl",
+        "competicao": "Temporada regular",
+        "jogo": "Eagles x Seahawks",
+        "canal": "sportv"
+       },
+       {
+        "hora": "19h00",
+        "esporte": "outros",
+        "competicao": "Futevôlei · TAFC",
+        "jogo": "Finais internacionais",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "20h00",
+        "esporte": "lutas",
+        "competicao": "MMA · Jungle Fight 159",
+        "jogo": "Card do Jungle Fight 159",
+        "canal": "sportv3 · Combate"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "volei",
+        "competicao": "Superliga feminina",
+        "jogo": "Barueri x Osasco",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "22h00",
+        "esporte": "lutas",
+        "competicao": "Boxe · cinturões WBO e IBF",
+        "jogo": "Haney x Paro (início da transmissão)",
+        "canal": "DAZN"
+       },
+       {
+        "hora": "22h20",
+        "esporte": "nfl",
+        "competicao": "Temporada regular",
+        "jogo": "Bills x Bears",
+        "canal": "sportv"
+       },
+       {
+        "hora": "23h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Nuggets x Lakers",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "23h00",
+        "esporte": "lutas",
+        "competicao": "Boxe",
+        "jogo": "Adrián Curiel x Pedro Guevara",
+        "canal": "ESPN 4"
+       }
+      ],
+      "fonte": "Conferido em 19/12 à 1h · Antenados na TV, Olimpíada Todo Dia, Boxing News",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de sábado, 19/12, parte 3 de 3: Oilers x Utah Mammoth às 17h30 (Hóquei · NHL, Disney+); Texas x Boise State às 17h40 (Futebol americano universitário, ESPN 3); Brusque x Sesc Flamengo às 18h30 (Superliga feminina, ge tv, grátis); Eagles x Seahawks às 19h00 (Temporada regular, sportv); Finais internacionais às 19h00 (Futevôlei · TAFC, CazéTV, grátis); Card do Jungle Fight 159 às 20h00 (MMA · Jungle Fight 159, sportv3 · Combate); Barueri x Osasco às 21h00 (Superliga feminina, sportv2); Haney x Paro (início da transmissão) às 22h00 (Boxe · cinturões WBO e IBF, DAZN); Bills x Bears às 22h20 (Temporada regular, sportv); Nuggets x Lakers às 23h00 (NBA, ESPN 2); Adrián Curiel x Pedro Guevara às 23h00 (Boxe, ESPN 4)"
+     }
+    ]
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-12-19T07:30:00-03:00",
+    "redes": [
+     "tiktok"
+    ],
+    "alt": "Resultados de sexta e jogos de sábado, 19/12, com onde assistir",
+    "legenda": "⚽ A Lazio fez 6 no Frosinone e segue líder invicta da Serie A. Hoje tem Roma x Juventus às 16h45\n\n📊 Ontem: Frosinone 2 x 6 Lazio e Lecce 1 x 5 Inter, pelo Campeonato Italiano; Bayern 2 x 0 Werder Bremen, pelo Alemão; Al Ain 1 x 1 Al Sadd, com o Al Sadd campeão da Supercopa Catar-Emirados nos pênaltis (4 x 2)\n\n📺 Hoje (horário de Brasília):\n★ 16h45 · Roma x Juventus, Campeonato Italiano · ESPN e Disney+\n🆓 12h00 · Manchester City x Hull City, Campeonato Inglês · CazéTV\n14h30 · Liverpool x Tottenham, Campeonato Inglês · ESPN e Disney+\n🆓 14h30 · RB Leipzig x Borussia Dortmund, Campeonato Alemão · Xsports\n🆓 17h00 · Barcelona x Real Sociedad, Campeonato Espanhol · CazéTV\n\n📌 Salve para ver mais tarde\n📤 Mande para quem torce com você\n\nQual jogo você vai ver hoje? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: Lega Serie A, Alessandria Oggi, Fussballdaten, Gulf Times, O Povo, Antenados na TV, Il Faro Online e LaLiga.\n\n#futebol #ondeassistir #seriea #lazio #romajuventus #premierleague #laliga #jogosnatela",
+    "cards": [
+     {
+      "tipo": "placar",
+      "pilula": "SEX 18/12",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {
+        "competicao": "Campeonato Italiano",
+        "jogos": [
+         {
+          "casa": "Frosinone",
+          "gc": 2,
+          "fora": "Lazio",
+          "gf": 6
+         },
+         {
+          "casa": "Lecce",
+          "gc": 1,
+          "fora": "Inter",
+          "gf": 5
+         }
+        ]
+       },
+       {
+        "competicao": "Campeonato Alemão",
+        "jogos": [
+         {
+          "casa": "Bayern",
+          "gc": 2,
+          "fora": "Werder Bremen",
+          "gf": 0
+         }
+        ]
+       },
+       {
+        "competicao": "Supercopa Catar-Emirados · final",
+        "jogos": [
+         {
+          "casa": "Al Ain",
+          "gc": 1,
+          "fora": "Al Sadd",
+          "gf": 1,
+          "pc": 2,
+          "pf": 4,
+          "avanca": "fora",
+          "avanca_txt": "Al Sadd campeão"
+         }
+        ]
+       }
+      ],
+      "destaque": "Lazio faz 6 e segue líder invicta",
+      "destaque_rotulo": "DESTAQUE DO DIA",
+      "fonte": "Conferido em 19/12 à 1h · Lega Serie A, Fussballdaten, Gulf Times",
+      "cta": "Arraste →",
+      "redes": [
+       "tiktok"
+      ],
+      "alt": "Resultados de sexta: Frosinone 2 x 6 Lazio e Lecce 1 x 5 Inter pelo Campeonato Italiano; Bayern 2 x 0 Werder Bremen pelo Alemão; Al Ain 1 x 1 Al Sadd na Supercopa Catar-Emirados, com o Al Sadd campeão nos pênaltis por 4 a 2. Destaque: a Lazio fez 6 e segue líder invicta"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "SÁB 19/12",
+      "chamada": "JOGOS DE HOJE · HORÁRIO DE BRASÍLIA",
+      "titulo": "Onde assistir",
+      "itens": [
+       {
+        "data": "19/12",
+        "sub": "SÁB · 16h45",
+        "titulo": "Roma x Juventus",
+        "detalhe": "Campeonato Italiano · ESPN · Disney+",
+        "destaque": true
+       },
+       {
+        "data": "19/12",
+        "sub": "SÁB · 12h00",
+        "titulo": "Manchester City x Hull",
+        "detalhe": "Campeonato Inglês · CazéTV",
+        "gratis": true
+       },
+       {
+        "data": "19/12",
+        "sub": "SÁB · 14h30",
+        "titulo": "Liverpool x Tottenham",
+        "detalhe": "Campeonato Inglês · ESPN · Disney+"
+       },
+       {
+        "data": "19/12",
+        "sub": "SÁB · 14h30",
+        "titulo": "RB Leipzig x Dortmund",
+        "detalhe": "Campeonato Alemão · Xsports",
+        "gratis": true
+       },
+       {
+        "data": "19/12",
+        "sub": "SÁB · 17h00",
+        "titulo": "Barcelona x Real Sociedad",
+        "detalhe": "Campeonato Espanhol · CazéTV",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 19/12 à 1h · O Povo, Antenados na TV, LaLiga, Il Faro Online",
+      "cta": "Salve e compartilhe",
+      "redes": [
+       "tiktok"
+      ],
+      "alt": "Jogos de hoje, sábado 19/12, horário de Brasília: jogo do dia Roma x Juventus às 16h45 (Campeonato Italiano, ESPN e Disney+); Manchester City x Hull City às 12h (Campeonato Inglês, CazéTV, grátis); Liverpool x Tottenham às 14h30 (Campeonato Inglês, ESPN e Disney+); RB Leipzig x Borussia Dortmund às 14h30 (Campeonato Alemão, Xsports, grátis); Barcelona x Real Sociedad às 17h (Campeonato Espanhol, CazéTV, grátis)"
+     }
+    ]
+   }
+  ]
+ }
+}
