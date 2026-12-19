@@ -1,0 +1,497 @@
+{
+ "semana": "21/12 a 27/12/2026 (estreias: 18/12 a 24/12)",
+ "apurado_em": "2026-12-17",
+ "ajustes": "Reunião de 14/12: @jogosnatela só no TikTok nos estáticos (reel derivado do Jogo da Semana no IG/FB); agenda da semana do @esportesnatela parada; Lançamentos da semana do @lancamentosdegames sai SÓ como reel (o card estático é gerado, mas não entra no PR).",
+ "contas": {
+  "tudooqueestreia": [
+   {
+    "tipo": "carrossel",
+    "quando": "2026-12-18T09:00:00-03:00",
+    "sufixo": "estreias-da-semana",
+    "alt": "Estreias da semana de 18 a 24 de dezembro: 47 estreias, 26 filmes, 16 séries e 5 especiais, por plataforma",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "grupo:estreia",
+      "pilula": "18/12–24/12",
+      "chamada": "ESTREIAS DA SEMANA · 18 a 24/12",
+      "grande": "47",
+      "titulo": "estreias esta semana",
+      "caixas": [["Filmes", "26"], ["Séries", "16"]],
+      "nota": "E mais 5 especiais de Natal. Brad Pitt volta na quarta. Arraste.",
+      "fonte": "Fontes: Oficina da Net · Omelete · Ovicio · AdoroCinema",
+      "cta": "Arraste →",
+      "alt": "Capa: 47 estreias esta semana, de 18 a 24 de dezembro: 26 filmes, 16 séries e mais 5 especiais de Natal; Brad Pitt volta na quarta"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "18/12–24/12",
+      "chamada": "OS 4 DESTAQUES",
+      "titulo": "Despedidas e um retorno",
+      "itens": [
+       {"data": "18/12", "sub": "SEX", "titulo": "Ray Gunn", "detalhe": "Netflix · animação do diretor de Os Incríveis"},
+       {"data": "20/12", "sub": "DOM", "titulo": "Xuxa: O Último Voo da Nave", "detalhe": "Multishow e Globoplay · ao vivo do Maracanã"},
+       {"data": "23/12", "sub": "QUA", "titulo": "As Novas Desventuras de Cliff Booth", "detalhe": "Netflix · Brad Pitt, direção de David Fincher"},
+       {"data": "24/12", "sub": "QUI", "titulo": "Emily em Paris T6", "detalhe": "Netflix · a última temporada"}
+      ],
+      "fonte": "Fontes: Omelete · Oficina da Net · Correio da Manhã",
+      "cta": "Arraste →",
+      "alt": "Os 4 destaques: a animação Ray Gunn, do diretor de Os Incríveis (Netflix, 18/12); Xuxa: O Último Voo da Nave, ao vivo do Maracanã (Multishow e Globoplay, 20/12); As Novas Desventuras de Cliff Booth, com Brad Pitt e direção de David Fincher (Netflix, 23/12); e a última temporada de Emily em Paris (Netflix, 24/12)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "18/12–24/12",
+      "chamada": "NETFLIX",
+      "titulo": "Na Netflix",
+      "itens": [
+       {"data": "18/12", "sub": "SEX", "titulo": "Ray Gunn", "detalhe": "filme · detetive numa cidade retrofuturista"},
+       {"data": "18/12", "sub": "SEX", "titulo": "Evangelion: os 4 filmes", "detalhe": "filme · a tetralogia de anime completa"},
+       {"data": "18/12", "sub": "SEX", "titulo": "O Maestro e o Mar T4", "detalhe": "série · a última temporada"},
+       {"data": "19/12", "sub": "SÁB", "titulo": "Um Natal Quase Perfeito", "detalhe": "filme · o 1º Natal dos irmãos sem a mãe"},
+       {"data": "23/12", "sub": "QUA", "titulo": "As Novas Desventuras de Cliff Booth", "detalhe": "filme · roteiro de Tarantino"},
+       {"data": "24/12", "sub": "QUI", "titulo": "Emily em Paris T6", "detalhe": "série · com Lily Collins"}
+      ],
+      "fonte": "Fontes: Omelete · Oficina da Net",
+      "cta": "Arraste →",
+      "alt": "Netflix: Ray Gunn, os 4 filmes de Evangelion e a última temporada de O Maestro e o Mar (18/12); Um Natal Quase Perfeito (19/12); As Novas Desventuras de Cliff Booth, com roteiro de Tarantino (23/12); e Emily em Paris, 6ª temporada (24/12)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "18/12–24/12",
+      "chamada": "PRIME VIDEO · DISNEY+",
+      "titulo": "Prime Video e Disney+",
+      "itens": [
+       {"data": "18/12", "sub": "SEX", "titulo": "Três Horas Para Viver", "detalhe": "Prime Video · filme · ação"},
+       {"data": "19/12", "sub": "SÁB", "titulo": "Operação Natal", "detalhe": "Prime Video · filme"},
+       {"data": "23/12", "sub": "QUA", "titulo": "Amigas Sem Filtro", "detalhe": "Prime Video · filme"},
+       {"data": "18/12", "sub": "SEX", "titulo": "Quando o Mundo Para", "detalhe": "Disney+ · doc · a Copa do Mundo de 2026"},
+       {"data": "23/12", "sub": "QUA", "titulo": "Superdotada T5", "detalhe": "Disney+ · série"}
+      ],
+      "fonte": "Fonte: Oficina da Net",
+      "cta": "Arraste →",
+      "alt": "Prime Video: Três Horas Para Viver (18/12), Operação Natal (19/12) e Amigas Sem Filtro (23/12); Disney+: o documentário Quando o Mundo Para, sobre a Copa do Mundo de 2026 (18/12), e Superdotada, 5ª temporada (23/12)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "18/12–24/12",
+      "chamada": "HBO MAX",
+      "titulo": "Na HBO Max",
+      "itens": [
+       {"data": "18/12", "sub": "SEX", "titulo": "Resident Evil", "detalhe": "filme · terror de Zach Cregger"},
+       {"data": "18/12", "sub": "SEX", "titulo": "Kashpirovsky: Hipnose de uma Nação", "detalhe": "doc"},
+       {"data": "19/12", "sub": "SÁB", "titulo": "Legado de Mentiras", "detalhe": "filme"},
+       {"data": "20/12", "sub": "DOM", "titulo": "A Idade Dourada", "detalhe": "série · final da 4ª temporada"},
+       {"data": "20/12", "sub": "DOM", "titulo": "Os Jovens Titãs em Ação! T9", "detalhe": "série"},
+       {"data": "21/12", "sub": "SEG", "titulo": "Alien: Romulus", "detalhe": "filme · chega ao catálogo"}
+      ],
+      "fonte": "Fontes: Oficina da Net · Ovicio · Critical Hits",
+      "cta": "Arraste →",
+      "alt": "HBO Max: Resident Evil, terror de Zach Cregger, e o documentário Kashpirovsky: Hipnose de uma Nação (18/12); Legado de Mentiras (19/12); o final da 4ª temporada de A Idade Dourada e Os Jovens Titãs em Ação!, 9ª temporada (20/12); e Alien: Romulus no catálogo (21/12)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "18/12–24/12",
+      "chamada": "GLOBOPLAY",
+      "titulo": "No Globoplay",
+      "itens": [
+       {"data": "18/12", "sub": "SEX", "titulo": "The Chosen: The Three Kings", "detalhe": "série · os três reis magos"},
+       {"data": "18/12", "sub": "SEX", "titulo": "O Peso da Vitória", "detalhe": "filme · via Telecine"},
+       {"data": "20/12", "sub": "DOM", "titulo": "Xuxa: O Último Voo da Nave", "detalhe": "especial · ao vivo"},
+       {"data": "22/12", "sub": "TER", "titulo": "A Bordo: Rota de Risco", "detalhe": "série · suspense"},
+       {"data": "22/12", "sub": "TER", "titulo": "Amigas", "detalhe": "especial · homenagem a Marília Mendonça"},
+       {"data": "23/12", "sub": "QUA", "titulo": "A Última Ceia", "detalhe": "filme"}
+      ],
+      "fonte": "Fonte: Oficina da Net",
+      "cta": "Arraste →",
+      "alt": "Globoplay: The Chosen: The Three Kings e O Peso da Vitória (18/12); o especial Xuxa: O Último Voo da Nave, ao vivo (20/12); a série A Bordo: Rota de Risco e o especial Amigas, com homenagem a Marília Mendonça (22/12); e A Última Ceia (23/12)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "18/12–24/12",
+      "chamada": "PARAMOUNT+ · CINEMA · TV",
+      "titulo": "Paramount+, cinema e TV",
+      "itens": [
+       {"data": "18/12", "sub": "SEX", "titulo": "Frisco King", "detalhe": "Paramount+ · série · 1ª temporada"},
+       {"data": "20/12", "sub": "DOM", "titulo": "Pai a Gente Só Tem Um 4", "detalhe": "Paramount+ · filme"},
+       {"data": "23/12", "sub": "QUA", "titulo": "Babylon", "detalhe": "Paramount+ · filme"},
+       {"data": "24/12", "sub": "QUI", "titulo": "Victor, como Hugo", "detalhe": "Cinema · filme · com Fabrice Luchini"},
+       {"data": "20/12", "sub": "DOM", "titulo": "Xuxa: O Último Voo da Nave", "detalhe": "Multishow · 19h · ao vivo"},
+       {"data": "23/12", "sub": "QUA", "titulo": "Roberto Carlos: Saber Viver", "detalhe": "Globo · especial depois da novela"}
+      ],
+      "fonte": "Fontes: Oficina da Net · AdoroCinema · Correio da Manhã · DCI",
+      "cta": "Salve a lista",
+      "alt": "Paramount+: Frisco King (18/12), Pai a Gente Só Tem Um 4 (20/12) e Babylon (23/12); no cinema, Victor, como Hugo, com Fabrice Luchini (24/12); na TV, Xuxa: O Último Voo da Nave ao vivo no Multishow às 19h (20/12) e o especial Roberto Carlos: Saber Viver na Globo, depois da novela (23/12)"
+     }
+    ],
+    "legenda": "🎬 47 estreias esta semana (18 a 24/12): 26 filmes e 16 séries, mais 5 especiais de Natal\n\n🤠 Qua 23/12 · As Novas Desventuras de Cliff Booth · Netflix · Brad Pitt de volta, direção de David Fincher e roteiro de Tarantino\n🗼 Qui 24/12 · Emily em Paris, a 6ª e última temporada · Netflix\n🚀 Dom 20/12 · Xuxa: O Último Voo da Nave · ao vivo do Maracanã no Multishow (19h) e no Globoplay\n🔫 Sex 18/12 · Ray Gunn · Netflix · animação do diretor de Os Incríveis\n🧟 Sex 18/12 · Resident Evil, de Zach Cregger · HBO Max\n🎄 Qua 23/12 · Roberto Carlos: Saber Viver · Globo, depois da novela\n➡️ A lista completa, por plataforma, está nos slides\n\n📌 Salve para montar a sua semana\n📤 Mande para quem maratona com você\n\nCliff Booth ou Emily em Paris: qual você vê primeiro? 👇\nSiga @tudooqueestreia para saber tudo o que estreia.\n\nFontes: Oficina da Net, Omelete, Ovicio, Critical Hits, AdoroCinema, Correio da Manhã e DCI.\n\n#estreias #netflix #emilyemparis #bradpitt #xuxa #hbomax #globoplay"
+   },
+   {
+    "tipo": "destaque",
+    "quando": "2026-12-18T15:30:00-03:00",
+    "sufixo": "quinzenal",
+    "foto": "grupo:estreia",
+    "pilula": "18/12 A 01/01",
+    "chamada": "AS ESTREIAS DA QUINZENA",
+    "titulo": "4 estreias para não perder",
+    "linhas": [
+     ["23/12", "Cliff Booth", "Netflix · com Brad Pitt"],
+     ["24/12", "Emily em Paris T6", "Netflix · a última temporada"],
+     ["25/12", "Harry Potter (série)", "HBO Max · 2 episódios às 5h"],
+     ["31/12", "Angry Birds 3", "Cinema · dublado por Adnet e Porchat"]
+    ],
+    "fonte": "Fontes: Omelete · Rolling Stone Brasil · Ingresso.com · AdoroCinema",
+    "cta": "Salve para lembrar",
+    "alt": "As estreias da quinzena: As Novas Desventuras de Cliff Booth, com Brad Pitt (Netflix, 23/12); a última temporada de Emily em Paris (Netflix, 24/12); a série Harry Potter, com 2 episódios às 5h (HBO Max, 25/12); e Angry Birds 3, dublado por Marcelo Adnet e Fábio Porchat (cinema, 31/12)",
+    "legenda": "🗓️ Em 7 dias, Harry Potter vira série. A sua quinzena de fim de ano já está montada:\n\n🤠 Qua 23/12 · As Novas Desventuras de Cliff Booth · Netflix · Brad Pitt de volta ao papel de Era Uma Vez em... Hollywood\n🗼 Qui 24/12 · Emily em Paris, a última temporada · Netflix\n⚡ Sex 25/12, 5h · Harry Potter e a Pedra Filosofal, a série · HBO Max e canal HBO · 2 episódios na estreia\n🐦 Qui 31/12 · Angry Birds 3: O Filme · cinema · dublagem de Marcelo Adnet e Fábio Porchat\n\n📌 Salve para lembrar\n📤 Mande para quem vai maratonar com você no Natal\n\nQual você vê primeiro: A, B, C ou D? 👇\nSiga @tudooqueestreia para saber tudo o que estreia.\n\nFontes: Omelete, Rolling Stone Brasil, Ingresso.com e AdoroCinema.\n\n#estreias #harrypotter #emilyemparis #bradpitt #angrybirds #hbomax #netflix"
+   },
+   {
+    "tipo": "carrossel",
+    "quando": "2026-12-23T20:00:00-03:00",
+    "sufixo": "estreias-mais-esperadas",
+    "alt": "As estreias mais esperadas: a série Harry Potter e a Pedra Filosofal, na HBO Max em 25/12, e Angry Birds 3, nos cinemas em 31/12",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "grupo:estreia",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "HBO MAX · SEXTA, 25/12, ÀS 5H",
+      "grande": "277 mi",
+      "titulo": "de views do trailer em 48h. Harry Potter chega no Natal",
+      "caixas": [["No streaming", "Harry Potter"], ["No cinema", "Angry Birds 3"]],
+      "nota": "Recorde da HBO com um trailer. Arraste.",
+      "fonte": "Fonte: Einerd",
+      "cta": "Arraste →",
+      "alt": "Capa: 277 milhões de visualizações do trailer em 48 horas, recorde da HBO; a série Harry Potter chega no Natal; no cinema, Angry Birds 3"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "1 · NO STREAMING",
+      "titulo": "Harry Potter, sexta às 5h",
+      "topicos": ["Estreia na sexta, 25/12, às 5h, com 2 episódios", "Na HBO Max e no canal HBO", "8 episódios: os outros saem aos domingos, 22h", "Último episódio em 07/02"],
+      "fonte": "Fontes: Rolling Stone Brasil · Showmetech · O Povo",
+      "alt": "A série Harry Potter e a Pedra Filosofal estreia na sexta, 25/12, às 5h, com 2 episódios, na HBO Max e no canal HBO; são 8 episódios, os outros saem aos domingos às 22h, e o último é em 07/02"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "2 · DO QUE SE TRATA",
+      "titulo": "O primeiro livro, sem pressa",
+      "texto": "Harry recebe uma carta de Hogwarts e descobre que é bruxo. Na escola, faz amizade com Rony e Hermione. Os três se envolvem num mistério sobre algo escondido ali.",
+      "fonte": "Fonte: Showmetech",
+      "alt": "Do que se trata, sem spoiler: Harry recebe uma carta de Hogwarts e descobre que é bruxo; na escola, faz amizade com Rony e Hermione, e os três se envolvem num mistério sobre algo escondido ali"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "3 · O ELENCO",
+      "titulo": "Um trio novo",
+      "topicos": ["Dominic McLaughlin, Arabella Stanton e Alastair Stout", "John Lithgow é Dumbledore", "Paapa Essiedu é Snape; Janet McTeer, McGonagall", "Nick Frost é Hagrid"],
+      "fonte": "Fontes: Showmetech · O Povo",
+      "alt": "O elenco: Dominic McLaughlin (Harry), Arabella Stanton (Hermione) e Alastair Stout (Rony); John Lithgow é Dumbledore; Paapa Essiedu é Snape; Janet McTeer é McGonagall; Nick Frost é Hagrid"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "4 · NO CINEMA",
+      "titulo": "Angry Birds 3, dia 31/12",
+      "topicos": ["Nos cinemas na quinta, 31/12", "Red tenta ser pai e salvar a ilha ao mesmo tempo", "Dublagem de Marcelo Adnet e Fábio Porchat", "1h38 · direção de John Rice"],
+      "fonte": "Fontes: Ingresso.com · AdoroCinema · Rotten Tomatoes",
+      "alt": "Angry Birds 3: O Filme estreia nos cinemas na quinta, 31/12; Red tenta conciliar a paternidade com mais uma missão para salvar a Ilha dos Pássaros; dublagem de Marcelo Adnet e Fábio Porchat; 1h38, direção de John Rice"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "5 · A VISÃO DA PÁGINA",
+      "titulo": "O Natal é de Hogwarts",
+      "texto": "Na nossa visão, Harry Potter é o programa da família no Natal, e Angry Birds 3 é o cinema das férias. Se quiser algo já hoje, Cliff Booth está na Netflix, com 77% no Rotten Tomatoes. Classificação indicativa: a confirmar.",
+      "fonte": "Fontes: Rotten Tomatoes · opinião da página",
+      "alt": "Na visão da página, Harry Potter é o programa da família no Natal e Angry Birds 3 é o cinema das férias; para hoje, As Novas Desventuras de Cliff Booth está na Netflix, com 77% no Rotten Tomatoes; classificação indicativa a confirmar"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "grupo:estreia",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "RESPONDA",
+      "titulo": "Qual você vai ver primeiro?",
+      "opcoes": ["Harry Potter", "Angry Birds 3", "Cliff Booth", "Nenhum"],
+      "cta": "Responda A, B, C ou D",
+      "alt": "Pergunta: qual você vai ver primeiro? A) Harry Potter, B) Angry Birds 3, C) Cliff Booth, D) nenhum"
+     }
+    ],
+    "legenda": "⚡ O trailer teve 277 milhões de views em 48 horas. Na sexta às 5h, Harry Potter vira série.\n\n📺 Harry Potter e a Pedra Filosofal · HBO Max e canal HBO · sex 25/12, 5h · 2 episódios na estreia, 8 no total\n🧙 Elenco: Dominic McLaughlin, Arabella Stanton, Alastair Stout, John Lithgow (Dumbledore) e Paapa Essiedu (Snape)\n🐦 No cinema: Angry Birds 3 · qui 31/12 · dublagem de Marcelo Adnet e Fábio Porchat\n🤠 Para hoje: As Novas Desventuras de Cliff Booth já está na Netflix\n⚠️ Classificação indicativa: a confirmar\n\nA análise nos slides é a visão da página.\n\n📌 Salve para lembrar\n📤 Mande para quem é da Grifinória com você\n\nQual você vê primeiro: A, B, C ou D? 👇\nSiga @tudooqueestreia para saber tudo o que estreia.\n\nFontes: Einerd, Rolling Stone Brasil, Showmetech, O Povo, Ingresso.com, AdoroCinema e Rotten Tomatoes.\n\n#harrypotter #hbomax #angrybirds #estreias #natal #series"
+   }
+  ],
+  "lancamentosdegames": [
+   {
+    "tipo": "carrossel",
+    "quando": "2026-12-21T09:00:00-03:00",
+    "sufixo": "semana",
+    "sem_seguir": true,
+    "alt": "Lançamentos e jogos grátis da semana de 21 a 27 de dezembro",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "grupo:games",
+      "pilula": "21–27 DEZ",
+      "chamada": "LANÇAMENTOS DA SEMANA",
+      "grande": "22/12",
+      "titulo": "Demon Turf no Switch 2",
+      "caixas": [["Steam", "promoção até 04/01"], ["Prime Gaming", "2 grátis"]],
+      "nota": "Semana de Natal: pouco lançamento, muito jogo grátis.",
+      "fonte": "Fontes: Gematsu · SteamDB · GGRecon",
+      "cta": "Veja a lista →",
+      "alt": "Capa: 22/12, Demon Turf chega ao Switch 2; a promoção da Steam vai até 04/01 e o Prime Gaming tem 2 jogos grátis; semana de Natal com pouco lançamento e muito jogo grátis"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "21–27 DEZ",
+      "chamada": "LANÇAMENTOS DA SEMANA",
+      "titulo": "1 lançamento e 4 promoções",
+      "itens": [
+       {"data": "22/12", "sub": "TER", "titulo": "Demon Turf: Switch 2 Edition", "detalhe": "60 fps · 75% off para quem tem no Switch"},
+       {"data": "22/12", "sub": "TER", "titulo": "Unrailed!", "detalhe": "Prime Gaming · resgate na Epic", "gratis": true},
+       {"data": "04/01", "sub": "SEG · 15H", "titulo": "Fim da promoção da Steam", "detalhe": "Winter Sale começou em 17/12"},
+       {"data": "06/01", "sub": "QUA · 15H", "titulo": "Space Marine Master Crafted", "detalhe": "Prime Gaming · até 06/01", "gratis": true},
+       {"data": "07/01", "sub": "QUI", "titulo": "Jogos misteriosos da Epic", "detalhe": "promoção de fim de ano até 07/01", "gratis": true}
+      ],
+      "fonte": "Fontes: Gematsu · SteamDB · GGRecon · NerdZap · Outputlag",
+      "cta": "Salve a lista",
+      "alt": "Lançamentos da semana de 21 a 27 de dezembro: Demon Turf: Switch 2 Edition, com 60 fps e 75% de desconto para quem tem no Switch (22/12); Unrailed! grátis no Prime Gaming, resgate na Epic (22/12); fim da promoção de inverno da Steam em 04/01 às 15h; Warhammer 40,000: Space Marine Master Crafted grátis no Prime Gaming até 06/01 às 15h; e os jogos misteriosos da Epic na promoção de fim de ano, até 07/01"
+     }
+    ],
+    "legenda": "🎮 22/12: o único lançamento da semana de Natal. Mas tem jogo grátis de sobra (21 a 27/12)\n\n👹 Ter 22/12 · Demon Turf: Switch 2 Edition · 60 fps e controle por mouse · quem tem a versão digital de Switch paga 75% menos · só em inglês · preço a confirmar\n🆓 Ter 22/12 · Unrailed! · grátis no Prime Gaming, resgate na Epic\n🆓 Até qua 06/01, 15h · Warhammer 40,000: Space Marine Master Crafted · grátis no Prime Gaming\n🎁 Epic Games Store · jogos misteriosos grátis na promoção de fim de ano, até 07/01\n💸 Steam Winter Sale · até seg 04/01, 15h (Brasília)\n\n📌 Salve para não perder os prazos\n📤 Mande para quem joga com você\n\nVai aproveitar qual: A) Demon Turf, B) os grátis ou C) a promoção da Steam? 👇\nSiga @lancamentosdegames para os lançamentos e preços toda semana.\n\nFontes: Gematsu, SteamDB, GGRecon, NerdZap e Outputlag.\n\n#games #lancamentos #jogosgratis #steam #epicgames #primegaming #nintendoswitch2"
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "agenda",
+    "quando": "2026-12-21T12:00:00-03:00",
+    "sufixo": "semana",
+    "redes": ["tiktok"],
+    "pilula": "21–27 DEZ",
+    "chamada": "JOGOS DA SEMANA · HORÁRIO DE BRASÍLIA",
+    "titulo": "Natal é dia de Premier League",
+    "itens": [
+     {"data": "26/12", "sub": "SÁB · 9h30", "titulo": "Aston Villa x Leeds", "detalhe": "Premier League · canal a confirmar"},
+     {"data": "26/12", "sub": "SÁB · 12h", "titulo": "Tottenham x Bournemouth", "detalhe": "Premier · Savinho x Evanilson"},
+     {"data": "26/12", "sub": "SÁB · 14h30", "titulo": "Hull x Liverpool", "detalhe": "Premier · 6º contra 4º"},
+     {"data": "26/12", "sub": "SÁB · 17h", "titulo": "Newcastle x Manchester City", "detalhe": "Premier · Disney+", "destaque": true},
+     {"data": "27/12", "sub": "DOM · 11h", "titulo": "Coventry x Chelsea", "detalhe": "Premier · Estêvão e João Pedro"},
+     {"data": "27/12", "sub": "DOM · 16h", "titulo": "Crystal Palace x Arsenal", "detalhe": "Premier · o líder fora de casa"}
+    ],
+    "fonte": "Fontes: Premier League · ESPN · VAVEL · Diário de Pernambuco",
+    "cta": "Salve a agenda",
+    "alt": "Jogos de 21 a 27 de dezembro, horário de Brasília, todos da Premier League: Aston Villa x Leeds (26/12, 9h30), Tottenham x Bournemouth (26/12, 12h), Hull x Liverpool (26/12, 14h30), Newcastle x Manchester City (26/12, 17h), Coventry x Chelsea (27/12, 11h) e Crystal Palace x Arsenal (27/12, 16h); todos no Disney+, canal na TV a confirmar",
+    "legenda": "🎄 Itália, Espanha, Alemanha e França param no Natal. Só a Premier League joga: a semana (horário de Brasília)\n\n🏴 Sáb 26/12, 9h30 · Aston Villa x Leeds\n🇧🇷 Sáb 26/12, 12h · Tottenham x Bournemouth · Savinho de um lado, Evanilson do outro\n🔴 Sáb 26/12, 14h30 · Hull x Liverpool · 6º contra 4º\n⭐ Sáb 26/12, 17h · Newcastle x Manchester City · o jogo da semana\n🔵 Dom 27/12, 11h · Coventry x Chelsea · com Estêvão e João Pedro\n🔴 Dom 27/12, 16h · Crystal Palace x Arsenal · o líder fora de casa\n\n📺 O Disney+ tem todos os jogos. ESPN, YouTube da ESPN e CazéTV: a confirmar.\n\n📌 Salve para não perder o horário\n📤 Mande para quem torce com você\n\nQual você não perde: A) City, B) Liverpool ou C) Arsenal? 👇\nSiga @jogosnatela para a agenda de futebol toda semana.\n\nFontes: Premier League, ESPN, VAVEL e Diário de Pernambuco.\n\n#premierleague #boxingday #futebol #mancity #liverpool #chelsea #agendadefutebol"
+   },
+   {
+    "tipo": "carrossel",
+    "quando": "2026-12-25T19:00:00-03:00",
+    "sufixo": "jogo-da-semana",
+    "redes": ["tiktok"],
+    "alt": "O jogo da semana: Newcastle x Manchester City, sábado, 26/12, às 17h de Brasília, no St. James' Park, pela Premier League",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "futebol-gramado",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "SÁBADO, 26/12 · 17H DE BRASÍLIA",
+      "grande": "6",
+      "titulo": "pontos atrás do líder, o City visita o Newcastle",
+      "caixas": [["Premier League", "Boxing Day"], ["Onde ver", "Disney+"]],
+      "nota": "Tabela de 14/12, antes da 16ª rodada. Arraste.",
+      "fonte": "Fontes: Premier League · VAVEL",
+      "cta": "Arraste →",
+      "alt": "Capa: 6 pontos atrás do líder Arsenal, o Manchester City visita o Newcastle no Boxing Day, sábado, 26/12, às 17h de Brasília, no Disney+; tabela de 14/12"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "1 · O ESSENCIAL",
+      "titulo": "Newcastle x Manchester City",
+      "topicos": ["Sábado, 26/12, às 17h de Brasília", "St. James' Park, em Newcastle", "Disney+ tem todos os jogos", "ESPN e CazéTV: a confirmar"],
+      "fonte": "Fontes: Premier League · Diário de Pernambuco",
+      "alt": "Newcastle x Manchester City, sábado, 26/12, às 17h de Brasília, no St. James' Park, em Newcastle; o Disney+ tem todos os jogos da Premier League; ESPN e CazéTV a confirmar"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "2 · A TABELA",
+      "titulo": "Briga pelo topo x meio da tabela",
+      "topicos": ["City: 2º, 28 pontos, 8V 4E 3D, 30 gols a favor", "Newcastle: 10º, 22 pontos, 6V 4E 5D", "Arsenal lidera com 34", "Números depois de 15 rodadas (14/12)"],
+      "fonte": "Fonte: VAVEL",
+      "alt": "Depois de 15 rodadas, em 14/12: Manchester City em 2º, com 28 pontos, 8 vitórias, 4 empates e 3 derrotas e 30 gols a favor; Newcastle em 10º, com 22 pontos, 6 vitórias, 4 empates e 5 derrotas; o Arsenal lidera com 34"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "3 · OS TÉCNICOS",
+      "titulo": "Jaissle x Maresca",
+      "texto": "Matthias Jaissle comanda o Newcastle, que fez 3 a 0 no Ipswich fora de casa em 12/12. Enzo Maresca dirige o City, que goleou o Bradford por 5 a 0 na Copa da Liga em 15/12.",
+      "fonte": "Fontes: Flashscore · ESPN · Kursiv",
+      "alt": "Matthias Jaissle comanda o Newcastle, que fez 3 a 0 no Ipswich fora de casa em 12/12; Enzo Maresca dirige o Manchester City, que goleou o Bradford por 5 a 0 na Copa da Liga em 15/12"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "4 · DE OLHO EM",
+      "titulo": "3 nomes para o sábado",
+      "topicos": ["Haaland (City): 13 gols em 15 jogos, artilheiro da Premier", "Harvey Barnes (Newcastle): 6 gols em 15 jogos", "Joelinton (Newcastle): o brasileiro em campo"],
+      "fonte": "Fonte: ESPN (números da Premier League)",
+      "alt": "Jogadores para ficar de olho: Erling Haaland, do City, artilheiro da Premier League com 13 gols em 15 jogos; Harvey Barnes, do Newcastle, com 6 gols em 15 jogos; e Joelinton, do Newcastle, o brasileiro em campo"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "5 · RETROSPECTO",
+      "titulo": "3 vitórias seguidas do City",
+      "topicos": ["07/03/2026, Copa da Inglaterra: Newcastle 1 x 3 City", "21/02/2026, Premier: City 2 x 1 Newcastle", "04/02/2026, Copa da Liga: City 3 x 1 Newcastle", "Na nossa visão: City favorito, mas o St. James' pesa"],
+      "fonte": "Fontes: ESPN · opinião da página",
+      "alt": "Retrospecto recente: Newcastle 1 x 3 City pela Copa da Inglaterra em 07/03/2026; City 2 x 1 Newcastle pela Premier League em 21/02/2026; City 3 x 1 Newcastle pela Copa da Liga em 04/02/2026; na visão da página, o City é favorito, mas o St. James' Park pesa"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "futebol-gramado",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "SEU PALPITE",
+      "titulo": "Quem vence no St. James' Park?",
+      "opcoes": ["Newcastle", "Empate", "Manchester City"],
+      "cta": "Responda A, B ou C",
+      "alt": "Pergunta: quem vence no St. James' Park? A) Newcastle, B) empate, C) Manchester City"
+     }
+    ],
+    "legenda": "⚽ O City venceu os últimos 3 contra o Newcastle. No Boxing Day, a visita é no St. James' Park\n\n📅 Sáb 26/12, 17h (Brasília) · St. James' Park, Newcastle · Premier League\n📺 Disney+ · ESPN e CazéTV a confirmar\n📊 Em 14/12: City 2º com 28 pontos, 6 atrás do Arsenal; Newcastle 10º com 22\n🧑‍💼 Jaissle x Maresca\n🎯 Haaland: 13 gols em 15 jogos, artilheiro da Premier\n🇧🇷 Joelinton é o brasileiro em campo\n\nA análise nos slides é a visão da página.\n\n📌 Salve para não perder o horário\n📤 Mande para quem torce com você\n\nSeu palpite: A, B ou C? 👇\nSiga @jogosnatela para a agenda de futebol toda semana.\n\nFontes: Premier League, VAVEL, ESPN, Flashscore, Kursiv e Diário de Pernambuco.\n\n#premierleague #boxingday #newcastle #mancity #haaland #joelinton #jogodasemana"
+   }
+  ],
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "quando": "2026-12-24T18:00:00-03:00",
+    "sufixo": "natal-nba-nfl",
+    "pilula": "SEXTA, 25/12",
+    "chamada": "NATAL NA TV · HORÁRIO DE BRASÍLIA",
+    "titulo": "5 jogos da NBA e 2 da NFL",
+    "itens": [
+     {"data": "25/12", "sub": "14h", "titulo": "Spurs x Knicks", "detalhe": "NBA · revanche da final · ESPN e Disney+"},
+     {"data": "25/12", "sub": "15h", "titulo": "Packers x Bears", "detalhe": "NFL · Netflix"},
+     {"data": "25/12", "sub": "16h30", "titulo": "Heat x Celtics", "detalhe": "NBA · ESPN e Disney+"},
+     {"data": "25/12", "sub": "18h30", "titulo": "Bills x Broncos", "detalhe": "NFL · Netflix"},
+     {"data": "25/12", "sub": "19h", "titulo": "76ers x Lakers", "detalhe": "NBA · LeBron x ex-time · ESPN e Disney+", "destaque": true},
+     {"data": "25/12", "sub": "22h", "titulo": "Thunder x Timberwolves", "detalhe": "NBA · ESPN e Disney+"}
+    ],
+    "fonte": "Fontes: NBA · Atleta Pro · Netflix",
+    "cta": "Salve para o Natal",
+    "alt": "Natal na TV, sexta, 25/12, horário de Brasília: Spurs x Knicks (NBA, 14h), Packers x Bears (NFL, 15h, Netflix), Heat x Celtics (NBA, 16h30), Bills x Broncos (NFL, 18h30, Netflix), 76ers x Lakers, com LeBron contra o ex-time (NBA, 19h) e Thunder x Timberwolves (NBA, 22h); os jogos da NBA passam na ESPN e no Disney+",
+    "legenda": "🎄 LeBron contra o ex-time no Natal: a sexta tem 5 jogos da NBA e 2 da NFL (horário de Brasília)\n\n🏀 14h · Spurs x Knicks · a revanche da final de 2026\n🏈 15h · Packers x Bears · Netflix\n🏀 16h30 · Heat x Celtics · o 1º Natal de Giannis pelo Miami\n🏈 18h30 · Bills x Broncos · Netflix\n⭐ 19h · 76ers x Lakers · LeBron, agora no Philadelphia, rumo ao 21º jogo de Natal, recorde da NBA\n🏀 22h · Thunder x Timberwolves\n🌙 0h30 (madrugada de sábado) · Nuggets x Warriors\n\n📺 NBA: ESPN e Disney+ (pagos) · NFL: Netflix\n\n📌 Salve para o Natal\n📤 Mande para quem vai assistir com você\n\nQual você vê: A) LeBron, B) Knicks ou C) NFL? 👇\nSiga @esportesnatela para a agenda de todos os esportes.\n\nFontes: NBA, Atleta Pro e Netflix.\n\n#nba #nfl #natal #lebron #nbaxmas #esportesnatela"
+   },
+   {
+    "tipo": "carrossel",
+    "quando": "2026-12-26T10:00:00-03:00",
+    "sufixo": "evento-da-semana",
+    "alt": "O evento da semana: NBB, Minas x Flamengo, domingo, 27/12, às 17h, na Arena Minas, em Belo Horizonte, com transmissão grátis no YouTube e na XSports",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "basquete-quadra",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "NBB · DOMINGO, 27/12 · 17H",
+      "grande": "12-0",
+      "titulo": "era a campanha do Minas até 16/12. Domingo vem o Flamengo",
+      "caixas": [["Onde", "Arena Minas, BH"], ["Ver de graça", "YouTube e XSports"]],
+      "nota": "Horário de Brasília. Arraste.",
+      "fonte": "Fonte: LNB",
+      "cta": "Arraste →",
+      "alt": "Capa: 12 vitórias e nenhuma derrota era a campanha do Minas no NBB até 16/12; domingo, 27/12, às 17h, ele recebe o Flamengo na Arena Minas, em Belo Horizonte, com transmissão grátis no YouTube e na XSports"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "1 · O ESSENCIAL",
+      "titulo": "Minas x Flamengo",
+      "topicos": ["Domingo, 27/12, às 17h de Brasília", "Arena Minas, em Belo Horizonte", "Grátis: YouTube e XSports (TV aberta)", "Também na Flamengo TV"],
+      "fonte": "Fontes: LNB (tabela de jogos) · Portal Mídia Esporte",
+      "alt": "Minas x Flamengo, pelo NBB, domingo, 27/12, às 17h de Brasília, na Arena Minas, em Belo Horizonte; transmissão grátis no YouTube e na XSports, que é TV aberta, e também na Flamengo TV"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "2 · O QUE ESTÁ EM JOGO",
+      "titulo": "O único invicto contra o gigante",
+      "texto": "Até 16/12, o Minas era o único invicto do NBB: 12 vitórias em 12 jogos e saldo de 245 pontos. O Flamengo era 7º, com 7 vitórias e 5 derrotas. Os dois ainda jogam em 21 e 23/12.",
+      "fonte": "Fontes: LNB · 365Scores · Lance",
+      "alt": "Até 16/12, o Minas era o único invicto do NBB, com 12 vitórias em 12 jogos e saldo de 245 pontos; o Flamengo era 7º, com 7 vitórias e 5 derrotas; os dois ainda jogam em 21 e 23/12"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "3 · OS NÚMEROS",
+      "titulo": "20 pontos de vantagem por jogo",
+      "topicos": ["Minas: saldo médio de 20 pontos por jogo", "Minas: ninguém entre os 5 cestinhas, o time divide a bola", "Yago (Flamengo): 18 pontos por jogo", "Yago é o 5º cestinha do NBB"],
+      "fonte": "Fonte: LNB (até 16/12)",
+      "alt": "Os números até 16/12: o Minas vence por 20 pontos em média e não tem ninguém entre os 5 cestinhas, porque divide a bola; Yago, do Flamengo, faz 18 pontos por jogo e é o 5º cestinha do NBB"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "4 · A VISÃO DA PÁGINA",
+      "titulo": "Favorito em casa",
+      "texto": "Na nossa visão, o Minas é favorito: joga em casa e vence com folga. Para o Flamengo, o caminho é o Yago ter uma noite grande. É o melhor jogo do basquete brasileiro no fim de semana.",
+      "fonte": "Opinião da página",
+      "alt": "Na visão da página, o Minas é favorito porque joga em casa e vence com folga; para o Flamengo, o caminho é o Yago ter uma noite grande; é o melhor jogo do basquete brasileiro no fim de semana"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "basquete-quadra",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "QUEM LEVA?",
+      "titulo": "Quem vence na Arena Minas?",
+      "opcoes": ["Minas", "Flamengo"],
+      "cta": "Responda A ou B",
+      "alt": "Pergunta: quem vence na Arena Minas? A) Minas, B) Flamengo"
+     }
+    ],
+    "legenda": "🏀 12 jogos, 12 vitórias: era o Minas até 16/12. Domingo, o Flamengo vai a BH para quebrar a série\n\n📅 Dom 27/12, 17h (Brasília) · Arena Minas, Belo Horizonte · NBB\n🆓 YouTube e XSports (TV aberta) · também na Flamengo TV\n📊 Até 16/12: Minas 12-0, saldo de 245 pontos · Flamengo 7º, 7-5\n🎯 Yago, do Flamengo: 18 pontos por jogo, 5º cestinha do NBB\n🔁 Os dois ainda jogam em 21 e 23/12\n\nA análise nos slides é a visão da página.\n\n📌 Salve para não perder o horário\n📤 Mande para quem torce com você\n\nQuem leva: A) Minas ou B) Flamengo? 👇\nSiga @esportesnatela para a agenda de todos os esportes.\n\nFontes: LNB, 365Scores, Lance e Portal Mídia Esporte.\n\n#nbb #basquete #minas #flamengo #basquetebrasileiro #eventodasemana"
+   }
+  ],
+  "showsconfirmados": [
+   {
+    "tipo": "agenda",
+    "quando": "2026-12-21T19:00:00-03:00",
+    "sufixo": "semana",
+    "pilula": "21/12–31/12",
+    "chamada": "SHOWS DA SEMANA E DO RÉVEILLON",
+    "titulo": "Do Natal à virada",
+    "itens": [
+     {"data": "27/12", "sub": "DOM", "titulo": "Elba Ramalho e Geraldo Azevedo", "detalhe": "Brava Arena Jockey, Rio · Ticketmaster"},
+     {"data": "31/12", "sub": "QUI", "titulo": "Réveillon de Copacabana", "detalhe": "Djavan, Simone Mendes, Xande e mais", "gratis": true},
+     {"data": "31/12", "sub": "QUI", "titulo": "Réveillon da Paulista", "detalhe": "Jão, Joelma e Péricles · SP"},
+     {"data": "31/12", "sub": "QUI", "titulo": "Festival Virada Salvador", "detalhe": "Ivete, Bell Marques e Jorge & Mateus"}
+    ],
+    "fonte": "Fontes: ABIH-RJ · Diário do Rio · Band · Correio",
+    "cta": "Marque quem vai",
+    "alt": "Shows de 21 a 31 de dezembro: Elba Ramalho e Geraldo Azevedo na Brava Arena Jockey, no Rio (27/12, Ticketmaster); Réveillon de Copacabana com Djavan, Simone Mendes, Xande de Pilares e mais, grátis (31/12); Réveillon da Avenida Paulista com Jão, Joelma e Péricles (31/12); e o Festival Virada Salvador com Ivete Sangalo, Bell Marques e Jorge & Mateus (31/12)",
+    "legenda": "🎆 Djavan em Copacabana, Jão na Paulista e Ivete em Salvador: os shows da semana até a virada\n\n🪗 Dom 27/12, 20h · Elba Ramalho e Geraldo Azevedo, Um Encontro Inesquecível · Brava Arena Jockey, Rio · de R$ 170 (meia) a R$ 580 · Ticketmaster\n🌊 Qui 31/12 · Réveillon de Copacabana · Djavan, Simone Mendes na virada, Xande de Pilares com Revelação e Ferrugem, Pedro Sampaio e Unidos do Viradouro · grátis\n🏙️ Qui 31/12 · Réveillon da Paulista · Jão (18h30), Joelma (21h) e Péricles (23h30)\n☀️ Qui 31/12 · Festival Virada Salvador · Parangolé, Jorge & Mateus, Ivete, Dennis e Bell Marques na contagem regressiva\n\n⚠️ Show pago: compre só na vendedora oficial. Desconfie de revenda e de Pix para desconhecidos.\n\n📌 Salve para não esquecer\n📤 Mande para quem vai virar o ano com você\n\nOnde você vai virar o ano? Comenta aí 👇\nSiga @showsconfirmados para saber de todo show confirmado.\n\nFontes: ABIH-RJ, Diário do Rio, Band e Correio.\n\n#reveillon #shows #copacabana #djavan #ivetesangalo #showsconfirmados"
+   },
+   {
+    "tipo": "destaque",
+    "quando": "2026-12-23T18:00:00-03:00",
+    "sufixo": "sul",
+    "foto": "grupo:shows",
+    "pilula": "REGIÃO SUL",
+    "chamada": "SHOWS CONFIRMADOS NO SUL",
+    "titulo": "4 grandes shows no Sul",
+    "linhas": [
+     ["22/01", "Rush · Arena da Baixada", "Curitiba · Eventim"],
+     ["29/01", "Planeta Atlântida · 29 e 30/01", "Atlântida, RS · Uhuu · venda aberta"],
+     ["18/02", "Jack Johnson · Jurerê", "Florianópolis · Livepass · venda aberta"],
+     ["26/02", "Placebo · Curitiba e POA (28/02)", "Bilheteria Digital · venda aberta"]
+    ],
+    "fonte": "Fontes: Bem Paraná · Game Over Drive · NSC Total · Rolling Stone Brasil",
+    "cta": "Salve e marque quem vai",
+    "alt": "Grandes shows confirmados no Sul: Rush na Arena da Baixada, em Curitiba (22/01/2027, Eventim); Planeta Atlântida em Atlântida, RS (29 e 30/01/2027, Uhuu, venda aberta); Jack Johnson em Jurerê, Florianópolis (18/02/2027, Livepass, venda aberta); e Placebo em Curitiba (26/02/2027) e Porto Alegre (28/02/2027), pela Bilheteria Digital, venda aberta",
+    "legenda": "📍 Rush, Jack Johnson e Placebo: o Sul começa 2027 com show grande. Os confirmados\n\n🥁 Sex 22/01 · Rush, Fifty Something · Arena da Baixada, Curitiba · Eventim · de R$ 222,50 (meia) a R$ 1.145 (inteira)\n🏖️ Sex 29 e sáb 30/01 · Planeta Atlântida · Saba, Atlântida (RS) · Anitta, Luan Santana, Jão, Marina Sena e mais · a partir de R$ 270 · Uhuu\n🌊 Qui 18/02 · Jack Johnson · Stage Music Park, Jurerê, Florianópolis · show único no Sul · pista R$ 290,60 · Livepass\n🎸 Sex 26/02 · Placebo, RE:CREATED · Live Curitiba · e dom 28/02 no Araújo Vianna, Porto Alegre · Bilheteria Digital\n\n⚠️ Compre só na vendedora oficial\n\n📌 Salve para não esquecer\n📤 Mande para quem mora no Sul\n\nQual desses você não perde? 👇\nSiga @showsconfirmados para saber de todo show confirmado.\n\nFontes: Bem Paraná, Game Over Drive, BP Money, NSC Total e Rolling Stone Brasil.\n\n#shows #curitiba #portoalegre #florianopolis #rush #planetaatlantida #showsconfirmados"
+   }
+  ]
+ }
+}
