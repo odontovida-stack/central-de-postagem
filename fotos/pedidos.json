@@ -815,5 +815,17 @@
   {
     "nome": "surfe-onda",
     "busca": "surfing wave ocean Pipeline Hawaii"
+  },
+  {
+    "nome": "yt-taf032-tape-recorder",
+    "busca": "vintage tape recorder",
+    "formato": "paisagem",
+    "opcao": 1
+  },
+  {
+    "nome": "yt-taf032-white-house-library",
+    "busca": "White House Library room",
+    "formato": "paisagem",
+    "opcao": 1
   }
 ]
