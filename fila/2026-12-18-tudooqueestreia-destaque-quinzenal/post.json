@@ -7,7 +7,7 @@
     "tiktok"
   ],
   "quando": "2026-12-18T15:30:00-03:00",
-  "status": "aprovado",
+  "status": "erro",
   "midias": [
     "01.jpg"
   ],
@@ -17,5 +17,6 @@
   "legenda": "🗓️ Em 7 dias, Harry Potter vira série. A sua quinzena de fim de ano já está montada:\n\n🤠 Qua 23/12 · As Novas Desventuras de Cliff Booth · Netflix · Brad Pitt de volta ao papel de Era Uma Vez em... Hollywood\n🗼 Qui 24/12 · Emily em Paris, a última temporada · Netflix\n⚡ Sex 25/12, 5h · Harry Potter e a Pedra Filosofal, a série · HBO Max e canal HBO · 2 episódios na estreia\n🐦 Qui 31/12 · Angry Birds 3: O Filme · cinema · dublagem de Marcelo Adnet e Fábio Porchat\n\n📌 Salve para lembrar\n📤 Mande para quem vai maratonar com você no Natal\n\nQual você vê primeiro: A, B, C ou D? 👇\nSiga @tudooqueestreia para saber tudo o que estreia.\n\nFontes: Omelete, Rolling Stone Brasil, Ingresso.com e AdoroCinema.\n\n#estreias #harrypotter #emilyemparis #bradpitt #angrybirds #hbomax #netflix\n\n📷 Foto: Cindy Funk · CC BY 2.0, Wikimedia Commons",
   "fotos": [
     "cinema-drive-in"
-  ]
+  ],
+  "erro": "passou mais de 6 horas do horário marcado; remarque o 'quando' e aprove de novo"
 }

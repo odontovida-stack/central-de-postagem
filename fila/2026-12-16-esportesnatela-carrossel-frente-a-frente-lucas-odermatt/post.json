@@ -6,7 +6,7 @@
     "facebook"
   ],
   "quando": "2026-12-16T19:30:00-03:00",
-  "status": "aprovado",
+  "status": "erro",
   "midias": [
     "01.jpg",
     "02.jpg",
@@ -17,5 +17,6 @@
     "Pergunta: quem leva o globo de cristal da Copa do Mundo de esqui? A, Lucas, o primeiro título do Brasil; B, Odermatt, o sexto seguido; C, outro esquiador; D, ainda é cedo para dizer",
     "Siga @esportesnatela e ative as notificações para não perder os próximos posts"
   ],
-  "legenda": "⛷️ 168 pontos: um brasileiro lidera a Copa do Mundo de esqui à frente do pentacampeão Marco Odermatt.\n\n🟡 Lucas Pinheiro Braathen (26 anos)\n1º na geral: 580 pontos\n5 vitórias e 6 pódios em 2026/27\nVenceu em Sölden, Levi, Copper Mountain e duas vezes em Val d'Isère (gigante e slalom); foi 2º em Beaver Creek\nLidera o gigante (380) e o slalom (200)\n\n🔴 Marco Odermatt (29 anos)\n2º na geral: 412 pontos\n2 vitórias e 4 pódios em 2026/27\nVenceu a descida e o gigante em Beaver Creek, foi 2º no super-G e 3º em Sölden\nCampeão da geral nas últimas 5 temporadas; com 56 vitórias, é o suíço que mais venceu na Copa do Mundo\n\n⚖️ O segredo do Lucas: só corre gigante e slalom. Odermatt soma também na descida e no super-G (180 pontos), onde o brasileiro não compete.\n\n📌 Salve para acompanhar a briga até março\n📤 Mande para quem não sabia que o Brasil manda no esqui\n\nQuem leva o globo de cristal? Responda A, B, C ou D 👇\n\nNúmeros até 15/12/2026, depois do slalom de Val d'Isère (9 das 42 provas). Fontes: FIS, Reuters, AP, Terra, Ski Racing e Wikipedia.\n\nToda semana tem um novo Frente a Frente. Siga @esportesnatela.\n\n#esqui #lucaspinheirobraathen #odermatt #copadomundo #esportesdeinverno #frenteafrente"
+  "legenda": "⛷️ 168 pontos: um brasileiro lidera a Copa do Mundo de esqui à frente do pentacampeão Marco Odermatt.\n\n🟡 Lucas Pinheiro Braathen (26 anos)\n1º na geral: 580 pontos\n5 vitórias e 6 pódios em 2026/27\nVenceu em Sölden, Levi, Copper Mountain e duas vezes em Val d'Isère (gigante e slalom); foi 2º em Beaver Creek\nLidera o gigante (380) e o slalom (200)\n\n🔴 Marco Odermatt (29 anos)\n2º na geral: 412 pontos\n2 vitórias e 4 pódios em 2026/27\nVenceu a descida e o gigante em Beaver Creek, foi 2º no super-G e 3º em Sölden\nCampeão da geral nas últimas 5 temporadas; com 56 vitórias, é o suíço que mais venceu na Copa do Mundo\n\n⚖️ O segredo do Lucas: só corre gigante e slalom. Odermatt soma também na descida e no super-G (180 pontos), onde o brasileiro não compete.\n\n📌 Salve para acompanhar a briga até março\n📤 Mande para quem não sabia que o Brasil manda no esqui\n\nQuem leva o globo de cristal? Responda A, B, C ou D 👇\n\nNúmeros até 15/12/2026, depois do slalom de Val d'Isère (9 das 42 provas). Fontes: FIS, Reuters, AP, Terra, Ski Racing e Wikipedia.\n\nToda semana tem um novo Frente a Frente. Siga @esportesnatela.\n\n#esqui #lucaspinheirobraathen #odermatt #copadomundo #esportesdeinverno #frenteafrente",
+  "erro": "passou mais de 6 horas do horário marcado; remarque o 'quando' e aprove de novo"
 }

@@ -7,7 +7,7 @@
     "tiktok"
   ],
   "quando": "2026-12-18T09:00:00-03:00",
-  "status": "aprovado",
+  "status": "erro",
   "midias": [
     "01.jpg",
     "02.jpg",
@@ -31,5 +31,6 @@
   "legenda": "🎬 47 estreias esta semana (18 a 24/12): 26 filmes e 16 séries, mais 5 especiais de Natal\n\n🤠 Qua 23/12 · As Novas Desventuras de Cliff Booth · Netflix · Brad Pitt de volta, direção de David Fincher e roteiro de Tarantino\n🗼 Qui 24/12 · Emily em Paris, a 6ª e última temporada · Netflix\n🚀 Dom 20/12 · Xuxa: O Último Voo da Nave · ao vivo do Maracanã no Multishow (19h) e no Globoplay\n🔫 Sex 18/12 · Ray Gunn · Netflix · animação do diretor de Os Incríveis\n🧟 Sex 18/12 · Resident Evil, de Zach Cregger · HBO Max\n🎄 Qua 23/12 · Roberto Carlos: Saber Viver · Globo, depois da novela\n➡️ A lista completa, por plataforma, está nos slides\n\n📌 Salve para montar a sua semana\n📤 Mande para quem maratona com você\n\nCliff Booth ou Emily em Paris: qual você vê primeiro? 👇\nSiga @tudooqueestreia para saber tudo o que estreia.\n\nFontes: Oficina da Net, Omelete, Ovicio, Critical Hits, AdoroCinema, Correio da Manhã e DCI.\n\n#estreias #netflix #emilyemparis #bradpitt #xuxa #hbomax #globoplay\n\n📷 Foto: autor desconhecido · CC0, Wikimedia Commons",
   "fotos": [
     "cinema-poltronas"
-  ]
+  ],
+  "erro": "passou mais de 6 horas do horário marcado; remarque o 'quando' e aprove de novo"
 }
