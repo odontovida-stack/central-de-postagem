@@ -1,0 +1,109 @@
+{
+  "dia": "19/12/2026",
+  "apurado_em": "2026-12-19",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-escondido",
+        "redes": ["tiktok"],
+        "quando": "2026-12-19T19:00:00-03:00",
+        "alt": "Escondido no streaming: 4 séries premiadas que quase ninguém viu. Samurai de Olhos Azuis, Mar de Tranquilidade e Marianne na Netflix, e Estação Onze na HBO Max",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "ESCONDIDO NO STREAMING",
+            "chamada": "QUASE NINGUÉM FALA DESTAS 4",
+            "titulo": "Ganhou Emmy e quase ninguém viu",
+            "caixas": [
+              ["Neste post", "4 séries, 3 países"],
+              ["Plataformas", "Netflix e HBO Max"]
+            ],
+            "nota": "Animação adulta, ficção pós-pandemia, base na Lua e terror francês. Sem spoiler.",
+            "fonte": "Conferido em 19/12 às 11h · Netflix, Omelete, AdoroCinema, Canaltech, Legião dos Heróis, Olhar Digital",
+            "cta": "Arraste →",
+            "alt": "Capa: escondido no streaming, ganhou Emmy e quase ninguém viu: 4 séries de 3 países, na Netflix e na HBO Max"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "1/4 · NETFLIX",
+            "chamada": "ANIMAÇÃO ADULTA · 8 EPISÓDIOS",
+            "titulo": "Samurai de Olhos Azuis",
+            "texto": "No Japão do período Edo, Mizu, uma guerreira rejeitada desde criança, jura vingança e passa a ser conhecida como Samurai.",
+            "topicos": [
+              "Emmy de Melhor Programa de Animação",
+              "Não é desenho para crianças",
+              "Já renovada até a 3ª e última temporada"
+            ],
+            "fonte": "Conferido em 19/12 às 11h · Netflix, Omelete, AdoroCinema",
+            "cta": "Arraste →",
+            "alt": "1 de 4: Samurai de Olhos Azuis, animação adulta na Netflix, 8 episódios na 1ª temporada. No Japão do período Edo, Mizu, uma guerreira rejeitada desde criança, jura vingança. Ganhou o Emmy de Melhor Programa de Animação e já foi renovada até a 3ª e última temporada"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "2/4 · HBO MAX",
+            "chamada": "FICÇÃO CIENTÍFICA · MINISSÉRIE",
+            "titulo": "Estação Onze",
+            "texto": "Depois de uma pandemia que muda o mundo, uma trupe de atores viaja pelas cidades levando Shakespeare a quem sobrou.",
+            "topicos": [
+              "Estreou com 100% no Rotten Tomatoes",
+              "Baseada no livro de Emily St. John Mandel",
+              "Série completa, com começo, meio e fim"
+            ],
+            "fonte": "Conferido em 19/12 às 11h · Canaltech, Legião dos Heróis",
+            "cta": "Arraste →",
+            "alt": "2 de 4: Estação Onze, minissérie de ficção científica na HBO Max. Depois de uma pandemia que muda o mundo, uma trupe de atores viaja levando Shakespeare a quem sobrou. Estreou com 100% de aprovação no Rotten Tomatoes e é baseada no livro de Emily St. John Mandel"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "3/4 · NETFLIX",
+            "chamada": "FICÇÃO CIENTÍFICA COREANA",
+            "titulo": "Mar de Tranquilidade",
+            "texto": "Num futuro em que falta água na Terra, uma equipe parte para uma base abandonada na Lua atrás de uma amostra misteriosa.",
+            "topicos": [
+              "Com Gong Yoo e Bae Doona",
+              "Clima de suspense, sem pressa",
+              "1 temporada: dá para ver num fim de semana"
+            ],
+            "fonte": "Conferido em 19/12 às 11h · Olhar Digital, Netflix",
+            "cta": "Arraste →",
+            "alt": "3 de 4: Mar de Tranquilidade, ficção científica coreana na Netflix. Num futuro em que falta água na Terra, uma equipe vai a uma base abandonada na Lua. Com Gong Yoo e Bae Doona, 1 temporada"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "4/4 · NETFLIX",
+            "chamada": "TERROR FRANCÊS",
+            "titulo": "Marianne",
+            "texto": "Uma escritora de livros de terror descobre que a bruxa que ela inventou começou a persegui-la na vida real.",
+            "topicos": [
+              "Elogiada por Stephen King",
+              "Para quem gosta de levar susto",
+              "1 temporada só: maratona de uma noite"
+            ],
+            "fonte": "Conferido em 19/12 às 11h · Olhar Digital, Netflix",
+            "cta": "Responda no próximo →",
+            "alt": "4 de 4: Marianne, série de terror francesa na Netflix. Uma escritora de terror descobre que a bruxa que inventou começou a persegui-la na vida real. Elogiada por Stephen King, 1 temporada"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "ESCONDIDO NO STREAMING",
+            "chamada": "RESPONDA",
+            "titulo": "Qual você já conhecia?",
+            "opcoes": [
+              "Samurai de Olhos Azuis",
+              "Estação Onze",
+              "Mar de Tranquilidade",
+              "Marianne"
+            ],
+            "fonte": "Conferido em 19/12 às 11h",
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual você já conhecia? A) Samurai de Olhos Azuis, B) Estação Onze, C) Mar de Tranquilidade, D) Marianne"
+          }
+        ],
+        "legenda": "🤫 Ganhou Emmy, estreou com 100% no Rotten Tomatoes e quase ninguém viu 👇\n\n⚔️ Samurai de Olhos Azuis · Netflix · animação adulta com Emmy\n🎭 Estação Onze · HBO Max · Shakespeare depois do fim do mundo\n🌕 Mar de Tranquilidade · Netflix · Gong Yoo numa base na Lua\n🧙 Marianne · Netflix · terror francês elogiado por Stephen King\n🤐 Tudo sem spoiler\n\nQual você já conhecia? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#series #oquever #netflix #hbomax #streaming"
+      }
+    ]
+  }
+}
