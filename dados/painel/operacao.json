@@ -1,54 +1,54 @@
 {
- "atualizado": "2026-12-18T12:53-03:00",
+ "atualizado": "2026-12-19T06:43-03:00",
  "posts": [
   {
    "canal": "Brasil 23:59",
    "publicados": 46,
    "na_fila": 0,
    "falhas": 1,
-   "ultimos_7_dias": 7
+   "ultimos_7_dias": 6
   },
   {
    "canal": "Brazil on a Budget",
-   "publicados": 56,
-   "na_fila": 2,
+   "publicados": 57,
+   "na_fila": 16,
    "falhas": 8,
    "ultimos_7_dias": 6
   },
   {
    "canal": "@jogosnatela",
-   "publicados": 166,
-   "na_fila": 2,
+   "publicados": 168,
+   "na_fila": 3,
    "falhas": 3,
-   "ultimos_7_dias": 20
+   "ultimos_7_dias": 19
   },
   {
    "canal": "@tudooqueestreia",
-   "publicados": 104,
+   "publicados": 106,
    "na_fila": 2,
    "falhas": 1,
    "ultimos_7_dias": 16
   },
   {
    "canal": "@esportesnatela",
-   "publicados": 171,
-   "na_fila": 1,
+   "publicados": 172,
+   "na_fila": 2,
    "falhas": 6,
-   "ultimos_7_dias": 24
+   "ultimos_7_dias": 20
   },
   {
    "canal": "@lancamentosdegames",
-   "publicados": 65,
-   "na_fila": 1,
+   "publicados": 66,
+   "na_fila": 0,
    "falhas": 1,
-   "ultimos_7_dias": 6
+   "ultimos_7_dias": 7
   },
   {
    "canal": "@showsconfirmados",
-   "publicados": 125,
-   "na_fila": 1,
+   "publicados": 126,
+   "na_fila": 3,
    "falhas": 3,
-   "ultimos_7_dias": 24
+   "ultimos_7_dias": 23
   }
  ],
  "respostas_automaticas": 1,
