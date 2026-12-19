@@ -1,0 +1,181 @@
+{
+ "dia": "19/12/2026",
+ "apurado_em": "2026-12-19",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-19T08:00:00-03:00",
+    "pilula": "SÁB 19/12",
+    "chamada": "HOJE TEM",
+    "titulo": "Sábado de decisão",
+    "itens": [
+     {
+      "data": "19/12",
+      "sub": "SÁB · 14h30",
+      "titulo": "Medina pode ser tetra",
+      "detalhe": "Surfe · Pipe Masters, quartas x Ewing · ge tv · sportv3",
+      "gratis": true
+     },
+     {
+      "data": "19/12",
+      "sub": "SÁB · 09h00",
+      "titulo": "Finais do World Masters",
+      "detalhe": "Judô · Rafaela Silva e Cargnin · CazéTV · sportv",
+      "gratis": true
+     },
+     {
+      "data": "19/12",
+      "sub": "SÁB · 19h00",
+      "titulo": "Eagles x Seahawks",
+      "detalhe": "NFL · temporada regular · sportv"
+     },
+     {
+      "data": "19/12",
+      "sub": "SÁB · 23h00",
+      "titulo": "Nuggets x Lakers",
+      "detalhe": "NBA · ESPN 2"
+     }
+    ],
+    "fonte": "Conferido em 19/12 à 1h · CNN Brasil, Waves, Corte dos Esportes, Antenados na TV",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Hoje tem, sábado 19/12, horário de Brasília: às 14h30, chamada das quartas do Pipe Masters, em que Gabriel Medina enfrenta Ethan Ewing e pode ser tetracampeão mundial, na ge tv, grátis, e no sportv3; às 9h, finais do World Masters de judô, com Rafaela Silva e Daniel Cargnin, na CazéTV, grátis, e no sportv; às 19h, Eagles x Seahawks pela NFL, no sportv; às 23h, Nuggets x Lakers pela NBA, na ESPN 2",
+    "legenda": "🏄 Hoje Gabriel Medina pode ser tetracampeão mundial: a WSL marcou o dia das finais do Pipe Masters\n\n🏄 14h30 · Chamada das quartas em Pipeline: Medina abre o dia contra Ethan Ewing. Se vencer, é tetra · ge tv 🆓, sportv3 e Globoplay (se o mar deixar)\n🥋 09h00 · Finais do World Masters de judô, com Rafaela Silva e Daniel Cargnin · CazéTV 🆓 e sportv\n🏈 19h00 · Eagles x Seahawks na NFL · sportv\n🏀 23h00 · Nuggets x Lakers na NBA · ESPN 2\n\n🆓 = transmissão grátis\n📌 Salve para não perder o horário\n📤 Mande para quem vai ver com você\n\nVai torcer pelo tetra? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: CNN Brasil, Waves, Corte dos Esportes e Antenados na TV.\n\n#medina #surfe #pipemasters #judo #nfl #nba #esportesnatela"
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "destaque",
+    "sufixo": "jogo-do-dia",
+    "quando": "2026-12-19T12:45:00-03:00",
+    "redes": [
+     "tiktok"
+    ],
+    "foto": "futebol-gramado",
+    "pilula": "SÁB 19/12",
+    "chamada": "JOGO DO DIA",
+    "grande": "16h45",
+    "titulo": "Roma x Juventus",
+    "caixas": [
+     [
+      "📺 Onde assistir",
+      "ESPN · Disney+"
+     ],
+     [
+      "🏆 Competição",
+      "Campeonato Italiano · 16ª rodada, em Roma"
+     ]
+    ],
+    "nota": "A Roma tem 33 pontos, a Juve 24 · Gasperini, suspenso, fica fora do banco",
+    "fonte": "Conferido em 19/12 à 1h · Il Faro Online, O Povo, Antenados na TV",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Jogo do dia, sábado 19/12: Roma x Juventus, pelo Campeonato Italiano, às 16h45 de Brasília, com transmissão da ESPN e do Disney+. A Roma tem 33 pontos e a Juventus 24; o técnico da Roma, Gasperini, suspenso, não fica no banco",
+    "legenda": "⚽ Clássico na Itália hoje: Roma x Juventus, às 16h45\n\n📅 Sáb 19/12 · 16h45 (Brasília) · Campeonato Italiano\n📺 ESPN e Disney+\n📊 A Roma chega com 33 pontos, a Juventus com 24\n🟥 Gasperini, técnico da Roma, está suspenso e não fica no banco\n\n📌 Salve para não perder o horário\n📤 Mande para quem vai ver com você\n\nQuem leva o clássico? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: Il Faro Online, O Povo e Antenados na TV.\n\n#roma #juventus #seriea #futebol #ondeassistir #jogosnatela"
+   }
+  ],
+  "tudooqueestreia": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-19T12:00:00-03:00",
+    "pilula": "SÁB 19/12",
+    "chamada": "ESTREIA HOJE",
+    "titulo": "Para ver hoje",
+    "itens": [
+     {
+      "data": "19/12",
+      "sub": "SÁB · 20h45",
+      "titulo": "Luan Santana ao vivo",
+      "detalhe": "SBT · show Registro Histórico, no Pacaembu"
+     },
+     {
+      "data": "19/12",
+      "sub": "SÁB · HOJE",
+      "titulo": "Um Natal Quase Perfeito",
+      "detalhe": "Netflix · filme"
+     },
+     {
+      "data": "19/12",
+      "sub": "SÁB · HOJE",
+      "titulo": "Operação Natal",
+      "detalhe": "Prime Video · filme"
+     },
+     {
+      "data": "19/12",
+      "sub": "SÁB · HOJE",
+      "titulo": "Legado de Mentiras",
+      "detalhe": "HBO Max · filme"
+     }
+    ],
+    "fonte": "Conferido em 19/12 à 1h · Terra, Critical Hits, Oficina da Net",
+    "cta": "Mande para quem vê com você",
+    "alt": "Estreia hoje, sábado 19/12: às 20h45, o SBT transmite ao vivo o show Registro Histórico, de Luan Santana, no Pacaembu; o filme Um Natal Quase Perfeito, na Netflix; o filme Operação Natal, no Prime Video; e o filme Legado de Mentiras, na HBO Max",
+    "legenda": "🎬 Sábado de estreias: Luan Santana ao vivo no SBT e filme de Natal na Netflix e no Prime Video\n\n🎤 Luan Santana, Registro Histórico · SBT, ao vivo do Pacaembu, a partir das 20h45\n🎄 Um Natal Quase Perfeito · Netflix · filme\n🎅 Operação Natal · Prime Video · filme\n🕵️ Legado de Mentiras · HBO Max · filme\n(Horário de liberação nos streamings não divulgado)\n\n📌 Salve para o fim de semana\n📤 Mande para quem vê com você\n\nQual você vê primeiro? 👇\nSiga @tudooqueestreia para saber tudo o que estreia, toda semana.\n\nFontes: Terra, Critical Hits e Oficina da Net.\n\n#luansantana #sbt #netflix #primevideo #hbomax #estreias #tudooqueestreia"
+   }
+  ],
+  "showsconfirmados": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-19T16:00:00-03:00",
+    "pilula": "SÁB 19/12",
+    "chamada": "HOJE TEM SHOW",
+    "titulo": "Sábado de show",
+    "itens": [
+     {
+      "data": "19/12",
+      "sub": "SÁB · 20h45",
+      "titulo": "Luan Santana",
+      "detalhe": "São Paulo · Pacaembu · gravação ao vivo no SBT"
+     },
+     {
+      "data": "19/12",
+      "sub": "SÁB · 21h",
+      "titulo": "Jota Quest toca Tim Maia",
+      "detalhe": "São Paulo · Suhai Music Hall · portões 19h"
+     },
+     {
+      "data": "19/12",
+      "sub": "SÁB · 20h",
+      "titulo": "Barão Vermelho",
+      "detalhe": "Rio · Circo Voador · abertura dos portões"
+     }
+    ],
+    "fonte": "Conferido em 19/12 à 1h · Terra, BaresSP, Sopa Cultural",
+    "cta": "Marque quem vai",
+    "alt": "Hoje tem show, sábado 19/12: Luan Santana grava o Registro Histórico no Pacaembu, em São Paulo, com transmissão ao vivo do SBT a partir das 20h45; Jota Quest toca Tim Maia no Suhai Music Hall, em São Paulo, às 21h, com portões às 19h; Barão Vermelho no Circo Voador, no Rio, com portões às 20h",
+    "legenda": "🎤 Sábado de show: Luan Santana grava no Pacaembu, Jota Quest toca Tim Maia e o Barão Vermelho sobe no Circo Voador\n\n🎤 Luan Santana · Registro Histórico · Pacaembu, SP · portões às 16h · ao vivo no SBT a partir das 20h45\n🕺 Jota Quest, Segue o Baile (Tim Maia) · Suhai Music Hall, SP · portões 19h, show 21h\n🎸 Barão Vermelho, Do Tamanho da Vida · Circo Voador, Rio · portões 20h\n\n⚠️ Ingresso só no site oficial: cuidado com golpe\n📌 Salve para não perder a hora\n📤 Mande para quem vai com você\n\nVocê vai a algum? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Terra, BaresSP e Sopa Cultural.\n\n#luansantana #jotaquest #baraovermelho #shows #showsconfirmados"
+   },
+   {
+    "tipo": "destaque",
+    "sufixo": "venda-amanha",
+    "quando": "2026-12-19T19:00:00-03:00",
+    "foto": "grupo:shows",
+    "pilula": "DOM 20/12",
+    "chamada": "VENDA ABRE AMANHÃ",
+    "grande": "12h",
+    "titulo": "C6 Fest 2027",
+    "caixas": [
+     [
+      "🎟️ Pré-venda",
+      "até hoje, 23h59 · clientes C6, 20% off"
+     ],
+     [
+      "🎟️ Venda geral",
+      "domingo 20/12 às 12h"
+     ],
+     [
+      "📍 Cidades",
+      "São Paulo · Parque Ibirapuera · 20 a 23/05"
+     ]
+    ],
+    "nota": "Só compre no site oficial: Eventim",
+    "fonte": "Conferido em 19/12 à 1h · Terra",
+    "cta": "Salve e ative o alarme",
+    "alt": "Venda abre amanhã: a venda geral do C6 Fest 2027 abre domingo, 20/12, às 12h, na Eventim. A pré-venda para clientes C6, com 20% de desconto, vai até hoje às 23h59. O festival é de 20 a 23 de maio de 2027, no Parque Ibirapuera, em São Paulo",
+    "legenda": "⏰ Amanhã às 12h: abre a venda geral do C6 Fest 2027\n\n🎟️ Pré-venda: até hoje (sáb 19/12), 23h59 · clientes C6, com 20% de desconto\n🎟️ Venda geral: domingo 20/12 às 12h · Eventim\n📍 Cidades: São Paulo · Parque Ibirapuera · 20 a 23/05/2027\n🎶 Alabama Shakes, Beth Gibbons, James Blake, Justice (DJ set), Big Thief, Caroline Polachek, Emicida com Marcos Valle e mais\n💳 Fim de semana a partir de R$ 320 (meia R$ 160)\n\n🔔 Salve este post e deixe a conta da tiqueteira pronta (login e cartão cadastrados)\n⚠️ Cuidado com golpe: só o link oficial\n\nVai? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFonte: Terra.\n\n#c6fest #festival #ingressos #jamesblake #alabamashakes #showsconfirmados"
+   }
+  ]
+ }
+}
