@@ -1,0 +1,105 @@
+{
+ "dia": "16/12/2026",
+ "apurado_em": "2026-12-15",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "frente-a-frente-lucas-odermatt",
+    "quando": "2026-12-16T19:30:00-03:00",
+    "cards": [
+     {
+      "tipo": "frente",
+      "pilula": "FRENTE A FRENTE",
+      "chamada": "COPA DO MUNDO DE ESQUI · GERAL",
+      "titulo": "Lucas x Odermatt",
+      "lados": [
+       {
+        "nome": "Lucas",
+        "periodo": "1º na geral · 26 anos",
+        "cor": "#FFD23F",
+        "grande": "580",
+        "grande_rotulo": "pontos",
+        "chips_rotulo": "PÓDIOS 2026/27",
+        "chips": [
+         "1º Sölden",
+         "1º Levi",
+         "1º Copper",
+         "2º Beaver",
+         "1º Val d'Isère",
+         "1º Val d'Isère"
+        ]
+       },
+       {
+        "nome": "Odermatt",
+        "periodo": "2º na geral · 29 anos",
+        "cor": "#FF5A5F",
+        "grande": "412",
+        "grande_rotulo": "pontos",
+        "chips_rotulo": "PÓDIOS 2026/27",
+        "chips": [
+         "3º Sölden",
+         "1º Beaver",
+         "2º Beaver",
+         "1º Beaver"
+        ]
+       }
+      ],
+      "linhas": [
+       [
+        "Vitórias em 2026/27",
+        "5",
+        "2",
+        "a"
+       ],
+       [
+        "Slalom gigante",
+        "380",
+        "232",
+        "a"
+       ],
+       [
+        "Slalom",
+        "200",
+        "0",
+        "a"
+       ],
+       [
+        "Descida + super-G",
+        "0",
+        "180",
+        "b"
+       ],
+       [
+        "Títulos da geral",
+        "0",
+        "5",
+        "b"
+       ]
+      ],
+      "fonte": "Até 15/12/2026 (9 de 42 provas) · FIS, Reuters, AP, Terra, Ski Racing",
+      "cta": "Arraste →",
+      "alt": "Frente a frente na Copa do Mundo de esqui alpino: Lucas Pinheiro Braathen, 26 anos, lidera a classificação geral com 580 pontos; Marco Odermatt, 29 anos, é o 2º, com 412. Na temporada, Lucas tem 5 vitórias e 6 pódios (1º em Sölden, Levi, Copper Mountain e duas vezes em Val d'Isère, 2º em Beaver Creek); Odermatt tem 2 vitórias e 4 pódios (3º em Sölden e 1º, 2º e 1º em Beaver Creek). Pontos por prova: slalom gigante 380 a 232; slalom 200 a 0; descida e super-G 0 a 180. Títulos da geral: Lucas 0, Odermatt 5."
+     },
+     {
+      "tipo": "pergunta",
+      "pilula": "SUA VEZ",
+      "chamada": "FRENTE A FRENTE",
+      "titulo": "Quem leva o globo de cristal?",
+      "contexto": "Lucas abriu 168 pontos de vantagem, mas ainda faltam 33 das 42 provas da temporada.",
+      "opcoes": [
+       "Lucas, o 1º título do Brasil",
+       "Odermatt, o 6º seguido",
+       "Outro esquiador",
+       "Ainda é cedo para dizer"
+      ],
+      "fonte": "Até 15/12/2026",
+      "cta": "Responda A, B, C ou D",
+      "alt": "Pergunta: quem leva o globo de cristal da Copa do Mundo de esqui? A, Lucas, o primeiro título do Brasil; B, Odermatt, o sexto seguido; C, outro esquiador; D, ainda é cedo para dizer"
+     }
+    ],
+    "legenda": "⛷️ 168 pontos: um brasileiro lidera a Copa do Mundo de esqui à frente do pentacampeão Marco Odermatt.\n\n🟡 Lucas Pinheiro Braathen (26 anos)\n1º na geral: 580 pontos\n5 vitórias e 6 pódios em 2026/27\nVenceu em Sölden, Levi, Copper Mountain e duas vezes em Val d'Isère (gigante e slalom); foi 2º em Beaver Creek\nLidera o gigante (380) e o slalom (200)\n\n🔴 Marco Odermatt (29 anos)\n2º na geral: 412 pontos\n2 vitórias e 4 pódios em 2026/27\nVenceu a descida e o gigante em Beaver Creek, foi 2º no super-G e 3º em Sölden\nCampeão da geral nas últimas 5 temporadas; com 56 vitórias, é o suíço que mais venceu na Copa do Mundo\n\n⚖️ O segredo do Lucas: só corre gigante e slalom. Odermatt soma também na descida e no super-G (180 pontos), onde o brasileiro não compete.\n\n📌 Salve para acompanhar a briga até março\n📤 Mande para quem não sabia que o Brasil manda no esqui\n\nQuem leva o globo de cristal? Responda A, B, C ou D 👇\n\nNúmeros até 15/12/2026, depois do slalom de Val d'Isère (9 das 42 provas). Fontes: FIS, Reuters, AP, Terra, Ski Racing e Wikipedia.\n\nToda semana tem um novo Frente a Frente. Siga @esportesnatela.\n\n#esqui #lucaspinheirobraathen #odermatt #copadomundo #esportesdeinverno #frenteafrente"
+   }
+  ]
+ }
+}
