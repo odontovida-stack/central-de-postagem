@@ -1,0 +1,113 @@
+[
+ {
+  "tipo": "capa",
+  "titulo": "September 14.",
+  "sub": "In 1969, that birthday put you first in line",
+  "px": 150,
+  "stamp": "FILE #035",
+  "stamp_top": 150,
+  "file": "035"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "SELECTIVE SERVICE · DEC. 18, 2026",
+  "valor": "Automatic",
+  "px": 200,
+  "texto": "Men 18 to 25 now registered from existing federal records",
+  "fonte": "Fox 9; Milspouses, Dec. 2026",
+  "file": "035"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "What changed",
+  "itens": [
+   [
+    "BEFORE",
+    "Sign up",
+    "Men had to register themselves"
+   ],
+   [
+    "NOW",
+    "Done for you",
+    "Under the FY2026 defense law, Sec. 535"
+   ]
+  ],
+  "px": 96,
+  "fonte": "Fox 9; USMilitary.com, Dec. 2026",
+  "file": "035"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "UNREGISTERED AT END OF 2025",
+  "valor": "~4M",
+  "px": 250,
+  "texto": "Eligible men who had never signed up",
+  "fonte": "Fox 9, citing Military.com; Milspouses",
+  "file": "035"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "IS THIS A DRAFT?",
+  "valor": "No",
+  "px": 280,
+  "texto": "Calling anyone up would take a new act of Congress",
+  "fonte": "Selective Service System; USMilitary.com",
+  "file": "035"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "THE LAST LOTTERY ERA",
+  "titulo": "December 1, 1969.",
+  "file": "035"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "SELECTIVE SERVICE HQ · WASHINGTON",
+  "valor": "366",
+  "px": 280,
+  "texto": "Blue capsules, one for every birthday of the year",
+  "fonte": "Selective Service System",
+  "file": "035"
+ },
+ {
+  "tipo": "lista",
+  "titulo": "Who was in the drum",
+  "itens": [
+   "Men born 1944 to 1950",
+   "Order of call for 1970",
+   "Low number, called first"
+  ],
+  "fonte": "Selective Service System",
+  "file": "035"
+ },
+ {
+  "tipo": "linha",
+  "titulo": "Then the system went quiet",
+  "marcos": [
+   [
+    "DEC. 1972",
+    "Last draft call"
+   ],
+   [
+    "1975",
+    "Registration stops"
+   ],
+   [
+    "1980",
+    "Registration returns"
+   ],
+   [
+    "2026",
+    "Automatic"
+   ]
+  ],
+  "fonte": "Selective Service System; Wikipedia",
+  "file": "035"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "THE FIRST CAPSULE DRAWN",
+  "titulo": "So which birthday was it?",
+  "file": "035"
+ }
+]
