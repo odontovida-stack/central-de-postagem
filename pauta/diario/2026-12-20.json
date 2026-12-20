@@ -1,0 +1,217 @@
+{
+ "dia": "20/12/2026",
+ "apurado_em": "2026-12-20",
+ "contas": {
+  "jogosnatela": [
+   {
+    "tipo": "destaque",
+    "sufixo": "jogo-do-dia",
+    "quando": "2026-12-20T09:30:00-03:00",
+    "redes": [
+     "tiktok"
+    ],
+    "foto": "futebol-gramado",
+    "pilula": "DOM 20/12",
+    "chamada": "JOGO DO DIA",
+    "grande": "13h30",
+    "titulo": "Arsenal x Manchester United",
+    "caixas": [
+     [
+      "📺 Onde assistir",
+      "ESPN · Disney+"
+     ],
+     [
+      "🏆 Competição",
+      "Campeonato Inglês, em Londres"
+     ]
+    ],
+    "nota": "O líder Arsenal (34 pontos) recebe o United, penúltimo · City e Liverpool estão logo atrás",
+    "fonte": "Conferido em 20/12 à 1h · Portal da TV, Brasileirão.com.br, ESPN",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Jogo do dia, domingo 20/12: Arsenal x Manchester United, pelo Campeonato Inglês, às 13h30 de Brasília, com transmissão da ESPN e do Disney+. O líder Arsenal, com 34 pontos, recebe o United, penúltimo colocado; Manchester City e Liverpool venceram no sábado e estão logo atrás",
+    "legenda": "⚽ O líder contra o penúltimo: Arsenal x Manchester United, hoje às 13h30\n\n📅 Dom 20/12 · 13h30 (Brasília) · Campeonato Inglês\n📺 ESPN e Disney+\n📊 O Arsenal lidera com 34 pontos; o United é o penúltimo\n🔥 City (31) e Liverpool venceram ontem e apertaram a briga pela ponta\n\n📌 Salve para não perder o horário\n📤 Mande para quem vai ver com você\n\nQuem leva o clássico? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: Portal da TV, Brasileirão.com.br e ESPN.\n\n#arsenal #manchesterunited #premierleague #futebol #ondeassistir #jogosnatela"
+   }
+  ],
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-20T08:00:00-03:00",
+    "pilula": "DOM 20/12",
+    "chamada": "HOJE TEM",
+    "titulo": "Domingo de final",
+    "itens": [
+     {
+      "data": "20/12",
+      "sub": "DOM · 09h30",
+      "titulo": "Braathen no slalom gigante",
+      "detalhe": "Esqui alpino · Copa do Mundo, Alta Badia · canal a confirmar"
+     },
+     {
+      "data": "20/12",
+      "sub": "DOM · 14h00",
+      "titulo": "Final do Mundial de vôlei",
+      "detalhe": "Vôlei · Perugia x Zawiercie · ge tv · sportv2",
+      "gratis": true
+     },
+     {
+      "data": "20/12",
+      "sub": "DOM · 18h25",
+      "titulo": "Cowboys x Rams",
+      "detalhe": "NFL · semana 15 · ge tv · sportv2",
+      "gratis": true
+     },
+     {
+      "data": "20/12",
+      "sub": "DOM · 22h20",
+      "titulo": "Lions x Vikings",
+      "detalhe": "NFL · Sunday Night Football · sportv2"
+     }
+    ],
+    "fonte": "Conferido em 20/12 à 1h · Olimpíada Todo Dia, Terra, Antenados na TV",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Hoje tem, domingo 20/12, horário de Brasília: às 9h30, Lucas Pinheiro Braathen na segunda descida do slalom gigante da Copa do Mundo de esqui alpino, em Alta Badia, canal a confirmar; às 14h, final do Mundial de Clubes de vôlei masculino, Perugia x Zawiercie, na ge tv, grátis, e no sportv2; às 18h25, Cowboys x Rams pela NFL, na ge tv, grátis, e no sportv2; às 22h20, Lions x Vikings no Sunday Night Football, no sportv2",
+    "legenda": "🏐 Domingo de final: o Mundial de Clubes de vôlei decide o campeão às 14h, de graça na ge tv\n\n⛷️ 09h30 · Lucas Pinheiro Braathen, campeão olímpico, na 2ª descida do slalom gigante de Alta Badia · canal a confirmar\n🏐 14h00 · Final do Mundial de Clubes masculino: Perugia x Zawiercie · ge tv 🆓 e sportv2\n🏈 18h25 · Cowboys x Rams · ge tv 🆓 e sportv2\n🏈 22h20 · Lions x Vikings, duelo de 10-3 contra 10-3 · sportv2\n\n🆓 = transmissão grátis\n📌 Salve para não perder o horário\n📤 Mande para quem vai ver com você\n\nQual você não perde? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Olimpíada Todo Dia, Terra, Antenados na TV e Programming Insider.\n\n#volei #nfl #esqui #lucaspinheirobraathen #esportesnatela"
+   },
+   {
+    "tipo": "destaque",
+    "sufixo": "noticia",
+    "quando": "2026-12-20T13:00:00-03:00",
+    "foto": "surfe-onda",
+    "pilula": "CAMPEÃO",
+    "chamada": "SURFE · CIRCUITO MUNDIAL",
+    "grande": "4×",
+    "titulo": "Medina é tetracampeão mundial",
+    "caixas": [
+     [
+      "🏆 Títulos",
+      "2014, 2018, 2021 e 2026"
+     ],
+     [
+      "🌊 Como foi",
+      "Venceu Ethan Ewing nas quartas do Pipe Masters"
+     ]
+    ],
+    "nota": "Iguala Mark Richards; só Kelly Slater (11) tem mais",
+    "fonte": "Conferido em 20/12 à 1h · Reuters, WSL",
+    "cta": "Mande para quem torce pelo Medina",
+    "alt": "Campeão: Gabriel Medina é tetracampeão mundial de surfe. Ele garantiu o título no sábado, 19/12, ao vencer Ethan Ewing nas quartas de final do Pipe Masters, no Havaí. Os títulos são de 2014, 2018, 2021 e 2026. Ele iguala Mark Richards; só Kelly Slater, com 11, tem mais",
+    "legenda": "🏆 Gabriel Medina é tetracampeão mundial de surfe\n\n🌊 Garantiu o título no sábado, em Pipeline, no Havaí, ao vencer Ethan Ewing nas quartas do Pipe Masters\n🥇 Títulos: 2014, 2018, 2021 e 2026\n📊 Iguala Mark Richards; só Kelly Slater, com 11, tem mais\n🏄 A etapa ficou com o italiano Leonardo Fioravanti, que venceu Medina na semifinal\n\n📌 Salve este momento\n📤 Mande para quem torce pelo Medina\n\nQual título dele foi o mais marcante? 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: Reuters e WSL.\n\n#medina #gabrielmedina #surfe #wsl #pipemasters #esportesnatela"
+   }
+  ],
+  "tudooqueestreia": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-20T12:00:00-03:00",
+    "pilula": "DOM 20/12",
+    "chamada": "ESTREIA HOJE",
+    "titulo": "Para ver hoje",
+    "itens": [
+     {
+      "data": "20/12",
+      "sub": "DOM · 19h45",
+      "titulo": "Xuxa ao vivo do Maracanã",
+      "detalhe": "Multishow · Globoplay, aberto a todos · O Último Voo da Nave"
+     },
+     {
+      "data": "20/12",
+      "sub": "DOM · HOJE",
+      "titulo": "A Idade Dourada",
+      "detalhe": "HBO Max · último episódio da 4ª temporada"
+     }
+    ],
+    "fonte": "Conferido em 20/12 à 1h · O Tempo, Oficina da Net",
+    "cta": "Mande para quem vê com você",
+    "alt": "Estreia hoje, domingo 20/12: às 19h45, o Multishow e o Globoplay, aberto também para quem não assina, transmitem ao vivo do Maracanã o show O Último Voo da Nave, da Xuxa; e a HBO Max lança o último episódio da quarta temporada de A Idade Dourada",
+    "legenda": "🚀 Hoje tem Xuxa ao vivo do Maracanã, de graça no Globoplay\n\n🎤 Xuxa, O Último Voo da Nave · Multishow e Globoplay (aberto também para quem não assina), a partir das 19h45\n📺 A Globo mostra os melhores momentos no domingo, 27/12\n👒 A Idade Dourada · HBO Max · último episódio da 4ª temporada (horário de liberação não divulgado)\n\n📌 Salve para não perder a hora\n📤 Mande para quem cresceu vendo a Xuxa\n\nVai assistir? 👇\nSiga @tudooqueestreia para saber tudo o que estreia, toda semana.\n\nFontes: O Tempo e Oficina da Net.\n\n#xuxa #multishow #globoplay #hbomax #aidadedourada #estreias #tudooqueestreia"
+   }
+  ],
+  "showsconfirmados": [
+   {
+    "tipo": "destaque",
+    "sufixo": "pre-venda",
+    "quando": "2026-12-20T08:00:00-03:00",
+    "foto": "grupo:shows",
+    "pilula": "DOM 20/12",
+    "chamada": "PRÉ-VENDA HOJE",
+    "grande": "12h",
+    "titulo": "C6 Fest 2027",
+    "caixas": [
+     [
+      "🎟️ Pré-venda",
+      "encerrada · era para clientes C6"
+     ],
+     [
+      "🎟️ Venda geral",
+      "hoje, domingo 20/12, às 12h"
+     ],
+     [
+      "📍 Cidades",
+      "São Paulo · Parque Ibirapuera · 20 a 23/05"
+     ]
+    ],
+    "nota": "Só compre no site oficial: Eventim",
+    "fonte": "Conferido em 20/12 à 1h · Terra, Eventim",
+    "cta": "Salve e ative o alarme",
+    "alt": "Venda hoje: a venda geral do C6 Fest 2027 abre hoje, domingo 20/12, às 12h, na Eventim. A pré-venda para clientes C6 já terminou. O festival é de 20 a 23 de maio de 2027, no Parque Ibirapuera, em São Paulo",
+    "legenda": "⏰ Hoje às 12h: abre a venda geral do C6 Fest 2027\n\n🎟️ Pré-venda: encerrada (era para clientes C6)\n🎟️ Venda geral: hoje, domingo 20/12, às 12h · Eventim e bilheteria do Nubank Parque\n📍 Cidades: São Paulo · Parque Ibirapuera · 20 a 23/05/2027\n🎶 Alabama Shakes, Beth Gibbons, James Blake, Justice (DJ set), Big Thief, Caroline Polachek, Emicida e mais\n\n⚠️ Cuidado com golpe: só o link oficial\n📤 Mande para quem vai com você\n\nVai? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Terra e Eventim.\n\n#c6fest #festival #ingressos #jamesblake #alabamashakes #showsconfirmados"
+   },
+   {
+    "tipo": "destaque",
+    "sufixo": "hoje",
+    "quando": "2026-12-20T16:00:00-03:00",
+    "foto": "grupo:shows",
+    "pilula": "DOM 20/12",
+    "chamada": "HOJE TEM SHOW",
+    "grande": "19h",
+    "titulo": "Xuxa no Maracanã",
+    "caixas": [
+     [
+      "📍 Local",
+      "Estádio do Maracanã, Rio · portões às 15h"
+     ],
+     [
+      "🎟️ Ingressos",
+      "esgotados"
+     ],
+     [
+      "📺 Ao vivo",
+      "Multishow e Globoplay, a partir das 19h45"
+     ]
+    ],
+    "nota": "O Último Voo da Nave",
+    "fonte": "Conferido em 20/12 à 1h · Eventim, Riotur, O Tempo",
+    "cta": "Mande para quem vai",
+    "alt": "Hoje tem show: Xuxa no Maracanã, no Rio, às 19h, com o show O Último Voo da Nave. Portões às 15h; ingressos esgotados. Transmissão ao vivo no Multishow e no Globoplay a partir das 19h45",
+    "legenda": "🚀 Hoje a Xuxa faz O Último Voo da Nave no Maracanã\n\n📍 Estádio do Maracanã, Rio · show às 19h · portões às 15h (VIP às 14h30)\n🎟️ Ingressos esgotados\n📺 Quem não vai assiste ao vivo no Multishow e no Globoplay, a partir das 19h45\n\n⚠️ Ingresso só no site oficial: cuidado com golpe\n📌 Salve para não perder a hora\n📤 Mande para quem vai com você\n\nVocê vai ou vai ver de casa? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Eventim, Riotur e O Tempo.\n\n#xuxa #maracana #shows #rio #showsconfirmados"
+   },
+   {
+    "tipo": "agenda",
+    "sufixo": "venda-amanha",
+    "quando": "2026-12-20T19:00:00-03:00",
+    "pilula": "SEG 21/12",
+    "chamada": "VENDAS DE AMANHÃ",
+    "titulo": "Deixe a conta pronta",
+    "itens": [
+     {
+      "data": "21/12",
+      "sub": "SEG · 10h",
+      "titulo": "Alanis Morissette · show extra",
+      "detalhe": "Venda geral · 10h · Eventim · SP, 19/11/2027"
+     },
+     {
+      "data": "21/12",
+      "sub": "SEG · A DEFINIR",
+      "titulo": "Shakira em Salvador",
+      "detalhe": "Venda volta · hora a confirmar · Fever · 06/01"
+     }
+    ],
+    "fonte": "Conferido em 20/12 à 1h · Billboard Brasil, A Tarde",
+    "cta": "Salve e ative o alarme",
+    "alt": "Vendas de amanhã, segunda 21/12: às 10h, abre na Eventim a venda geral do show extra de Alanis Morissette, em 19 de novembro de 2027, no Nubank Parque, em São Paulo; e volta a venda do show de Shakira em Salvador, em 6 de janeiro, na Arena Fonte Nova, pela Fever, com horário a confirmar",
+    "legenda": "⏰ Amanhã às 10h: abre a venda geral do show extra de Alanis Morissette. E a venda da Shakira em Salvador volta\n\n🎤 Alanis Morissette · show extra\n🎟️ Pré-venda: encerrada (clientes Itaú)\n🎟️ Venda geral: segunda 21/12, às 10h · Eventim e bilheteria do Nubank Parque\n📍 Cidades: São Paulo · Nubank Parque · 19/11/2027 (o show de 18/11 esgotou)\n💳 De R$ 247,50 (meia) a R$ 995\n\n💃 Shakira em Salvador\n🎟️ Venda volta na segunda 21/12 · horário a confirmar · Fever e loja oficial no Shopping da Bahia\n📍 Arena Fonte Nova · 06/01/2027 · o Grupo On Line assumiu a produção\n\n🔔 Salve este post e deixe a conta da tiqueteira pronta (login e cartão cadastrados)\n⚠️ Cuidado com golpe: só o link oficial\n\nVai em qual? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Billboard Brasil, A Tarde e Alô Alô Bahia.\n\n#alanismorissette #shakira #ingressos #shows #showsconfirmados"
+   }
+  ]
+ }
+}
