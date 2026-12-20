@@ -1,0 +1,117 @@
+[
+ {
+  "tipo": "capa",
+  "titulo": "Overruled.",
+  "sub": "Congress beat a veto this week. Here's how rare that is.",
+  "px": 160,
+  "stamp": "FILE #034",
+  "stamp_top": 150,
+  "file": "034"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "Dec. 17, 2026: the override",
+  "itens": [
+   [
+    "HOUSE",
+    "415–5",
+    "Two-thirds needed"
+   ],
+   [
+    "SENATE",
+    "98–1",
+    "Two-thirds needed"
+   ]
+  ],
+  "px": 120,
+  "fonte": "Fast Company; Legis1, Dec. 2026",
+  "file": "034"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "H.R. 185 · VETOED DEC. 16",
+  "valor": "1 day",
+  "px": 250,
+  "texto": "From the veto to the override, in both chambers",
+  "fonte": "Fast Company, Dec. 17, 2026",
+  "file": "034"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "ALL PRESIDENTS · 1789 TO TODAY",
+  "valor": "2,600",
+  "px": 250,
+  "texto": "Bills vetoed",
+  "fonte": "U.S. Senate, Vetoes 1789 to Present",
+  "file": "034"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "OVERRIDDEN",
+  "valor": "113",
+  "px": 260,
+  "texto": "Fewer than 1 in 20",
+  "fonte": "U.S. Senate, Vetoes 1789 to Present",
+  "file": "034"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "THE RULE",
+  "valor": "2/3",
+  "px": 260,
+  "texto": "Of the House and of the Senate, or the veto stands",
+  "fonte": "U.S. Constitution, Art. I, Sec. 7",
+  "file": "034"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "ONE OF THE MOST FAMOUS",
+  "titulo": "November 7, 1973.",
+  "file": "034"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "The War Powers Resolution",
+  "itens": [
+   [
+    "HOUSE",
+    "284–135",
+    "Four votes to spare"
+   ],
+   [
+    "SENATE",
+    "75–18",
+    "Over Nixon's veto"
+   ]
+  ],
+  "px": 110,
+  "fonte": "Office of the Historian, FRUS 1969–76, Vol. XXXV, Doc. 26",
+  "file": "034"
+ },
+ {
+  "tipo": "linha",
+  "titulo": "From veto to law",
+  "marcos": [
+   [
+    "OCT. 24, 1973",
+    "Vetoed"
+   ],
+   [
+    "NOV. 7, 1973",
+    "Overridden"
+   ],
+   [
+    "2026",
+    "Still tested"
+   ]
+  ],
+  "fonte": "Office of the Historian; Nixon Library",
+  "file": "034"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "FULL FILE ON THE CHANNEL",
+  "titulo": "Who decides when America goes to war?",
+  "file": "034"
+ }
+]
