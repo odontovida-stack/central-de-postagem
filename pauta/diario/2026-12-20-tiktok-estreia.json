@@ -1,0 +1,94 @@
+{
+  "dia": "20/12/2026",
+  "apurado_em": "2026-12-20",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-top3",
+        "redes": ["tiktok"],
+        "quando": "2026-12-20T19:00:00-03:00",
+        "alt": "Top 3 da semana no streaming, de 14 a 20 de dezembro: a parte 2 do dorama O Espetáculo Vai Começar na Netflix, a 3ª temporada de Beast Games no Prime Video e o especial de comédia Os Crentes na Netflix",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "TOP 3 DA SEMANA",
+            "chamada": "NO STREAMING · 14 A 20/12",
+            "titulo": "Dorama, MrBeast e comédia gospel",
+            "caixas": [
+              ["Netflix", "2 estreias"],
+              ["Prime Video", "1 estreia"]
+            ],
+            "nota": "3 estreias da semana para ver em casa. Sem spoiler.",
+            "fonte": "Conferido em 20/12 às 11h · Netflix, Amazon, Omelete, AdoroCinema, Olhar Digital",
+            "cta": "Arraste →",
+            "alt": "Capa: top 3 da semana no streaming, de 14 a 20 de dezembro: dorama, MrBeast e comédia gospel. 2 estreias na Netflix e 1 no Prime Video, sem spoiler"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "1/3 · NETFLIX",
+            "chamada": "DORAMA · PARTE 2 SAIU EM 18/12",
+            "titulo": "O Espetáculo Vai Começar",
+            "texto": "Bang Min-ja cresce na pobreza e tenta mudar de vida na indústria da música coreana, ao lado do amigo de infância Dong-gu.",
+            "topicos": [
+              "Song Hye-kyo e Gong Yoo juntos",
+              "Episódios 9 a 15 já disponíveis",
+              "Os 7 últimos chegam no Natal, 25/12"
+            ],
+            "fonte": "Conferido em 20/12 às 11h · Omelete, BNews, Purepeople",
+            "cta": "Arraste →",
+            "alt": "1 de 3: O Espetáculo Vai Começar, dorama da Netflix. Bang Min-ja cresce na pobreza e tenta mudar de vida na indústria da música coreana, ao lado do amigo de infância Dong-gu. Com Song Hye-kyo e Gong Yoo. Os episódios 9 a 15 saíram em 18/12 e os 7 últimos chegam em 25/12"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "2/3 · PRIME VIDEO",
+            "chamada": "REALITY · 3ª TEMPORADA · DESDE 16/12",
+            "titulo": "Beast Games",
+            "texto": "O reality de MrBeast agora reúne jogadores de 196 países, cada um representando o seu, atrás de US$ 5 milhões.",
+            "topicos": [
+              "3 episódios já disponíveis",
+              "2 novos toda quarta",
+              "Final em 13/01, no episódio 10"
+            ],
+            "fonte": "Conferido em 20/12 às 11h · Amazon, AdoroCinema",
+            "cta": "Arraste →",
+            "alt": "2 de 3: Beast Games, 3ª temporada no Prime Video desde 16/12. O reality de MrBeast reúne jogadores de 196 países atrás de US$ 5 milhões. 3 episódios já disponíveis, 2 novos toda quarta e final em 13 de janeiro, no episódio 10"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "3/3 · NETFLIX",
+            "chamada": "ESPECIAL DE COMÉDIA · DESDE 16/12",
+            "titulo": "Os Crentes",
+            "texto": "Um casal recém-mudado planeja uma noite a dois, mas o marido marcou a primeira reunião de célula da igreja para a mesma noite.",
+            "topicos": [
+              "1º especial de comédia cristã da Netflix",
+              "Gravado com plateia, pouco mais de 1 hora",
+              "Felipe Simas, Marco Luque e Supla"
+            ],
+            "fonte": "Conferido em 20/12 às 11h · Omelete, Ei Nerd",
+            "cta": "Responda no próximo →",
+            "alt": "3 de 3: Os Crentes, especial de comédia da Netflix desde 16/12. Um casal recém-mudado planeja uma noite a dois, mas o marido marcou a primeira reunião de célula da igreja para a mesma noite. Primeiro especial de comédia cristã da Netflix, gravado com plateia, com Felipe Simas, Marco Luque e participação de Supla"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "TOP 3 DA SEMANA",
+            "chamada": "RESPONDA",
+            "titulo": "Qual você vê primeiro?",
+            "opcoes": [
+              "O Espetáculo Vai Começar",
+              "Beast Games",
+              "Os Crentes",
+              "Já estou vendo as três"
+            ],
+            "fonte": "Conferido em 20/12 às 11h",
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual você vê primeiro? A) O Espetáculo Vai Começar, B) Beast Games, C) Os Crentes, D) Já estou vendo as três"
+          }
+        ],
+        "legenda": "🏆 Dorama com Song Hye-kyo, MrBeast com 196 países e comédia gospel: o top 3 do streaming na semana 👇\n\n🎤 O Espetáculo Vai Começar · Netflix · parte 2 já saiu, final no Natal\n💰 Beast Games · Prime Video · US$ 5 milhões, 2 episódios toda quarta\n🙏 Os Crentes · Netflix · 1º especial de comédia cristã da plataforma\n🤐 Tudo sem spoiler\n\nQual você vê primeiro? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#series #netflix #primevideo #dorama #oquever"
+      }
+    ]
+  }
+}
