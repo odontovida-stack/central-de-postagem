@@ -1,0 +1,421 @@
+{
+ "dia": "20/12/2026",
+ "apurado_em": "2026-12-20",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-12-20T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de domingo, 20/12, com horários de Brasília e onde assistir",
+    "legenda": "📺 Agenda esportiva de domingo, 20/12 (horário de Brasília)\n\n🏐 14h00 · Final do Mundial de Clubes de vôlei: Perugia x Zawiercie · ge tv 🆓 e sportv2\n⛷️ 09h30 · Lucas Pinheiro Braathen na 2ª descida do slalom gigante de Alta Badia\n⚽ 15h30 · Final do Paulistão Feminino: Ferroviária x Palmeiras · Globo (SP) e CazéTV 🆓\n🏈 18h25 · Cowboys x Rams · ge tv 🆓 · e às 22h20 Lions x Vikings · sportv2\n⚽ 13h30 · Arsenal x Manchester United · ESPN e Disney+\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Antenados na TV, Olimpíada Todo Dia, O Tempo, Terra, EHF e Programming Insider.\n\n#agendaesportiva #ondeassistir #esportesnatela #volei #nfl #nba #esqui #handebol",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Domingo, 20/12",
+      "linhas": [
+       {
+        "hora": "07h30",
+        "esporte": "atletismo",
+        "competicao": "Marcha atlética · Dublin",
+        "jogo": "Maratona, com Caio Bonfim",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "08h30",
+        "esporte": "futebol",
+        "competicao": "Campeonato Italiano",
+        "jogo": "Fiorentina x Bologna",
+        "canal": "SportyNet (YouTube)",
+        "gratis": true
+       },
+       {
+        "hora": "09h00",
+        "esporte": "lutas",
+        "competicao": "Judô · World Masters",
+        "jogo": "6 brasileiros em ação",
+        "canal": "CazéTV · sportv3",
+        "gratis": true
+       },
+       {
+        "hora": "09h30",
+        "esporte": "outros",
+        "competicao": "Esqui alpino · Copa do Mundo",
+        "jogo": "Braathen no slalom gigante",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "10h00",
+        "esporte": "futebol",
+        "competicao": "Campeonato Espanhol",
+        "jogo": "Rayo Vallecano x Málaga",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "10h00",
+        "esporte": "outros",
+        "competicao": "Hóquei · NHL Global Series",
+        "jogo": "Blackhawks x Senators",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "10h30",
+        "esporte": "volei",
+        "competicao": "Mundial de Clubes masculino",
+        "jogo": "3º lugar: Foolad Sirjan x Al Ahly",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "10h30",
+        "esporte": "automobilismo",
+        "competicao": "AMG Cup Brasil · Interlagos",
+        "jogo": "Corrida 1",
+        "canal": "BandSports · YouTube",
+        "gratis": true
+       },
+       {
+        "hora": "11h00",
+        "esporte": "volei",
+        "competicao": "Superliga feminina",
+        "jogo": "Pinheiros x Sancor Londrina",
+        "canal": "ge tv",
+        "gratis": true
+       },
+       {
+        "hora": "11h00",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Sesi Franca x Basquete Cearense",
+        "canal": "YouTube do NBB",
+        "gratis": true
+       },
+       {
+        "hora": "11h00",
+        "esporte": "futebol",
+        "competicao": "Campeonato Inglês",
+        "jogo": "Sunderland x Crystal Palace",
+        "canal": "YouTube ESPN · Disney+",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 20/12 à 1h · Antenados na TV, Olimpíada Todo Dia, O Tempo",
+      "cta": "Arraste →",
+      "alt": "Agenda de domingo, 20/12, parte 1 de 3: Maratona, com Caio Bonfim às 07h30 (Marcha atlética · Dublin, a confirmar); Fiorentina x Bologna às 08h30 (Campeonato Italiano, SportyNet (YouTube), grátis); 6 brasileiros em ação às 09h00 (Judô · World Masters, CazéTV · sportv3, grátis); Braathen no slalom gigante às 09h30 (Esqui alpino · Copa do Mundo, a confirmar); Rayo Vallecano x Málaga às 10h00 (Campeonato Espanhol, CazéTV, grátis); Blackhawks x Senators às 10h00 (Hóquei · NHL Global Series, ESPN 2); 3º lugar: Foolad Sirjan x Al Ahly às 10h30 (Mundial de Clubes masculino, sportv2); Corrida 1 às 10h30 (AMG Cup Brasil · Interlagos, BandSports · YouTube, grátis); Pinheiros x Sancor Londrina às 11h00 (Superliga feminina, ge tv, grátis); Sesi Franca x Basquete Cearense às 11h00 (NBB, YouTube do NBB, grátis); Sunderland x Crystal Palace às 11h00 (Campeonato Inglês, YouTube ESPN · Disney+, grátis)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "2/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Domingo, 20/12",
+      "linhas": [
+       {
+        "hora": "11h15",
+        "esporte": "outros",
+        "competicao": "Handebol · EURO feminino",
+        "jogo": "Bronze: Noruega x Hungria",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "12h15",
+        "esporte": "futebol",
+        "competicao": "Campeonato Espanhol",
+        "jogo": "Celta x Atlético de Madrid",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "13h00",
+        "esporte": "futebol",
+        "competicao": "Supercopa Saudita · semifinal",
+        "jogo": "Al Nassr x Al Kholood",
+        "canal": "Band · Xsports · GOAT",
+        "gratis": true
+       },
+       {
+        "hora": "13h00",
+        "esporte": "tenis",
+        "competicao": "Challenger de La Paz · final",
+        "jogo": "Mateus Alves x Ficovich",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "13h30",
+        "esporte": "futebol",
+        "competicao": "Campeonato Inglês",
+        "jogo": "Arsenal x Manchester United",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "14h00",
+        "esporte": "volei",
+        "competicao": "Mundial de Clubes masculino · final",
+        "jogo": "Perugia x Zawiercie",
+        "canal": "ge tv · sportv2",
+        "gratis": true
+       },
+       {
+        "hora": "14h00",
+        "esporte": "outros",
+        "competicao": "Handebol · EURO feminino · final",
+        "jogo": "França x Alemanha",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "14h00",
+        "esporte": "automobilismo",
+        "competicao": "AMG Cup Brasil · Interlagos",
+        "jogo": "Corrida 2",
+        "canal": "YouTube AMG Cup",
+        "gratis": true
+       },
+       {
+        "hora": "15h00",
+        "esporte": "nfl",
+        "competicao": "Semana 15",
+        "jogo": "Bengals x Panthers",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "15h00",
+        "esporte": "nfl",
+        "competicao": "Semana 15",
+        "jogo": "Jaguars x Texans",
+        "canal": "sportv3"
+       },
+       {
+        "hora": "15h30",
+        "esporte": "futebol",
+        "competicao": "Paulistão Feminino · final",
+        "jogo": "Ferroviária x Palmeiras",
+        "canal": "Globo (SP) · CazéTV",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 20/12 à 1h · Antenados na TV, Terra, EHF, Band",
+      "cta": "Arraste →",
+      "alt": "Agenda de domingo, 20/12, parte 2 de 3: Bronze: Noruega x Hungria às 11h15 (Handebol · EURO feminino, a confirmar); Celta x Atlético de Madrid às 12h15 (Campeonato Espanhol, CazéTV, grátis); Al Nassr x Al Kholood às 13h00 (Supercopa Saudita · semifinal, Band · Xsports · GOAT, grátis); Mateus Alves x Ficovich às 13h00 (Challenger de La Paz · final, a confirmar); Arsenal x Manchester United às 13h30 (Campeonato Inglês, ESPN · Disney+); Perugia x Zawiercie às 14h00 (Mundial de Clubes masculino · final, ge tv · sportv2, grátis); França x Alemanha às 14h00 (Handebol · EURO feminino · final, a confirmar); Corrida 2 às 14h00 (AMG Cup Brasil · Interlagos, YouTube AMG Cup, grátis); Bengals x Panthers às 15h00 (Semana 15, ESPN 2); Jaguars x Texans às 15h00 (Semana 15, sportv3); Ferroviária x Palmeiras às 15h30 (Paulistão Feminino · final, Globo (SP) · CazéTV, grátis)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "3/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Domingo, 20/12",
+      "linhas": [
+       {
+        "hora": "16h00",
+        "esporte": "tenis",
+        "competicao": "Exibição · final feminina",
+        "jogo": "Road to Australia",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Campeonato Espanhol",
+        "jogo": "Deportivo x Real Madrid",
+        "canal": "CazéTV",
+        "gratis": true
+       },
+       {
+        "hora": "17h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Nets x Wizards",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "18h00",
+        "esporte": "lutas",
+        "competicao": "MMA · FMS 13",
+        "jogo": "Patrick Teixeira x Binho de Jesus",
+        "canal": "Combate"
+       },
+       {
+        "hora": "18h00",
+        "esporte": "tenis",
+        "competicao": "Exibição · final masculina",
+        "jogo": "Road to Australia",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "18h25",
+        "esporte": "nfl",
+        "competicao": "Semana 15",
+        "jogo": "Cowboys x Rams",
+        "canal": "ge tv · sportv2",
+        "gratis": true
+       },
+       {
+        "hora": "18h25",
+        "esporte": "nfl",
+        "competicao": "Semana 15",
+        "jogo": "Broncos x Raiders",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "18h30",
+        "esporte": "lutas",
+        "competicao": "MMA · BFL 7",
+        "jogo": "Card principal",
+        "canal": "Canal GOAT",
+        "gratis": true
+       },
+       {
+        "hora": "22h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Pistons x Celtics",
+        "canal": "Prime Video"
+       },
+       {
+        "hora": "22h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Warriors (Gui Santos) x Bucks",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "22h20",
+        "esporte": "nfl",
+        "competicao": "Sunday Night Football",
+        "jogo": "Lions x Vikings",
+        "canal": "sportv2"
+       }
+      ],
+      "fonte": "Conferido em 20/12 à 1h · Antenados na TV, Olimpíada Todo Dia, Programming Insider",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de domingo, 20/12, parte 3 de 3: Road to Australia às 16h00 (Exibição · final feminina, Disney+); Deportivo x Real Madrid às 17h00 (Campeonato Espanhol, CazéTV, grátis); Nets x Wizards às 17h00 (NBA, NBA League Pass); Patrick Teixeira x Binho de Jesus às 18h00 (MMA · FMS 13, Combate); Road to Australia às 18h00 (Exibição · final masculina, Disney+); Cowboys x Rams às 18h25 (Semana 15, ge tv · sportv2, grátis); Broncos x Raiders às 18h25 (Semana 15, ESPN 2); Card principal às 18h30 (MMA · BFL 7, Canal GOAT, grátis); Pistons x Celtics às 22h00 (NBA, Prime Video); Warriors (Gui Santos) x Bucks às 22h00 (NBA, NBA League Pass); Lions x Vikings às 22h20 (Sunday Night Football, sportv2)"
+     }
+    ]
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-12-20T07:30:00-03:00",
+    "redes": [
+     "tiktok"
+    ],
+    "alt": "Resultados de sábado e jogos de domingo, 20/12, com onde assistir",
+    "legenda": "⚽ A Juventus fez 3 na Roma e o Dortmund perdeu a liderança. Hoje tem Arsenal x Manchester United às 13h30\n\n📊 Ontem: Man City 2 x 1 Hull e Liverpool 2 x 1 Tottenham, pela Premier League; Brentford 1 x 4 Newcastle; Roma 0 x 3 Juventus e Milan 1 x 1 Como, pelo Italiano; Barcelona 3 x 0 Real Sociedad, pelo Espanhol; RB Leipzig 2 x 0 Dortmund, pelo Alemão\n\n📺 Hoje (horário de Brasília):\n★ 13h30 · Arsenal x Manchester United, Campeonato Inglês · ESPN e Disney+\n🆓 12h15 · Celta x Atlético de Madrid, Campeonato Espanhol · CazéTV\n🆓 13h00 · Al Nassr x Al Kholood, semifinal da Supercopa Saudita · Band, Xsports e GOAT\n🆓 15h30 · Ferroviária x Palmeiras, final do Paulistão Feminino · Globo (SP) e CazéTV\n🆓 16h45 · Atalanta x Napoli, Campeonato Italiano · SportyNet (YouTube)\n🆓 17h00 · Deportivo x Real Madrid, Campeonato Espanhol · CazéTV\n\n📌 Salve para ver mais tarde\n📤 Mande para quem torce com você\n\nQual jogo você vai ver hoje? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: ESPN, NBC Sports, Sky Sport, AC Milan, Bundesliga, La Prensa, Antenados na TV, Band e Portal da TV.\n\n#futebol #ondeassistir #premierleague #arsenal #manchesterunited #juventus #laliga #jogosnatela",
+    "cards": [
+     {
+      "tipo": "placar",
+      "pilula": "SÁB 19/12",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {
+        "competicao": "Campeonato Inglês",
+        "jogos": [
+         {
+          "casa": "Manchester City",
+          "gc": 2,
+          "fora": "Hull City",
+          "gf": 1
+         },
+         {
+          "casa": "Liverpool",
+          "gc": 2,
+          "fora": "Tottenham",
+          "gf": 1
+         }
+        ]
+       },
+       {
+        "competicao": "Campeonato Italiano",
+        "jogos": [
+         {
+          "casa": "Roma",
+          "gc": 0,
+          "fora": "Juventus",
+          "gf": 3
+         }
+        ]
+       },
+       {
+        "competicao": "Campeonato Alemão",
+        "jogos": [
+         {
+          "casa": "RB Leipzig",
+          "gc": 2,
+          "fora": "Dortmund",
+          "gf": 0
+         }
+        ]
+       }
+      ],
+      "destaque": "Juve faz 3 na Roma; Dortmund perde a ponta",
+      "destaque_rotulo": "DESTAQUE DO DIA",
+      "fonte": "Conferido em 20/12 à 1h · ESPN, Sky Sport, Bundesliga",
+      "cta": "Arraste →",
+      "redes": [
+       "tiktok"
+      ],
+      "alt": "Resultados de sábado: Manchester City 2 x 1 Hull City e Liverpool 2 x 1 Tottenham pelo Inglês; Roma 0 x 3 Juventus pelo Italiano; RB Leipzig 2 x 0 Borussia Dortmund pelo Alemão. Destaque: a Juventus fez 3 na Roma e o Dortmund perdeu a liderança"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "DOM 20/12",
+      "chamada": "JOGOS DE HOJE · HORÁRIO DE BRASÍLIA",
+      "titulo": "Onde assistir",
+      "itens": [
+       {
+        "data": "20/12",
+        "sub": "DOM · 13h30",
+        "titulo": "Arsenal x Manchester United",
+        "detalhe": "Campeonato Inglês · ESPN · Disney+",
+        "destaque": true
+       },
+       {
+        "data": "20/12",
+        "sub": "DOM · 12h15",
+        "titulo": "Celta x Atlético de Madrid",
+        "detalhe": "Campeonato Espanhol · CazéTV",
+        "gratis": true
+       },
+       {
+        "data": "20/12",
+        "sub": "DOM · 13h00",
+        "titulo": "Al Nassr x Al Kholood",
+        "detalhe": "Supercopa Saudita · Band · Xsports · GOAT",
+        "gratis": true
+       },
+       {
+        "data": "20/12",
+        "sub": "DOM · 15h30",
+        "titulo": "Ferroviária x Palmeiras",
+        "detalhe": "Final do Paulistão Feminino · Globo (SP) · CazéTV",
+        "gratis": true
+       },
+       {
+        "data": "20/12",
+        "sub": "DOM · 16h45",
+        "titulo": "Atalanta x Napoli",
+        "detalhe": "Campeonato Italiano · SportyNet (YouTube)",
+        "gratis": true
+       },
+       {
+        "data": "20/12",
+        "sub": "DOM · 17h00",
+        "titulo": "Deportivo x Real Madrid",
+        "detalhe": "Campeonato Espanhol · CazéTV",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 20/12 à 1h · Antenados na TV, Band, Portal da TV",
+      "cta": "Salve e compartilhe",
+      "redes": [
+       "tiktok"
+      ],
+      "alt": "Jogos de hoje, domingo 20/12, horário de Brasília: jogo do dia Arsenal x Manchester United às 13h30 (Campeonato Inglês, ESPN e Disney+); Celta x Atlético de Madrid às 12h15 (Espanhol, CazéTV, grátis); Al Nassr x Al Kholood às 13h (semifinal da Supercopa Saudita, Band, Xsports e GOAT, grátis); Ferroviária x Palmeiras às 15h30 (final do Paulistão Feminino, Globo em SP e CazéTV, grátis); Atalanta x Napoli às 16h45 (Italiano, SportyNet no YouTube, grátis); Deportivo x Real Madrid às 17h (Espanhol, CazéTV, grátis)"
+     }
+    ]
+   }
+  ]
+ }
+}
