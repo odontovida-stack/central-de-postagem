@@ -1,0 +1,122 @@
+{
+ "dia": "21/12/2026",
+ "apurado_em": "2026-12-21",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-21T11:00:00-03:00",
+    "pilula": "SEG 21/12",
+    "chamada": "HOJE TEM",
+    "titulo": "Segunda de Braathen",
+    "itens": [
+     {
+      "data": "21/12",
+      "sub": "SEG · 13h45",
+      "titulo": "Braathen no slalom de Alta Badia",
+      "detalhe": "Esqui alpino · 2ª descida às 17h · canal a confirmar"
+     },
+     {
+      "data": "21/12",
+      "sub": "SEG · 21h00",
+      "titulo": "Gerdau Minas x Praia Clube",
+      "detalhe": "Vôlei · Superliga feminina · sportv2"
+     },
+     {
+      "data": "21/12",
+      "sub": "SEG · 22h15",
+      "titulo": "Chiefs x Patriots",
+      "detalhe": "NFL · Monday Night Football · ESPN 2 · Disney+"
+     }
+    ],
+    "fonte": "Conferido em 21/12 à 1h · FIS, Minas Tênis Clube, Patriots",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Hoje tem, segunda 21/12, horário de Brasília: às 13h45, Lucas Pinheiro Braathen na 1ª descida do slalom de Alta Badia, pela Copa do Mundo de esqui alpino, com a 2ª descida às 17h, canal a confirmar; às 21h, Gerdau Minas x Praia Clube pela Superliga feminina, no sportv2; às 22h15, Chiefs x Patriots no Monday Night Football, na ESPN 2 e no Disney+",
+    "legenda": "⛷️ Depois de vencer o gigante ontem, Lucas Pinheiro Braathen volta hoje para o slalom de Alta Badia\n\n⛷️ 13h45 · 1ª descida do slalom · 17h00 · 2ª descida · canal a confirmar\n📊 Ele lidera o ranking do slalom e o geral da Copa do Mundo\n🏐 21h00 · Gerdau Minas x Praia Clube fecha o 1º turno da Superliga feminina · sportv2\n🏈 22h15 · Chiefs x Patriots no Monday Night Football · ESPN 2 e Disney+\n\n📌 Salve para não perder o horário\n📤 Mande para quem vai ver com você\n\nQual você não perde? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: FIS, Ski Racing, Atleta Pro, Minas Tênis Clube e Patriots.\n\n#lucaspinheirobraathen #esqui #superliga #volei #nfl #esportesnatela"
+   },
+   {
+    "tipo": "destaque",
+    "sufixo": "noticia",
+    "quando": "2026-12-21T13:00:00-03:00",
+    "pilula": "CAMPEÃO",
+    "chamada": "HANDEBOL · EURO FEMININA",
+    "grande": "28 × 18",
+    "titulo": "França é campeã da Europa",
+    "caixas": [
+     [
+      "🏆 Final",
+      "França 28 × 18 Alemanha, em Katowice"
+     ],
+     [
+      "📊 Recorde",
+      "Reistad fez 77 gols; o anterior era 72, de 2004"
+     ]
+    ],
+    "nota": "2º título europeu da França · a goleira Laura Glauser fez 16 defesas",
+    "fonte": "Conferido em 21/12 à 1h · IHF",
+    "cta": "Mande para quem curte handebol",
+    "alt": "Campeão: a França venceu a Alemanha por 28 a 18 na final da Euro feminina de handebol, no domingo, 20/12, em Katowice, na Polônia. É o 2º título europeu da França; a goleira Laura Glauser fez 16 defesas. A norueguesa Henny Reistad bateu o recorde de gols numa edição, com 77; o anterior era 72, de 2004",
+    "legenda": "🏆 A França é campeã europeia de handebol feminino\n\n🤾 Final: França 28 x 18 Alemanha, no domingo, em Katowice (Polônia)\n🥇 É o 2º título europeu das francesas\n🧤 A goleira Laura Glauser fez 16 defesas e foi a melhor da final\n📊 Recorde: a norueguesa Henny Reistad fez 77 gols no torneio; o recorde anterior era 72, de 2004\n🥉 O bronze ficou com a Hungria, 41 x 38 na Noruega, na prorrogação\n\n📌 Salve para lembrar\n📤 Mande para quem curte handebol\n\nVocê acompanhou a Euro? 👇\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFonte: IHF.\n\n#handebol #handball #ehfeuro #franca #esportesnatela"
+   }
+  ],
+  "tudooqueestreia": [
+   {
+    "tipo": "destaque",
+    "sufixo": "hoje",
+    "quando": "2026-12-21T12:00:00-03:00",
+    "foto": "show-microfone",
+    "pilula": "SEG 21/12",
+    "chamada": "ESTREIA HOJE",
+    "grande": "22h40",
+    "titulo": "Especial de Verão Katy Perry",
+    "caixas": [
+     [
+      "📺 Onde ver",
+      "TV Globo e Globoplay"
+     ],
+     [
+      "🎤 O que é",
+      "Show acústico gravado no Rio"
+     ]
+    ],
+    "nota": "Vai ao ar depois da novela Quem Ama Cuida",
+    "fonte": "Conferido em 21/12 à 1h · Portal TV Streaming, iBahia, O Liberal",
+    "cta": "Mande para quem é fã",
+    "alt": "Estreia hoje, segunda 21/12: às 22h40, a TV Globo exibe o Especial de Verão Katy Perry, show acústico gravado no Rio, depois da novela Quem Ama Cuida. Também passa no Globoplay",
+    "legenda": "🎤 Hoje tem Katy Perry na TV aberta: o Especial de Verão vai ao ar às 22h40 na Globo\n\n📺 TV Globo, depois da novela Quem Ama Cuida, e no Globoplay\n🌴 Show acústico gravado no Rio, com os sucessos em versão intimista\n🎬 Antes, às 15h25, a Sessão da Tarde tem O Primeiro Natal do Mundo\n\n📌 Salve para não perder a hora\n📤 Mande para quem é fã da Katy\n\nVai assistir? 👇\nSiga @tudooqueestreia para saber tudo o que estreia, toda semana.\n\nFontes: Portal TV Streaming, iBahia e O Liberal.\n\n#katyperry #globo #globoplay #especialdeverao #estreias #tudooqueestreia"
+   }
+  ],
+  "showsconfirmados": [
+   {
+    "tipo": "destaque",
+    "sufixo": "pre-venda",
+    "quando": "2026-12-21T08:00:00-03:00",
+    "foto": "grupo:shows",
+    "pilula": "SEG 21/12",
+    "chamada": "PRÉ-VENDA HOJE",
+    "grande": "10h",
+    "titulo": "Alanis Morissette",
+    "caixas": [
+     [
+      "🎟️ Pré-venda",
+      "encerrada · era para clientes Itaú"
+     ],
+     [
+      "🎟️ Venda geral",
+      "hoje, segunda 21/12, às 10h"
+     ],
+     [
+      "📍 Cidades",
+      "São Paulo · Nubank Parque · 19/11/2027"
+     ]
+    ],
+    "nota": "Só compre no site oficial: Eventim",
+    "fonte": "Conferido em 21/12 à 1h · Billboard Brasil",
+    "cta": "Mande para um fã",
+    "alt": "Venda hoje: a venda geral do show extra de Alanis Morissette abre hoje, segunda 21/12, às 10h, no Eventim. O show é em 19/11/2027, no Nubank Parque, em São Paulo. A pré-venda para clientes Itaú já terminou. Só compre no site oficial",
+    "legenda": "🎤 Hoje às 10h abre a venda geral do show extra de Alanis Morissette\n\n🎟️ Pré-venda: encerrada (era para clientes Itaú)\n🎟️ Venda geral: hoje, segunda 21/12, às 10h · Eventim e bilheteria A do Nubank Parque (terça a sábado, 10h às 17h)\n📍 Cidades: São Paulo · Nubank Parque · sexta 19/11/2027 (o show de 18/11 esgotou)\n💳 De R$ 247,50 (meia, cadeira superior) a R$ 995 (inteira, Hot Seat)\n\n⚠️ Cuidado com golpe: só o link oficial\n📌 Salve e deixe a conta do Eventim pronta\n📤 Mande para quem é fã da Alanis\n\nVai garantir o seu? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: Billboard Brasil e Rolling Stone Brasil.\n\n#alanismorissette #ingressos #shows #saopaulo #showsconfirmados"
+   }
+  ]
+ }
+}
