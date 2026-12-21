@@ -1,0 +1,97 @@
+{
+  "dia": "21/12/2026",
+  "apurado_em": "2026-12-21",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-top10",
+        "redes": ["tiktok"],
+        "quando": "2026-12-21T19:00:00-03:00",
+        "alt": "Top 10 da Netflix no Brasil na semana de 7 a 13 de dezembro: a série brasileira Rauls, sobre golpes digitais, estreia em 1º lugar nas séries e Dia Ruim, com Cameron Diaz, lidera os filmes",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "SEMANA DE 07 A 13/12",
+            "titulo": "Série brasileira de golpes estreia em 1º",
+            "caixas": [
+              ["Séries · Nº 1", "Rauls"],
+              ["Filmes · Nº 1", "Dia Ruim"]
+            ],
+            "nota": "Ranking oficial da Netflix, a semana mais recente divulgada. Sem spoiler.",
+            "fonte": "Conferido em 21/12 às 10h · Netflix Top 10 (Tudum), O Tempo, Omelete",
+            "cta": "Arraste →",
+            "alt": "Capa: top 10 da Netflix no Brasil, semana de 07 a 13/12. Uma série brasileira sobre golpes estreia em 1º. Nº 1 das séries: Rauls. Nº 1 dos filmes: Dia Ruim"
+          },
+          {
+            "tipo": "agenda",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "SÉRIES · SEMANA DE 07 A 13/12",
+            "titulo": "Do 1º ao 5º",
+            "itens": [
+              {"data": "1º", "sub": "T1", "titulo": "Rauls", "detalhe": "Brasileira: jovens da periferia e golpes digitais"},
+              {"data": "2º", "sub": "T1", "titulo": "Trinity", "detalhe": "Suspense político com Richard Madden"},
+              {"data": "3º", "sub": "MINI", "titulo": "Orgulho e Preconceito", "detalhe": "Jane Austen com Emma Corrin"},
+              {"data": "4º", "sub": "T6", "titulo": "The Chosen", "detalhe": "A vida de Jesus: nova temporada desde 07/12"},
+              {"data": "5º", "sub": "T4", "titulo": "Ilhados com a Sogra", "detalhe": "Reality brasileiro: 3ª semana no top"}
+            ],
+            "fonte": "Conferido em 21/12 às 10h · Netflix Top 10 (Tudum), O Tempo, Exame",
+            "cta": "Arraste →",
+            "alt": "Séries do 1º ao 5º: Rauls, série brasileira sobre jovens da periferia e golpes digitais; Trinity, suspense político com Richard Madden; a minissérie Orgulho e Preconceito, com Emma Corrin; The Chosen temporada 6, sobre a vida de Jesus; e o reality brasileiro Ilhados com a Sogra temporada 4, na 3ª semana no top"
+          },
+          {
+            "tipo": "agenda",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "SÉRIES · SEMANA DE 07 A 13/12",
+            "titulo": "Do 6º ao 10º",
+            "itens": [
+              {"data": "6º", "sub": "ESP", "titulo": "A Casa Mágica da Gabby", "detalhe": "Especial de Natal: duplas em provas de doces"},
+              {"data": "7º", "sub": "T1", "titulo": "O Corpo", "detalhe": "Terror teen: 5ª semana no top"},
+              {"data": "8º", "sub": "T1", "titulo": "Rebelião", "detalhe": "Polonesa: um motim num presídio em 1989"},
+              {"data": "9º", "sub": "T1", "titulo": "Power", "detalhe": "Crime em Nova York, com 50 Cent na produção"},
+              {"data": "10º", "sub": "MINI", "titulo": "O Assassinato de JonBenét Ramsey", "detalhe": "Drama com Melissa McCarthy e Clive Owen"}
+            ],
+            "fonte": "Conferido em 21/12 às 10h · Netflix Top 10 (Tudum), Olhar Digital, Trecobox",
+            "cta": "Arraste →",
+            "alt": "Séries do 6º ao 10º: o especial de Natal A Casa Mágica da Gabby, com duplas em provas de doces; O Corpo, terror teen na 5ª semana no top; a polonesa Rebelião, sobre um motim num presídio em 1989; Power, série policial em Nova York com 50 Cent na produção; e a minissérie O Assassinato de JonBenét Ramsey, com Melissa McCarthy e Clive Owen"
+          },
+          {
+            "tipo": "agenda",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "FILMES · SEMANA DE 07 A 13/12",
+            "titulo": "Cameron Diaz no topo",
+            "itens": [
+              {"data": "1º", "sub": "AÇÃO", "titulo": "Dia Ruim", "detalhe": "Cameron Diaz no pior dia da vida de uma mãe"},
+              {"data": "2º", "sub": "ANIM", "titulo": "Rio 2", "detalhe": "Do brasileiro Carlos Saldanha: Blu na Amazônia"},
+              {"data": "3º", "sub": "AÇÃO", "titulo": "Gigantes de Aço", "detalhe": "Hugh Jackman e lutas de robôs"},
+              {"data": "4º", "sub": "ANIM", "titulo": "Rio", "detalhe": "O original: Blu chega ao Rio de Janeiro"},
+              {"data": "5º", "sub": "SUSP", "titulo": "Em Nome de Outro", "detalhe": "Espanhol: uma confissão na véspera de Natal"}
+            ],
+            "fonte": "Conferido em 21/12 às 10h · Netflix Top 10 (Tudum), Omelete, Exame, Olhar Digital",
+            "cta": "Responda no próximo →",
+            "alt": "Filmes do 1º ao 5º: Dia Ruim, comédia de ação com Cameron Diaz no pior dia da vida de uma mãe; as animações Rio 2 e Rio, do brasileiro Carlos Saldanha; Gigantes de Aço, com Hugh Jackman e lutas de robôs; e o suspense espanhol Em Nome de Outro, sobre uma confissão na véspera de Natal"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "RESPONDA",
+            "titulo": "Qual desse top 10 você já viu?",
+            "opcoes": [
+              "Rauls",
+              "Dia Ruim",
+              "Trinity",
+              "Nenhum (conta o que você vê!)"
+            ],
+            "fonte": "Conferido em 21/12 às 10h",
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual desse top 10 você já viu? A) Rauls, B) Dia Ruim, C) Trinity, D) Nenhum"
+          }
+        ],
+        "legenda": "💸 Uma série brasileira sobre golpes digitais estreou direto em 1º na Netflix 👇\n\n📱 1º Rauls · com Bruno Gagliasso e estrelas do funk\n🕵️ 2º Trinity · suspense político com Richard Madden\n😵 Filmes: Dia Ruim, com Cameron Diaz, em 1º\n🦜 Rio 2 e Rio seguem no top 5\n🍿 Ranking oficial da Netflix, semana de 07 a 13/12\n\nQual você já viu? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#filmes #series #netflix #top10 #oquever"
+      }
+    ]
+  }
+}
