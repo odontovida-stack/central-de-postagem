@@ -1311,5 +1311,21 @@
    "#FFFFFF"
   ],
   "texto": "#FFFFFF"
+ },
+ "Deportivo": {
+  "sigla": "DEP",
+  "cores": [
+   "#0067B1",
+   "#FFFFFF"
+  ],
+  "texto": "#FFFFFF"
+ },
+ "Al Nassr": {
+  "sigla": "NAS",
+  "cores": [
+   "#FFDD00",
+   "#1C2C5B"
+  ],
+  "texto": "#1C2C5B"
  }
 }
