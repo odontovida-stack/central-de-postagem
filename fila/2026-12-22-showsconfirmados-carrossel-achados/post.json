@@ -1,0 +1,44 @@
+{
+  "conta": "showsconfirmados",
+  "tipo": "carrossel",
+  "redes": [
+    "instagram",
+    "facebook"
+  ],
+  "quando": "2026-12-22T12:35:00-03:00",
+  "status": "aprovado",
+  "midias": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "textos_alternativos": [
+    "Capa: 4 achados para curtir os shows da virada. Links na bio ou comente LINK",
+    "Os achados: Vinil do Djavan, para ouvir antes da virada; Protetor Loop: abaixa o volume, não a música; Power bank Anker: bateria para filmar os fogos; Bolsa impermeável: celular seco na praia e na chuva",
+    "Como pegar o link: comente LINK que a gente manda no direct, ou toque no link da bio. Como Associado da Amazon, ganho com compras qualificadas.",
+    "Siga @showsconfirmados e ative as notificações para não perder os próximos posts"
+  ],
+  "legenda": "🎆 Djavan em Copacabana, Jão na Paulista e Ivete em Salvador: 4 achados para os shows da virada.\n\n💿 Vinil do Djavan\n👂 Protetor auricular Loop\n🔋 Power bank Anker\n📱 Bolsa impermeável para celular\n\n🔗 Comente LINK que a gente te manda no direct (ou toque no link da bio)\nComo Associado da Amazon, ganho com compras qualificadas.\n\nSiga @showsconfirmados para os achados toda semana.\n\n#reveillon #djavan #ivetesangalo #jao #shows #achadosamazon\n\n📷 Foto: Ana Grave · CC0, Wikimedia Commons",
+  "links": [
+    {
+      "titulo": "Vinil do Djavan",
+      "url": "https://www.amazon.com.br/s?k=djavan+vinil+lp&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Protetor auricular Loop",
+      "url": "https://www.amazon.com.br/s?k=protetor+auricular+loop+experience&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Power bank Anker",
+      "url": "https://www.amazon.com.br/s?k=power+bank+anker+10000mah&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Bolsa impermeável para celular",
+      "url": "https://www.amazon.com.br/s?k=bolsa+impermeavel+celular+estanque&tag=llshop0d-20"
+    }
+  ],
+  "fotos": [
+    "show-guitarra"
+  ]
+}
