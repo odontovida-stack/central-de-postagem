@@ -1,0 +1,392 @@
+{
+ "dia": "21/12/2026",
+ "apurado_em": "2026-12-21",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-12-21T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de segunda-feira, 21/12, com horários de Brasília e onde assistir",
+    "legenda": "📺 Agenda esportiva de segunda-feira, 21/12 (horário de Brasília)\n\n⛷️ 13h45 e 17h00 · Lucas Pinheiro Braathen, líder da Copa do Mundo, no slalom de Alta Badia\n🏐 21h00 · Gerdau Minas x Praia Clube fecha o 1º turno da Superliga feminina · sportv2\n🏀 20h00 · Corinthians x Cruzeiro no NBB: com vitória, o Corinthians chega a 8 seguidas · YouTube do NBB 🆓\n🏈 22h15 · Chiefs x Patriots no Monday Night Football · ESPN 2 e Disney+\n⚽ 17h00 · Chelsea x Aston Villa fecha a rodada da Premier League · ESPN e Disney+\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Antenados na TV, Terra, Web Vôlei, NBB, O Tempo, Minas Tênis Clube, dave.sport, FIS e Patriots.\n\n#agendaesportiva #ondeassistir #esportesnatela #nbb #superliga #nfl #nba #esqui",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Segunda-feira, 21/12",
+      "linhas": [
+       {
+        "hora": "09h30",
+        "esporte": "outros",
+        "competicao": "Dardos · Mundial PDC",
+        "jogo": "2ª rodada · sessão da tarde",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "11h45",
+        "esporte": "futebol",
+        "competicao": "Campeonato Saudita",
+        "jogo": "Al Riyadh x Al Hilal",
+        "canal": "BandSports · Canal GOAT",
+        "gratis": true
+       },
+       {
+        "hora": "13h00",
+        "esporte": "nfl",
+        "competicao": "Futebol americano universitário",
+        "jogo": "App State x Middle Tennessee",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "13h45",
+        "esporte": "outros",
+        "competicao": "Esqui alpino · Copa do Mundo",
+        "jogo": "Slalom: 1ª descida, com Braathen",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "14h00",
+        "esporte": "futebol",
+        "competicao": "Campeonato Saudita",
+        "jogo": "Al Ittihad x Al Shabab",
+        "canal": "sportv2 · Xsports"
+       },
+       {
+        "hora": "15h30",
+        "esporte": "futebol",
+        "competicao": "Copa Maria Bonita feminina · semifinal",
+        "jogo": "Sport x Sampaio Corrêa",
+        "canal": "Globo (PE) · Canal GOAT",
+        "gratis": true
+       },
+       {
+        "hora": "15h45",
+        "esporte": "futebol",
+        "competicao": "Campeonato Português",
+        "jogo": "Rio Ave x Benfica",
+        "canal": "ESPN 4"
+       },
+       {
+        "hora": "16h00",
+        "esporte": "outros",
+        "competicao": "Dardos · Mundial PDC",
+        "jogo": "Sessão da noite, com Humphries",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Campeonato Inglês",
+        "jogo": "Chelsea x Aston Villa",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Campeonato Espanhol",
+        "jogo": "Athletic Bilbao x Betis",
+        "canal": "SportyNet (YouTube)",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 21/12 à 1h · Antenados na TV, Terra, dave.sport, FIS",
+      "cta": "Arraste →",
+      "alt": "Agenda de segunda-feira, 21/12, parte 1 de 3: 2ª rodada · sessão da tarde às 09h30 (Dardos · Mundial PDC, a confirmar); Al Riyadh x Al Hilal às 11h45 (Campeonato Saudita, BandSports · Canal GOAT, grátis); App State x Middle Tennessee às 13h00 (Futebol americano universitário, ESPN 2); Slalom: 1ª descida, com Braathen às 13h45 (Esqui alpino · Copa do Mundo, a confirmar); Al Ittihad x Al Shabab às 14h00 (Campeonato Saudita, sportv2 · Xsports); Sport x Sampaio Corrêa às 15h30 (Copa Maria Bonita feminina · semifinal, Globo (PE) · Canal GOAT, grátis); Rio Ave x Benfica às 15h45 (Campeonato Português, ESPN 4); Sessão da noite, com Humphries às 16h00 (Dardos · Mundial PDC, a confirmar); Chelsea x Aston Villa às 17h00 (Campeonato Inglês, ESPN · Disney+); Athletic Bilbao x Betis às 17h00 (Campeonato Espanhol, SportyNet (YouTube), grátis)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "2/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Segunda-feira, 21/12",
+      "linhas": [
+       {
+        "hora": "17h00",
+        "esporte": "outros",
+        "competicao": "Esqui alpino · Copa do Mundo",
+        "jogo": "Slalom: 2ª descida, com Braathen",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "17h45",
+        "esporte": "futebol",
+        "competicao": "Campeonato Português",
+        "jogo": "Famalicão x Porto",
+        "canal": "ESPN 4"
+       },
+       {
+        "hora": "18h30",
+        "esporte": "volei",
+        "competicao": "Superliga masculina",
+        "jogo": "Monte Carmelo x Goiás",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "18h30",
+        "esporte": "volei",
+        "competicao": "Superliga masculina",
+        "jogo": "Praia Clube x Montes Claros",
+        "canal": "ge tv",
+        "gratis": true
+       },
+       {
+        "hora": "19h30",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Paulistano x Minas",
+        "canal": "YouTube do NBB",
+        "gratis": true
+       },
+       {
+        "hora": "19h30",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Caxias x Mogi",
+        "canal": "YouTube do NBB",
+        "gratis": true
+       },
+       {
+        "hora": "20h00",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Corinthians x Cruzeiro",
+        "canal": "YouTube do NBB",
+        "gratis": true
+       },
+       {
+        "hora": "20h00",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Flamengo x Osasco",
+        "canal": "YouTube do NBB",
+        "gratis": true
+       },
+       {
+        "hora": "20h00",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Botafogo x Pinheiros",
+        "canal": "YouTube do NBB",
+        "gratis": true
+       },
+       {
+        "hora": "20h15",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Brasília x Bauru",
+        "canal": "Xsports · YouTube",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 21/12 à 1h · Antenados na TV, Web Vôlei, NBB",
+      "cta": "Arraste →",
+      "alt": "Agenda de segunda-feira, 21/12, parte 2 de 3: Slalom: 2ª descida, com Braathen às 17h00 (Esqui alpino · Copa do Mundo, a confirmar); Famalicão x Porto às 17h45 (Campeonato Português, ESPN 4); Monte Carmelo x Goiás às 18h30 (Superliga masculina, sportv2); Praia Clube x Montes Claros às 18h30 (Superliga masculina, ge tv, grátis); Paulistano x Minas às 19h30 (NBB, YouTube do NBB, grátis); Caxias x Mogi às 19h30 (NBB, YouTube do NBB, grátis); Corinthians x Cruzeiro às 20h00 (NBB, YouTube do NBB, grátis); Flamengo x Osasco às 20h00 (NBB, YouTube do NBB, grátis); Botafogo x Pinheiros às 20h00 (NBB, YouTube do NBB, grátis); Brasília x Bauru às 20h15 (NBB, Xsports · YouTube, grátis)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "3/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Segunda-feira, 21/12",
+      "linhas": [
+       {
+        "hora": "20h30",
+        "esporte": "futebol",
+        "competicao": "Copa Maria Bonita feminina · semifinal",
+        "jogo": "Piripiri x ABC/União",
+        "canal": "Canal GOAT",
+        "gratis": true
+       },
+       {
+        "hora": "21h00",
+        "esporte": "volei",
+        "competicao": "Superliga feminina",
+        "jogo": "Gerdau Minas x Praia Clube",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Cavaliers x Knicks",
+        "canal": "ESPN 4"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "outros",
+        "competicao": "Hóquei · NHL",
+        "jogo": "Panthers x Blues",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "21h30",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Heat x Bulls",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "22h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Spurs x Bucks",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "22h00",
+        "esporte": "volei",
+        "competicao": "LOVB (EUA)",
+        "jogo": "Madison x Nebraska, com Carolana",
+        "canal": "YouTube da LOVB",
+        "gratis": true
+       },
+       {
+        "hora": "22h15",
+        "esporte": "nfl",
+        "competicao": "Monday Night Football",
+        "jogo": "Chiefs x Patriots",
+        "canal": "ESPN 2 · Disney+"
+       },
+       {
+        "hora": "23h00",
+        "esporte": "outros",
+        "competicao": "Hóquei · NHL",
+        "jogo": "Canucks x Utah Mammoth",
+        "canal": "Disney+"
+       }
+      ],
+      "fonte": "Conferido em 21/12 à 1h · Antenados na TV, Minas Tênis Clube, Patriots",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de segunda-feira, 21/12, parte 3 de 3: Piripiri x ABC/União às 20h30 (Copa Maria Bonita feminina · semifinal, Canal GOAT, grátis); Gerdau Minas x Praia Clube às 21h00 (Superliga feminina, sportv2); Cavaliers x Knicks às 21h00 (NBA, ESPN 4); Panthers x Blues às 21h00 (Hóquei · NHL, Disney+); Heat x Bulls às 21h30 (NBA, NBA League Pass); Spurs x Bucks às 22h00 (NBA, NBA League Pass); Madison x Nebraska, com Carolana às 22h00 (LOVB (EUA), YouTube da LOVB, grátis); Chiefs x Patriots às 22h15 (Monday Night Football, ESPN 2 · Disney+); Canucks x Utah Mammoth às 23h00 (Hóquei · NHL, Disney+)"
+     }
+    ]
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-12-21T07:30:00-03:00",
+    "redes": [
+     "tiktok"
+    ],
+    "alt": "Resultados de domingo e jogos de segunda, 21/12, com onde assistir",
+    "legenda": "⚽ O Arsenal venceu o United por 3 x 2 e abriu 6 pontos na ponta. O Palmeiras é penta do Paulistão Feminino. Hoje tem Chelsea x Aston Villa às 17h\n\n📊 Ontem: Arsenal 3 x 2 Manchester United e Sunderland 2 x 2 Crystal Palace, pela Premier League; Deportivo 0 x 3 Real Madrid e Celta 0 x 2 Atlético de Madrid, pelo Espanhol; Atalanta 2 x 2 Napoli e Fiorentina 1 x 3 Bologna, pelo Italiano; Ferroviária 1 x 3 Palmeiras, na final do Paulistão Feminino (4 x 2 no agregado); Al Nassr 2 x 0 Al Kholood, na semifinal da Supercopa Saudita\n\n📺 Hoje (horário de Brasília):\n★ 17h00 · Chelsea x Aston Villa, Campeonato Inglês · ESPN e Disney+\n🆓 11h45 · Al Riyadh x Al Hilal, Campeonato Saudita · BandSports e Canal GOAT\n14h00 · Al Ittihad x Al Shabab, Campeonato Saudita · sportv2 e Xsports\n15h45 · Rio Ave x Benfica, Campeonato Português · ESPN 4\n🆓 17h00 · Athletic Bilbao x Betis, Campeonato Espanhol · SportyNet (YouTube)\n17h45 · Famalicão x Porto, Campeonato Português · ESPN 4\n\n📌 Salve para ver mais tarde\n📤 Mande para quem torce com você\n\nQual jogo você vai ver hoje? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: Deccan Herald, ESPN, Sky Sports, AGI, O Tempo, Antenados na TV, Brasileirão.com.br e Terra.\n\n#futebol #ondeassistir #premierleague #arsenal #manchesterunited #palmeiras #chelsea #jogosnatela",
+    "cards": [
+     {
+      "tipo": "placar",
+      "pilula": "DOM 20/12",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {
+        "competicao": "Campeonato Inglês",
+        "jogos": [
+         {
+          "casa": "Arsenal",
+          "gc": 3,
+          "fora": "Manchester United",
+          "gf": 2
+         }
+        ]
+       },
+       {
+        "competicao": "Campeonato Espanhol",
+        "jogos": [
+         {
+          "casa": "Deportivo",
+          "gc": 0,
+          "fora": "Real Madrid",
+          "gf": 3
+         }
+        ]
+       },
+       {
+        "competicao": "Campeonato Italiano",
+        "jogos": [
+         {
+          "casa": "Atalanta",
+          "gc": 2,
+          "fora": "Napoli",
+          "gf": 2
+         }
+        ]
+       },
+       {
+        "competicao": "Paulistão Feminino · final",
+        "jogos": [
+         {
+          "casa": "Ferroviária",
+          "gc": 1,
+          "fora": "Palmeiras",
+          "gf": 3
+         }
+        ]
+       }
+      ],
+      "destaque": "Arsenal vence o United e abre 6 pontos",
+      "destaque_rotulo": "DESTAQUE DO DIA",
+      "fonte": "Conferido em 21/12 à 1h · ESPN, Sky Sports, AGI, O Tempo",
+      "cta": "Arraste →",
+      "redes": [
+       "tiktok"
+      ],
+      "alt": "Resultados de domingo: Arsenal 3 x 2 Manchester United pelo Inglês; Deportivo 0 x 3 Real Madrid pelo Espanhol; Atalanta 2 x 2 Napoli pelo Italiano; Ferroviária 1 x 3 Palmeiras na final do Paulistão Feminino. Destaque: o Arsenal venceu o United e abriu 6 pontos na liderança"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "SEG 21/12",
+      "chamada": "JOGOS DE HOJE · HORÁRIO DE BRASÍLIA",
+      "titulo": "Onde assistir",
+      "itens": [
+       {
+        "data": "21/12",
+        "sub": "SEG · 17h00",
+        "titulo": "Chelsea x Aston Villa",
+        "detalhe": "Campeonato Inglês · ESPN · Disney+",
+        "destaque": true
+       },
+       {
+        "data": "21/12",
+        "sub": "SEG · 11h45",
+        "titulo": "Al Riyadh x Al Hilal",
+        "detalhe": "Campeonato Saudita · BandSports · Canal GOAT",
+        "gratis": true
+       },
+       {
+        "data": "21/12",
+        "sub": "SEG · 14h00",
+        "titulo": "Al Ittihad x Al Shabab",
+        "detalhe": "Campeonato Saudita · sportv2 · Xsports"
+       },
+       {
+        "data": "21/12",
+        "sub": "SEG · 15h45",
+        "titulo": "Rio Ave x Benfica",
+        "detalhe": "Campeonato Português · ESPN 4"
+       },
+       {
+        "data": "21/12",
+        "sub": "SEG · 17h00",
+        "titulo": "Athletic Bilbao x Betis",
+        "detalhe": "Campeonato Espanhol · SportyNet (YouTube)",
+        "gratis": true
+       },
+       {
+        "data": "21/12",
+        "sub": "SEG · 17h45",
+        "titulo": "Famalicão x Porto",
+        "detalhe": "Campeonato Português · ESPN 4"
+       }
+      ],
+      "fonte": "Conferido em 21/12 à 1h · Antenados na TV, Brasileirão.com.br, Terra",
+      "cta": "Salve e compartilhe",
+      "redes": [
+       "tiktok"
+      ],
+      "alt": "Jogos de hoje, segunda 21/12, horário de Brasília: jogo do dia Chelsea x Aston Villa às 17h (Campeonato Inglês, ESPN e Disney+); Al Riyadh x Al Hilal às 11h45 (Saudita, BandSports e Canal GOAT, grátis); Al Ittihad x Al Shabab às 14h (Saudita, sportv2 e Xsports); Rio Ave x Benfica às 15h45 (Português, ESPN 4); Athletic Bilbao x Betis às 17h (Espanhol, SportyNet no YouTube, grátis); Famalicão x Porto às 17h45 (Português, ESPN 4)"
+     }
+    ]
+   }
+  ]
+ }
+}
