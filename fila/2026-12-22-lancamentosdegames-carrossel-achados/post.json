@@ -6,7 +6,7 @@
     "facebook"
   ],
   "quando": "2026-12-22T12:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "midias": [
     "01.jpg",
     "02.jpg",
@@ -40,5 +40,10 @@
   ],
   "fotos": [
     "game-headset"
-  ]
+  ],
+  "publicado_em": "2026-12-22T15:35:21+00:00",
+  "resultado": {
+    "instagram": "17897408022457982",
+    "facebook": "1155011061031746_122130263847368510"
+  }
 }
