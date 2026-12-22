@@ -1,4 +1,98 @@
 {
+ "ig:17898806217437609": {
+  "rede": "instagram",
+  "id": "17898806217437609",
+  "conta": "brasil2359",
+  "pasta": "2026-12-21-brasil2359-numero",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-21T22:05:12+00:00",
+  "dia_semana": "Mon",
+  "hora": 19,
+  "idioma": "pt",
+  "assunto": "numero",
+  "titulo": "Brasil em 1 número: US$ 11,3 bilhões."
+ },
+ "fb:122118840927521412": {
+  "rede": "facebook",
+  "id": "122118840927521412",
+  "conta": "brasil2359",
+  "pasta": "2026-12-21-brasil2359-numero",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-21T22:05:12+00:00",
+  "dia_semana": "Mon",
+  "hora": 19,
+  "idioma": "pt",
+  "assunto": "numero",
+  "titulo": "Brasil em 1 número: US$ 11,3 bilhões."
+ },
+ "ig:18084711464752039": {
+  "rede": "instagram",
+  "id": "18084711464752039",
+  "conta": "showsconfirmados",
+  "pasta": "2026-12-21-showsconfirmados-agenda-semana",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-21T22:05:12+00:00",
+  "dia_semana": "Mon",
+  "hora": 19,
+  "idioma": "pt",
+  "assunto": "agenda-semana",
+  "titulo": "🎆 Djavan em Copacabana, Jão na Paulista e Ivete em Salvador: os shows da semana até a virada"
+ },
+ "fb:122132393073365966": {
+  "rede": "facebook",
+  "id": "122132393073365966",
+  "conta": "showsconfirmados",
+  "pasta": "2026-12-21-showsconfirmados-agenda-semana",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-21T22:05:12+00:00",
+  "dia_semana": "Mon",
+  "hora": 19,
+  "idioma": "pt",
+  "assunto": "agenda-semana",
+  "titulo": "🎆 Djavan em Copacabana, Jão na Paulista e Ivete em Salvador: os shows da semana até a virada"
+ },
+ "ig:18048998891838145": {
+  "rede": "instagram",
+  "id": "18048998891838145",
+  "conta": "brazilonabudget",
+  "pasta": "2026-12-21-brazilonabudget-reel-ilhagrande",
+  "tipo": "reels",
+  "publicado_em": "2026-12-21T21:31:36+00:00",
+  "dia_semana": "Mon",
+  "hora": 18,
+  "idioma": "en",
+  "assunto": "reel-ilhagrande",
+  "titulo": "The ferry to Ilha Grande costs US$ 3.60. Here's what the rest of this car-free island costs 🏝️",
+  "ultimo": {
+   "alcance": 9,
+   "visualizacoes": 8,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "tempo_medio_ms": 4057,
+   "em": "2026-12-22T09:43:40+00:00"
+  }
+ },
+ "fb:29603536389297816": {
+  "rede": "facebook",
+  "id": "29603536389297816",
+  "conta": "brazilonabudget",
+  "pasta": "2026-12-21-brazilonabudget-reel-ilhagrande",
+  "tipo": "reels",
+  "publicado_em": "2026-12-21T21:31:36+00:00",
+  "dia_semana": "Mon",
+  "hora": 18,
+  "idioma": "en",
+  "assunto": "reel-ilhagrande",
+  "titulo": "The ferry to Ilha Grande costs US$ 3.60. Here's what the rest of this car-free island costs 🏝️",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-12-22T09:43:50+00:00"
+  }
+ },
  "ig:18668861650060010": {
   "rede": "instagram",
   "id": "18668861650060010",
@@ -10,7 +104,17 @@
   "hora": 13,
   "idioma": "pt",
   "assunto": "destaque-noticia",
-  "titulo": "🏆 A França é campeã europeia de handebol feminino"
+  "titulo": "🏆 A França é campeã europeia de handebol feminino",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-12-22T09:43:40+00:00"
+  }
  },
  "fb:122131190409372104": {
   "rede": "facebook",
@@ -23,7 +127,12 @@
   "hora": 13,
   "idioma": "pt",
   "assunto": "destaque-noticia",
-  "titulo": "🏆 A França é campeã europeia de handebol feminino"
+  "titulo": "🏆 A França é campeã europeia de handebol feminino",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-12-22T09:43:52+00:00"
+  }
  },
  "ig:18199001707403865": {
   "rede": "instagram",
@@ -36,7 +145,18 @@
   "hora": 12,
   "idioma": "pt",
   "assunto": "reel-hoje",
-  "titulo": "🎤 Hoje tem Katy Perry na TV aberta: o Especial de Verão vai ao ar às 22h40 na Globo"
+  "titulo": "🎤 Hoje tem Katy Perry na TV aberta: o Especial de Verão vai ao ar às 22h40 na Globo",
+  "ultimo": {
+   "alcance": 10,
+   "visualizacoes": 10,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "tempo_medio_ms": 803,
+   "em": "2026-12-22T09:43:41+00:00"
+  }
  },
  "fb:1010982341662904": {
   "rede": "facebook",
@@ -49,7 +169,12 @@
   "hora": 12,
   "idioma": "pt",
   "assunto": "reel-hoje",
-  "titulo": "🎤 Hoje tem Katy Perry na TV aberta: o Especial de Verão vai ao ar às 22h40 na Globo"
+  "titulo": "🎤 Hoje tem Katy Perry na TV aberta: o Especial de Verão vai ao ar às 22h40 na Globo",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-12-22T09:43:54+00:00"
+  }
  },
  "ig:18654580906063209": {
   "rede": "instagram",
@@ -62,7 +187,17 @@
   "hora": 12,
   "idioma": "pt",
   "assunto": "destaque-hoje",
-  "titulo": "🎤 Hoje tem Katy Perry na TV aberta: o Especial de Verão vai ao ar às 22h40 na Globo"
+  "titulo": "🎤 Hoje tem Katy Perry na TV aberta: o Especial de Verão vai ao ar às 22h40 na Globo",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-12-22T09:43:41+00:00"
+  }
  },
  "fb:122148120417378589": {
   "rede": "facebook",
@@ -75,7 +210,12 @@
   "hora": 12,
   "idioma": "pt",
   "assunto": "destaque-hoje",
-  "titulo": "🎤 Hoje tem Katy Perry na TV aberta: o Especial de Verão vai ao ar às 22h40 na Globo"
+  "titulo": "🎤 Hoje tem Katy Perry na TV aberta: o Especial de Verão vai ao ar às 22h40 na Globo",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-12-22T09:43:55+00:00"
+  }
  },
  "ig:17938199457422683": {
   "rede": "instagram",
@@ -88,7 +228,17 @@
   "hora": 11,
   "idioma": "pt",
   "assunto": "agenda-hoje",
-  "titulo": "⛷️ Depois de vencer o gigante ontem, Lucas Pinheiro Braathen volta hoje para o slalom de Alta Badia"
+  "titulo": "⛷️ Depois de vencer o gigante ontem, Lucas Pinheiro Braathen volta hoje para o slalom de Alta Badia",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-12-22T09:43:42+00:00"
+  }
  },
  "fb:122131177515372104": {
   "rede": "facebook",
@@ -101,7 +251,12 @@
   "hora": 11,
   "idioma": "pt",
   "assunto": "agenda-hoje",
-  "titulo": "⛷️ Depois de vencer o gigante ontem, Lucas Pinheiro Braathen volta hoje para o slalom de Alta Badia"
+  "titulo": "⛷️ Depois de vencer o gigante ontem, Lucas Pinheiro Braathen volta hoje para o slalom de Alta Badia",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-12-22T09:43:56+00:00"
+  }
  },
  "ig:18200215228402965": {
   "rede": "instagram",
@@ -114,7 +269,18 @@
   "hora": 9,
   "idioma": "pt",
   "assunto": "reel-semana",
-  "titulo": "🎮 22/12: o único lançamento da semana de Natal. Mas tem jogo grátis de sobra (21 a 27/12)"
+  "titulo": "🎮 22/12: o único lançamento da semana de Natal. Mas tem jogo grátis de sobra (21 a 27/12)",
+  "ultimo": {
+   "alcance": 19,
+   "visualizacoes": 22,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "tempo_medio_ms": 1397,
+   "em": "2026-12-22T09:43:42+00:00"
+  }
  },
  "fb:1216733524044096": {
   "rede": "facebook",
@@ -127,7 +293,12 @@
   "hora": 9,
   "idioma": "pt",
   "assunto": "reel-semana",
-  "titulo": "🎮 22/12: o único lançamento da semana de Natal. Mas tem jogo grátis de sobra (21 a 27/12)"
+  "titulo": "🎮 22/12: o único lançamento da semana de Natal. Mas tem jogo grátis de sobra (21 a 27/12)",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-12-22T09:43:57+00:00"
+  }
  },
  "yo:pbuYS2yVN9Y": {
   "rede": "youtube",
@@ -140,10 +311,10 @@
   "titulo": "\"The president is ordering you\": what the White House told the Fed in 1984 #shorts",
   "idioma": "en",
   "ultimo": {
-   "visualizacoes": 5,
+   "visualizacoes": 17,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   }
  },
  "ig:18176631538482319": {
@@ -157,7 +328,17 @@
   "hora": 8,
   "idioma": "pt",
   "assunto": "destaque-pre-venda",
-  "titulo": "🎤 Hoje às 10h abre a venda geral do show extra de Alanis Morissette"
+  "titulo": "🎤 Hoje às 10h abre a venda geral do show extra de Alanis Morissette",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-12-22T09:43:42+00:00"
+  }
  },
  "fb:122132322231365966": {
   "rede": "facebook",
@@ -170,7 +351,12 @@
   "hora": 8,
   "idioma": "pt",
   "assunto": "destaque-pre-venda",
-  "titulo": "🎤 Hoje às 10h abre a venda geral do show extra de Alanis Morissette"
+  "titulo": "🎤 Hoje às 10h abre a venda geral do show extra de Alanis Morissette",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-12-22T09:43:59+00:00"
+  }
  },
  "ig:18024517826734362": {
   "rede": "instagram",
@@ -183,7 +369,18 @@
   "hora": 7,
   "idioma": "pt",
   "assunto": "reel-hoje",
-  "titulo": "⚽ O Arsenal venceu o United por 3 x 2 e abriu 6 pontos na ponta. O Palmeiras é penta do Paulistão Feminino. Hoje tem Che"
+  "titulo": "⚽ O Arsenal venceu o United por 3 x 2 e abriu 6 pontos na ponta. O Palmeiras é penta do Paulistão Feminino. Hoje tem Che",
+  "ultimo": {
+   "alcance": 6,
+   "visualizacoes": 7,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "tempo_medio_ms": 1481,
+   "em": "2026-12-22T09:43:43+00:00"
+  }
  },
  "fb:2813505119051497": {
   "rede": "facebook",
@@ -196,7 +393,12 @@
   "hora": 7,
   "idioma": "pt",
   "assunto": "reel-hoje",
-  "titulo": "⚽ O Arsenal venceu o United por 3 x 2 e abriu 6 pontos na ponta. O Palmeiras é penta do Paulistão Feminino. Hoje tem Che"
+  "titulo": "⚽ O Arsenal venceu o United por 3 x 2 e abriu 6 pontos na ponta. O Palmeiras é penta do Paulistão Feminino. Hoje tem Che",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-12-22T09:44:00+00:00"
+  }
  },
  "ig:17930694696446741": {
   "rede": "instagram",
@@ -209,7 +411,18 @@
   "hora": 7,
   "idioma": "pt",
   "assunto": "reel-agenda-completa",
-  "titulo": "📺 Agenda esportiva de segunda-feira, 21/12 (horário de Brasília)"
+  "titulo": "📺 Agenda esportiva de segunda-feira, 21/12 (horário de Brasília)",
+  "ultimo": {
+   "alcance": 3,
+   "visualizacoes": 3,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "tempo_medio_ms": 1250,
+   "em": "2026-12-22T09:43:43+00:00"
+  }
  },
  "fb:1539719441596248": {
   "rede": "facebook",
@@ -222,7 +435,12 @@
   "hora": 7,
   "idioma": "pt",
   "assunto": "reel-agenda-completa",
-  "titulo": "📺 Agenda esportiva de segunda-feira, 21/12 (horário de Brasília)"
+  "titulo": "📺 Agenda esportiva de segunda-feira, 21/12 (horário de Brasília)",
+  "ultimo": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-12-22T09:44:01+00:00"
+  }
  },
  "ig:17983918757915151": {
   "rede": "instagram",
@@ -235,7 +453,17 @@
   "hora": 7,
   "idioma": "pt",
   "assunto": "carrossel-agenda-completa",
-  "titulo": "📺 Agenda esportiva de segunda-feira, 21/12 (horário de Brasília)"
+  "titulo": "📺 Agenda esportiva de segunda-feira, 21/12 (horário de Brasília)",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "em": "2026-12-22T09:43:44+00:00"
+  }
  },
  "fb:1208306652358113_122131147155372104": {
   "rede": "facebook",
@@ -271,7 +499,20 @@
    "salvamentos": 0,
    "interacoes": 0,
    "tempo_medio_ms": 507,
-   "em": "2026-12-21T19:16:13+00:00"
+   "em": "2026-12-22T09:43:44+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 1,
+    "visualizacoes": 1,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "tempo_medio_ms": 507,
+    "em": "2026-12-22T09:43:44+00:00"
+   }
   }
  },
  "fb:1478579587778128": {
@@ -289,7 +530,14 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:16:32+00:00"
+   "em": "2026-12-22T09:44:02+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-22T09:44:02+00:00"
+   }
   }
  },
  "ig:18136122058823256": {
@@ -312,7 +560,19 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-21T19:16:14+00:00"
+   "em": "2026-12-22T09:43:44+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-22T09:43:44+00:00"
+   }
   }
  },
  "fb:122132265429365966": {
@@ -330,7 +590,14 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:16:33+00:00"
+   "em": "2026-12-22T09:44:03+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-22T09:44:03+00:00"
+   }
   }
  },
  "ig:17999221242059569": {
@@ -346,15 +613,28 @@
   "assunto": "reel-metro-reveillon-es",
   "titulo": "Faltan 11 días: el metro de Año Nuevo en Río cuesta R$ 15,80 ida y vuelta (≈ US$ 2,76) 🎆",
   "ultimo": {
-   "alcance": 32,
-   "visualizacoes": 34,
+   "alcance": 33,
+   "visualizacoes": 35,
    "curtidas": 0,
    "comentarios": 0,
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "tempo_medio_ms": 999,
-   "em": "2026-12-21T19:16:14+00:00"
+   "tempo_medio_ms": 986,
+   "em": "2026-12-22T09:43:45+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 33,
+    "visualizacoes": 35,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "tempo_medio_ms": 986,
+    "em": "2026-12-22T09:43:45+00:00"
+   }
   }
  },
  "fb:1850639555837978": {
@@ -372,7 +652,14 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:16:35+00:00"
+   "em": "2026-12-22T09:44:04+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-22T09:44:04+00:00"
+   }
   }
  },
  "ig:18199866619395277": {
@@ -1415,7 +1702,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-20T09:44:01+00:00"
+   "em": "2026-12-22T09:43:45+00:00"
   },
   "fotos": {
    "d1": {
@@ -1427,6 +1714,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-20T09:44:01+00:00"
+   },
+   "d3": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-22T09:43:45+00:00"
    }
   }
  },
@@ -1463,7 +1760,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-20T09:44:01+00:00"
+   "em": "2026-12-22T09:43:46+00:00"
   },
   "fotos": {
    "d1": {
@@ -1475,6 +1772,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-20T09:44:01+00:00"
+   },
+   "d3": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-22T09:43:46+00:00"
    }
   }
  },
@@ -1493,13 +1800,18 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-20T09:44:25+00:00"
+   "em": "2026-12-22T09:44:06+00:00"
   },
   "fotos": {
    "d1": {
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-20T09:44:25+00:00"
+   },
+   "d3": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-22T09:44:06+00:00"
    }
   }
  },
@@ -2198,7 +2510,7 @@
    "visualizacoes": 6,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -3281,7 +3593,7 @@
    "visualizacoes": 163,
    "curtidas": 2,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -4245,7 +4557,7 @@
    "visualizacoes": 9,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -5352,7 +5664,7 @@
    "visualizacoes": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -5600,7 +5912,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-18T09:43:13+00:00"
+   "em": "2026-12-22T09:43:47+00:00"
   },
   "fotos": {
    "d1": {
@@ -5622,6 +5934,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-18T09:43:13+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-22T09:43:47+00:00"
    }
   }
  },
@@ -5640,7 +5962,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-18T09:43:34+00:00"
+   "em": "2026-12-22T09:44:20+00:00"
   },
   "fotos": {
    "d1": {
@@ -5652,6 +5974,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-18T09:43:34+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-22T09:44:20+00:00"
    }
   }
  },
@@ -5675,7 +6002,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-18T09:43:13+00:00"
+   "em": "2026-12-22T09:43:47+00:00"
   },
   "fotos": {
    "d1": {
@@ -5697,6 +6024,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-18T09:43:13+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-22T09:43:47+00:00"
    }
   }
  },
@@ -5715,7 +6052,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-18T09:43:35+00:00"
+   "em": "2026-12-22T09:44:21+00:00"
   },
   "fotos": {
    "d1": {
@@ -5727,6 +6064,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-18T09:43:35+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-22T09:44:21+00:00"
    }
   }
  },
@@ -5750,7 +6092,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-18T09:43:13+00:00"
+   "em": "2026-12-22T09:43:48+00:00"
   },
   "fotos": {
    "d1": {
@@ -5772,6 +6114,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-18T09:43:13+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-22T09:43:48+00:00"
    }
   }
  },
@@ -5790,7 +6142,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-18T09:43:35+00:00"
+   "em": "2026-12-22T09:44:22+00:00"
   },
   "fotos": {
    "d1": {
@@ -5802,6 +6154,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-18T09:43:35+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-22T09:44:22+00:00"
    }
   }
  },
@@ -5825,7 +6182,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-18T09:43:14+00:00"
+   "em": "2026-12-22T09:43:48+00:00"
   },
   "fotos": {
    "d1": {
@@ -5847,6 +6204,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-18T09:43:14+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-22T09:43:48+00:00"
    }
   }
  },
@@ -5865,7 +6232,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-18T09:43:36+00:00"
+   "em": "2026-12-22T09:44:22+00:00"
   },
   "fotos": {
    "d1": {
@@ -5877,6 +6244,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-18T09:43:36+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-22T09:44:22+00:00"
    }
   }
  },
@@ -5900,7 +6272,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-18T09:43:14+00:00"
+   "em": "2026-12-22T09:43:48+00:00"
   },
   "fotos": {
    "d1": {
@@ -5922,6 +6294,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-18T09:43:14+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-22T09:43:48+00:00"
    }
   }
  },
@@ -5940,7 +6322,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-18T09:43:36+00:00"
+   "em": "2026-12-22T09:44:23+00:00"
   },
   "fotos": {
    "d1": {
@@ -5952,6 +6334,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-18T09:43:36+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-22T09:44:23+00:00"
    }
   }
  },
@@ -5975,7 +6362,7 @@
    "compartilhamentos": 0,
    "salvamentos": 0,
    "interacoes": 0,
-   "em": "2026-12-18T09:43:14+00:00"
+   "em": "2026-12-22T09:43:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -5997,6 +6384,16 @@
     "salvamentos": 0,
     "interacoes": 0,
     "em": "2026-12-18T09:43:14+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "em": "2026-12-22T09:43:49+00:00"
    }
   }
  },
@@ -6635,7 +7032,7 @@
    "visualizacoes": 5,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -9698,7 +10095,7 @@
    "visualizacoes": 37,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -10863,7 +11260,7 @@
    "visualizacoes": 4,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -12230,7 +12627,7 @@
    "visualizacoes": 81,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -13963,7 +14360,7 @@
    "visualizacoes": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -15352,7 +15749,7 @@
    "visualizacoes": 22,
    "curtidas": 1,
    "comentarios": 1,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -18729,7 +19126,7 @@
    "visualizacoes": 3,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -20030,7 +20427,7 @@
    "visualizacoes": 56,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -21375,7 +21772,7 @@
    "visualizacoes": 23,
    "curtidas": 0,
    "comentarios": 1,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -23039,10 +23436,10 @@
   "titulo": "Congress Hasn't Declared War Since 1942. This 1973 Law Was Supposed to Fix That.",
   "idioma": "en",
   "ultimo": {
-   "visualizacoes": 1,
+   "visualizacoes": 2,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -24499,7 +24896,7 @@
    "visualizacoes": 20,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -27692,7 +28089,7 @@
    "visualizacoes": 48,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -27729,7 +28126,7 @@
    "visualizacoes": 35,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -27766,7 +28163,7 @@
    "visualizacoes": 775,
    "curtidas": 12,
    "comentarios": 2,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -28683,7 +29080,7 @@
    "visualizacoes": 1,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -29734,7 +30131,7 @@
    "visualizacoes": 3,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -30519,7 +30916,7 @@
    "visualizacoes": 3,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -31772,7 +32169,7 @@
    "visualizacoes": 4,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -33931,7 +34328,7 @@
    "visualizacoes": 8,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -35686,7 +36083,7 @@
    "visualizacoes": 2,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -35723,7 +36120,7 @@
    "visualizacoes": 63,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -36936,7 +37333,7 @@
    "visualizacoes": 17,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d1": {
@@ -37672,7 +38069,7 @@
    "visualizacoes": 13,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d3": {
@@ -37703,7 +38100,7 @@
    "visualizacoes": 63,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d3": {
@@ -38661,7 +39058,7 @@
    "visualizacoes": 14,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d3": {
@@ -38692,7 +39089,7 @@
    "visualizacoes": 46,
    "curtidas": 2,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d3": {
@@ -39214,7 +39611,7 @@
    "visualizacoes": 414,
    "curtidas": 7,
    "comentarios": 2,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d3": {
@@ -39947,7 +40344,7 @@
    "visualizacoes": 39,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d3": {
@@ -40648,7 +41045,7 @@
    "visualizacoes": 16,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d7": {
@@ -41045,7 +41442,7 @@
    "visualizacoes": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d7": {
@@ -41070,7 +41467,7 @@
    "visualizacoes": 4,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d7": {
@@ -41527,7 +41924,7 @@
    "visualizacoes": 74,
    "curtidas": 5,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d7": {
@@ -41552,7 +41949,7 @@
    "visualizacoes": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d7": {
@@ -42189,7 +42586,7 @@
    "visualizacoes": 10,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d7": {
@@ -42214,7 +42611,7 @@
    "visualizacoes": 43,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d7": {
@@ -42983,7 +43380,7 @@
    "visualizacoes": 5,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d7": {
@@ -43008,7 +43405,7 @@
    "visualizacoes": 40,
    "curtidas": 1,
    "comentarios": 1,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d7": {
@@ -44703,7 +45100,7 @@
    "visualizacoes": 298,
    "curtidas": 10,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d7": {
@@ -45690,7 +46087,7 @@
    "visualizacoes": 11,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d7": {
@@ -46267,7 +46664,7 @@
    "visualizacoes": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d7": {
@@ -46580,7 +46977,7 @@
    "visualizacoes": 10,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d7": {
@@ -47169,7 +47566,7 @@
    "visualizacoes": 149,
    "curtidas": 4,
    "comentarios": 0,
-   "em": "2026-12-21T19:18:41+00:00"
+   "em": "2026-12-22T09:45:49+00:00"
   },
   "fotos": {
    "d7": {
