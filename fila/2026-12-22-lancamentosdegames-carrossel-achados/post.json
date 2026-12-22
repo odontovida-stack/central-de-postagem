@@ -1,0 +1,44 @@
+{
+  "conta": "lancamentosdegames",
+  "tipo": "carrossel",
+  "redes": [
+    "instagram",
+    "facebook"
+  ],
+  "quando": "2026-12-22T12:30:00-03:00",
+  "status": "aprovado",
+  "midias": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "textos_alternativos": [
+    "Capa: 4 achados para a semana do Switch 2. Links na bio ou comente LINK",
+    "Os achados: Controle Pro do Switch 2: jogar na TV com conforto; Estojo do Switch 2: o console protegido na viagem; Headset JBL Quantum: ouve cada passo do inimigo; Cartão eShop: créditos para jogos do Switch",
+    "Como pegar o link: comente LINK que a gente manda no direct, ou toque no link da bio. Como Associado da Amazon, ganho com compras qualificadas.",
+    "Siga @lancamentosdegames e ative as notificações para não perder os próximos posts"
+  ],
+  "legenda": "🎮 Demon Turf ganha versão de Switch 2 na terça: 4 achados para o Natal gamer.\n\n🎮 Controle Pro do Nintendo Switch 2\n🧳 Estojo de transporte para Switch 2\n🎧 Headset JBL Quantum 100\n🎁 Cartão presente Nintendo eShop\n\n🔗 Comente LINK que a gente te manda no direct (ou toque no link da bio)\nComo Associado da Amazon, ganho com compras qualificadas.\n\nSiga @lancamentosdegames para os achados toda semana.\n\n#nintendoswitch2 #switch2 #games #gamer #achadosamazon\n\n📷 Foto: SankalpSasnur · CC0, Wikimedia Commons",
+  "links": [
+    {
+      "titulo": "Controle Pro do Nintendo Switch 2",
+      "url": "https://www.amazon.com.br/s?k=controle+pro+nintendo+switch+2&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Estojo de transporte para Switch 2",
+      "url": "https://www.amazon.com.br/s?k=estojo+transporte+nintendo+switch+2&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Headset JBL Quantum 100",
+      "url": "https://www.amazon.com.br/s?k=headset+jbl+quantum+100&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Cartão presente Nintendo eShop",
+      "url": "https://www.amazon.com.br/s?k=cartao+presente+nintendo+eshop&tag=llshop0d-20"
+    }
+  ],
+  "fotos": [
+    "game-headset"
+  ]
+}
