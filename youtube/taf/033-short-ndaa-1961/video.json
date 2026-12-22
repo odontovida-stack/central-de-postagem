@@ -1,7 +1,7 @@
 {
   "canal": "taf",
   "formato": "short",
-  "status": "aprovado",
+  "status": "agendado",
   "titulo": "The defense bill passed 65 years in a row. Then the Senate blocked it. #shorts",
   "quando": "2026-12-23T12:00:00-03:00",
   "tags": [
@@ -26,5 +26,8 @@
     "similarity_boost": 0.8,
     "style": 0.2
   },
-  "_como_aprovar": "Short semanal (notícia da semana + paralelo histórico), montado pelo Craudio em 20/12/2026. Alimenta o longo 001-orcamento-militar. Ao fazer merge, o robô narra, monta e agenda para 'quando'."
+  "_como_aprovar": "Short semanal (notícia da semana + paralelo histórico), montado pelo Craudio em 20/12/2026. Alimenta o longo 001-orcamento-militar. Ao fazer merge, o robô narra, monta e agenda para 'quando'.",
+  "video_id": "pOrM2ngZvC4",
+  "short_id": "pOrM2ngZvC4",
+  "meta_hash": "05533a98ab0a64c6"
 }

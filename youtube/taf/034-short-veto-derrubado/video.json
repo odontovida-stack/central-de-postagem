@@ -1,7 +1,7 @@
 {
   "canal": "taf",
   "formato": "short",
-  "status": "aprovado",
+  "status": "agendado",
   "titulo": "Congress almost never overrides a veto. This week it did, 98 to 1. #shorts",
   "quando": "2026-12-24T12:00:00-03:00",
   "tags": [
@@ -26,5 +26,8 @@
     "similarity_boost": 0.8,
     "style": 0.2
   },
-  "_como_aprovar": "Short semanal (notícia da semana + paralelo histórico), montado pelo Craudio em 20/12/2026. Alimenta o longo 020-war-powers-1973. Ao fazer merge, o robô narra, monta e agenda para 'quando'."
+  "_como_aprovar": "Short semanal (notícia da semana + paralelo histórico), montado pelo Craudio em 20/12/2026. Alimenta o longo 020-war-powers-1973. Ao fazer merge, o robô narra, monta e agenda para 'quando'.",
+  "video_id": "6exPPK0bygY",
+  "short_id": "6exPPK0bygY",
+  "meta_hash": "0e136152b9a14ce3"
 }
