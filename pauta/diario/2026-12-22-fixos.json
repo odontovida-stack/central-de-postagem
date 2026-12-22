@@ -1,0 +1,400 @@
+{
+ "dia": "22/12/2026",
+ "apurado_em": "2026-12-22",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-12-22T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de terça-feira, 22/12, com horários de Brasília e onde assistir",
+    "legenda": "📺 Agenda esportiva de terça-feira, 22/12 (horário de Brasília)\n\n⚽ 17h00 · Inter x Lazio, final da Supercopa da Itália em San Siro · SportyNet no YouTube 🆓\n🏀 16h30 · Virtus Bologna x Real Madrid pela Euroliga · Xsports e YouTube 🆓\n🏐 21h00 · Norde x Itambé Minas na Superliga masculina · sportv2\n🏀 22h00 · Thunder x Pistons na NBA · Prime Video\n⚽ 23h00 · América x Monterrey, final da Liga MX Feminina · YouTube da Liga Femenil 🆓\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Antenados na TV, WebVôlei, Sky Sports, NCAA e Inter.\n\n#agendaesportiva #ondeassistir #esportesnatela #nba #euroliga #superliga #volei #supercopa",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Terça-feira, 22/12",
+      "linhas": [
+       {
+        "hora": "08h00",
+        "esporte": "volei",
+        "competicao": "Turco masculino",
+        "jogo": "Istanbul Gençlik x Fenerbahçe",
+        "canal": "VBTV"
+       },
+       {
+        "hora": "08h30",
+        "esporte": "futebol",
+        "competicao": "Superliga Indiana",
+        "jogo": "Bengaluru x Punjab",
+        "canal": "YouTube da ISL",
+        "gratis": true
+       },
+       {
+        "hora": "09h30",
+        "esporte": "outros",
+        "competicao": "Dardos · Mundial PDC",
+        "jogo": "Sessão da tarde, com Noppert",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "10h30",
+        "esporte": "volei",
+        "competicao": "Turco masculino",
+        "jogo": "Galatasaray x Altekma",
+        "canal": "VBTV"
+       },
+       {
+        "hora": "11h00",
+        "esporte": "futebol",
+        "competicao": "Superliga Indiana",
+        "jogo": "FC Goa x Mohun Bagan",
+        "canal": "YouTube da ISL",
+        "gratis": true
+       },
+       {
+        "hora": "11h00",
+        "esporte": "basquete",
+        "competicao": "FIBA Europe Cup",
+        "jogo": "Gence x U Craiova",
+        "canal": "YouTube da FIBA",
+        "gratis": true
+       },
+       {
+        "hora": "14h00",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Besiktas x Fenerbahçe",
+        "canal": "Xsports · YouTube",
+        "gratis": true
+       },
+       {
+        "hora": "14h00",
+        "esporte": "basquete",
+        "competicao": "Champions League de basquete",
+        "jogo": "Nanterre x Trabzonspor",
+        "canal": "DAZN"
+       },
+       {
+        "hora": "15h30",
+        "esporte": "nfl",
+        "competicao": "Futebol americano · Puerto Rico Bowl",
+        "jogo": "Miami (OH) x Delaware",
+        "canal": "ESPN 3"
+       },
+       {
+        "hora": "15h45",
+        "esporte": "futebol",
+        "competicao": "Campeonato Português",
+        "jogo": "Braga x Académico de Viseu",
+        "canal": "ESPN 4 · Disney+"
+       },
+       {
+        "hora": "16h00",
+        "esporte": "outros",
+        "competicao": "Dardos · Mundial PDC",
+        "jogo": "Sessão da noite, com Van Barneveld",
+        "canal": "a confirmar"
+       }
+      ],
+      "fonte": "Conferido em 22/12 à 1h · Antenados na TV, WebVôlei, Sky Sports",
+      "cta": "Arraste →",
+      "alt": "Agenda de terça-feira, 22/12, parte 1 de 3: Istanbul Gençlik x Fenerbahçe às 08h00 (Vôlei · Turco masculino, VBTV); Bengaluru x Punjab às 08h30 (Superliga Indiana, YouTube da ISL, grátis); Sessão da tarde, com Noppert às 09h30 (Dardos · Mundial PDC, a confirmar); Galatasaray x Altekma às 10h30 (Vôlei · Turco masculino, VBTV); FC Goa x Mohun Bagan às 11h00 (Superliga Indiana, YouTube da ISL, grátis); Gence x U Craiova às 11h00 (FIBA Europe Cup, YouTube da FIBA, grátis); Besiktas x Fenerbahçe às 14h00 (Euroliga, Xsports · YouTube, grátis); Nanterre x Trabzonspor às 14h00 (Champions League de basquete, DAZN); Miami (OH) x Delaware às 15h30 (Futebol americano · Puerto Rico Bowl, ESPN 3); Braga x Académico de Viseu às 15h45 (Campeonato Português, ESPN 4 · Disney+); Sessão da noite, com Van Barneveld às 16h00 (Dardos · Mundial PDC, a confirmar)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "2/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Terça-feira, 22/12",
+      "linhas": [
+       {
+        "hora": "16h00",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "ASVEL x Barcelona",
+        "canal": "BasquetPass.tv"
+       },
+       {
+        "hora": "16h00",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Bayern x Olympiacos",
+        "canal": "BasquetPass.tv"
+       },
+       {
+        "hora": "16h30",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Virtus Bologna x Real Madrid",
+        "canal": "Xsports · YouTube",
+        "gratis": true
+       },
+       {
+        "hora": "17h00",
+        "esporte": "futebol",
+        "competicao": "Supercopa da Itália · final",
+        "jogo": "Inter x Lazio",
+        "canal": "SportyNet (YouTube)",
+        "gratis": true
+       },
+       {
+        "hora": "17h45",
+        "esporte": "futebol",
+        "competicao": "Campeonato Português",
+        "jogo": "Sporting x Estoril",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "18h30",
+        "esporte": "volei",
+        "competicao": "Superliga feminina",
+        "jogo": "Brusque x Sesi Bauru",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "19h00",
+        "esporte": "volei",
+        "competicao": "Superliga B feminina",
+        "jogo": "Flamengo x Cora São Caetano",
+        "canal": "YouTube Canal Vôlei Brasil",
+        "gratis": true
+       },
+       {
+        "hora": "19h00",
+        "esporte": "nfl",
+        "competicao": "Futebol americano · Cure Bowl",
+        "jogo": "Toledo x Georgia Southern",
+        "canal": "ESPN 3"
+       },
+       {
+        "hora": "19h00",
+        "esporte": "basquete",
+        "competicao": "G League",
+        "jogo": "Capitanes x Cleveland Charge",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "19h30",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Unifacisa x Pato",
+        "canal": "ESPN 2"
+       }
+      ],
+      "fonte": "Conferido em 22/12 à 1h · Antenados na TV, Inter, WebVôlei",
+      "cta": "Arraste →",
+      "alt": "Agenda de terça-feira, 22/12, parte 2 de 3: ASVEL x Barcelona às 16h00 (Euroliga, BasquetPass.tv); Bayern x Olympiacos às 16h00 (Euroliga, BasquetPass.tv); Virtus Bologna x Real Madrid às 16h30 (Euroliga, Xsports · YouTube, grátis); Inter x Lazio às 17h00 (Supercopa da Itália · final, SportyNet (YouTube), grátis); Sporting x Estoril às 17h45 (Campeonato Português, ESPN · Disney+); Brusque x Sesi Bauru às 18h30 (Superliga feminina, sportv2); Flamengo x Cora São Caetano às 19h00 (Superliga B feminina, YouTube Canal Vôlei Brasil, grátis); Toledo x Georgia Southern às 19h00 (Futebol americano · Cure Bowl, ESPN 3); Capitanes x Cleveland Charge às 19h00 (G League, Disney+); Unifacisa x Pato às 19h30 (NBB, ESPN 2)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "3/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Terça-feira, 22/12",
+      "linhas": [
+       {
+        "hora": "21h00",
+        "esporte": "volei",
+        "competicao": "Superliga masculina",
+        "jogo": "Norde x Itambé Minas",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Wizards x Raptors",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "outros",
+        "competicao": "Hóquei · NHL",
+        "jogo": "Rangers x Devils",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "outros",
+        "competicao": "Hóquei · NHL",
+        "jogo": "Red Wings x Maple Leafs",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "outros",
+        "competicao": "Hóquei · NHL",
+        "jogo": "Islanders x Bruins",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "22h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Thunder x Pistons",
+        "canal": "Prime Video"
+       },
+       {
+        "hora": "22h00",
+        "esporte": "outros",
+        "competicao": "Hóquei · NHL",
+        "jogo": "Wild x Kings",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "22h00",
+        "esporte": "volei",
+        "competicao": "LOVB (EUA)",
+        "jogo": "Minnesota x Miami",
+        "canal": "YouTube da LOVB",
+        "gratis": true
+       },
+       {
+        "hora": "22h30",
+        "esporte": "nfl",
+        "competicao": "Futebol americano · Independence Bowl",
+        "jogo": "Arizona State x Washington",
+        "canal": "ESPN 3"
+       },
+       {
+        "hora": "23h00",
+        "esporte": "futebol",
+        "competicao": "Liga MX Feminina · final",
+        "jogo": "América x Monterrey",
+        "canal": "YouTube da Liga Femenil",
+        "gratis": true
+       },
+       {
+        "hora": "23h30",
+        "esporte": "outros",
+        "competicao": "Hóquei · NHL",
+        "jogo": "Ducks x Golden Knights",
+        "canal": "Disney+"
+       }
+      ],
+      "fonte": "Conferido em 22/12 à 1h · Antenados na TV, NCAA, WebVôlei",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de terça-feira, 22/12, parte 3 de 3: Norde x Itambé Minas às 21h00 (Superliga masculina, sportv2); Wizards x Raptors às 21h00 (NBA, NBA League Pass); Rangers x Devils às 21h00 (Hóquei · NHL, Disney+); Red Wings x Maple Leafs às 21h00 (Hóquei · NHL, Disney+); Islanders x Bruins às 21h00 (Hóquei · NHL, Disney+); Thunder x Pistons às 22h00 (NBA, Prime Video); Wild x Kings às 22h00 (Hóquei · NHL, ESPN 2); Minnesota x Miami às 22h00 (LOVB (EUA), YouTube da LOVB, grátis); Arizona State x Washington às 22h30 (Futebol americano · Independence Bowl, ESPN 3); América x Monterrey às 23h00 (Liga MX Feminina · final, YouTube da Liga Femenil, grátis); Ducks x Golden Knights às 23h30 (Hóquei · NHL, Disney+)"
+     }
+    ]
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-12-22T07:30:00-03:00",
+    "redes": [
+     "tiktok"
+    ],
+    "alt": "Resultados de segunda e jogos de terça, 22/12, com onde assistir",
+    "legenda": "⚽ O Porto venceu o Famalicão por 4 x 3 num jogo maluco e volta à liderança em Portugal. Hoje tem Inter x Lazio, a final da Supercopa da Itália, às 17h, de graça no YouTube\n\n📊 Ontem: Chelsea 0 x 2 Aston Villa, pela Premier League (dois gols de Alysson); Athletic Bilbao 2 x 1 Betis, pelo Espanhol (gol de falta de Nico Williams); Rio Ave 2 x 5 Benfica e Famalicão 3 x 4 Porto, pelo Português; Sport 1 x 0 Sampaio Corrêa, na semifinal da Copa Maria Bonita feminina\n\n📺 Hoje (horário de Brasília):\n★ 🆓 17h00 · Inter x Lazio, final da Supercopa da Itália · SportyNet (YouTube)\n🆓 11h00 · FC Goa x Mohun Bagan, Superliga Indiana · YouTube da ISL\n15h45 · Braga x Académico de Viseu, Campeonato Português · ESPN 4 e Disney+\n17h45 · Sporting x Estoril, Campeonato Português · ESPN e Disney+\n🆓 23h00 · América x Monterrey, final da Liga MX Feminina · YouTube da Liga Femenil\n\n📌 Salve para ver mais tarde\n📤 Mande para quem torce com você\n\nQuem leva a Supercopa? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: ESPN, SL Benfica, SAPO, Diario de Pernambuco, Antenados na TV, O Povo e Inter.\n\n#futebol #ondeassistir #supercopa #inter #lazio #porto #astonvilla #jogosnatela",
+    "cards": [
+     {
+      "tipo": "placar",
+      "pilula": "SEG 21/12",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {
+        "competicao": "Campeonato Inglês",
+        "jogos": [
+         {
+          "casa": "Chelsea",
+          "gc": 0,
+          "fora": "Aston Villa",
+          "gf": 2
+         }
+        ]
+       },
+       {
+        "competicao": "Campeonato Espanhol",
+        "jogos": [
+         {
+          "casa": "Athletic Bilbao",
+          "gc": 2,
+          "fora": "Betis",
+          "gf": 1
+         }
+        ]
+       },
+       {
+        "competicao": "Campeonato Português",
+        "jogos": [
+         {
+          "casa": "Rio Ave",
+          "gc": 2,
+          "fora": "Benfica",
+          "gf": 5
+         },
+         {
+          "casa": "Famalicão",
+          "gc": 3,
+          "fora": "Porto",
+          "gf": 4
+         }
+        ]
+       }
+      ],
+      "destaque": "Porto vence por 4 × 3 e volta à liderança",
+      "destaque_rotulo": "DESTAQUE DO DIA",
+      "fonte": "Conferido em 22/12 à 1h · ESPN, SL Benfica, SAPO",
+      "cta": "Arraste →",
+      "redes": [
+       "tiktok"
+      ],
+      "alt": "Resultados de segunda: Chelsea 0 x 2 Aston Villa pelo Inglês; Athletic Bilbao 2 x 1 Betis pelo Espanhol; Rio Ave 2 x 5 Benfica e Famalicão 3 x 4 Porto pelo Português. Destaque: o Porto venceu por 4 x 3 e voltou à liderança"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "TER 22/12",
+      "chamada": "JOGOS DE HOJE · HORÁRIO DE BRASÍLIA",
+      "titulo": "Onde assistir",
+      "itens": [
+       {
+        "data": "22/12",
+        "sub": "TER · 17h00",
+        "titulo": "Inter x Lazio",
+        "detalhe": "Supercopa da Itália · final · SportyNet (YouTube)",
+        "destaque": true,
+        "gratis": true
+       },
+       {
+        "data": "22/12",
+        "sub": "TER · 11h00",
+        "titulo": "FC Goa x Mohun Bagan",
+        "detalhe": "Superliga Indiana · YouTube da ISL",
+        "gratis": true
+       },
+       {
+        "data": "22/12",
+        "sub": "TER · 15h45",
+        "titulo": "Braga x Académico de Viseu",
+        "detalhe": "Campeonato Português · ESPN 4 · Disney+"
+       },
+       {
+        "data": "22/12",
+        "sub": "TER · 17h45",
+        "titulo": "Sporting x Estoril",
+        "detalhe": "Campeonato Português · ESPN · Disney+"
+       },
+       {
+        "data": "22/12",
+        "sub": "TER · 23h00",
+        "titulo": "América x Monterrey",
+        "detalhe": "Liga MX Feminina · final · YouTube da Liga",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 22/12 à 1h · Antenados na TV, O Povo, Inter",
+      "cta": "Salve e compartilhe",
+      "redes": [
+       "tiktok"
+      ],
+      "alt": "Jogos de hoje, terça 22/12, horário de Brasília: jogo do dia Inter x Lazio às 17h, final da Supercopa da Itália, na SportyNet no YouTube, grátis; FC Goa x Mohun Bagan às 11h (Superliga Indiana, YouTube da ISL, grátis); Braga x Académico de Viseu às 15h45 (Português, ESPN 4 e Disney+); Sporting x Estoril às 17h45 (Português, ESPN e Disney+); América x Monterrey às 23h, final da Liga MX Feminina (YouTube da Liga Femenil, grátis)"
+     }
+    ]
+   }
+  ]
+ }
+}
