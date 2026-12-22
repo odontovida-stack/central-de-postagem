@@ -1,0 +1,29 @@
+{
+  "canal": "taf",
+  "formato": "short",
+  "status": "aprovado",
+  "titulo": "Young men are now registered for the draft automatically. In 1969, it came down to birthdays. #shorts",
+  "quando": "2026-12-26T12:00:00-03:00",
+  "tags": [
+    "selective service",
+    "draft registration",
+    "automatic registration",
+    "military draft",
+    "draft lottery",
+    "1969",
+    "vietnam",
+    "ndaa",
+    "the american file",
+    "shorts"
+  ],
+  "categoria": "27",
+  "idioma": "en",
+  "voz": "cCYjmrGZaI86GUJ7F2Nn",
+  "modelo": "eleven_multilingual_v2",
+  "ajustes_voz": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.2
+  },
+  "_como_aprovar": "Short semanal (notícia da semana + paralelo histórico), montado pelo Craudio em 20/12/2026. Sem vídeo longo (termina em loop). Ao fazer merge, o robô narra, monta e agenda para 'quando'."
+}
