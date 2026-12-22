@@ -1,0 +1,113 @@
+[
+ {
+  "tipo": "capa",
+  "titulo": "65 years. Then Sunday.",
+  "sub": "The defense bill that always became law — until this year",
+  "px": 140,
+  "stamp": "FILE #033",
+  "stamp_top": 150,
+  "file": "033"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "U.S. SENATE · DEC. 20, 2026",
+  "valor": "< 60",
+  "px": 240,
+  "texto": "Votes to move the defense bill forward. It needed 60.",
+  "fonte": "Fox News; Cook County Chronicle, Dec. 20, 2026",
+  "file": "033"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "What stalled",
+  "itens": [
+   [
+    "THE BILL",
+    "NDAA",
+    "Sets Pentagon policy and spending limits"
+   ],
+   [
+    "THE DISPUTE",
+    "Iran",
+    "Limits on offensive military action"
+   ]
+  ],
+  "px": 110,
+  "fonte": "Fox News; Cook County Chronicle, Dec. 2026",
+  "file": "033"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "NEW CONGRESS",
+  "valor": "Jan. 3",
+  "px": 250,
+  "texto": "Unfinished bills expire. The new majorities will have to start over.",
+  "fonte": "ClearanceJobs, Dec. 17, 2026",
+  "file": "033"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "WHERE THE STREAK STARTED",
+  "titulo": "1961.",
+  "file": "033"
+ },
+ {
+  "tipo": "lista",
+  "titulo": "The first one covered",
+  "itens": [
+   "Aircraft",
+   "Missiles",
+   "Naval vessels"
+  ],
+  "fonte": "House Armed Services Committee, P.L. 87-53",
+  "file": "033"
+ },
+ {
+  "tipo": "linha",
+  "titulo": "It kept passing",
+  "marcos": [
+   [
+    "1961",
+    "First NDAA"
+   ],
+   [
+    "1974",
+    "Watergate"
+   ],
+   [
+    "1995–96",
+    "Shutdowns"
+   ],
+   [
+    "2025",
+    "65th in a row"
+   ]
+  ],
+  "fonte": "House Armed Services; CRS IF10516",
+  "file": "033"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "TODAY",
+  "valor": "~$1T",
+  "px": 250,
+  "texto": "Roughly what the blocked bill would authorize for defense",
+  "fonte": "Cook County Chronicle; Fox News, Dec. 2026",
+  "file": "033"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "WHAT IT DOESN'T DO",
+  "valor": "$0",
+  "px": 250,
+  "texto": "The NDAA spends no money. Funding is a separate bill.",
+  "fonte": "CRS IF10516; ClearanceJobs",
+  "file": "033"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "FULL FILE ON THE CHANNEL",
+  "titulo": "Where the trillion goes.",
+  "file": "033"
+ }
+]
