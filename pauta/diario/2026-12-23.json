@@ -1,0 +1,167 @@
+{
+ "dia": "23/12/2026",
+ "apurado_em": "2026-12-23",
+ "contas": {
+  "jogosnatela": [
+   {
+    "tipo": "destaque",
+    "sufixo": "jogo-do-dia",
+    "quando": "2026-12-23T10:00:00-03:00",
+    "redes": [
+     "tiktok"
+    ],
+    "foto": "futebol-gramado",
+    "pilula": "QUA 23/12",
+    "chamada": "JOGO DO DIA",
+    "grande": "13h",
+    "titulo": "Al-Ahli x Al-Nassr",
+    "caixas": [
+     [
+      "📺 Onde assistir",
+      "Band e Canal GOAT, no YouTube (grátis)"
+     ],
+     [
+      "🏆 Competição",
+      "Supercopa Saudita · final"
+     ]
+    ],
+    "nota": "Também passa no sportv, BandSports e Xsports",
+    "fonte": "Conferido em 23/12 à 1h · Lance, Antenados na TV",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Jogo do dia: Al-Ahli x Al-Nassr, final da Supercopa Saudita, hoje, quarta 23/12, às 13h de Brasília, com transmissão grátis na Band e no Canal GOAT no YouTube. Também passa no sportv, BandSports e Xsports",
+    "legenda": "🏆 Tem final hoje: Al-Ahli x Al-Nassr, de Cristiano Ronaldo, decidem a Supercopa Saudita às 13h, de graça na Band\n\n📺 Band e Canal GOAT, no YouTube (grátis)\n📡 Também no sportv, BandSports e Xsports\n⏰ 13h de Brasília\n\n📌 Salve para não perder a hora\n📤 Mande para quem vai ver com você\n\nQuem leva a taça? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: Lance e Antenados na TV.\n\n#supercopasaudita #alnassr #alahli #cristianoronaldo #futebol #ondeassistir #jogosnatela"
+   }
+  ],
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-23T11:00:00-03:00",
+    "pilula": "QUA 23/12",
+    "chamada": "HOJE TEM",
+    "titulo": "Não perca",
+    "itens": [
+     {
+      "data": "23/12",
+      "sub": "QUA · 13h45",
+      "titulo": "Lucas Pinheiro Braathen",
+      "detalhe": "Esqui · slalom de Madonna di Campiglio · decisão às 16h45"
+     },
+     {
+      "data": "23/12",
+      "sub": "QUA · 18h30",
+      "titulo": "Guarulhos x Sesi Bauru",
+      "detalhe": "Vôlei · Superliga masculina · ge TV (YouTube)",
+      "gratis": true
+     },
+     {
+      "data": "23/12",
+      "sub": "QUA · 21h30",
+      "titulo": "76ers x Rockets",
+      "detalhe": "Basquete · NBA · Prime Video"
+     }
+    ],
+    "fonte": "Conferido em 23/12 à 1h · FIS, WebVôlei, Antenados na TV",
+    "cta": "Salve e compartilhe",
+    "alt": "Hoje tem, quarta 23/12, horário de Brasília: Lucas Pinheiro Braathen no slalom de Madonna di Campiglio, pela Copa do Mundo de esqui, 1ª descida às 13h45 e decisão às 16h45; Guarulhos x Sesi Bauru pela Superliga masculina de vôlei às 18h30, grátis na ge TV no YouTube; 76ers x Rockets pela NBA às 21h30, no Prime Video",
+    "legenda": "⛷️ Hoje tem Lucas Pinheiro Braathen, líder da Copa do Mundo, no slalom noturno de Madonna di Campiglio\n\n⛷️ 13h45 · 1ª descida · 16h45 · decisão · canal a confirmar\n🏐 18h30 · Guarulhos x Sesi Bauru na Superliga masculina · ge TV no YouTube 🆓\n🏀 21h30 · 76ers x Rockets na NBA · Prime Video\n\n📌 Salve para não perder o horário\n📤 Mande para quem vai ver com você\n\nQual você vai acompanhar? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: FIS, WebVôlei e Antenados na TV.\n\n#lucaspinheiro #esqui #superliga #volei #nba #esportesnatela"
+   }
+  ],
+  "tudooqueestreia": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-23T12:00:00-03:00",
+    "pilula": "QUA 23/12",
+    "chamada": "ESTREIA HOJE",
+    "titulo": "Para ver hoje",
+    "itens": [
+     {
+      "data": "23/12",
+      "sub": "QUA",
+      "titulo": "As Novas Desventuras de Cliff Booth",
+      "detalhe": "Filme de David Fincher, com Brad Pitt · Netflix"
+     },
+     {
+      "data": "23/12",
+      "sub": "QUA",
+      "titulo": "Se Eu Fosse Você 3",
+      "detalhe": "Filme nacional · Disney+"
+     },
+     {
+      "data": "23/12",
+      "sub": "QUA · 22h40",
+      "titulo": "Roberto Carlos: Saber Viver",
+      "detalhe": "Especial de fim de ano · TV Globo"
+     },
+     {
+      "data": "23/12",
+      "sub": "QUA · 23h15",
+      "titulo": "Raça Negra & Orquestra",
+      "detalhe": "Show especial · SBT"
+     }
+    ],
+    "fonte": "Conferido em 23/12 à 1h · Critical Hits, Omelete, Sopa Cultural, Propmark",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Estreia hoje, quarta 23/12: na Netflix, o filme As Novas Desventuras de Cliff Booth, de David Fincher, com Brad Pitt; no Disney+, o filme nacional Se Eu Fosse Você 3; às 22h40, na TV Globo, o especial Roberto Carlos: Saber Viver; às 23h15, no SBT, o show Raça Negra & Orquestra",
+    "legenda": "🎬 Brad Pitt volta como Cliff Booth: o filme de David Fincher chega hoje à Netflix\n\n🍿 As Novas Desventuras de Cliff Booth · Netflix, depois de passar pelos cinemas\n🔁 Se Eu Fosse Você 3 · Disney+\n🎤 Roberto Carlos: Saber Viver · TV Globo, às 22h40\n🎶 Raça Negra & Orquestra · SBT, às 23h15\n\n📌 Salve para montar a sessão de hoje\n📤 Mande para quem vai ver com você\n\nQual vai ser o seu? 👇\nSiga @tudooqueestreia para saber tudo o que estreia, toda semana.\n\nFontes: Critical Hits, Omelete, Sopa Cultural e Propmark.\n\n#cliffbooth #bradpitt #netflix #disneyplus #robertocarlos #estreias #tudooqueestreia"
+   },
+   {
+    "tipo": "destaque",
+    "sufixo": "noticia",
+    "quando": "2026-12-23T13:00:00-03:00",
+    "foto": "cinema-sala",
+    "pilula": "RECORDE",
+    "chamada": "BILHETERIA MUNDIAL",
+    "grande": "US$ 1 bi",
+    "titulo": "Em só 6 dias",
+    "caixas": [
+     [
+      "🎬 Filme",
+      "Vingadores: Doutor Destino"
+     ],
+     [
+      "📊 Também bateu",
+      "Maior segunda-feira da história nos EUA: US$ 47,1 mi"
+     ]
+    ],
+    "nota": "Só Vingadores: Ultimato chegou mais rápido ao bilhão, em 5 dias",
+    "fonte": "Conferido em 23/12 à 1h · Yahoo Entertainment, Collider",
+    "cta": "Mande para quem já viu",
+    "alt": "Recorde: Vingadores: Doutor Destino passou de US$ 1 bilhão de bilheteria no mundo em 6 dias e fez US$ 47,1 milhões na segunda-feira nos EUA e no Canadá, a maior segunda-feira da história. Só Vingadores: Ultimato chegou mais rápido ao bilhão, em 5 dias",
+    "legenda": "💰 Vingadores: Doutor Destino passou de US$ 1 bilhão no mundo em só 6 dias\n\n⚡ Empatou com Homem-Aranha: Um Novo Dia como a 2ª chegada mais rápida ao bilhão; só Ultimato foi mais rápido, em 5 dias\n📊 Na segunda, fez US$ 47,1 milhões nos EUA e no Canadá: a maior segunda-feira da história\n🇺🇸 Lá, já soma US$ 412,5 milhões\n\n📌 Salve para lembrar\n📤 Mande para quem já viu\n\nVocê já viu? 👇\nSiga @tudooqueestreia para saber tudo o que estreia, toda semana.\n\nFontes: Yahoo Entertainment e Collider.\n\n#vingadores #doutordestino #marvel #bilheteria #cinema #tudooqueestreia"
+   }
+  ],
+  "showsconfirmados": [
+   {
+    "tipo": "destaque",
+    "sufixo": "pre-venda",
+    "quando": "2026-12-23T08:00:00-03:00",
+    "foto": "grupo:shows",
+    "pilula": "QUA 23/12",
+    "chamada": "PRÉ-VENDA HOJE",
+    "grande": "18h",
+    "titulo": "Xuxa",
+    "caixas": [
+     [
+      "🎟️ Pré-venda",
+      "até hoje às 18h · clientes Itaú"
+     ],
+     [
+      "🎟️ Venda geral",
+      "hoje às 18h · para todos"
+     ],
+     [
+      "📍 Cidades",
+      "Cariacica (ES) · Kleber Andrade · 30/10/2027"
+     ]
+    ],
+    "nota": "Só compre no site oficial: Eventim",
+    "fonte": "Conferido em 23/12 à 1h · A Gazeta, Eventim",
+    "cta": "Salve e ative o alarme",
+    "alt": "Venda hoje: a venda geral do show da Xuxa, O Último Voo da Nave, em Cariacica, no Espírito Santo, abre hoje, quarta 23/12, às 18h, na Eventim. A pré-venda para clientes Itaú vai até as 18h. O show é em 30/10/2027, no Estádio Kleber Andrade",
+    "legenda": "⏰ Hoje às 18h abre a venda geral da Xuxa no Espírito Santo\n\n🎟️ Pré-venda: clientes Itaú, até hoje às 18h · Eventim\n🎟️ Venda geral: hoje às 18h · Eventim\n📍 Cidades: Cariacica (ES) · Estádio Kleber Andrade · sábado 30/10/2027\n\n⚠️ Cuidado com golpe: só o link oficial\n📌 Salve para não perder a hora\n📤 Mande para quem vai com você\n\nVai? 👇\nSiga @showsconfirmados para as vendas de ingresso antes de todo mundo.\n\nFontes: A Gazeta e Eventim.\n\n#xuxa #ultimovoodanave #espiritosanto #ingressos #showsconfirmados"
+   }
+  ]
+ }
+}
