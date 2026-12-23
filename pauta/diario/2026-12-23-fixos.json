@@ -1,0 +1,355 @@
+{
+ "dia": "23/12/2026",
+ "apurado_em": "2026-12-23",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-12-23T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de quarta-feira, 23/12, com horários de Brasília e onde assistir",
+    "legenda": "📺 Agenda esportiva de quarta-feira, 23/12 (horário de Brasília)\n\n⛷️ 13h45 e 16h45 · Lucas Pinheiro Braathen, líder da Copa do Mundo, no slalom noturno de Madonna di Campiglio\n⚽ 13h00 · Al-Ahli x Al-Nassr, final da Supercopa Saudita · Band e Canal GOAT 🆓\n🏐 18h30 · Guarulhos x Sesi Bauru na Superliga masculina · ge TV no YouTube 🆓\n🏀 21h30 · 76ers x Rockets na NBA · Prime Video\n🎯 16h00 · Van Gerwen joga a última sessão do Mundial de dardos antes do Natal\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Antenados na TV, WebVôlei, FIS, PDC, Euroliga e NBA.\n\n#agendaesportiva #ondeassistir #esportesnatela #nba #superliga #volei #esqui #euroliga",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Quarta-feira, 23/12",
+      "linhas": [
+       {
+        "hora": "09h30",
+        "esporte": "outros",
+        "competicao": "Dardos · Mundial PDC",
+        "jogo": "Sessão da tarde, com Joyce",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "10h00",
+        "esporte": "volei",
+        "competicao": "Turco masculino",
+        "jogo": "Sultanbeyli x Ziraat Bankkart",
+        "canal": "VBTV"
+       },
+       {
+        "hora": "13h00",
+        "esporte": "futebol",
+        "competicao": "Supercopa Saudita · final",
+        "jogo": "Al-Ahli x Al-Nassr",
+        "canal": "Band · Canal GOAT",
+        "gratis": true
+       },
+       {
+        "hora": "13h00",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Dubai x Panathinaikos",
+        "canal": "YouTube da Xsports",
+        "gratis": true
+       },
+       {
+        "hora": "13h45",
+        "esporte": "outros",
+        "competicao": "Esqui · Copa do Mundo",
+        "jogo": "Lucas Pinheiro no slalom, 1ª descida",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "15h00",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Zalgiris x Valencia",
+        "canal": "BasquetPass.tv"
+       },
+       {
+        "hora": "15h00",
+        "esporte": "futebol",
+        "competicao": "Campeonato Grego",
+        "jogo": "Olympiacos x AEK",
+        "canal": "YouTube da SportyNet",
+        "gratis": true
+       },
+       {
+        "hora": "15h30",
+        "esporte": "futebol",
+        "competicao": "Copa Maria Bonita · final",
+        "jogo": "Sport x Piripiri (feminino)",
+        "canal": "Globo (NE) · Canal GOAT",
+        "gratis": true
+       },
+       {
+        "hora": "16h00",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Estrela Vermelha x Baskonia",
+        "canal": "BasquetPass.tv"
+       },
+       {
+        "hora": "16h00",
+        "esporte": "outros",
+        "competicao": "Dardos · Mundial PDC",
+        "jogo": "Sessão da noite, com Van Gerwen",
+        "canal": "a confirmar"
+       }
+      ],
+      "fonte": "Conferido em 23/12 à 1h · Antenados na TV, PDC, FIS, WebVôlei",
+      "cta": "Arraste →",
+      "alt": "Agenda de quarta-feira, 23/12, parte 1 de 3: Sessão da tarde, com Joyce às 09h30 (Dardos · Mundial PDC, a confirmar); Sultanbeyli x Ziraat Bankkart às 10h00 (Turco masculino, VBTV); Al-Ahli x Al-Nassr às 13h00 (Supercopa Saudita · final, Band · Canal GOAT, grátis); Dubai x Panathinaikos às 13h00 (Euroliga, YouTube da Xsports, grátis); Lucas Pinheiro no slalom, 1ª descida às 13h45 (Esqui · Copa do Mundo, a confirmar); Zalgiris x Valencia às 15h00 (Euroliga, BasquetPass.tv); Olympiacos x AEK às 15h00 (Campeonato Grego, YouTube da SportyNet, grátis); Sport x Piripiri (feminino) às 15h30 (Copa Maria Bonita · final, Globo (NE) · Canal GOAT, grátis); Estrela Vermelha x Baskonia às 16h00 (Euroliga, BasquetPass.tv); Sessão da noite, com Van Gerwen às 16h00 (Dardos · Mundial PDC, a confirmar)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "2/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Quarta-feira, 23/12",
+      "linhas": [
+       {
+        "hora": "16h00",
+        "esporte": "volei",
+        "competicao": "Copa Itália feminina",
+        "jogo": "Chieri x Novara",
+        "canal": "YouTube da LVF",
+        "gratis": true
+       },
+       {
+        "hora": "16h00",
+        "esporte": "nfl",
+        "competicao": "Futebol americano · New Orleans Bowl",
+        "jogo": "Louisiana x Jacksonville State",
+        "canal": "ESPN 3"
+       },
+       {
+        "hora": "16h05",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Maccabi Tel Aviv x Anadolu Efes",
+        "canal": "BasquetPass.tv"
+       },
+       {
+        "hora": "16h30",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Olimpia Milano x Paris",
+        "canal": "BasquetPass.tv"
+       },
+       {
+        "hora": "16h30",
+        "esporte": "volei",
+        "competicao": "Copa Itália feminina",
+        "jogo": "Vallefoglia x Scandicci",
+        "canal": "YouTube do Scandicci",
+        "gratis": true
+       },
+       {
+        "hora": "16h45",
+        "esporte": "outros",
+        "competicao": "Esqui · Copa do Mundo",
+        "jogo": "Lucas Pinheiro no slalom, decisão",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "18h30",
+        "esporte": "volei",
+        "competicao": "Superliga masculina",
+        "jogo": "São José x Suzano",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "18h30",
+        "esporte": "volei",
+        "competicao": "Superliga masculina",
+        "jogo": "Guarulhos x Sesi Bauru",
+        "canal": "ge TV (YouTube)",
+        "gratis": true
+       },
+       {
+        "hora": "19h30",
+        "esporte": "nfl",
+        "competicao": "Futebol americano · Armed Forces Bowl",
+        "jogo": "UTSA x Air Force",
+        "canal": "ESPN 3"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Hawks x Pistons",
+        "canal": "NBA League Pass"
+       }
+      ],
+      "fonte": "Conferido em 23/12 à 1h · Antenados na TV, WebVôlei, Euroliga",
+      "cta": "Arraste →",
+      "alt": "Agenda de quarta-feira, 23/12, parte 2 de 3: Chieri x Novara às 16h00 (Copa Itália feminina, YouTube da LVF, grátis); Louisiana x Jacksonville State às 16h00 (Futebol americano · New Orleans Bowl, ESPN 3); Maccabi Tel Aviv x Anadolu Efes às 16h05 (Euroliga, BasquetPass.tv); Olimpia Milano x Paris às 16h30 (Euroliga, BasquetPass.tv); Vallefoglia x Scandicci às 16h30 (Copa Itália feminina, YouTube do Scandicci, grátis); Lucas Pinheiro no slalom, decisão às 16h45 (Esqui · Copa do Mundo, a confirmar); São José x Suzano às 18h30 (Superliga masculina, sportv2); Guarulhos x Sesi Bauru às 18h30 (Superliga masculina, ge TV (YouTube), grátis); UTSA x Air Force às 19h30 (Futebol americano · Armed Forces Bowl, ESPN 3); Hawks x Pistons às 21h00 (NBA, NBA League Pass)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "3/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Quarta-feira, 23/12",
+      "linhas": [
+       {
+        "hora": "21h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Wizards x Cavaliers",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "21h30",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "76ers x Rockets",
+        "canal": "Prime Video"
+       },
+       {
+        "hora": "21h30",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Celtics x Trail Blazers",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "21h30",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Knicks x Jazz",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "21h30",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Heat x Bulls",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "22h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Pelicans x Thunder",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "22h00",
+        "esporte": "volei",
+        "competicao": "LOVB (EUA)",
+        "jogo": "Nebraska x San Francisco Signal",
+        "canal": "YouTube da LOVB",
+        "gratis": true
+       },
+       {
+        "hora": "23h00",
+        "esporte": "nfl",
+        "competicao": "Futebol americano · Frisco Bowl",
+        "jogo": "Liberty x New Mexico",
+        "canal": "ESPN 3"
+       },
+       {
+        "hora": "23h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Suns x Pacers",
+        "canal": "NBA League Pass"
+       }
+      ],
+      "fonte": "Conferido em 23/12 à 1h · Antenados na TV, NBA, WebVôlei",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de quarta-feira, 23/12, parte 3 de 3: Wizards x Cavaliers às 21h00 (NBA, NBA League Pass); 76ers x Rockets às 21h30 (NBA, Prime Video); Celtics x Trail Blazers às 21h30 (NBA, NBA League Pass); Knicks x Jazz às 21h30 (NBA, NBA League Pass); Heat x Bulls às 21h30 (NBA, NBA League Pass); Pelicans x Thunder às 22h00 (NBA, NBA League Pass); Nebraska x San Francisco Signal às 22h00 (LOVB (EUA), YouTube da LOVB, grátis); Liberty x New Mexico às 23h00 (Futebol americano · Frisco Bowl, ESPN 3); Suns x Pacers às 23h00 (NBA, NBA League Pass)"
+     }
+    ]
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-12-23T07:30:00-03:00",
+    "redes": [
+     "tiktok"
+    ],
+    "alt": "Resultados de terça e jogos de quarta, 23/12, com onde assistir",
+    "legenda": "🏆 A Lazio venceu a Inter por 2 x 1 em San Siro e é campeã da Supercopa da Itália. Hoje tem Al-Ahli x Al-Nassr, a final da Supercopa Saudita, às 13h, de graça na Band\n\n📊 Ontem: Inter 1 x 2 Lazio, na final da Supercopa da Itália (dois gols de Isaksen); Braga 3 x 2 Académico de Viseu e Sporting 3 x 1 Estoril (de virada), pelo Português\n\n📺 Hoje (horário de Brasília):\n★ 🆓 13h00 · Al-Ahli x Al-Nassr, final da Supercopa Saudita · Band e Canal GOAT\n🆓 15h00 · Olympiacos x AEK, Campeonato Grego · YouTube da SportyNet\n🆓 15h30 · Sport x Piripiri, final da Copa Maria Bonita feminina · Globo (Nordeste) e Canal GOAT\n\n📌 Salve para ver mais tarde\n📤 Mande para quem torce com você\n\nQuem leva a Supercopa Saudita? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: Sport Mediaset, LaPresse, RTP, Lance, O Povo e Antenados na TV.\n\n#futebol #ondeassistir #supercopa #lazio #inter #alnassr #sporting #jogosnatela",
+    "cards": [
+     {
+      "tipo": "placar",
+      "pilula": "TER 22/12",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {
+        "competicao": "Supercopa da Itália · final",
+        "jogos": [
+         {
+          "casa": "Inter",
+          "gc": 1,
+          "fora": "Lazio",
+          "gf": 2
+         }
+        ]
+       },
+       {
+        "competicao": "Campeonato Português",
+        "jogos": [
+         {
+          "casa": "Braga",
+          "gc": 3,
+          "fora": "Académico de Viseu",
+          "gf": 2
+         },
+         {
+          "casa": "Sporting",
+          "gc": 3,
+          "fora": "Estoril",
+          "gf": 1
+         }
+        ]
+       }
+      ],
+      "destaque": "Lazio vence a Inter em San Siro e é campeã",
+      "destaque_rotulo": "DESTAQUE DO DIA",
+      "fonte": "Conferido em 23/12 à 1h · Sport Mediaset, LaPresse, RTP",
+      "cta": "Arraste →",
+      "redes": [
+       "tiktok"
+      ],
+      "alt": "Resultados de terça: Inter 1 x 2 Lazio na final da Supercopa da Itália; Braga 3 x 2 Académico de Viseu e Sporting 3 x 1 Estoril pelo Português. Destaque: a Lazio venceu a Inter em San Siro e é campeã"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "QUA 23/12",
+      "chamada": "JOGOS DE HOJE · HORÁRIO DE BRASÍLIA",
+      "titulo": "Onde assistir",
+      "itens": [
+       {
+        "data": "23/12",
+        "sub": "QUA · 13h00",
+        "titulo": "Al-Ahli x Al-Nassr",
+        "detalhe": "Supercopa Saudita · final · Band · Canal GOAT",
+        "destaque": true,
+        "gratis": true
+       },
+       {
+        "data": "23/12",
+        "sub": "QUA · 15h00",
+        "titulo": "Olympiacos x AEK",
+        "detalhe": "Campeonato Grego · YouTube da SportyNet",
+        "gratis": true
+       },
+       {
+        "data": "23/12",
+        "sub": "QUA · 15h30",
+        "titulo": "Sport x Piripiri",
+        "detalhe": "Copa Maria Bonita feminina · final · Globo (NE) · GOAT",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 23/12 à 1h · Lance, O Povo, Antenados na TV",
+      "cta": "Salve e compartilhe",
+      "redes": [
+       "tiktok"
+      ],
+      "alt": "Jogos de hoje, quarta 23/12, horário de Brasília: jogo do dia Al-Ahli x Al-Nassr às 13h, final da Supercopa Saudita, na Band e no Canal GOAT, grátis; Olympiacos x AEK às 15h, Campeonato Grego, no YouTube da SportyNet, grátis; Sport x Piripiri às 15h30, final da Copa Maria Bonita feminina, na Globo Nordeste e no Canal GOAT, grátis"
+     }
+    ]
+   }
+  ]
+ }
+}
