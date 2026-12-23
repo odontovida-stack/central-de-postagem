@@ -17,3 +17,9 @@ NADA para esqui-pista-neve (alpine ski slope race gates snow)
 Openverse falhou para esqui-pista: HTTP Error 429: Too Many Requests
 Wikimedia falhou para esqui-pista: HTTP Error 429: Too Many Requests
 NADA para esqui-pista (alpine ski slope slalom gates)
+Openverse falhou para yt-taf036-draft-card: HTTP Error 429: Too Many Requests
+Wikimedia falhou para yt-taf036-draft-card: HTTP Error 429: Too Many Requests
+NADA para yt-taf036-draft-card (World War I draft registration card)
+Openverse falhou para yt-taf036-mailbox: HTTP Error 429: Too Many Requests
+Wikimedia falhou para yt-taf036-mailbox: HTTP Error 429: Too Many Requests
+NADA para yt-taf036-mailbox (rural mailbox)
