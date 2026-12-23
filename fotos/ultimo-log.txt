@@ -3,28 +3,11 @@ NADA para judo-tatame (judo tatami mat competition)
 NADA para ringue-lutas (empty boxing ring)
 NADA para gramado-natal-luz (Natal Luz Gramado Christmas lights)
 NADA para gramado-natal-arvore (Gramado Natal Luz arvore)
-Openverse falhou para futsal-ginasio: HTTP Error 429: Too Many Requests
 NADA para futsal-ginasio (indoor futsal court arena empty)
-Openverse falhou para ufc-octogono: HTTP Error 429: Too Many Requests
 NADA para ufc-octogono (empty MMA octagon cage arena)
-Openverse falhou para game-setup-rgb: HTTP Error 429: Too Many Requests
 NADA para game-setup-rgb (gaming setup RGB lights desk)
-Openverse falhou para luta-tatame: HTTP Error 429: Too Many Requests
 NADA para luta-tatame (judo tatami mat empty)
-Openverse falhou para ringue-boxe: HTTP Error 429: Too Many Requests
 NADA para ringue-boxe (boxing ring empty arena)
-Openverse falhou para basquete-parquet: HTTP Error 429: Too Many Requests
-Wikimedia falhou para basquete-parquet: HTTP Error 429: Too Many Requests
 NADA para basquete-parquet (basketball hoop indoor court hardwood floor)
-Openverse falhou para esqui-pista-neve: HTTP Error 429: Too Many Requests
-Wikimedia falhou para esqui-pista-neve: HTTP Error 429: Too Many Requests
 NADA para esqui-pista-neve (alpine ski slope race gates snow)
-Openverse falhou para esqui-pista: HTTP Error 429: Too Many Requests
-Wikimedia falhou para esqui-pista: HTTP Error 429: Too Many Requests
 NADA para esqui-pista (alpine ski slope slalom gates)
-Openverse falhou para yt-taf036-draft-card: HTTP Error 429: Too Many Requests
-Wikimedia falhou para yt-taf036-draft-card: HTTP Error 429: Too Many Requests
-NADA para yt-taf036-draft-card (World War I draft registration card)
-Openverse falhou para yt-taf036-mailbox: HTTP Error 429: Too Many Requests
-Wikimedia falhou para yt-taf036-mailbox: HTTP Error 429: Too Many Requests
-NADA para yt-taf036-mailbox (rural mailbox)
