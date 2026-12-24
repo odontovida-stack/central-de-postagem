@@ -1,0 +1,98 @@
+{
+ "dia": "24/12/2026",
+ "apurado_em": "2026-12-24",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-12-24T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de quinta-feira, 24/12, véspera de Natal, com horários de Brasília e onde assistir",
+    "legenda": "📺 Agenda esportiva de quinta-feira, 24/12 (horário de Brasília)\n\n🏈 22h15 · Eagles x Texans na véspera de Natal, pela NFL · de graça na ge TV, no YouTube 🆓\n🏈 16h30 · Wyoming x Tulane e 21h · San Diego State x UNLV, nos bowls do futebol americano universitário · ESPN\n⚽ 14h30 · Dinamo City x Tirana, pelo Campeonato Albanês · DAZN\n\n🎄 Véspera de Natal é dia de agenda curta: amanhã tem 5 jogos da NBA e 2 da NFL\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste com você\n\nVai ver a NFL depois da ceia? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Antenados na TV, Lance e ge.\n\n#agendaesportiva #ondeassistir #esportesnatela #nfl #eagles #texans #futebolamericano",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/1",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Quinta-feira, 24/12",
+      "linhas": [
+       {"hora": "14h30", "esporte": "futebol", "competicao": "Campeonato Albanês", "jogo": "Dinamo City x Tirana", "canal": "DAZN"},
+       {"hora": "14h30", "esporte": "futebol", "competicao": "Campeonato Albanês", "jogo": "Teuta x Egnatia", "canal": "DAZN"},
+       {"hora": "16h30", "esporte": "nfl", "competicao": "Futebol americano universitário", "jogo": "Wyoming x Tulane", "canal": "ESPN 2"},
+       {"hora": "21h00", "esporte": "nfl", "competicao": "Futebol americano universitário", "jogo": "San Diego State x UNLV", "canal": "ESPN 3"},
+       {"hora": "22h15", "esporte": "nfl", "competicao": "Semana 16", "jogo": "Eagles x Texans", "canal": "ge TV (YouTube) · sportv", "gratis": true}
+      ],
+      "fonte": "Conferido em 24/12 à 1h · Antenados na TV, Lance, ge",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de quinta-feira, 24/12: Dinamo City x Tirana e Teuta x Egnatia às 14h30, pelo Campeonato Albanês, no DAZN; Wyoming x Tulane às 16h30, futebol americano universitário, na ESPN 2; San Diego State x UNLV às 21h, futebol americano universitário, na ESPN 3; Eagles x Texans às 22h15, pela NFL, na ge TV no YouTube, grátis, e no sportv"
+     }
+    ]
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-12-24T07:30:00-03:00",
+    "redes": ["tiktok"],
+    "alt": "Resultado de quarta, 23/12: Al-Nassr campeão da Supercopa Saudita",
+    "legenda": "🏆 Al-Nassr campeão: 3 x 1 no Al-Ahli na final da Supercopa Saudita, e Cristiano Ronaldo chegou a 992 gols na carreira\n\n📊 Ontem: Al-Nassr 3 x 1 Al-Ahli · gols de Rakan, Cristiano Ronaldo (pênalti) e Mané; Toney descontou de pênalti\n🩺 Cristiano saiu de campo com uma queixa muscular depois do gol\n⏳ Faltam 8 gols para os 1.000\n\n🎄 Hoje, véspera de Natal, não tem jogo grande na TV. O futebol volta no Boxing Day, sábado\n\n📌 Salve para ver mais tarde\n📤 Mande para quem torce com você\n\nCristiano chega aos 1.000 gols ainda nesta temporada? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: Canal GOAT, VAVEL, O Povo e Mantos do Futebol.\n\n#futebol #cristianoronaldo #alnassr #supercopa #cr7 #jogosnatela",
+    "cards": [
+     {
+      "tipo": "placar",
+      "pilula": "QUA 23/12",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {"competicao": "Supercopa Saudita · final", "jogos": [{"casa": "Al-Nassr", "gc": 3, "fora": "Al-Ahli", "gf": 1}]}
+      ],
+      "destaque": "Al-Nassr campeão e Cristiano chega a 992 gols",
+      "destaque_rotulo": "DESTAQUE DO DIA",
+      "fonte": "Conferido em 24/12 à 1h · Canal GOAT, VAVEL",
+      "cta": "Salve e compartilhe",
+      "redes": ["tiktok"],
+      "alt": "Resultado de quarta, 23/12: Al-Nassr 3 x 1 Al-Ahli, na final da Supercopa Saudita. Destaque: o Al-Nassr é campeão e Cristiano Ronaldo chegou a 992 gols na carreira"
+     }
+    ]
+   }
+  ],
+  "lancamentosdegames": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "gratis",
+    "quando": "2026-12-24T14:00:00-03:00",
+    "alt": "Tudo grátis agora #12: o jogo misterioso de Natal da Epic Games Store",
+    "legenda": "⏰ Você tem 23h para pegar o jogo misterioso de Natal da Epic (até sexta, 25/12, às 13h)!\n\n🎁 TUDO GRÁTIS AGORA #12\n🎄 Jogo misterioso de Natal · revelado hoje às 13h, na Promoção de Fim de Ano da Epic · PC · grátis por 24 horas\n🔁 Até o dia 31 sai um jogo novo grátis por dia, sempre às 13h\n\n📌 Salve para não perder o prazo\n📤 Mande para quem joga no PC\n\nQual jogo você quer ganhar no Natal? 👇\nSiga @lancamentosdegames para não perder os próximos grátis.\n\nFontes: Epic Games Store e TechARP.\n\n#jogosgratis #epicgames #pcgamer #natal #games #gamer",
+    "cards": [
+     {
+      "tipo": "agenda",
+      "pilula": "QUI 24/12",
+      "chamada": "TUDO GRÁTIS AGORA #12",
+      "titulo": "Resgate antes que acabe",
+      "itens": [
+       {"data": "25/12", "sub": "SEX · 13h", "titulo": "Jogo misterioso de Natal da Epic", "detalhe": "Epic · acaba em 23h · sex 25/12, 13h"},
+       {"data": "31/12", "sub": "ATÉ QUI", "titulo": "Um jogo novo grátis por dia", "detalhe": "Epic · a partir de sex 25/12, sempre às 13h"}
+      ],
+      "fonte": "Conferido em 24/12 à 1h · Epic Games Store, TechARP",
+      "cta": "Arraste →",
+      "alt": "Tudo grátis agora #12: o jogo misterioso de Natal da Promoção de Fim de Ano da Epic Games Store, revelado hoje às 13h, fica grátis só até sexta, 25/12, às 13h de Brasília; a partir de sexta, sai um jogo novo grátis por dia, sempre às 13h, até 31/12"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "PASSO A PASSO",
+      "chamada": "COMO RESGATAR",
+      "titulo": "Leva 1 minuto",
+      "topicos": [
+       "Entre na Epic Games Store com a sua conta",
+       "Abra a página do jogo e toque em \"Obter\"",
+       "Pronto: o jogo fica na sua biblioteca para sempre"
+      ],
+      "fonte": "Conferido em 24/12 à 1h · Epic Games Store",
+      "cta": "Salve e mande",
+      "alt": "Como resgatar: entre na Epic Games Store com a sua conta, toque em Obter na página do jogo e ele fica na sua biblioteca para sempre."
+     }
+    ]
+   }
+  ]
+ }
+}
