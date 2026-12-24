@@ -1,0 +1,1273 @@
+{
+ "semana": "28/12/2026 a 03/01/2027 (estreias: 25/12 a 31/12)",
+ "apurado_em": "2026-12-24",
+ "ajustes": "Reunião de 14/12: @jogosnatela só no TikTok nos estáticos (Reel derivado do Jogo da Semana no IG/FB); agenda da semana do @esportesnatela parada (Reel derivado do Evento da Semana); Lançamentos da semana do @lancamentosdegames só como Reel (o card estático é gerado, mas não entra no PR).",
+ "contas": {
+  "tudooqueestreia": [
+   {
+    "tipo": "carrossel",
+    "quando": "2026-12-25T09:00:00-03:00",
+    "sufixo": "estreias-da-semana",
+    "alt": "Estreias da semana de 25 a 31 de dezembro: 22 estreias, 7 filmes, 7 séries, 2 docs e 6 especiais, por plataforma",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "grupo:estreia",
+      "pilula": "25/12–31/12",
+      "chamada": "ESTREIAS DA SEMANA · 25 a 31/12",
+      "grande": "22",
+      "titulo": "estreias esta semana",
+      "caixas": [
+       [
+        "Filmes",
+        "7"
+       ],
+       [
+        "Séries",
+        "7"
+       ]
+      ],
+      "nota": "E mais 2 docs e 6 especiais. Chris Evans chega na quarta. Arraste.",
+      "fonte": "Fontes: Oficina da Net · AdoroCinema · Ingresso.com · Omelete",
+      "cta": "Arraste →",
+      "alt": "Capa: 22 estreias esta semana, de 25 a 31 de dezembro: 7 filmes, 7 séries, 2 documentários e 6 especiais; Chris Evans chega na quarta"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "25/12–31/12",
+      "chamada": "OS 4 DESTAQUES",
+      "titulo": "Natal, virada e Hogwarts",
+      "itens": [
+       {
+        "data": "25/12",
+        "sub": "SEX · 5H",
+        "titulo": "Harry Potter (série)",
+        "detalhe": "HBO Max · 2 episódios na estreia"
+       },
+       {
+        "data": "30/12",
+        "sub": "QUA",
+        "titulo": "Sacrifício",
+        "detalhe": "Prime Video · Chris Evans e Anya Taylor-Joy"
+       },
+       {
+        "data": "31/12",
+        "sub": "QUI",
+        "titulo": "Angry Birds 3: O Filme",
+        "detalhe": "Cinema · data a confirmar (31/12 ou 01/01)"
+       },
+       {
+        "data": "31/12",
+        "sub": "QUI",
+        "titulo": "Show da Virada",
+        "detalhe": "Globo, Multishow e Globoplay · ao vivo",
+        "gratis": true
+       }
+      ],
+      "fonte": "Fontes: O Tempo · Oficina da Net · Ingresso.com · Filme B",
+      "cta": "Arraste →",
+      "alt": "Os 4 destaques: a série Harry Potter, com 2 episódios às 5h (HBO Max, 25/12); Sacrifício, com Chris Evans e Anya Taylor-Joy (Prime Video, 30/12); Angry Birds 3: O Filme nos cinemas, em 31/12 ou 01/01, data a confirmar; e o Show da Virada ao vivo na Globo, no Multishow e no Globoplay (31/12)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "25/12–31/12",
+      "chamada": "NETFLIX",
+      "titulo": "Na Netflix",
+      "itens": [
+       {
+        "data": "25/12",
+        "sub": "SEX",
+        "titulo": "Missão Cruzada 2",
+        "detalhe": "filme · ação coreana"
+       },
+       {
+        "data": "25/12",
+        "sub": "SEX",
+        "titulo": "Blue Exorcist T4",
+        "detalhe": "série · anime"
+       },
+       {
+        "data": "25/12",
+        "sub": "SEX · 15H",
+        "titulo": "NFL de Natal ao vivo",
+        "detalhe": "especial · Packers x Bears e Bills x Broncos"
+       },
+       {
+        "data": "26/12",
+        "sub": "SÁB",
+        "titulo": "The King's Trust",
+        "detalhe": "doc · Idris Elba e o Rei Charles III"
+       },
+       {
+        "data": "27/12",
+        "sub": "DOM",
+        "titulo": "Os Assassinatos de Åre T2",
+        "detalhe": "série · suspense sueco"
+       }
+      ],
+      "fonte": "Fontes: AdoroCinema · Olhar Digital",
+      "cta": "Arraste →",
+      "alt": "Netflix: Missão Cruzada 2, filme de ação coreano, e Blue Exorcist, 4ª temporada (25/12); NFL de Natal ao vivo, com Packers x Bears às 15h e Bills x Broncos (25/12); o documentário The King's Trust, com Idris Elba e o Rei Charles III (26/12); e Os Assassinatos de Åre, 2ª temporada (27/12)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "25/12–31/12",
+      "chamada": "PRIME VIDEO · DISNEY+",
+      "titulo": "Prime Video e Disney+",
+      "itens": [
+       {
+        "data": "26/12",
+        "sub": "SÁB",
+        "titulo": "A Verdade Oculta T2",
+        "detalhe": "Disney+ · série"
+       },
+       {
+        "data": "27/12",
+        "sub": "DOM",
+        "titulo": "Animais Excêntricos",
+        "detalhe": "Disney+ · doc"
+       },
+       {
+        "data": "30/12",
+        "sub": "QUA",
+        "titulo": "Sacrifício",
+        "detalhe": "Prime Video · filme · com Chris Evans"
+       }
+      ],
+      "fonte": "Fontes: Oficina da Net · Omelete",
+      "cta": "Arraste →",
+      "alt": "Disney+: A Verdade Oculta, 2ª temporada (26/12), e o documentário Animais Excêntricos (27/12); Prime Video: o filme Sacrifício, com Chris Evans (30/12)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "25/12–31/12",
+      "chamada": "HBO MAX · GLOBOPLAY",
+      "titulo": "HBO Max e Globoplay",
+      "itens": [
+       {
+        "data": "25/12",
+        "sub": "SEX · 5H",
+        "titulo": "Harry Potter e a Pedra Filosofal",
+        "detalhe": "HBO Max · série · T1"
+       },
+       {
+        "data": "26/12",
+        "sub": "SÁB",
+        "titulo": "Zona de Risco",
+        "detalhe": "Globoplay · filme · Liam Hemsworth"
+       },
+       {
+        "data": "29/12",
+        "sub": "TER",
+        "titulo": "Os Freak Brothers T1 a T3",
+        "detalhe": "Globoplay · série · a T3 é inédita"
+       },
+       {
+        "data": "29/12",
+        "sub": "TER",
+        "titulo": "Rosa e Otília",
+        "detalhe": "Globoplay · série · microdrama vertical"
+       },
+       {
+        "data": "31/12",
+        "sub": "QUI",
+        "titulo": "Show da Virada",
+        "detalhe": "Globoplay · especial ao vivo"
+       }
+      ],
+      "fonte": "Fontes: O Tempo · Lineup",
+      "cta": "Arraste →",
+      "alt": "HBO Max: Harry Potter e a Pedra Filosofal, 1ª temporada da série (25/12, às 5h); Globoplay: o filme Zona de Risco, com Liam Hemsworth (26/12), As Fabulosas Aventuras dos Freak Brothers, temporadas 1 a 3, com a 3ª inédita, e o microdrama Rosa e Otília (29/12), e o Show da Virada ao vivo (31/12)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "25/12–31/12",
+      "chamada": "PARAMOUNT+ · CINEMA",
+      "titulo": "Paramount+ e cinema",
+      "itens": [
+       {
+        "data": "30/12",
+        "sub": "QUA",
+        "titulo": "Patrulha Canina: Uma Aventura Dino",
+        "detalhe": "Paramount+ · filme"
+       },
+       {
+        "data": "31/12",
+        "sub": "QUI",
+        "titulo": "O Dia",
+        "detalhe": "Paramount+ · série"
+       },
+       {
+        "data": "31/12",
+        "sub": "QUI",
+        "titulo": "Covarde",
+        "detalhe": "Cinema · filme · de Lukas Dhont"
+       },
+       {
+        "data": "31/12",
+        "sub": "QUI",
+        "titulo": "Uivo de Inverno",
+        "detalhe": "Cinema · filme · Chile"
+       },
+       {
+        "data": "31/12",
+        "sub": "QUI",
+        "titulo": "Angry Birds 3: O Filme",
+        "detalhe": "Cinema · 31/12 ou 01/01, a confirmar"
+       }
+      ],
+      "fonte": "Fontes: Oficina da Net · Ingresso.com · Filme B",
+      "cta": "Arraste →",
+      "alt": "Paramount+: Patrulha Canina: Uma Aventura Dino (30/12) e a série O Dia (31/12); nos cinemas: Covarde, de Lukas Dhont, e o chileno Uivo de Inverno (31/12), e Angry Birds 3: O Filme, em 31/12 ou 01/01, data a confirmar"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "25/12–31/12",
+      "chamada": "TV ABERTA",
+      "titulo": "Especiais na TV",
+      "itens": [
+       {
+        "data": "25/12",
+        "sub": "SEX · 22H40",
+        "titulo": "Pablo & Luisão",
+        "detalhe": "Globo · especial de Natal",
+        "gratis": true
+       },
+       {
+        "data": "27/12",
+        "sub": "DOM",
+        "titulo": "Xuxa: O Último Voo da Nave",
+        "detalhe": "Globo · o show do Maracanã",
+        "gratis": true
+       },
+       {
+        "data": "29/12",
+        "sub": "TER",
+        "titulo": "Retrospectiva 2026",
+        "detalhe": "SBT · especial",
+        "gratis": true
+       },
+       {
+        "data": "29/12",
+        "sub": "TER",
+        "titulo": "50 anos de Amado Batista",
+        "detalhe": "Record · especial",
+        "gratis": true
+       },
+       {
+        "data": "31/12",
+        "sub": "QUI",
+        "titulo": "Show da Virada",
+        "detalhe": "Globo · de Copacabana",
+        "gratis": true
+       }
+      ],
+      "fonte": "Fontes: Sopa Cultural · Auvaro Maia",
+      "cta": "Salve a lista",
+      "alt": "Especiais na TV aberta: Pablo & Luisão, especial de Natal na Globo (25/12, 22h40); Xuxa: O Último Voo da Nave, o show do Maracanã, na Globo (27/12); Retrospectiva 2026 no SBT e o especial 50 anos de Amado Batista na Record (29/12); e o Show da Virada de Copacabana na Globo (31/12)"
+     }
+    ],
+    "legenda": "🎬 22 estreias esta semana (25 a 31/12): 7 filmes e 7 séries, mais 2 docs e 6 especiais. Chris Evans chega na quarta\n\n⚡ Sex 25/12, 5h · Harry Potter e a Pedra Filosofal, a série · HBO Max · 2 episódios\n🥋 Sex 25/12 · Missão Cruzada 2 e Blue Exorcist T4 · Netflix\n🏈 Sex 25/12 · NFL de Natal ao vivo · Netflix\n🌋 Qua 30/12 · Sacrifício · Prime Video · Chris Evans e Anya Taylor-Joy\n🐶 Qua 30/12 · Patrulha Canina: Uma Aventura Dino · Paramount+\n🐦 Qui 31/12 · Angry Birds 3 nos cinemas (data a confirmar: 31/12 ou 01/01)\n🎆 Qui 31/12 · Show da Virada · Globo, Multishow e Globoplay\n\n📌 Salve para montar a maratona do fim de ano\n📤 Mande para quem vai maratonar com você\n\nQual você vê primeiro: A) Harry Potter, B) Sacrifício ou C) Angry Birds 3? 👇\nSiga @tudooqueestreia para as estreias toda semana.\n\nFontes: Oficina da Net, AdoroCinema, Olhar Digital, O Tempo, Omelete, Lineup, Ingresso.com, Filme B, Sopa Cultural e Auvaro Maia.\n\n#estreias #netflix #primevideo #hbomax #globoplay #cinema #fimdeano"
+   },
+   {
+    "tipo": "carrossel",
+    "quando": "2026-12-30T20:00:00-03:00",
+    "sufixo": "estreias-mais-esperadas",
+    "alt": "As estreias mais esperadas: Sacrifício, no Prime Video em 30/12, e Jumanji: Mundo Real, nos cinemas em 07/01",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "grupo:estreia",
+      "pilula": "AS MAIS ESPERADAS",
+      "chamada": "STREAMING E CINEMA",
+      "grande": "3",
+      "titulo": "pessoas para sacrificar a um vulcão. Chris Evans é uma delas?",
+      "caixas": [
+       [
+        "Hoje",
+        "Sacrifício · Prime Video"
+       ],
+       [
+        "07/01",
+        "Jumanji · cinema"
+       ]
+      ],
+      "nota": "Sem spoiler. Arraste.",
+      "fonte": "Fontes: AdoroCinema · Oficina da Net · Ingresso.com",
+      "cta": "Arraste →",
+      "alt": "Capa: 3 pessoas precisam ser sacrificadas a um vulcão em Sacrifício, com Chris Evans, que estreia hoje no Prime Video; e Jumanji: Mundo Real chega aos cinemas em 07/01"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS MAIS ESPERADAS",
+      "chamada": "1 · STREAMING",
+      "titulo": "Sacrifício, hoje no Prime Video",
+      "texto": "Um astro de ação em decadência vai a uma gala de luxo na Grécia. A festa é invadida por uma seita que acredita que 3 pessoas precisam ser sacrificadas a um vulcão para evitar uma extinção em massa.",
+      "fonte": "Fontes: AdoroCinema · Oficina da Net",
+      "alt": "Sacrifício chega hoje, 30/12, ao Prime Video: um astro de ação em decadência vai a uma gala de luxo na Grécia, invadida por uma seita que acredita que 3 pessoas precisam ser sacrificadas a um vulcão para evitar uma extinção em massa"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS MAIS ESPERADAS",
+      "chamada": "2 · O ELENCO",
+      "titulo": "Elenco de festa de gala",
+      "topicos": [
+       "Chris Evans e Anya Taylor-Joy",
+       "Salma Hayek e Vincent Cassel",
+       "John Malkovich e Charli XCX",
+       "Direção de Romain Gavras · 1h43"
+      ],
+      "fonte": "Fonte: AdoroCinema",
+      "alt": "O elenco de Sacrifício: Chris Evans, Anya Taylor-Joy, Salma Hayek, Vincent Cassel, John Malkovich e Charli XCX; direção de Romain Gavras; 1 hora e 43 minutos"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS MAIS ESPERADAS",
+      "chamada": "3 · POR QUE VER",
+      "titulo": "Na visão da página",
+      "texto": "É sátira de ação com cara de pesadelo de luxo: Anya Taylor-Joy como líder de seita já vale o play. Passou nos cinemas em outubro e agora dá para ver no sofá, na virada do ano.",
+      "fonte": "Opinião da página · estreia nos cinemas: AdoroCinema",
+      "alt": "Na visão da página: Sacrifício é uma sátira de ação com cara de pesadelo de luxo, e Anya Taylor-Joy como líder de seita já vale o play; o filme passou nos cinemas em outubro e agora chega ao streaming"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS MAIS ESPERADAS",
+      "chamada": "4 · CINEMA",
+      "titulo": "Jumanji: Mundo Real, em 07/01",
+      "texto": "Desta vez o jogo sai do console e transforma cidades em cenários de videogame. Dwayne Johnson, Kevin Hart, Jack Black e Karen Gillan voltam, com Danny DeVito.",
+      "fonte": "Fontes: Ingresso.com · AdoroCinema",
+      "alt": "Jumanji: Mundo Real chega aos cinemas em 07/01: o jogo sai do console e transforma cidades em cenários de videogame; com Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan e Danny DeVito"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS MAIS ESPERADAS",
+      "chamada": "5 · ONDE E QUANDO",
+      "titulo": "Anote",
+      "topicos": [
+       "Sacrifício: Prime Video, desde 30/12",
+       "Jumanji: cinemas, quinta 07/01",
+       "A data de Jumanji mudou: era 24/12",
+       "Classificação indicativa: a confirmar"
+      ],
+      "fonte": "Fontes: Oficina da Net · Ingresso.com",
+      "alt": "Onde e quando: Sacrifício no Prime Video desde 30/12; Jumanji: Mundo Real nos cinemas na quinta, 07/01, depois de sair da data de 24/12; classificação indicativa dos dois a confirmar"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "grupo:estreia",
+      "pilula": "AS MAIS ESPERADAS",
+      "chamada": "SUA VEZ",
+      "titulo": "Qual você vai ver primeiro?",
+      "opcoes": [
+       "Sacrifício",
+       "Jumanji: Mundo Real",
+       "Os dois",
+       "Nenhum"
+      ],
+      "cta": "Responda A, B, C ou D",
+      "alt": "Pergunta: qual você vai ver primeiro? A) Sacrifício, B) Jumanji: Mundo Real, C) os dois, D) nenhum"
+     }
+    ],
+    "legenda": "🌋 3 pessoas para sacrificar a um vulcão. Sacrifício chega hoje ao Prime Video, e Jumanji volta aos cinemas na semana que vem\n\n🎬 Qua 30/12 · Sacrifício · Prime Video · Chris Evans, Anya Taylor-Joy, Salma Hayek e John Malkovich · direção de Romain Gavras\n🎮 Qui 07/01 · Jumanji: Mundo Real · cinemas · Dwayne Johnson, Kevin Hart, Jack Black e Karen Gillan\n⚠️ Jumanji saiu de 24/12 para 07/01\n🔞 Classificação indicativa: a confirmar\n\nA opinião nos slides é a visão da página. Sem spoiler.\n\n📌 Salve para não esquecer\n📤 Mande para quem vai ver com você\n\nQual você vê primeiro: A, B, C ou D? 👇\nSiga @tudooqueestreia para as estreias toda semana.\n\nFontes: AdoroCinema, Oficina da Net, Omelete e Ingresso.com.\n\n#sacrificio #primevideo #chrisevans #anyataylorjoy #jumanji #estreias"
+   }
+  ],
+  "lancamentosdegames": [
+   {
+    "tipo": "carrossel",
+    "quando": "2026-12-28T09:00:00-03:00",
+    "sufixo": "semana",
+    "sem_seguir": true,
+    "alt": "Semana de 28/12 a 03/01 sem lançamento grande: os prazos dos jogos grátis e das promoções",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "grupo:games",
+      "pilula": "28/12–03/01",
+      "chamada": "LANÇAMENTOS DA SEMANA",
+      "grande": "04/01",
+      "titulo": "último dia da promoção da Steam",
+      "caixas": [
+       [
+        "Lançamento grande",
+        "nenhum"
+       ],
+       [
+        "Grátis",
+        "Epic e Prime"
+       ]
+      ],
+      "nota": "Semana da virada sem jogo grande. Os prazos que valem:",
+      "fonte": "Fontes: PC Gamer · Ghacks · Outputlag",
+      "cta": "Veja a lista →",
+      "alt": "Capa: 04/01 é o último dia da promoção de inverno da Steam; a semana de 28/12 a 03/01 não tem lançamento grande, mas tem jogos grátis na Epic e no Prime Gaming"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "28/12–03/01",
+      "chamada": "LANÇAMENTOS DA SEMANA",
+      "titulo": "Sem lançamento grande: 6 prazos",
+      "itens": [
+       {
+        "data": "28/12",
+        "sub": "SEG",
+        "titulo": "Arcadia Fallen",
+        "detalhe": "Prime Gaming · último dia",
+        "gratis": true
+       },
+       {
+        "data": "29/12",
+        "sub": "TER",
+        "titulo": "Construction Simulator 3",
+        "detalhe": "Prime Gaming · código GOG",
+        "gratis": true
+       },
+       {
+        "data": "13H",
+        "sub": "TODO DIA",
+        "titulo": "Jogo misterioso da Epic",
+        "detalhe": "cada um fica grátis por 24h",
+        "gratis": true
+       },
+       {
+        "data": "04/01",
+        "sub": "SEG",
+        "titulo": "PS Plus de dezembro",
+        "detalhe": "último dia para resgatar os Essential"
+       },
+       {
+        "data": "04/01",
+        "sub": "SEG · 15H",
+        "titulo": "Fim da promoção da Steam",
+        "detalhe": "Winter Sale"
+       },
+       {
+        "data": "06/01",
+        "sub": "QUA",
+        "titulo": "Bloodshed",
+        "detalhe": "Prime Gaming · resgate na Epic",
+        "gratis": true
+       }
+      ],
+      "fonte": "Fontes: Ghacks · Outputlag · Antihype · PC Gamer",
+      "cta": "Salve a lista",
+      "alt": "Prazos da semana de 28/12 a 03/01: Arcadia Fallen grátis no Prime Gaming até 28/12; Construction Simulator 3 grátis no Prime Gaming, com código GOG, a partir de 29/12; um jogo misterioso grátis na Epic todo dia às 13h, por 24 horas; último dia para resgatar os jogos Essential de dezembro do PS Plus em 04/01; fim da promoção de inverno da Steam em 04/01 às 15h; e Bloodshed grátis no Prime Gaming, com resgate na Epic, até 06/01"
+     }
+    ],
+    "legenda": "🎮 Semana da virada sem nenhum lançamento grande. Mas tem 6 prazos de jogo grátis e promoção (28/12 a 03/01)\n\n🆓 Seg 28/12 · Arcadia Fallen · último dia no Prime Gaming\n🆓 Ter 29/12 · Construction Simulator 3 · grátis no Prime Gaming (código GOG)\n🎁 Todo dia, 13h · um jogo misterioso grátis na Epic, por 24 horas\n🎮 Seg 04/01 · último dia para resgatar os Essential de dezembro do PS Plus\n💸 Seg 04/01, 15h (Brasília) · fim da Steam Winter Sale\n🆓 Até qua 06/01 · Bloodshed · Prime Gaming, resgate na Epic\n\n📌 Salve para não perder os prazos\n📤 Mande para quem joga com você\n\nVai pegar qual: A) os grátis da Epic, B) os do Prime ou C) a promoção da Steam? 👇\nSiga @lancamentosdegames para os lançamentos e preços toda semana.\n\nFontes: Ghacks, Outputlag, Antihype e PC Gamer.\n\n#games #jogosgratis #epicgames #primegaming #steam #psplus"
+   },
+   {
+    "tipo": "carrossel",
+    "quando": "2027-01-01T10:00:00-03:00",
+    "sufixo": "calendario-janeiro",
+    "alt": "Calendário de janeiro de 2027: 12 jogos em destaque e os DLCs, remakes e ports do mês",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "grupo:games",
+      "pilula": "JANEIRO 2027",
+      "chamada": "CALENDÁRIO DE JANEIRO",
+      "grande": "12",
+      "titulo": "jogos para anotar em janeiro",
+      "caixas": [
+       [
+        "Switch 2",
+        "Metroid em 28/01"
+       ],
+       [
+        "PS5",
+        "Forza em 26/01"
+       ]
+      ],
+      "nota": "Mais os DLCs, remakes e ports no último slide. Arraste.",
+      "fonte": "Fontes: Antihype · Gematsu · Engadget · Forza",
+      "cta": "Arraste →",
+      "alt": "Capa: 12 jogos para anotar em janeiro de 2027, com Metroid Ravenous no Switch 2 em 28/01 e Forza Horizon 6 no PS5 em 26/01; os DLCs, remakes e ports estão no último slide"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "JANEIRO 2027",
+      "chamada": "1ª QUINZENA",
+      "titulo": "De 07 a 19/01",
+      "itens": [
+       {
+        "data": "07/01",
+        "sub": "QUI",
+        "titulo": "Armatus",
+        "detalhe": "PS5, Xbox, Switch 2 e PC · Game Pass"
+       },
+       {
+        "data": "09/01",
+        "sub": "SÁB",
+        "titulo": "Pathologic 3",
+        "detalhe": "PS5"
+       },
+       {
+        "data": "14/01",
+        "sub": "QUI",
+        "titulo": "Danganronpa 2x2",
+        "detalhe": "PS5, Xbox, Switch, PC · R$ 184,99 na Steam"
+       },
+       {
+        "data": "14/01",
+        "sub": "QUI",
+        "titulo": "Terranigma",
+        "detalhe": "PC e consoles"
+       },
+       {
+        "data": "15/01",
+        "sub": "SEX",
+        "titulo": "Stranger Than Heaven",
+        "detalhe": "PS5, Xbox e PC · Game Pass"
+       },
+       {
+        "data": "19/01",
+        "sub": "TER",
+        "titulo": "Titan Quest II (1.0)",
+        "detalhe": "PS5, Xbox e PC"
+       }
+      ],
+      "fonte": "Fontes: Antihype · Gematsu · Game Rant",
+      "cta": "Arraste →",
+      "alt": "Primeira quinzena de janeiro: Armatus em 07/01 (PS5, Xbox, Switch 2 e PC, no Game Pass); Pathologic 3 em 09/01 (PS5); Danganronpa 2x2 em 14/01 (PS5, Xbox, Switch e PC, R$ 184,99 na Steam); Terranigma em 14/01; Stranger Than Heaven em 15/01 (PS5, Xbox e PC, no Game Pass); e a versão 1.0 de Titan Quest II em 19/01 (PS5, Xbox e PC)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "JANEIRO 2027",
+      "chamada": "2ª QUINZENA",
+      "titulo": "De 26 a 28/01",
+      "itens": [
+       {
+        "data": "26/01",
+        "sub": "TER",
+        "titulo": "Forza Horizon 6 no PS5",
+        "detalhe": "edição Premium joga desde 21/01"
+       },
+       {
+        "data": "28/01",
+        "sub": "QUI",
+        "titulo": "Metroid Ravenous",
+        "detalhe": "só Switch 2"
+       },
+       {
+        "data": "28/01",
+        "sub": "QUI",
+        "titulo": "Until Dawn 2",
+        "detalhe": "PS5"
+       },
+       {
+        "data": "28/01",
+        "sub": "QUI",
+        "titulo": "Witchbrook",
+        "detalhe": "consoles e PC · Game Pass"
+       },
+       {
+        "data": "28/01",
+        "sub": "QUI",
+        "titulo": "Tropico 7",
+        "detalhe": "PS5, Xbox, Switch 2, PC · Game Pass"
+       },
+       {
+        "data": "28/01",
+        "sub": "QUI",
+        "titulo": "Warhammer 40K: Dark Heresy",
+        "detalhe": "PS5, Xbox e PC"
+       }
+      ],
+      "fonte": "Fontes: Antihype · Forza · Engadget · PlayStation",
+      "cta": "Arraste →",
+      "alt": "Segunda quinzena de janeiro: Forza Horizon 6 no PS5 em 26/01, com a edição Premium jogando desde 21/01; e em 28/01 Metroid Ravenous (só Switch 2), Until Dawn 2 (PS5), Witchbrook (consoles e PC, no Game Pass), Tropico 7 (PS5, Xbox, Switch 2 e PC, no Game Pass) e Warhammer 40,000: Dark Heresy (PS5, Xbox e PC)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "JANEIRO 2027",
+      "chamada": "DLCs, REMAKES E PORTS",
+      "titulo": "E tem mais",
+      "itens": [
+       {
+        "data": "21/01",
+        "sub": "QUI",
+        "titulo": "Forza Horizon 6",
+        "detalhe": "DLC · 1ª expansão"
+       },
+       {
+        "data": "21/01",
+        "sub": "QUI",
+        "titulo": "Panzer Dragoon Zwei: Remake",
+        "detalhe": "remake · PS5, Xbox, Switch 2, PC"
+       },
+       {
+        "data": "21/01",
+        "sub": "QUI",
+        "titulo": "Arizona Sunshine",
+        "detalhe": "remake · PS5, Xbox, Switch 2, PC"
+       },
+       {
+        "data": "21/01",
+        "sub": "QUI",
+        "titulo": "Broken Sword: Smoking Mirror",
+        "detalhe": "remaster Reforged"
+       },
+       {
+        "data": "28/01",
+        "sub": "QUI",
+        "titulo": "Fate/EXTRA Record",
+        "detalhe": "remake · R$ 239,99 na Steam"
+       },
+       {
+        "data": "28/01",
+        "sub": "QUI",
+        "titulo": "Nioh 3 no Xbox",
+        "detalhe": "port · edição completa"
+       }
+      ],
+      "fonte": "Fontes: Antihype · Forza",
+      "cta": "Salve o calendário",
+      "alt": "DLCs, remakes e ports de janeiro: a primeira expansão de Forza Horizon 6, Panzer Dragoon Zwei: Remake, o remake de Arizona Sunshine e Broken Sword: The Smoking Mirror Reforged em 21/01; o remake Fate/EXTRA Record, R$ 239,99 na Steam, e a edição completa de Nioh 3 no Xbox em 28/01"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "grupo:games",
+      "pilula": "JANEIRO 2027",
+      "chamada": "SUA VEZ",
+      "titulo": "Qual você vai jogar primeiro?",
+      "opcoes": [
+       "Metroid Ravenous",
+       "Forza Horizon 6 no PS5",
+       "Stranger Than Heaven",
+       "Until Dawn 2"
+      ],
+      "cta": "Responda A, B, C ou D",
+      "alt": "Pergunta: qual você vai jogar primeiro? A) Metroid Ravenous, B) Forza Horizon 6 no PS5, C) Stranger Than Heaven, D) Until Dawn 2"
+     }
+    ],
+    "legenda": "🗓️ 12 jogos para anotar em janeiro de 2027. O mês fecha com Metroid no Switch 2 e Forza no PS5\n\n🎮 Qui 07/01 · Armatus · Game Pass no lançamento\n🐉 Sex 15/01 · Stranger Than Heaven, do estúdio de Yakuza · Game Pass\n🏎️ Ter 26/01 · Forza Horizon 6 chega ao PS5\n🚀 Qui 28/01 · Metroid Ravenous · só Switch 2\n🌲 Qui 28/01 · Until Dawn 2 · PS5\n➕ No último slide: DLCs, remakes e ports do mês\n\nPreços em R$ consultados em 23/12 e podem mudar.\n\n📌 Salve o calendário\n📤 Mande para quem joga com você\n\nQual você joga primeiro: A, B, C ou D? 👇\nSiga @lancamentosdegames para os lançamentos e preços toda semana.\n\nFontes: Antihype, Gematsu, Game Rant, Engadget, Forza e PlayStation.\n\n#games #lancamentos #janeiro2027 #ps5 #nintendoswitch2 #xbox #gamepass"
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "agenda",
+    "quando": "2026-12-28T12:00:00-03:00",
+    "sufixo": "semana",
+    "redes": [
+     "tiktok"
+    ],
+    "pilula": "28/12–03/01",
+    "chamada": "JOGOS DA SEMANA · HORÁRIO DE BRASÍLIA",
+    "titulo": "Premier, clássico saudita e a Copinha",
+    "itens": [
+     {
+      "data": "29/12",
+      "sub": "TER · 17h15",
+      "titulo": "Everton x Manchester City",
+      "detalhe": "Premier League · Disney+"
+     },
+     {
+      "data": "30/12",
+      "sub": "QUA · 17h15",
+      "titulo": "Aston Villa x Liverpool",
+      "detalhe": "Premier League · Disney+"
+     },
+     {
+      "data": "01/01",
+      "sub": "SEX · 13h30",
+      "titulo": "Al-Nassr x Al-Hilal",
+      "detalhe": "Saudita · CR7 · canal a confirmar"
+     },
+     {
+      "data": "02/01",
+      "sub": "SÁB · 19h",
+      "titulo": "Atlético-MG x Ponte Preta",
+      "detalhe": "Copinha · CazéTV",
+      "gratis": true
+     },
+     {
+      "data": "03/01",
+      "sub": "DOM · 11h",
+      "titulo": "Corinthians x Cerrado-GO",
+      "detalhe": "Copinha · Record",
+      "gratis": true
+     },
+     {
+      "data": "03/01",
+      "sub": "DOM · 13h30",
+      "titulo": "Manchester City x Tottenham",
+      "detalhe": "Premier League · Disney+",
+      "destaque": true
+     }
+    ],
+    "fonte": "Fontes: Premier League · Revista Oeste · Bolavip · Tribuna de Jundiaí",
+    "cta": "Salve a agenda",
+    "alt": "Jogos de 28/12 a 03/01, horário de Brasília: Everton x Manchester City (29/12, 17h15) e Aston Villa x Liverpool (30/12, 17h15) pela Premier League, no Disney+; Al-Nassr x Al-Hilal pelo Campeonato Saudita (01/01, 13h30, canal a confirmar); Atlético-MG x Ponte Preta na abertura da Copinha (02/01, 19h, grátis na CazéTV); Corinthians x Cerrado-GO pela Copinha (03/01, 11h, grátis na Record); e Manchester City x Tottenham (03/01, 13h30, Disney+)",
+    "legenda": "⚽ A Copinha abre no sábado, e de graça. A semana da virada (horário de Brasília)\n\n🔵 Ter 29/12, 17h15 · Everton x Manchester City · Premier\n🔴 Qua 30/12, 17h15 · Aston Villa x Liverpool · Premier\n🇸🇦 Sex 01/01, 13h30 · Al-Nassr x Al-Hilal · o clássico de Riad, com Cristiano Ronaldo · canal a confirmar\n🆓 Sáb 02/01, 19h · Atlético-MG x Ponte Preta · Copinha · CazéTV\n🆓 Dom 03/01, 11h · Corinthians x Cerrado-GO · Copinha · Record\n⭐ Dom 03/01, 13h30 · Manchester City x Tottenham · o jogo da semana\n\n📺 Premier: o Disney+ tem todos os jogos. ESPN e CazéTV: a confirmar. Toda a Copinha é grátis.\n\n📌 Salve para não perder o horário\n📤 Mande para quem torce com você\n\nQual você não perde: A) Premier, B) clássico saudita ou C) Copinha? 👇\nSiga @jogosnatela para a agenda de futebol toda semana.\n\nFontes: Premier League, Revista Oeste, Bolavip e Tribuna de Jundiaí.\n\n#futebol #copinha #premierleague #mancity #corinthians #agendadefutebol"
+   },
+   {
+    "tipo": "carrossel",
+    "quando": "2027-01-01T19:00:00-03:00",
+    "sufixo": "jogo-da-semana",
+    "redes": [
+     "tiktok"
+    ],
+    "alt": "O jogo da semana: Manchester City x Tottenham, domingo, 03/01, às 13h30 de Brasília, no Etihad Stadium, pela Premier League",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "futebol-gramado",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "DOMINGO, 03/01 · 13H30 DE BRASÍLIA",
+      "grande": "2",
+      "titulo": "jogos sem perder para o City: o Spurs vai ao Etihad",
+      "caixas": [
+       [
+        "Premier League",
+        "rodada 19"
+       ],
+       [
+        "Onde ver",
+        "Disney+"
+       ]
+      ],
+      "nota": "Tabela de 21/12, antes do Boxing Day. Arraste.",
+      "fonte": "Fontes: Man City · 11v11 · Sports Mole",
+      "cta": "Arraste →",
+      "alt": "Capa: o Tottenham não perdeu os últimos 2 jogos contra o Manchester City pela Premier League e visita o Etihad no domingo, 03/01, às 13h30 de Brasília, pela 19ª rodada, no Disney+; tabela de 21/12"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "1 · O ESSENCIAL",
+      "titulo": "Manchester City x Tottenham",
+      "topicos": [
+       "Domingo, 03/01, às 13h30 de Brasília",
+       "Etihad Stadium, em Manchester",
+       "Disney+ tem todos os jogos",
+       "ESPN e CazéTV: a confirmar"
+      ],
+      "fonte": "Fontes: Man City · Diário de Pernambuco",
+      "alt": "Manchester City x Tottenham, domingo, 03/01, às 13h30 de Brasília, no Etihad Stadium, em Manchester; o Disney+ tem todos os jogos da Premier League; ESPN e CazéTV a confirmar"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "2 · A TABELA",
+      "titulo": "Topo contra meio da tabela",
+      "topicos": [
+       "City: 2º, 31 pontos, 9V 4E 3D",
+       "Arsenal lidera com 37",
+       "Spurs: 12º, 20 pontos, 5V 5E 6D",
+       "Tabela de 21/12, com 16 rodadas"
+      ],
+      "fonte": "Fonte: VAVEL",
+      "alt": "Tabela de 21/12, depois de 16 rodadas: Manchester City em 2º, com 31 pontos, 9 vitórias, 4 empates e 3 derrotas, 6 atrás do líder Arsenal, que tem 37; Tottenham em 12º, com 20 pontos, 5 vitórias, 5 empates e 6 derrotas"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "3 · OS TÉCNICOS",
+      "titulo": "Maresca x De Zerbi",
+      "texto": "Enzo Maresca dirige o City, que persegue o Arsenal na briga pelo título. Roberto De Zerbi comanda o Tottenham, que quer sair do meio da tabela.",
+      "fonte": "Fontes: Man City · Tottenham Hotspur",
+      "alt": "Enzo Maresca dirige o Manchester City, que persegue o Arsenal na briga pelo título; Roberto De Zerbi comanda o Tottenham, que quer sair do meio da tabela"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "4 · DE OLHO EM",
+      "titulo": "2 nomes para o domingo",
+      "topicos": [
+       "Haaland (City): 15 gols em 16 jogos, artilheiro",
+       "Kudus (Spurs): 4 assistências e 1 gol",
+       "Números até 19/12"
+      ],
+      "fonte": "Fontes: bdnews24 · theScore",
+      "alt": "Jogadores para ficar de olho: Erling Haaland, do City, artilheiro da Premier League com 15 gols em 16 jogos, e Mohammed Kudus, do Tottenham, com 4 assistências e 1 gol; números até 19/12"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "5 · O RETROSPECTO",
+      "titulo": "O Spurs incomoda",
+      "topicos": [
+       "01/02/2026: Tottenham 2 x 2 City",
+       "23/08/2025: City 0 x 2 Tottenham",
+       "26/02/2025: Tottenham 0 x 1 City",
+       "Na visão da página: City favorito, mas sob pressão"
+      ],
+      "fonte": "Fontes: 11v11 · Sports Mole · opinião da página",
+      "alt": "Retrospecto recente pela Premier League: Tottenham 2 x 2 City em 01/02/2026; City 0 x 2 Tottenham em 23/08/2025; Tottenham 0 x 1 City em 26/02/2025; na visão da página, o City é favorito, mas joga sob pressão"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "futebol-gramado",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "SEU PALPITE",
+      "titulo": "Quem vence no Etihad?",
+      "opcoes": [
+       "Manchester City",
+       "Empate",
+       "Tottenham"
+      ],
+      "cta": "Responda A, B ou C",
+      "alt": "Pergunta: quem vence no Etihad? A) Manchester City, B) empate, C) Tottenham"
+     }
+    ],
+    "legenda": "⚽ O Spurs não perde para o City há 2 jogos. Domingo, a visita é no Etihad\n\n📅 Dom 03/01, 13h30 (Brasília) · Etihad Stadium, Manchester · Premier League, rodada 19\n📺 Disney+ · ESPN e CazéTV a confirmar\n📊 Em 21/12: City 2º com 31 pontos, 6 atrás do Arsenal; Spurs 12º com 20\n🧑‍💼 Maresca x De Zerbi\n🎯 Haaland: 15 gols em 16 jogos, artilheiro da Premier\n🔁 Últimos 2: City 0 x 2 Spurs e Spurs 2 x 2 City\n\nA análise nos slides é a visão da página.\n\n📌 Salve para não perder o horário\n📤 Mande para quem torce com você\n\nSeu palpite: A, B ou C? 👇\nSiga @jogosnatela para a agenda de futebol toda semana.\n\nFontes: Premier League, Man City, Tottenham Hotspur, VAVEL, 11v11, Sports Mole, theScore e bdnews24.\n\n#premierleague #mancity #tottenham #haaland #futebol #jogodasemana"
+   }
+  ],
+  "esportesnatela": [
+   {
+    "tipo": "destaque",
+    "quando": "2026-12-30T18:00:00-03:00",
+    "sufixo": "sao-silvestre",
+    "foto": "pista-atletismo",
+    "pilula": "AMANHÃ",
+    "chamada": "SÃO SILVESTRE · QUI 31/12",
+    "grande": "15 km",
+    "titulo": "de corrida: os horários da 101ª edição",
+    "linhas": [
+     [
+      "7h40",
+      "Elite feminina",
+      "Av. Paulista"
+     ],
+     [
+      "8h05",
+      "Elite masculina",
+      "Av. Paulista"
+     ],
+     [
+      "8h08",
+      "Pelotão geral",
+      "em ondas"
+     ]
+    ],
+    "fonte": "Fontes: Olympic Esporte · Gazeta Esportiva",
+    "cta": "Salve e marque quem corre",
+    "alt": "Amanhã, quinta, 31/12, tem a 101ª São Silvestre: 15 km com largada na Avenida Paulista; elite feminina às 7h40, elite masculina às 8h05 e pelotão geral em ondas a partir de 8h08; o final é a subida da Brigadeiro, com chegada na Paulista, 900",
+    "legenda": "🏃 15 km, 101ª edição e um jejum: o Brasil não vence a São Silvestre desde 2010. Amanhã tem\n\n⏰ Qui 31/12 · 7h25 cadeirantes · 7h40 elite feminina · 8h05 elite masculina · 8h08 pelotão geral, em ondas\n📍 Largada na Av. Paulista e chegada em frente à Cásper Líbero (Paulista, 900), depois da subida da Brigadeiro\n🥉 Em 2025, o Brasil foi ao pódio nos dois: Fábio Jesus Correia e Núbia de Oliveira, em 3º\n🇧🇷 Último brasileiro campeão: Marílson Gomes dos Santos (2010); última brasileira: Lucélia Peres (2006)\n📺 TV Gazeta é parceira de transmissão; Globo: a confirmar\n\n📌 Salve para não perder a largada\n📤 Mande para quem corre com você\n\nO Brasil volta ao topo este ano? Sim ou não? 👇\nSiga @esportesnatela para a agenda de todos os esportes.\n\nFontes: Olympic Esporte, Gazeta Esportiva, Folha de Pernambuco e Atleta Pro.\n\n#saosilvestre #corrida #atletismo #avenidapaulista #corridaderua"
+   },
+   {
+    "tipo": "carrossel",
+    "quando": "2027-01-02T10:00:00-03:00",
+    "sufixo": "evento-da-semana",
+    "alt": "O evento da semana: a 17ª e penúltima rodada da temporada regular da NFL, de 31/12 a 04/01, com vagas de playoff em jogo",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "futebol-americano-campo",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "NFL · SEMANA 17 · 31/12 A 04/01",
+      "grande": "16",
+      "titulo": "jogos na penúltima rodada: a briga pelos playoffs",
+      "caixas": [
+       [
+        "Destaque",
+        "Lions x Bears"
+       ],
+       [
+        "Grátis",
+        "GeTV, 1 jogo"
+       ]
+      ],
+      "nota": "Campanhas de 22/12, antes da semana 16. Arraste.",
+      "fonte": "Fontes: ESPN · Bleacher Report · Máquina do Esporte",
+      "cta": "Arraste →",
+      "alt": "Capa: 16 jogos na semana 17 da NFL, a penúltima rodada da temporada regular, de 31/12 a 04/01, com a briga pelos playoffs; o destaque é Lions x Bears, e a GeTV passa um jogo de graça; campanhas de 22/12"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "1 · OS HORÁRIOS",
+      "titulo": "Os jogos grandes",
+      "topicos": [
+       "Sáb 02/01, 22h: Chiefs x Chargers",
+       "Dom 03/01, 18h25: Lions x Bears",
+       "Dom 03/01, 18h25: Eagles x 49ers",
+       "Dom 03/01, 22h20: Broncos x Patriots"
+      ],
+      "fonte": "Fonte: ESPN · horário de Brasília",
+      "alt": "Os jogos grandes da semana 17, horário de Brasília: Chiefs x Chargers no sábado, 02/01, às 22h; Lions x Bears e Eagles x 49ers no domingo, 03/01, às 18h25; e Broncos x Patriots no domingo, às 22h20"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "2 · NFC NORTE",
+      "titulo": "Lions x Bears: 11-3 contra 11-3",
+      "texto": "Em 22/12, os dois tinham a mesma campanha e brigavam pela divisão. Quem vence no domingo dá um passo enorme rumo ao título da NFC Norte.",
+      "fonte": "Fonte: Bleacher Report",
+      "alt": "Lions x Bears: em 22/12, os dois tinham 11 vitórias e 3 derrotas e brigavam pela Divisão Norte da NFC; quem vencer no domingo dá um passo enorme rumo ao título da divisão"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "3 · AFC",
+      "titulo": "Broncos x Patriots fecha o domingo",
+      "topicos": [
+       "Broncos: 11-3, 2º da AFC",
+       "Patriots: 8-6, 7º, a última vaga",
+       "Browns 8-6 eram os 1ºs de fora",
+       "Campanhas de 22/12"
+      ],
+      "fonte": "Fonte: Bleacher Report",
+      "alt": "Na AFC, em 22/12: Broncos com 11 vitórias e 3 derrotas, em 2º; Patriots com 8 e 6, em 7º, a última vaga; os Browns, também 8 e 6, eram os primeiros de fora"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "4 · O TOPO",
+      "titulo": "49ers e Bills na frente",
+      "texto": "Em 22/12, os 49ers (13-1) lideravam a NFC e os Bills (12-2), a AFC. Bills, Jaguars, 49ers e Panthers já tinham garantido a divisão. A semana 16 ainda mexe nesse quadro.",
+      "fonte": "Fontes: Bleacher Report · NBC Sports",
+      "alt": "Em 22/12, os 49ers, com 13 vitórias e 1 derrota, lideravam a NFC, e os Bills, com 12 e 2, a AFC; Bills, Jaguars, 49ers e Panthers já tinham garantido a divisão; a semana 16 ainda mexe nesse quadro"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "5 · ONDE ASSISTIR",
+      "titulo": "NFL no Brasil",
+      "topicos": [
+       "ESPN e Disney+",
+       "Sportv e Globoplay",
+       "GeTV, grátis no YouTube: 1 jogo",
+       "NFL Game Pass (DAZN): todos"
+      ],
+      "fonte": "Fonte: Máquina do Esporte · jogos de cada canal a confirmar",
+      "alt": "Onde assistir à NFL no Brasil: ESPN e Disney+; Sportv e Globoplay; GeTV, grátis no YouTube, com um jogo de domingo à tarde; e o NFL Game Pass, pela DAZN, com todos os jogos; os jogos de cada canal estão a confirmar"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "futebol-americano-campo",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "QUEM LEVA?",
+      "titulo": "Quem vence Lions x Bears?",
+      "opcoes": [
+       "Lions",
+       "Bears"
+      ],
+      "cta": "Responda A ou B",
+      "alt": "Pergunta: quem vence Lions x Bears? A) Lions, B) Bears"
+     }
+    ],
+    "legenda": "🏈 11-3 contra 11-3 em 22/12: Lions e Bears se enfrentam no domingo pela NFC Norte, na penúltima rodada da NFL\n\n📅 Semana 17 · qui 31/12 a seg 04/01 · 16 jogos\n⭐ Dom 03/01, 18h25 (Brasília) · Lions x Bears e Eagles x 49ers\n🌙 Dom 03/01, 22h20 · Broncos x Patriots\n🏈 Sáb 02/01, 22h · Chiefs x Chargers\n📊 Em 22/12: 49ers 13-1 e Bills 12-2 na frente\n📺 ESPN/Disney+, Sportv/Globoplay, GeTV (grátis, 1 jogo) e Game Pass · jogos de cada canal a confirmar\n\nA análise nos slides é a visão da página. Campanhas de 22/12, antes da semana 16.\n\n📌 Salve para não perder o horário\n📤 Mande para quem torce com você\n\nQuem leva: A) Lions ou B) Bears? 👇\nSiga @esportesnatela para a agenda de todos os esportes.\n\nFontes: ESPN, Bleacher Report, NBC Sports e Máquina do Esporte.\n\n#nfl #futebolamericano #lions #bears #playoffs #eventodasemana"
+   }
+  ],
+  "showsconfirmados": [
+   {
+    "tipo": "agenda",
+    "quando": "2026-12-28T19:00:00-03:00",
+    "sufixo": "semana",
+    "pilula": "28/12–03/01",
+    "chamada": "SHOWS DA SEMANA",
+    "titulo": "A virada fora do Rio e de SP",
+    "itens": [
+     {
+      "data": "29/12",
+      "sub": "TER",
+      "titulo": "Réveillon Celebration",
+      "detalhe": "Jorge & Mateus e Belo · Maceió · pago"
+     },
+     {
+      "data": "30/12",
+      "sub": "QUA",
+      "titulo": "Réveillon de Fortaleza",
+      "detalhe": "Ivete e Alceu · Praia de Iracema",
+      "gratis": true
+     },
+     {
+      "data": "31/12",
+      "sub": "QUI",
+      "titulo": "Réveillon de Fortaleza",
+      "detalhe": "Alok e Luísa Sonza · Praia de Iracema",
+      "gratis": true
+     },
+     {
+      "data": "31/12",
+      "sub": "QUI",
+      "titulo": "Virada Recife",
+      "detalhe": "Nattan e Zé Vaqueiro · praia do Pina",
+      "gratis": true
+     },
+     {
+      "data": "31/12",
+      "sub": "QUI",
+      "titulo": "Réveillon de Florianópolis",
+      "detalhe": "Ana Castela e Sorriso Maroto"
+     },
+     {
+      "data": "31/12",
+      "sub": "QUI",
+      "titulo": "Virada na Pampulha",
+      "detalhe": "Exaltasamba · BH",
+      "gratis": true
+     }
+    ],
+    "fonte": "Fontes: Diário do Nordeste · Folha PE · NSC Total · Diário do Comércio · TNH1",
+    "cta": "Marque quem vai",
+    "alt": "Shows da semana de 28/12 a 03/01: Réveillon Celebration em Maceió com Jorge & Mateus e Belo (29/12, pago); Réveillon de Fortaleza na Praia de Iracema, grátis, com Ivete Sangalo e Alceu Valença (30/12) e Alok e Luísa Sonza (31/12); Virada Recife na praia do Pina, grátis, com Nattan e Zé Vaqueiro (31/12); Réveillon de Florianópolis com Ana Castela e Sorriso Maroto (31/12); e a virada na Lagoa da Pampulha, em BH, grátis, com Exaltasamba (31/12)",
+    "legenda": "🎆 Ivete, Alok, Ana Castela e Exaltasamba: a virada fora do Rio e de SP tem show de graça\n\n🎤 Ter 29/12 · Réveillon Celebration (pré) · Jorge & Mateus, Belo e Mari Fernandez · Maceió · pago\n☀️ Qua 30/12 · Réveillon de Fortaleza · Ivete Sangalo, Alceu Valença e Biquíni · Praia de Iracema · grátis\n🌊 Qui 31/12 · Réveillon de Fortaleza · Alok, Luísa Sonza, Martinho da Vila e Diogo Nogueira · grátis\n🔥 Qui 31/12 · Virada Recife · Nattan, Natanzinho Lima, Zé Vaqueiro e Spok · praia do Pina · grátis\n🤠 Qui 31/12 · Réveillon de Florianópolis · Ana Castela na Beira-Mar Norte e Sorriso Maroto na Continental\n🎶 Qui 31/12, 22h · Virada na Lagoa da Pampulha, BH · Exaltasamba · grátis\n\n❌ O show da Shakira em Balneário Camboriú (31/12) foi cancelado pela prefeitura.\n⚠️ Show pago: compre só na vendedora oficial.\n\n📌 Salve para não esquecer\n📤 Mande para quem vai virar o ano com você\n\nOnde você vai virar o ano? Comenta aí 👇\nSiga @showsconfirmados para saber de todo show confirmado.\n\nFontes: Diário do Nordeste, Folha de Pernambuco, NSC Total, Diário do Comércio, TNH1 e Omelete.\n\n#reveillon #shows #fortaleza #recife #florianopolis #showsconfirmados"
+   },
+   {
+    "tipo": "destaque",
+    "quando": "2026-12-30T18:00:00-03:00",
+    "sufixo": "nordeste",
+    "foto": "grupo:shows",
+    "pilula": "NORDESTE",
+    "chamada": "SHOWS CONFIRMADOS NO NORDESTE",
+    "titulo": "3 grandes shows no Nordeste em 2027",
+    "linhas": [
+     [
+      "10/01",
+      "Ensaios da Anitta · Olinda",
+      "Centro de Convenções · Ingresse"
+     ],
+     [
+      "23/01",
+      "Festival de Verão · 23 e 24/01",
+      "Salvador · Sympla · venda aberta"
+     ],
+     [
+      "06/03",
+      "Jão · Memórias Póstumas",
+      "CFO, Fortaleza · Eventim"
+     ]
+    ],
+    "fonte": "Fontes: Correio · Diário do Nordeste · Portal de Prefeitura",
+    "cta": "Salve e marque quem vai",
+    "alt": "Grandes shows confirmados no Nordeste em 2027: Ensaios da Anitta no Centro de Convenções de Pernambuco, em Olinda (10/01, Ingresse); Festival de Verão em Salvador (23 e 24/01, Sympla, venda aberta); e Jão com a turnê Memórias Póstumas no CFO, em Fortaleza (06/03, Eventim)",
+    "legenda": "📍 Djavan, Maria Bethânia, Anitta e Jão: o Nordeste começa 2027 com show grande. Os confirmados\n\n🥁 Dom 10/01 · Ensaios da Anitta · área externa do Centro de Convenções de Pernambuco, Olinda · Ingresse (pré-venda Mercado Pago) · venda aberta\n☀️ Sáb 23 e dom 24/01 · Festival de Verão Salvador · Maria Bethânia, Gilsons e O Grande Encontro (23) · Djavan, Jão, Marina Sena e João Gomes (24) · arena R$ 180 (inteira) e R$ 90 (meia) no 2º lote · Sympla\n🎤 Sáb 06/03 · Jão, Memórias Póstumas · CFO, Fortaleza · de R$ 110 (meia) a R$ 990 (VIP) · Eventim\n\n⚠️ Shakira em Salvador (06/01) e Fortaleza (09/01): venda suspensa, sem confirmação. Não compre de revendedor.\n⚠️ Compre só na vendedora oficial\n\n📌 Salve para não esquecer\n📤 Mande para quem mora no Nordeste\n\nQual desses você não perde? 👇\nSiga @showsconfirmados para saber de todo show confirmado.\n\nFontes: Correio, Diário do Nordeste, Portal de Prefeitura e Omelete.\n\n#shows #nordeste #salvador #fortaleza #festivaldeverao #anitta #showsconfirmados"
+   },
+   {
+    "tipo": "carrossel",
+    "quando": "2027-01-01T10:00:00-03:00",
+    "sufixo": "proximos-meses",
+    "alt": "Próximos meses: 22 shows e festivais grandes confirmados no Brasil de janeiro a junho de 2027",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "show-plateia",
+      "pilula": "JAN–JUN 2027",
+      "chamada": "PRÓXIMOS MESES",
+      "grande": "22",
+      "titulo": "shows e festivais confirmados até junho",
+      "caixas": [
+       [
+        "Esgotado",
+        "Rush em SP (24/01)"
+       ],
+       [
+        "Maior mês",
+        "janeiro"
+       ]
+      ],
+      "nota": "Um card por mês. Arraste.",
+      "fonte": "Fontes: Billboard · Rolling Stone Brasil · Foyer",
+      "cta": "Arraste →",
+      "alt": "Capa: 22 shows e festivais grandes confirmados no Brasil até junho de 2027; o show do Rush em São Paulo em 24/01 está esgotado e janeiro é o mês com mais shows"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "JAN 2027",
+      "chamada": "JANEIRO",
+      "titulo": "Janeiro",
+      "itens": [
+       {
+        "data": "10/01",
+        "sub": "DOM",
+        "titulo": "Ensaios da Anitta",
+        "detalhe": "Olinda · venda aberta"
+       },
+       {
+        "data": "15/01",
+        "sub": "SEX",
+        "titulo": "System of a Down + Faith No More",
+        "detalhe": "Rio, Maracanã · venda aberta"
+       },
+       {
+        "data": "16/01",
+        "sub": "SÁB",
+        "titulo": "Lauryn Hill e Wyclef Jean",
+        "detalhe": "SP, Nubank Parque · venda aberta"
+       },
+       {
+        "data": "22/01",
+        "sub": "SEX",
+        "titulo": "Rush · 5 cidades",
+        "detalhe": "SP 24/01 esgotado · outras: venda aberta"
+       },
+       {
+        "data": "23/01",
+        "sub": "SÁB",
+        "titulo": "Festival de Verão",
+        "detalhe": "Salvador · venda aberta"
+       },
+       {
+        "data": "29/01",
+        "sub": "SEX",
+        "titulo": "Planeta Atlântida",
+        "detalhe": "Xangri-Lá, RS · venda aberta"
+       }
+      ],
+      "fonte": "Fontes: Billboard · Foyer · Correio · Mercado e Eventos",
+      "cta": "Arraste →",
+      "alt": "Janeiro: Ensaios da Anitta em Olinda (10/01, venda aberta); System of a Down e Faith No More no Maracanã, Rio (15/01, venda aberta); Lauryn Hill e Wyclef Jean no Nubank Parque, São Paulo (16/01, venda aberta); Rush em 5 cidades a partir de 22/01, com São Paulo em 24/01 esgotado e as outras datas com venda aberta; Festival de Verão em Salvador (23/01, venda aberta); e Planeta Atlântida em Xangri-Lá, RS (29/01, venda aberta)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "FEV 2027",
+      "chamada": "FEVEREIRO",
+      "titulo": "Fevereiro",
+      "itens": [
+       {
+        "data": "12/02",
+        "sub": "SEX",
+        "titulo": "Karol G",
+        "detalhe": "SP, Pacaembu · venda aberta"
+       },
+       {
+        "data": "16/02",
+        "sub": "TER",
+        "titulo": "Jack Johnson",
+        "detalhe": "Rio, Floripa e SP · venda aberta"
+       },
+       {
+        "data": "18/02",
+        "sub": "QUI",
+        "titulo": "Foo Fighters",
+        "detalhe": "BH (18) e SP (20/02) · venda aberta"
+       },
+       {
+        "data": "20/02",
+        "sub": "SÁB",
+        "titulo": "Placebo",
+        "detalhe": "SP, Brasília, Curitiba, POA · venda aberta"
+       }
+      ],
+      "fonte": "Fontes: Foyer · Billboard · NSC Total",
+      "cta": "Arraste →",
+      "alt": "Fevereiro: Karol G no Pacaembu, São Paulo (12/02); Jack Johnson no Rio, em Florianópolis e em São Paulo a partir de 16/02; Foo Fighters em Belo Horizonte (18/02) e São Paulo (20/02); e Placebo em São Paulo, Brasília, Curitiba e Porto Alegre a partir de 20/02; todos com venda aberta"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "MAR 2027",
+      "chamada": "MARÇO",
+      "titulo": "Março",
+      "itens": [
+       {
+        "data": "06/03",
+        "sub": "SÁB",
+        "titulo": "Jão",
+        "detalhe": "Fortaleza, CFO · venda aberta"
+       },
+       {
+        "data": "10/03",
+        "sub": "QUA",
+        "titulo": "U2 · 4 datas",
+        "detalhe": "SP, MorumBIS · venda a confirmar"
+       },
+       {
+        "data": "19/03",
+        "sub": "SEX",
+        "titulo": "Lollapalooza",
+        "detalhe": "SP, Interlagos · venda aberta"
+       },
+       {
+        "data": "21/03",
+        "sub": "DOM",
+        "titulo": "Queens of the Stone Age",
+        "detalhe": "Curitiba, Pedreira · venda aberta"
+       }
+      ],
+      "fonte": "Fontes: Diário do Nordeste · Rolling Stone Brasil · Folha PE",
+      "cta": "Arraste →",
+      "alt": "Março: Jão no CFO, em Fortaleza (06/03, venda aberta); U2 com 4 datas no MorumBIS, em São Paulo, a partir de 10/03, status da venda a confirmar; Lollapalooza em Interlagos, São Paulo (19 a 21/03, venda aberta); e Queens of the Stone Age na Pedreira, em Curitiba (21/03, venda aberta)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "ABR 2027",
+      "chamada": "ABRIL",
+      "titulo": "Abril",
+      "itens": [
+       {
+        "data": "06/04",
+        "sub": "TER",
+        "titulo": "Louis Tomlinson",
+        "detalhe": "SP · venda a confirmar"
+       },
+       {
+        "data": "10/04",
+        "sub": "SÁB",
+        "titulo": "Slash · 4 cidades",
+        "detalhe": "Floripa, Curitiba, Rio, SP · venda aberta"
+       },
+       {
+        "data": "10/04",
+        "sub": "SÁB",
+        "titulo": "Wu-Tang Clan",
+        "detalhe": "SP, Pacaembu · venda a confirmar"
+       },
+       {
+        "data": "30/04",
+        "sub": "SEX",
+        "titulo": "Tomorrowland",
+        "detalhe": "Itu, SP · venda aberta"
+       }
+      ],
+      "fonte": "Fontes: Foyer · Billboard",
+      "cta": "Arraste →",
+      "alt": "Abril: Louis Tomlinson em São Paulo (06/04, venda a confirmar); Slash em Florianópolis, Curitiba, Rio e São Paulo a partir de 10/04 (venda aberta); Wu-Tang Clan no Pacaembu, São Paulo (10/04, venda a confirmar); e Tomorrowland em Itu, SP (30/04 a 02/05, venda aberta)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "MAI–JUN 2027",
+      "chamada": "MAIO E JUNHO",
+      "titulo": "Maio e junho",
+      "itens": [
+       {
+        "data": "01/05",
+        "sub": "SÁB",
+        "titulo": "Ney Matogrosso",
+        "detalhe": "BH, Mineirão · venda a confirmar"
+       },
+       {
+        "data": "13/05",
+        "sub": "QUI",
+        "titulo": "Simple Plan + All Time Low",
+        "detalhe": "Rio, Curitiba e SP · venda aberta"
+       },
+       {
+        "data": "05/06",
+        "sub": "SÁB",
+        "titulo": "Capital Inicial",
+        "detalhe": "SP · venda a confirmar"
+       },
+       {
+        "data": "06/06",
+        "sub": "DOM",
+        "titulo": "Within Temptation",
+        "detalhe": "Rio (06) e SP (08/06) · venda aberta"
+       }
+      ],
+      "fonte": "Fontes: Foyer · Billboard · Rolling Stone Brasil",
+      "cta": "Arraste →",
+      "alt": "Maio e junho: Ney Matogrosso no Mineirão, em Belo Horizonte (01/05, venda a confirmar); Simple Plan e All Time Low no Rio, em Curitiba e em São Paulo a partir de 13/05 (venda aberta); Capital Inicial em São Paulo (05/06, venda a confirmar); e Within Temptation no Rio (06/06) e em São Paulo (08/06), com venda aberta"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "show-plateia",
+      "pilula": "JAN–JUN 2027",
+      "chamada": "SUA VEZ",
+      "titulo": "Qual você não perde?",
+      "opcoes": [
+       "Rush",
+       "Foo Fighters",
+       "U2",
+       "Lollapalooza"
+      ],
+      "cta": "Responda A, B, C ou D",
+      "alt": "Pergunta: qual você não perde? A) Rush, B) Foo Fighters, C) U2, D) Lollapalooza"
+     }
+    ],
+    "legenda": "🎟️ 22 shows e festivais grandes já confirmados no Brasil até junho de 2027. O ano começa forte\n\n🥁 Jan · System of a Down + Faith No More (15/01, Maracanã) · Rush em 5 cidades (SP 24/01 esgotado) · Planeta Atlântida (29 e 30/01)\n🎸 Fev · Karol G (12/02) · Foo Fighters em BH (18/02) e SP (20/02) · Jack Johnson e Placebo\n🎡 Mar · U2, 4 datas no MorumBIS (a partir de 10/03) · Lollapalooza (19 a 21/03) · Jão em Fortaleza\n🎧 Abr · Slash em 4 cidades · Wu-Tang Clan · Tomorrowland (30/04 a 02/05)\n🎤 Mai e jun · Ney Matogrosso no Mineirão · Simple Plan + All Time Low · Within Temptation\n\n⚠️ Shakira em Salvador e Fortaleza: venda suspensa, fora da lista. Venda \"a confirmar\": confira no site oficial.\n⚠️ Cuidado com golpe: só compre no site oficial\n\n📌 Salve para planejar o ano\n📤 Mande para quem vai aos shows com você\n\nQual você não perde: A, B, C ou D? 👇\nSiga @showsconfirmados para saber de todo show confirmado.\n\nFontes: Billboard, Rolling Stone Brasil, Foyer, Correio, Diário do Nordeste, Folha de Pernambuco, Metrópoles e Mercado e Eventos.\n\n#shows #showsconfirmados #rush #foofighters #u2 #lollapalooza #shows2027"
+   }
+  ]
+ }
+}
