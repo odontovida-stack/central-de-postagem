@@ -1,0 +1,36 @@
+{
+ "dia": "25/12/2026",
+ "apurado_em": "2026-12-25",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-12-25T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de sexta-feira, 25/12, Natal, com 5 jogos da NBA e 3 da NFL, em horário de Brasília e onde assistir",
+    "legenda": "📺 Agenda esportiva de sexta-feira, 25/12 (horário de Brasília)\n\n🎄 Natal é dia de maratona americana: 5 jogos da NBA e 3 da NFL\n🏀 14h00 · Knicks x Spurs abre a rodada de Natal da NBA · ESPN 2 e Disney+ (no Disney+ também em versão animada, o Dunk the Halls)\n🏈 15h00 · Packers x Bears e 18h30 · Bills x Broncos, na NFL · Netflix\n🏀 19h00 · Lakers x 76ers · ESPN 2 e Disney+\n🏈 22h15 · Rams x Seahawks · sportv\n\n🆓 = transmissão grátis (hoje não tem jogo grátis confirmado)\n📌 Salve para consultar durante o dia\n📤 Mande para quem vai passar o Natal no sofá com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Band, Lance, VAVEL, Oficina da Net e O Tempo.\n\n#agendaesportiva #ondeassistir #esportesnatela #nba #nfl #natal #nbachristmas",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/1",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Sexta-feira, 25/12",
+      "linhas": [
+       {"hora": "14h00", "esporte": "basquete", "competicao": "NBA · rodada de Natal", "jogo": "Knicks x Spurs", "canal": "ESPN 2 · Disney+"},
+       {"hora": "15h00", "esporte": "nfl", "competicao": "rodada de Natal", "jogo": "Packers x Bears", "canal": "Netflix"},
+       {"hora": "16h30", "esporte": "basquete", "competicao": "NBA · rodada de Natal", "jogo": "Celtics x Heat", "canal": "ESPN 2 · Disney+"},
+       {"hora": "18h30", "esporte": "nfl", "competicao": "rodada de Natal", "jogo": "Bills x Broncos", "canal": "Netflix"},
+       {"hora": "19h00", "esporte": "basquete", "competicao": "NBA · rodada de Natal", "jogo": "Lakers x 76ers", "canal": "ESPN 2 · Disney+"},
+       {"hora": "22h00", "esporte": "basquete", "competicao": "NBA · rodada de Natal", "jogo": "Timberwolves x Thunder", "canal": "ESPN 2 · Disney+"},
+       {"hora": "22h15", "esporte": "nfl", "competicao": "rodada de Natal", "jogo": "Rams x Seahawks", "canal": "sportv"},
+       {"hora": "00h30", "esporte": "basquete", "competicao": "NBA · já no sábado, 26/12", "jogo": "Warriors x Nuggets", "canal": "ESPN 2 · Disney+"}
+      ],
+      "fonte": "Conferido em 25/12 à 1h · Band, Lance, VAVEL, Oficina da Net, O Tempo",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de sexta-feira, 25/12, Natal: NBA na ESPN 2 e no Disney+ com Knicks x Spurs às 14h, Celtics x Heat às 16h30, Lakers x 76ers às 19h, Timberwolves x Thunder às 22h e Warriors x Nuggets à 0h30 de sábado; NFL com Packers x Bears às 15h e Bills x Broncos às 18h30, na Netflix, e Rams x Seahawks às 22h15, no sportv"
+     }
+    ]
+   }
+  ]
+ }
+}
