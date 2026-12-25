@@ -17,3 +17,18 @@ NADA para esqui-pista-neve (alpine ski slope race gates snow)
 Openverse falhou para esqui-pista: HTTP Error 429: Too Many Requests
 Wikimedia falhou para esqui-pista: HTTP Error 429: Too Many Requests
 NADA para esqui-pista (alpine ski slope slalom gates)
+Openverse falhou para noronha-sancho: HTTP Error 429: Too Many Requests
+Wikimedia falhou para noronha-sancho: HTTP Error 429: Too Many Requests
+NADA para noronha-sancho (Baia do Sancho Fernando de Noronha)
+Openverse falhou para noronha-dois-irmaos: HTTP Error 429: Too Many Requests
+Wikimedia falhou para noronha-dois-irmaos: HTTP Error 429: Too Many Requests
+NADA para noronha-dois-irmaos (Morro Dois Irmaos Fernando de Noronha)
+Openverse falhou para salvador-bonfim: HTTP Error 429: Too Many Requests
+Wikimedia falhou para salvador-bonfim: HTTP Error 429: Too Many Requests
+NADA para salvador-bonfim (Igreja do Senhor do Bonfim Salvador)
+Openverse falhou para rio-flamengo: HTTP Error 429: Too Many Requests
+Wikimedia falhou para rio-flamengo: HTTP Error 429: Too Many Requests
+NADA para rio-flamengo (Praia do Flamengo Rio de Janeiro)
+Openverse falhou para rio-metro: HTTP Error 429: Too Many Requests
+Wikimedia falhou para rio-metro: HTTP Error 429: Too Many Requests
+NADA para rio-metro (MetroRio station Rio de Janeiro)
