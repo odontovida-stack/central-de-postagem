@@ -1,6 +1,6 @@
 {
   "canal": "taf",
-  "status": "aprovado",
+  "status": "agendado",
   "titulo": "Your Birthday Is Your Number: How a U.S. Draft Would Actually Work",
   "quando": "2026-12-29T16:00:00-03:00",
   "short_antes_horas": 24,
@@ -75,5 +75,9 @@
     36,
     37
   ],
-  "_como_aprovar": "Vídeo longo semanal montado pelo Craudio em 23/12/2026. Aprofunda os Shorts 030 (voto de 1941) e 035 (loteria de 1969). Ao fazer merge, o robô narra, monta e agenda para 'quando' (Short de chamada 24 h antes)."
+  "_como_aprovar": "Vídeo longo semanal montado pelo Craudio em 23/12/2026. Aprofunda os Shorts 030 (voto de 1941) e 035 (loteria de 1969). Ao fazer merge, o robô narra, monta e agenda para 'quando' (Short de chamada 24 h antes).",
+  "video_id": "g6Oov97r15c",
+  "thumbnail": true,
+  "short_id": "83MdoDnZBPE",
+  "meta_hash": "7f9caa566e93a7fb"
 }
