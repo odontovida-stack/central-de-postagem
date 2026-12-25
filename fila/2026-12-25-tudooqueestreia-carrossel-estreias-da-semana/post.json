@@ -6,8 +6,8 @@
     "facebook",
     "tiktok"
   ],
-  "quando": "2026-12-25T09:00:00-03:00",
-  "status": "erro",
+  "quando": "2026-12-26T09:00:00-03:00",
+  "status": "aprovado",
   "midias": [
     "01.jpg",
     "02.jpg",
@@ -31,6 +31,5 @@
   "legenda": "🎬 22 estreias esta semana (25 a 31/12): 7 filmes e 7 séries, mais 2 docs e 6 especiais. Chris Evans chega na quarta\n\n⚡ Sex 25/12, 5h · Harry Potter e a Pedra Filosofal, a série · HBO Max · 2 episódios\n🥋 Sex 25/12 · Missão Cruzada 2 e Blue Exorcist T4 · Netflix\n🏈 Sex 25/12 · NFL de Natal ao vivo · Netflix\n🌋 Qua 30/12 · Sacrifício · Prime Video · Chris Evans e Anya Taylor-Joy\n🐶 Qua 30/12 · Patrulha Canina: Uma Aventura Dino · Paramount+\n🐦 Qui 31/12 · Angry Birds 3 nos cinemas (data a confirmar: 31/12 ou 01/01)\n🎆 Qui 31/12 · Show da Virada · Globo, Multishow e Globoplay\n\n📌 Salve para montar a maratona do fim de ano\n📤 Mande para quem vai maratonar com você\n\nQual você vê primeiro: A) Harry Potter, B) Sacrifício ou C) Angry Birds 3? 👇\nSiga @tudooqueestreia para as estreias toda semana.\n\nFontes: Oficina da Net, AdoroCinema, Olhar Digital, O Tempo, Omelete, Lineup, Ingresso.com, Filme B, Sopa Cultural e Auvaro Maia.\n\n#estreias #netflix #primevideo #hbomax #globoplay #cinema #fimdeano\n\n📷 Foto: autor desconhecido · CC0, Wikimedia Commons",
   "fotos": [
     "cinema-poltronas"
-  ],
-  "erro": "passou mais de 6 horas do horário marcado; remarque o 'quando' e aprove de novo"
+  ]
 }
