@@ -1,0 +1,109 @@
+{
+  "dia": "25/12/2026",
+  "apurado_em": "2026-12-25",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-maratona",
+        "redes": ["tiktok"],
+        "quando": "2026-12-25T19:00:00-03:00",
+        "alt": "Maratona do fim de semana de Natal, 25 a 27/12: 4 escolhas para não sair do sofá, na Netflix, no Prime Video e na HBO Max",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "MARATONA DO FIM DE SEMANA",
+            "chamada": "SEXTA A DOMINGO, 25 A 27/12",
+            "titulo": "4 maratonas para o feriado de Natal",
+            "caixas": [
+              ["Neste post", "1 série e 6 filmes"],
+              ["Plataformas", "Netflix, Prime, HBO Max"]
+            ],
+            "nota": "Tem uma temporada final completa, 4 filmes de uma vez, Raccoon City e o novo do diretor de Os Incríveis. Sem spoiler.",
+            "fonte": "Conferido em 25/12 às 10h · Forbes Brasil, Oficina da Net, Trecobox, ANTI/HYPE",
+            "cta": "Arraste →",
+            "alt": "Capa: maratona do fim de semana de Natal, 25 a 27/12: 4 maratonas para o feriado, 1 série e 6 filmes na Netflix, no Prime Video e na HBO Max"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "1/4 · PRIME VIDEO",
+            "chamada": "SÉRIE · TEMPORADA FINAL COMPLETA",
+            "titulo": "Maxton Hall: O Mundo Entre Nós",
+            "texto": "A 3ª e última temporada terminou no dia 23. Ruby vê o sonho de estudar em Oxford em risco depois de um escândalo no internato.",
+            "topicos": [
+              "6 episódios, todos já disponíveis",
+              "Com Harriet Herbig-Matten e Damian Hardung",
+              "Baseada nos livros de Mona Kasten"
+            ],
+            "fonte": "Conferido em 25/12 às 10h · Forbes Brasil, Oficina da Net",
+            "cta": "Arraste →",
+            "alt": "1 de 4: Maxton Hall: O Mundo Entre Nós, série do Prime Video. A 3ª e última temporada terminou em 23/12, com 6 episódios já disponíveis. Ruby vê o sonho de estudar em Oxford em risco depois de um escândalo no internato. Com Harriet Herbig-Matten e Damian Hardung, baseada nos livros de Mona Kasten"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "2/4 · NETFLIX",
+            "chamada": "ANIME · 4 FILMES",
+            "titulo": "Evangelion: Rebuild",
+            "grande": "4",
+            "texto": "Os 4 filmes de Hideaki Anno chegaram juntos. Shinji Ikari é chamado para pilotar um robô gigante contra criaturas chamadas Anjos.",
+            "topicos": [
+              "Do 1.11 ao 3.0+1.01, na ordem",
+              "Na Netflix desde 18/12"
+            ],
+            "fonte": "Conferido em 25/12 às 10h · Oficina da Net, Trecobox",
+            "cta": "Arraste →",
+            "alt": "2 de 4: Evangelion: Rebuild, os 4 filmes de anime de Hideaki Anno, na Netflix desde 18/12. Shinji Ikari é chamado para pilotar um robô gigante contra criaturas chamadas Anjos. Dá para ver na ordem, do 1.11 ao 3.0+1.01"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "3/4 · HBO MAX",
+            "chamada": "TERROR · FILME",
+            "titulo": "Resident Evil",
+            "texto": "Um entregador de suprimentos médicos vai parar no meio de uma ameaça biológica em Raccoon City.",
+            "topicos": [
+              "Direção de Zach Cregger",
+              "Com Austin Abrams",
+              "Na HBO Max desde 18/12"
+            ],
+            "fonte": "Conferido em 25/12 às 10h · ANTI/HYPE, Trecobox, Oficina da Net",
+            "cta": "Arraste →",
+            "alt": "3 de 4: Resident Evil, filme de terror na HBO Max desde 18/12. Um entregador de suprimentos médicos vai parar no meio de uma ameaça biológica em Raccoon City. Direção de Zach Cregger, com Austin Abrams"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "4/4 · NETFLIX",
+            "chamada": "ANIMAÇÃO · FILME",
+            "titulo": "Ray Gunn",
+            "texto": "Um detetive particular investiga um assassinato em Metropia, uma cidade retrofuturista de humanos e alienígenas.",
+            "topicos": [
+              "Direção de Brad Bird, de Os Incríveis",
+              "Vozes de Sam Rockwell e Scarlett Johansson",
+              "Na Netflix desde 18/12"
+            ],
+            "fonte": "Conferido em 25/12 às 10h · ANTI/HYPE, Trecobox, Oficina da Net",
+            "cta": "Responda no próximo →",
+            "alt": "4 de 4: Ray Gunn, filme de animação na Netflix desde 18/12. Um detetive particular investiga um assassinato em Metropia, uma cidade retrofuturista de humanos e alienígenas. Direção de Brad Bird, de Os Incríveis, com vozes de Sam Rockwell e Scarlett Johansson"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "MARATONA DO FIM DE SEMANA",
+            "chamada": "RESPONDA",
+            "titulo": "Qual vai ser o seu primeiro play?",
+            "opcoes": [
+              "Maxton Hall",
+              "Evangelion",
+              "Resident Evil",
+              "Ray Gunn"
+            ],
+            "fonte": "Conferido em 25/12 às 10h",
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual vai ser o seu primeiro play? A) Maxton Hall, B) Evangelion, C) Resident Evil, D) Ray Gunn"
+          }
+        ],
+        "legenda": "🎄 A ceia acabou? 4 maratonas esperando no sofá, do fim de Maxton Hall a Raccoon City 👇\n\n🏰 Maxton Hall · Prime Video · temporada final completa, 6 episódios\n🤖 Evangelion: Rebuild · Netflix · os 4 filmes de uma vez\n🧟 Resident Evil · HBO Max · terror de Zach Cregger\n🕵️ Ray Gunn · Netflix · animação de Brad Bird\n\nQual vai ser o primeiro? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#series #filmes #oquever #maratona #streaming"
+      }
+    ]
+  }
+}
