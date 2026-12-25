@@ -1,0 +1,472 @@
+[
+ {
+  "tipo": "capa",
+  "foto": "yt-taf020-capitol-dome",
+  "titulo": "Your Birthday Is Your Number",
+  "sub": "How a U.S. draft would actually work, step by step.",
+  "linha_riscada": "NAME · JOB · ADDRESS",
+  "px": 124,
+  "stamp": "FILE #036",
+  "file": "036"
+ },
+ {
+  "tipo": "numero",
+  "foto": "yt-taf020-senate-chamber",
+  "rotulo": "SINCE DEC. 18, 2026 · MEN 18 TO 25",
+  "valor": "AUTOMATIC",
+  "px": 230,
+  "texto": "Draft registration now comes from records the government already has.",
+  "fonte": "FY2026 NDAA, Sec. 535 (P.L. 119-60)",
+  "file": "036"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "MEN DRAFTED SINCE JUNE 30, 1973",
+  "valor": "0",
+  "px": 320,
+  "texto": "Restarting a draft would take a new law, passed by Congress and signed by the president.",
+  "fonte": "Selective Service System · CRS R44452",
+  "file": "036"
+ },
+ {
+  "tipo": "lista",
+  "titulo": "The draft machine, in five steps",
+  "itens": [
+   "Congress votes",
+   "The birthday lottery",
+   "Who goes first",
+   "The letter",
+   "The way out"
+  ],
+  "file": "036"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "STEP 1",
+  "titulo": "Congress votes",
+  "foto": "yt-taf002-house-chamber",
+  "file": "036",
+  "parte": "PART 1"
+ },
+ {
+  "tipo": "numero",
+  "foto": "yt-taf020-archives",
+  "rotulo": "THE ENROLLMENT ACT · MARCH 3, 1863",
+  "valor": "$300",
+  "px": 300,
+  "texto": "the price of staying home: a fee, or a substitute",
+  "fonte": "CRS R44452 · National Archives, Prologue (1994)",
+  "file": "036",
+  "parte": "PART 1"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "JULY 1863 · NEW YORK CITY DRAFT RIOTS",
+  "valor": "100+ DEAD",
+  "px": 230,
+  "texto": "at least 2,000 injured, more than 50 buildings destroyed",
+  "fonte": "Bill of Rights Institute, The Draft and the Draft Riots of 1863",
+  "file": "036",
+  "parte": "PART 1"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "How the Union army was filled",
+  "itens": [
+   [
+    "SERVED IN UNION FORCES",
+    "2.69M",
+    "every route in"
+   ],
+   [
+    "PAID THE FEE",
+    "86,724",
+    "men"
+   ],
+   [
+    "SENT A SUBSTITUTE",
+    "117,986",
+    "men"
+   ]
+  ],
+  "px": 90,
+  "fonte": "CRS R44452",
+  "file": "036",
+  "parte": "PART 1"
+ },
+ {
+  "tipo": "broll",
+  "commons": "File:Time Lapse of Capitol Rotunda Preparations for Capitol Dome Project.webm",
+  "inicio": 2,
+  "duracao": 10,
+  "legenda": "Every draft starts here: a vote in Congress",
+  "file": "036",
+  "parte": "PART 1"
+ },
+ {
+  "tipo": "numero",
+  "foto": "yt-taf002-house-chamber",
+  "rotulo": "AUG. 12, 1941 · HOUSE VOTE",
+  "valor": "203–202",
+  "px": 300,
+  "texto": "to keep draftees in the Army beyond 12 months",
+  "fonte": "Voteview, House roll call 63 (77th Congress)",
+  "file": "036",
+  "parte": "PART 1"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "STEP 2",
+  "titulo": "The birthday lottery",
+  "foto": "yt-taf020-archives",
+  "file": "036",
+  "parte": "PART 2"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "JULY 20, 1917 · FIRST NUMBER DRAWN",
+  "valor": "258",
+  "px": 320,
+  "texto": "pulled from a glass bowl by Secretary of War Newton Baker. The full drawing took almost 17 hours.",
+  "fonte": "N.C. Dept. of Natural and Cultural Resources · CRS R44452",
+  "file": "036",
+  "parte": "PART 2"
+ },
+ {
+  "tipo": "numero",
+  "foto": "yt-taf001-white-house",
+  "rotulo": "OCT. 29, 1940 · FIRST PEACETIME DRAFT",
+  "valor": "158",
+  "px": 320,
+  "texto": "drawn by a blindfolded Secretary of War, Henry Stimson",
+  "fonte": "Deseret News archives · CRS R44452",
+  "file": "036",
+  "parte": "PART 2"
+ },
+ {
+  "tipo": "barras",
+  "titulo": "Men inducted by the draft, by war",
+  "barras": [
+   [
+    "World War I",
+    2810296,
+    "2.81M"
+   ],
+   [
+    "World War II",
+    10110104,
+    "10.11M"
+   ],
+   [
+    "Korea",
+    1529539,
+    "1.53M"
+   ],
+   [
+    "Vietnam era",
+    1857304,
+    "1.86M"
+   ]
+  ],
+  "fonte": "Selective Service System, Induction Statistics",
+  "file": "036",
+  "parte": "PART 2"
+ },
+ {
+  "tipo": "numero",
+  "foto": "yt-taf028-file-cabinet",
+  "rotulo": "DEC. 1, 1969 · CAPSULE NO. 1 OF 366",
+  "valor": "SEPT. 14",
+  "px": 260,
+  "texto": "the first birthday called in the Vietnam-era lottery",
+  "fonte": "Selective Service System · Starr, Journal of Statistics Education (1997)",
+  "file": "036",
+  "parte": "PART 2"
+ },
+ {
+  "tipo": "numero",
+  "foto": "yt-taf028-file-cabinet",
+  "rotulo": "COMING UP",
+  "valor": "?",
+  "px": 320,
+  "texto": "Why December birthdays had worse luck than January ones",
+  "file": "036",
+  "parte": "PART 2"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "STEP 2, CONTINUED",
+  "titulo": "The flaw in the bowl",
+  "file": "036",
+  "parte": "PART 3"
+ },
+ {
+  "tipo": "lista",
+  "titulo": "How the 1969 capsules went in",
+  "itens": [
+   "One month at a time",
+   "January first … December last",
+   "Mixed afterward",
+   "Not mixed enough"
+  ],
+  "fonte": "Starr, Journal of Statistics Education (1997)",
+  "file": "036",
+  "parte": "PART 3"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "BIRTH DATE vs. LOTTERY NUMBER · 1970 DRAFT",
+  "valor": "−0.226",
+  "px": 280,
+  "texto": "a negative correlation: later birthday, lower number, sooner call. A fair draw should be near zero.",
+  "fonte": "Starr, Journal of Statistics Education (1997)",
+  "file": "036",
+  "parte": "PART 3"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "THE LOTTERY TODAY · SELECTIVE SERVICE PROCEDURE",
+  "valor": "2 MACHINES",
+  "px": 230,
+  "texto": "one drum of birthdays, one drum of numbers, drawn in pairs, in public",
+  "fonte": "Selective Service System, The Lottery",
+  "file": "036",
+  "parte": "PART 3"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "One pairing, in the agency's own example",
+  "itens": [
+   [
+    "DATE BALL",
+    "AUG. 4",
+    "drawn"
+   ],
+   [
+    "NUMBER BALL",
+    "32",
+    "drawn with it"
+   ],
+   [
+    "RESULT",
+    "No. 32",
+    "processed after Nos. 1–31"
+   ]
+  ],
+  "px": 90,
+  "fonte": "Selective Service System, The Lottery",
+  "file": "036",
+  "parte": "PART 3"
+ },
+ {
+  "tipo": "broll",
+  "commons": "File:Washington Monument flags 2022-03-28 18-48-12 1.webm",
+  "inicio": 0,
+  "duracao": 10,
+  "legenda": "Washington, D.C.",
+  "file": "036",
+  "parte": "PART 3"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "STEP 3",
+  "titulo": "Who goes first",
+  "foto": "yt-taf002-capitol",
+  "file": "036",
+  "parte": "PART 4"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "FIRST IN LINE",
+  "valor": "AGE 20",
+  "px": 300,
+  "texto": "men turning 20 in the year of the lottery, then 21, 22… through 25",
+  "fonte": "Selective Service System, The Lottery",
+  "file": "036",
+  "parte": "PART 4"
+ },
+ {
+  "tipo": "barras",
+  "titulo": "Men inducted per year, Vietnam era",
+  "barras": [
+   [
+    "1966",
+    382010,
+    "382,010"
+   ],
+   [
+    "1968",
+    296406,
+    "296,406"
+   ],
+   [
+    "1970",
+    162746,
+    "162,746"
+   ],
+   [
+    "1972",
+    49514,
+    "49,514"
+   ],
+   [
+    "1973",
+    646,
+    "646"
+   ]
+  ],
+  "fonte": "Selective Service System, Induction Statistics",
+  "file": "036",
+  "parte": "PART 4"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "STEP 4",
+  "titulo": "The letter",
+  "foto": "yt-taf028-typewriter",
+  "file": "036",
+  "parte": "PART 5"
+ },
+ {
+  "tipo": "citacao",
+  "texto": "Almost immediately, the first induction notices are prepared and sent via the U.S. Postal Service…",
+  "autor": "Selective Service System, on what follows a draft lottery",
+  "px": 66,
+  "file": "036",
+  "parte": "PART 5"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "MINIMUM NOTICE BEFORE REPORTING",
+  "valor": "10 DAYS",
+  "px": 300,
+  "texto": "The reporting date must be at least 10 days after the order is issued.",
+  "fonte": "32 CFR 1624.5",
+  "file": "036",
+  "parte": "PART 5"
+ },
+ {
+  "tipo": "numero",
+  "foto": "yt-taf001-pentagon",
+  "rotulo": "1994 DEFENSE DEPARTMENT PLANNING TARGET",
+  "valor": "193 DAYS",
+  "px": 280,
+  "texto": "for the first draftees to report to a military processing station",
+  "fonte": "CRS R44452 (2021), citing GAO",
+  "file": "036",
+  "parte": "PART 5"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "STEP 5",
+  "titulo": "The way out, and its limits",
+  "foto": "yt-taf016-courtroom",
+  "file": "036",
+  "parte": "PART 6"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "What a man could claim",
+  "itens": [
+   [
+    "EMERGENCY",
+    "60 days",
+    "postponement, 90 at most"
+   ],
+   [
+    "STUDENTS",
+    "Postponed",
+    "not excused"
+   ],
+   [
+    "OBJECTORS",
+    "Noncombat",
+    "or civilian service"
+   ]
+  ],
+  "px": 90,
+  "fonte": "32 CFR 1624.6 · CRS R44452",
+  "file": "036",
+  "parte": "PART 6"
+ },
+ {
+  "tipo": "linha",
+  "titulo": "How the machine was switched off, and on",
+  "marcos": [
+   [
+    "DEC. 1972",
+    "Last draft calls"
+   ],
+   [
+    "JUNE 30, 1973",
+    "Last man inducted"
+   ],
+   [
+    "1975",
+    "Registration suspended"
+   ],
+   [
+    "JULY 2, 1980",
+    "Registration restored"
+   ],
+   [
+    "DEC. 18, 2026",
+    "Automatic registration"
+   ]
+  ],
+  "fonte": "CRS R44452 · Selective Service System",
+  "file": "036",
+  "parte": "PART 6"
+ },
+ {
+  "tipo": "numero",
+  "foto": "yt-taf016-supreme-court",
+  "rotulo": "ROSTKER v. GOLDBERG · 1981",
+  "valor": "MEN ONLY",
+  "px": 260,
+  "texto": "The Supreme Court upheld male-only registration. A 2020 commission recommended including women; the law still covers men only.",
+  "fonte": "CRS R44452",
+  "file": "036",
+  "parte": "PART 6"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "MAXIMUM PENALTY FOR NOT REGISTERING",
+  "valor": "5 YEARS · $250,000",
+  "px": 170,
+  "texto": "Prosecutions since January 1986: none, according to the Congressional Research Service (2021).",
+  "fonte": "Military Selective Service Act · CRS R44452",
+  "file": "036",
+  "parte": "PART 6"
+ },
+ {
+  "tipo": "lista",
+  "titulo": "Your file, if a draft ever returned",
+  "itens": [
+   "Congress and the president pass a law",
+   "Your birthday draws a number",
+   "Your age sets your place in line",
+   "A letter: at least 10 days' notice",
+   "Your claims go to a local board"
+  ],
+  "file": "036",
+  "parte": "PART 7"
+ },
+ {
+  "tipo": "broll",
+  "commons": "File:USS Nimitz Suez Canal Transit II.webm",
+  "inicio": 0,
+  "duracao": 10,
+  "legenda": "An all-volunteer force since 1973",
+  "file": "036",
+  "parte": "PART 7"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "One vote. One birthday.",
+  "titulo": "Who decides on war?",
+  "foto": "yt-taf020-capitol-dome",
+  "file": "036",
+  "parte": "PART 7"
+ }
+]
