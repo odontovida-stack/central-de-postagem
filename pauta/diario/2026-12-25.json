@@ -1,0 +1,47 @@
+{
+ "dia": "25/12/2026",
+ "apurado_em": "2026-12-25",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-25T08:00:00-03:00",
+    "pilula": "SEX 25/12",
+    "chamada": "HOJE TEM",
+    "titulo": "Natal de NBA e NFL",
+    "itens": [
+     {"data": "25/12", "sub": "SEX · 14h", "titulo": "Knicks x Spurs", "detalhe": "NBA · ESPN 2 e Disney+", "destaque": true},
+     {"data": "25/12", "sub": "SEX · 15h", "titulo": "Packers x Bears", "detalhe": "NFL · Netflix"},
+     {"data": "25/12", "sub": "SEX · 18h30", "titulo": "Bills x Broncos", "detalhe": "NFL · Netflix"},
+     {"data": "25/12", "sub": "SEX · 19h", "titulo": "Lakers x 76ers", "detalhe": "NBA · ESPN 2 e Disney+"},
+     {"data": "25/12", "sub": "SEX · 22h15", "titulo": "Rams x Seahawks", "detalhe": "NFL · sportv"}
+    ],
+    "fonte": "Conferido em 25/12 à 1h · Band, Lance, VAVEL, Oficina da Net, O Tempo",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Hoje tem, sexta 25/12, Natal: Knicks x Spurs às 14h, pela NBA, na ESPN 2 e no Disney+; Packers x Bears às 15h e Bills x Broncos às 18h30, pela NFL, na Netflix; Lakers x 76ers às 19h, pela NBA, na ESPN 2 e no Disney+; Rams x Seahawks às 22h15, pela NFL, no sportv",
+    "legenda": "🎄 Depois do almoço de Natal começa a maratona: 8 jogos de NBA e NFL até a madrugada\n\n🏀 14h · Knicks x Spurs · ESPN 2 e Disney+ (no Disney+ também em desenho animado, o Dunk the Halls)\n🏈 15h · Packers x Bears · Netflix\n🏈 18h30 · Bills x Broncos · Netflix\n🏀 19h · Lakers x 76ers · ESPN 2 e Disney+\n🏈 22h15 · Rams x Seahawks · sportv\n➕ Ainda tem Celtics x Heat (16h30), Timberwolves x Thunder (22h) e Warriors x Nuggets (0h30)\n\n📌 Salve para não perder a hora\n📤 Mande para quem vai ver com você\n\nNBA ou NFL: qual fica na sua TV? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Band, Lance, VAVEL, Oficina da Net e O Tempo.\n\n#nba #nfl #natal #nbachristmas #futebolamericano #basquete #esportesnatela"
+   }
+  ],
+  "tudooqueestreia": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-25T12:00:00-03:00",
+    "pilula": "SEX 25/12",
+    "chamada": "ESTREIA HOJE",
+    "titulo": "O presente de Natal",
+    "itens": [
+     {"data": "25/12", "sub": "SEX · 5h", "titulo": "Harry Potter e a Pedra Filosofal", "detalhe": "Série nova, episódios 1 e 2 · HBO Max"},
+     {"data": "25/12", "sub": "SEX", "titulo": "Missão Cruzada 2", "detalhe": "Filme coreano · Netflix"},
+     {"data": "25/12", "sub": "SEX", "titulo": "Blue Exorcist · 4ª temporada", "detalhe": "Anime · Netflix"},
+     {"data": "25/12", "sub": "SEX", "titulo": "Quando o Mundo Para", "detalhe": "Documentário sobre a Copa de 2026 · Disney+"}
+    ],
+    "fonte": "Conferido em 25/12 à 1h · Exame, Legião dos Heróis, Critical Hits, Oficina da Net, O Tempo",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Estreia hoje, sexta 25/12, Natal: a série Harry Potter e a Pedra Filosofal, com os episódios 1 e 2, na HBO Max, desde as 5h; o filme coreano Missão Cruzada 2 e a 4ª temporada do anime Blue Exorcist, na Netflix; e o documentário Quando o Mundo Para, sobre a Copa do Mundo de 2026, no Disney+",
+    "legenda": "⚡ Hogwarts abriu as portas: a série de Harry Potter estreou hoje na HBO Max, com 2 episódios\n\n🪄 Harry Potter e a Pedra Filosofal · episódios 1 e 2 · HBO Max, desde as 5h\n📅 O episódio 3 só chega em 3 de janeiro, às 22h, e depois sai 1 por semana\n🎬 Missão Cruzada 2 · filme coreano · Netflix\n👹 Blue Exorcist · 4ª temporada · Netflix\n⚽ Quando o Mundo Para · documentário sobre a Copa de 2026 · Disney+\n\n📌 Salve para montar a sessão de Natal\n📤 Mande para quem é da Grifinória com você\n\nVai maratonar os 2 episódios hoje? 👇\nSiga @tudooqueestreia para saber tudo o que estreia, toda semana.\n\nFontes: Exame, Legião dos Heróis, Critical Hits, Oficina da Net e O Tempo.\n\n#harrypotter #hbomax #netflix #disneyplus #natal #estreias #tudooqueestreia"
+   }
+  ]
+ }
+}
