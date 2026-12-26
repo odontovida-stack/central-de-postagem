@@ -45,8 +45,25 @@ def fontes_css():
     return "\n".join(regras)
 
 
+PROMESSA = {"txt": ""}   # preenchida só no 1º slide de cada post (config/promessas.json)
+
+
+def promessa_de(conta):
+    arq = RAIZ / "config" / "promessas.json"
+    try:
+        return json.loads(arq.read_text(encoding="utf-8")).get(conta, {})
+    except (OSError, ValueError):
+        return {}
+
+
 def topo(conta, cor, pilula, cheia):
     estilo = (f"background: {cor}; color: {BG}" if cheia else f"border: 2px solid {cor}; color: {cor}")
+    faixa = (f'<div style="margin-top: -8px; font-size: 26px; font-weight: 700; color: {cor}; letter-spacing: .02em">🔔 {e(PROMESSA["txt"])}</div>'
+             if PROMESSA["txt"] else "")
+    return faixa_topo(conta, cor, pilula, estilo) + faixa
+
+
+def faixa_topo(conta, cor, pilula, estilo):
     return f'''<div style="display: flex; align-items: center; justify-content: space-between; gap: 24px">
 <div style="display: flex; align-items: center; gap: 16px"><span style="width: 28px; height: 28px; border-radius: 6px; background: {cor}"></span><span style="font-weight: 600; font-size: 32px">@{conta}</span></div>
 <span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 32px; {estilo}; border-radius: 999px; padding: 6px 22px; white-space: nowrap">{e(pilula)}</span>
@@ -568,6 +585,7 @@ def main():
                     usadas_conta.add(sub["foto"])
                     fotos_post.append(sub["foto"])
             for i, sub in enumerate(subcards, 1):
+                PROMESSA["txt"] = (promessa_de(conta).get("curta", "") if i == 1 and sub["tipo"] != "seguir" and not card.get("sem_promessa") else "")
                 htm = {"agenda": agenda, "placar": placar, "destaque": destaque, "pergunta": pergunta, "texto": texto, "seguir": seguir, "grade": grade, "frente": frente, "duelo": duelo, "campeao": campeao}[sub["tipo"]](conta, sub)
                 arq = f"{i:02d}.jpg"
                 img = pasta / (f"{nome}-{arq}" if previa else arq)
@@ -584,9 +602,14 @@ def main():
                 posts.append((pasta, conta, card, midias, alts, creditos, fotos_post))
             elif fotos_post:
                 print(f"fotos de {nome}: {', '.join(fotos_post)}")
+    PROMESSA["txt"] = ""
     renderizar(trabalhos)
     for pasta, conta, card, midias, alts, creditos, fotos_post in posts:
         legenda = linha_whatsapp(conta, card)
+        linha_p = promessa_de(conta).get("linha", "")
+        if linha_p and not card.get("sem_promessa") and linha_p not in legenda:
+            partes = legenda.split("\n", 1)
+            legenda = partes[0] + "\n" + linha_p + ("\n" + partes[1] if len(partes) > 1 else "")
         if creditos:
             legenda += "\n\n📷 " + " | ".join(creditos)
         post = {

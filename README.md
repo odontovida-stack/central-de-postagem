@@ -178,6 +178,15 @@ Para resultados, o card `placar` agrupa os jogos por competição e mostra o sel
 
 **Rodízio de fotos (15/11/2026):** para o fundo não ficar repetido, o gerador troca sozinho a foto quando ela é de um grupo de `config/fotos_grupos.json` (estreia, games, shows) e apareceu nos últimos 6 posts da página. No card dá para pedir `"foto": "grupo:estreia"` para ele escolher a foto do grupo usada há mais tempo. A foto `streaming-sofa` (pessoa identificável) não é mais usada: é sempre trocada por uma do grupo estreia. Cada post.json guarda em `"fotos"` as fotos usadas.
 
+### Para ganhar SEGUIDORES, não só curtidas (pedido do Luiz em 26/12/2026)
+
+O problema: os posts têm curtida, visualização e salvamento, mas quase ninguém segue. As 5 regras abaixo valem para todos os robôs de post.
+1. **Promessa no 1º slide e na 2ª linha da legenda.** O gerador LLShop faz isso sozinho a partir de `config/promessas.json`: a faixa "🔔 Todo dia às 7h…" vai no topo do 1º slide e a frase longa entra como 2ª linha da legenda. Para desligar num post: `"sem_promessa": true`. O Brazil on a Budget e o Brasil 23:59 escrevem a promessa à mão na 2ª linha da legenda ("🔔 A new real-price tip every day: follow @brazil.onabudget" / "🔔 Todo dia um número oficial do Brasil: siga @brasil.2359").
+2. **Série com continuação.** Todo post termina anunciando o próximo, com dia e hora reais: "Amanhã às 20h: o duelo da final", "Sexta: as estreias da semana". Mantenha a numeração das séries ("Tudo grátis agora #12", "Era 1 × Hoje #4"). Só anuncie o que já está na agenda dos robôs.
+3. **Um motivo para visitar o perfil.** Em 1 de cada 3 posts, deixe uma parte para o perfil, com algo útil de verdade: "a lista completa de onde assistir está no post fixado" ou "o guia completo está no link da bio". Nunca esconda a informação principal do post (o slide 2 continua entregando o conteúdo).
+4. **A DM pede para seguir.** As respostas automáticas (`config/respostas.json`) entregam o material e terminam com "🔔 Segue a página: todo dia tem mais". Todo post com CTA de palavra-chave (LINK, AGENDA, GUIDE) ajuda a converter.
+5. **Medir seguidores por post.** A coleta de cada post (`scripts/coletar_posts.py`) passa a buscar `seguidores_ganhos` (follows) e `visitas_perfil` (profile_visits) no Instagram. A reunião de segunda usa esses dois números para decidir o que DOBRAR: post que traz seguidor vale mais que post que só tem curtida.
+
 ### Fotos de fundo
 - O robô de fotos (`.github/workflows/fotos.yml`) baixa fotos de licença livre (Wikimedia Commons, CC0/CC BY/CC BY-SA) pedidas em `fotos/pedidos.json` e grava `fotos/banco/<nome>.jpg` + `.json` (autor, licença, crédito). O log da última busca fica em `fotos/ultimo-log.txt`.
 - Nos cards LLShop, qualquer card aceita `"foto": "<nome>"`. O gerador põe a foto com camada escura, escreve o crédito no canto do card e acrescenta "📷 Foto: autor · licença, Wikimedia Commons" no fim da legenda.

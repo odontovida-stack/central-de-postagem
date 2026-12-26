@@ -32,11 +32,11 @@ MARCOS = [("d1", 1), ("d3", 3), ("d7", 7)]
 # nome na API do Instagram -> nome no nosso arquivo
 IG_NOMES = {"reach": "alcance", "views": "visualizacoes", "likes": "curtidas", "comments": "comentarios",
             "shares": "compartilhamentos", "saved": "salvamentos", "total_interactions": "interacoes",
-            "ig_reels_avg_watch_time": "tempo_medio_ms", "replies": "respostas"}
+            "ig_reels_avg_watch_time": "tempo_medio_ms", "replies": "respostas", "follows": "seguidores_ganhos", "profile_visits": "visitas_perfil"}
 IG_POR_TIPO = {
-    "imagem": ["reach", "views", "likes", "comments", "shares", "saved", "total_interactions"],
-    "carrossel": ["reach", "views", "likes", "comments", "shares", "saved", "total_interactions"],
-    "reels": ["reach", "views", "likes", "comments", "shares", "saved", "total_interactions", "ig_reels_avg_watch_time"],
+    "imagem": ["reach", "views", "likes", "comments", "shares", "saved", "total_interactions", "follows", "profile_visits"],
+    "carrossel": ["reach", "views", "likes", "comments", "shares", "saved", "total_interactions", "follows", "profile_visits"],
+    "reels": ["reach", "views", "likes", "comments", "shares", "saved", "total_interactions", "ig_reels_avg_watch_time", "follows", "profile_visits"],
     "story": ["reach", "views", "replies", "shares", "total_interactions"],
 }
 ES = re.compile(r"[¿¡]|\b(el|los|las|qué|cuánto|cuesta|comenta|guía|para tu|viaje)\b", re.I)
