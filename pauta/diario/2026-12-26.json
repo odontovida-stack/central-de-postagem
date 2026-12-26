@@ -1,0 +1,34 @@
+{
+ "dia": "26/12/2026",
+ "apurado_em": "2026-12-26",
+ "contas": {
+  "tudooqueestreia": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-26T12:00:00-03:00",
+    "pilula": "SÁB 26/12",
+    "chamada": "ESTREIA HOJE",
+    "titulo": "O que chega hoje",
+    "itens": [
+     {
+      "data": "26/12",
+      "sub": "SÁB",
+      "titulo": "The King's Trust",
+      "detalhe": "Documentário com Idris Elba · Netflix"
+     },
+     {
+      "data": "26/12",
+      "sub": "SÁB",
+      "titulo": "A Verdade Oculta · 2ª temporada",
+      "detalhe": "Série · Disney+"
+     }
+    ],
+    "fonte": "Conferido em 26/12 à 1h · Olhar Digital, Oficina da Net",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Estreia hoje, sábado 26/12: o documentário The King's Trust, com Idris Elba e o Rei Charles III, na Netflix, e a 2ª temporada da série A Verdade Oculta, no Disney+",
+    "legenda": "🎬 Sábado pós-Natal com estreia na Netflix e no Disney+\n\n👑 The King's Trust · documentário · Netflix · Idris Elba e o Rei Charles III contam os 50 anos da instituição que ajuda jovens no Reino Unido\n🕵️ A Verdade Oculta · 2ª temporada · Disney+\n📅 Amanhã ainda tem Os Assassinatos de Åre (2ª temporada), na Netflix, e Animais Excêntricos, no Disney+\n\n📌 Salve para montar a sessão do fim de semana\n📤 Mande para quem vai maratonar com você\n\nQual você vê primeiro? 👇\nSiga @tudooqueestreia para saber tudo o que estreia, toda semana.\n\nFontes: Olhar Digital e Oficina da Net.\n\n#estreias #netflix #disneyplus #documentario #series #tudooqueestreia"
+   }
+  ]
+ }
+}
