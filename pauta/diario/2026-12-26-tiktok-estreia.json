@@ -1,0 +1,98 @@
+{
+  "dia": "26/12/2026",
+  "apurado_em": "2026-12-26",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-escondido",
+        "redes": ["tiktok"],
+        "quando": "2026-12-26T19:00:00-03:00",
+        "alt": "Escondido no streaming: 3 séries que a crítica aprovou e pouca gente viu, na Netflix, no Prime Video e na Apple TV",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "ESCONDIDO NO STREAMING",
+            "chamada": "SÉRIES CURTAS PARA O FIM DE SEMANA",
+            "titulo": "3 séries que a crítica ama e quase ninguém viu",
+            "caixas": [
+              ["Duas delas", "98% no Rotten Tomatoes"],
+              ["Plataformas", "Netflix, Prime, Apple TV"]
+            ],
+            "nota": "Nenhuma é estreia: estão no catálogo, prontas para maratonar. A mais curta tem episódios de 25 minutos. Sem spoiler.",
+            "fonte": "Conferido em 26/12 às 10h · A Tarde, AdoroCinema, Rotten Tomatoes (via Wikipedia)",
+            "cta": "Arraste →",
+            "alt": "Capa: escondido no streaming, 3 séries que a crítica ama e quase ninguém viu. Duas delas têm 98% no Rotten Tomatoes. Na Netflix, no Prime Video e na Apple TV"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "1/3 · NETFLIX",
+            "chamada": "MINISSÉRIE · 8 EPISÓDIOS · BASEADA EM FATOS",
+            "titulo": "Inacreditável",
+            "grande": "98%",
+            "texto": "Uma jovem denuncia um crime e ninguém acredita nela. Anos depois, duas detetives de cidades diferentes começam a ligar os pontos.",
+            "topicos": [
+              "Kaitlyn Dever, Toni Collette e Merritt Wever",
+              "Prêmio Peabody e 4 indicações ao Globo de Ouro",
+              "Tema pesado: violência sexual"
+            ],
+            "fonte": "Conferido em 26/12 às 10h · A Tarde, Wikipedia",
+            "cta": "A mais estranha está no próximo →",
+            "alt": "1 de 3: Inacreditável, minissérie da Netflix com 8 episódios, baseada em fatos, 98% no Rotten Tomatoes. Uma jovem denuncia um crime e ninguém acredita nela; anos depois, duas detetives começam a ligar os pontos. Com Kaitlyn Dever, Toni Collette e Merritt Wever. Prêmio Peabody e 4 indicações ao Globo de Ouro. Tema pesado: violência sexual"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "2/3 · PRIME VIDEO",
+            "chamada": "ANIMAÇÃO ADULTA · 2 TEMPORADAS",
+            "titulo": "Undone",
+            "grande": "16",
+            "texto": "Depois de quase morrer num acidente, Alma percebe que o tempo funciona diferente para ela e usa isso para investigar a morte do pai.",
+            "topicos": [
+              "98% no Rotten Tomatoes",
+              "16 episódios de cerca de 25 minutos",
+              "Feita em rotoscopia: atores reais viram desenho",
+              "Do criador de BoJack Horseman"
+            ],
+            "fonte": "Conferido em 26/12 às 10h · AdoroCinema",
+            "cta": "A mais épica está no próximo →",
+            "alt": "2 de 3: Undone, animação adulta do Prime Video, 2 temporadas e 16 episódios de cerca de 25 minutos. Depois de quase morrer num acidente, Alma percebe que o tempo funciona diferente para ela e investiga a morte do pai. Feita em rotoscopia, do criador de BoJack Horseman"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "3/3 · APPLE TV",
+            "chamada": "DRAMA · 2 TEMPORADAS",
+            "titulo": "Pachinko",
+            "grande": "4",
+            "texto": "Sunja sai de Busan, na Coreia, para viver no Japão. A série acompanha 4 gerações da família dela.",
+            "topicos": [
+              "Baseada no livro de Min Jin Lee",
+              "Com Youn Yuh-jung e Lee Min-ho",
+              "Criada por Soo Hugh"
+            ],
+            "fonte": "Conferido em 26/12 às 10h · AdoroCinema",
+            "cta": "Responda no próximo →",
+            "alt": "3 de 3: Pachinko, drama da Apple TV com 2 temporadas. Sunja sai de Busan, na Coreia, para viver no Japão, e a série acompanha 4 gerações da família dela. Baseada no livro de Min Jin Lee, com Youn Yuh-jung e Lee Min-ho"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "ESCONDIDO NO STREAMING",
+            "chamada": "RESPONDA",
+            "titulo": "Qual você já viu?",
+            "opcoes": [
+              "Inacreditável",
+              "Undone",
+              "Pachinko",
+              "Nenhuma, vou começar hoje"
+            ],
+            "fonte": "Conferido em 26/12 às 10h",
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual você já viu? A) Inacreditável, B) Undone, C) Pachinko, D) Nenhuma, vou começar hoje"
+          }
+        ],
+        "legenda": "🤫 3 séries que a crítica ama e quase ninguém viu (duas com 98% no Rotten Tomatoes) 👇\n\n🕵️ Inacreditável · Netflix · minissérie de 8 episódios, baseada em fatos\n🌀 Undone · Prime Video · animação adulta do criador de BoJack\n🇰🇷 Pachinko · Apple TV · 4 gerações de uma família coreana\n🎬 Amanhã às 19h: o TOP 3 da semana\n\nQual você já viu? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#series #oquever #netflix #primevideo #streaming"
+      }
+    ]
+  }
+}
