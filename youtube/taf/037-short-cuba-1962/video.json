@@ -1,7 +1,7 @@
 {
   "canal": "taf",
   "formato": "short",
-  "status": "aprovado",
+  "status": "agendado",
   "titulo": "Military planes are massing near Cuba. In 1962, the Senate voted 86 to 1. #shorts",
   "quando": "2026-12-30T12:00:00-03:00",
   "tags": [
@@ -25,5 +25,8 @@
     "similarity_boost": 0.8,
     "style": 0.2
   },
-  "_como_aprovar": "Short semanal (notícia da semana + paralelo histórico), montado pelo Craudio em 27/12/2026. Alimenta o longo 020-war-powers-1973. Ao fazer merge, o robô narra, monta e agenda para 'quando'."
+  "_como_aprovar": "Short semanal (notícia da semana + paralelo histórico), montado pelo Craudio em 27/12/2026. Alimenta o longo 020-war-powers-1973. Ao fazer merge, o robô narra, monta e agenda para 'quando'.",
+  "video_id": "-xeai_RJVwk",
+  "short_id": "-xeai_RJVwk",
+  "meta_hash": "89dd44c532934f1b"
 }
