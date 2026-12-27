@@ -1,0 +1,76 @@
+{
+ "dia": "27/12/2026",
+ "apurado_em": "2026-12-27",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-27T08:00:00-03:00",
+    "pilula": "DOM 27/12",
+    "chamada": "HOJE TEM",
+    "titulo": "Domingo de NFL e NBB",
+    "itens": [
+     {
+      "data": "27/12",
+      "sub": "DOM · 18h25",
+      "titulo": "Chiefs x 49ers",
+      "detalhe": "NFL · ESPN 2",
+      "destaque": true
+     },
+     {
+      "data": "27/12",
+      "sub": "DOM · 17h00",
+      "titulo": "Minas x Flamengo",
+      "detalhe": "NBB · YouTube da Xsports",
+      "gratis": true
+     },
+     {
+      "data": "27/12",
+      "sub": "DOM · 18h05",
+      "titulo": "Raiders x Titans",
+      "detalhe": "NFL · ge TV, no YouTube",
+      "gratis": true
+     },
+     {
+      "data": "27/12",
+      "sub": "DOM · 22h20",
+      "titulo": "Cowboys x Jaguars",
+      "detalhe": "NFL · sportv2"
+     }
+    ],
+    "fonte": "Conferido em 27/12 à 1h · Antenados na TV, Lance",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Hoje tem, domingo 27/12: Chiefs x 49ers às 18h25, pela NFL, na ESPN 2; Minas x Flamengo às 17h, pelo NBB, grátis no YouTube da Xsports; Raiders x Titans às 18h05, pela NFL, grátis na ge TV, no YouTube; e Cowboys x Jaguars às 22h20, pela NFL, no sportv2",
+    "legenda": "🏈 Domingo de NFL na TV, com Chiefs x 49ers às 18h25\n\n🏈 18h25 · Chiefs x 49ers · ESPN 2\n🏀 17h00 · Minas x Flamengo, pelo NBB · grátis no YouTube da Xsports\n🆓 18h05 · Raiders x Titans · grátis na ge TV, no YouTube, e no sportv2\n🌙 22h20 · Cowboys x Jaguars, no Sunday Night Football · sportv2\n\n📌 Salve para não perder a hora\n📤 Mande para quem vai ver com você\n\nQuem leva: Chiefs ou 49ers? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Antenados na TV e Lance.\n\n#nfl #chiefs #49ers #nbb #flamengo #futebolamericano #esportesnatela"
+   }
+  ],
+  "tudooqueestreia": [
+   {
+    "tipo": "destaque",
+    "sufixo": "hoje",
+    "quando": "2026-12-27T12:00:00-03:00",
+    "foto": "tv-controle",
+    "pilula": "DOM 27/12",
+    "chamada": "ESTREIA HOJE",
+    "grande": "T2",
+    "titulo": "Os Assassinatos de Åre",
+    "caixas": [
+     [
+      "📺 Onde ver",
+      "Netflix"
+     ],
+     [
+      "🔎 O que é",
+      "Série sueca de suspense e investigação"
+     ]
+    ],
+    "nota": "2ª temporada da série policial ambientada na cidade sueca de Åre",
+    "fonte": "Conferido em 27/12 à 1h · Olhar Digital, SpaceMoney",
+    "cta": "Mande para quem ama série policial",
+    "alt": "Estreia hoje, domingo 27/12: a 2ª temporada de Os Assassinatos de Åre, série sueca original da Netflix, de drama e suspense, ambientada na cidade de Åre, na Suécia",
+    "legenda": "🔎 Volta hoje à Netflix a série policial sueca Os Assassinatos de Åre, com a 2ª temporada\n\n📺 Netflix · série original\n🇸🇪 Drama e suspense ambientados em Åre, na Suécia\n🗓️ Estreia hoje, domingo, 27/12\n\n📌 Salve para maratonar no fim de ano\n📤 Mande para quem ama série policial\n\nJá viu a 1ª temporada? 👇\nSiga @tudooqueestreia para saber tudo o que estreia, toda semana.\n\nFontes: Olhar Digital e SpaceMoney.\n\n#estreias #netflix #seriepolicial #suspense #series #tudooqueestreia"
+   }
+  ]
+ }
+}
