@@ -1,0 +1,109 @@
+[
+ {
+  "tipo": "capa",
+  "titulo": "86 to 1.",
+  "sub": "The Senate's vote on Cuba, September 1962",
+  "px": 200,
+  "stamp": "FILE #037",
+  "stamp_top": 150,
+  "file": "037"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "FLORIDA · DEC. 26, 2026",
+  "valor": "~20",
+  "px": 260,
+  "texto": "Air Force refueling tankers flown to Florida in about a day",
+  "fonte": "AFP flight data, via Gulf News and Yahoo News",
+  "file": "037"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "FLORIDA TO CUBA",
+  "valor": "90 mi",
+  "px": 260,
+  "texto": "About 145 kilometers of water",
+  "fonte": "AFP, via Gulf News",
+  "file": "037"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "What was said",
+  "itens": [
+   [
+    "THE PRESIDENT",
+    "Weeks",
+    "Will decide whether military action is needed"
+   ],
+   [
+    "CONGRESS",
+    "Both parties",
+    "Some say Congress must approve first; others, all options open"
+   ]
+  ],
+  "px": 90,
+  "fonte": "NBC News, via AFP; Yahoo News, Dec. 27, 2026",
+  "file": "037"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "SEPTEMBER 20, 1962",
+  "titulo": "The Senate votes on Cuba.",
+  "file": "037"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "U.S. SENATE · SEPT. 20, 1962",
+  "valor": "86–1",
+  "px": 280,
+  "texto": "A resolution on what America would do about Cuba",
+  "fonte": "AP report, Sept. 20, 1962 (Realtime 1960s)",
+  "file": "037"
+ },
+ {
+  "tipo": "citacao",
+  "texto": "by whatever means may be necessary, including the use of arms",
+  "autor": "Public Law 87-733, approved Oct. 3, 1962",
+  "px": 68,
+  "file": "037"
+ },
+ {
+  "tipo": "linha",
+  "titulo": "Then came 13 days",
+  "marcos": [
+   [
+    "OCT. 3",
+    "Resolution signed"
+   ],
+   [
+    "OCT. 16",
+    "Missile crisis begins"
+   ],
+   [
+    "OCT. 22",
+    "Quarantine announced"
+   ],
+   [
+    "OCT. 28",
+    "Crisis ends"
+   ]
+  ],
+  "fonte": "U.S. Statutes at Large; Lawfare",
+  "file": "037"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "ELEVEN YEARS LATER",
+  "valor": "1973",
+  "px": 280,
+  "texto": "Congress writes a law to be asked first: the War Powers Resolution",
+  "fonte": "The American File #020",
+  "file": "037"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "FULL FILE ON THE CHANNEL",
+  "titulo": "Has that law worked?",
+  "file": "037"
+ }
+]
