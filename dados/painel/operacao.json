@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T06:43-03:00",
+ "atualizado": "2026-12-27T13:24-03:00",
  "posts": [
   {
    "canal": "Brasil 23:59",
@@ -17,24 +17,24 @@
   },
   {
    "canal": "@jogosnatela",
-   "publicados": 190,
-   "na_fila": 5,
+   "publicados": 192,
+   "na_fila": 3,
    "falhas": 3,
-   "ultimos_7_dias": 16
+   "ultimos_7_dias": 18
   },
   {
    "canal": "@tudooqueestreia",
-   "publicados": 133,
-   "na_fila": 3,
+   "publicados": 135,
+   "na_fila": 2,
    "falhas": 4,
-   "ultimos_7_dias": 21
+   "ultimos_7_dias": 23
   },
   {
    "canal": "@esportesnatela",
-   "publicados": 196,
-   "na_fila": 5,
+   "publicados": 198,
+   "na_fila": 3,
    "falhas": 8,
-   "ultimos_7_dias": 20
+   "ultimos_7_dias": 22
   },
   {
    "canal": "@lancamentosdegames",
