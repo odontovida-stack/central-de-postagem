@@ -1327,5 +1327,13 @@
    "#1C2C5B"
   ],
   "texto": "#1C2C5B"
+ },
+ "Hull City": {
+  "sigla": "HUL",
+  "cores": [
+   "#F5A12D",
+   "#000000"
+  ],
+  "texto": "#000000"
  }
 }

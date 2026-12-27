@@ -1,0 +1,418 @@
+{
+ "dia": "27/12/2026",
+ "apurado_em": "2026-12-27",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-12-27T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de domingo, 27/12, com 32 eventos: NFL, Premier League, NBB, NBA, NHL, vôlei italiano e o Jogo das Estrelas do Zico, em horário de Brasília e onde assistir",
+    "legenda": "📺 Agenda esportiva de domingo, 27/12 (horário de Brasília)\n\n🏈 Domingo de NFL: Chiefs x 49ers às 18h25 (ESPN 2) e Cowboys x Jaguars às 22h20 (sportv2)\n🆓 18h05 · Raiders x Titans, grátis na ge TV, no YouTube\n⚽ Premier League: Coventry x Chelsea (11h), Manchester United x Nottingham Forest (13h30) e Crystal Palace x Arsenal (16h)\n🏀 NBB o dia todo, com Minas x Flamengo às 17h, grátis no YouTube da Xsports, e a NBA a partir das 17h30\n⭐ 18h00 · Jogo das Estrelas do Zico, no Pacaembu, grátis na ge TV\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem vai passar o domingo no sofá com você\n\nQual você vai assistir? 👇\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Antenados na TV, O Povo, Lance e Brasileirão.\n\n#agendaesportiva #ondeassistir #esportesnatela #nfl #nba #nbb #premierleague",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/4",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Domingo, 27/12",
+      "linhas": [
+       {
+        "hora": "08h30",
+        "esporte": "futebol",
+        "competicao": "Série B da Itália",
+        "jogo": "Modena x Palermo",
+        "canal": "YouTube SportyNet",
+        "gratis": true
+       },
+       {
+        "hora": "09h00",
+        "esporte": "futebol",
+        "competicao": "Campeonato Escocês",
+        "jogo": "Hearts x Hibernian",
+        "canal": "YouTube Canal GOL Brasil",
+        "gratis": true
+       },
+       {
+        "hora": "11h00",
+        "esporte": "futebol",
+        "competicao": "Premier League",
+        "jogo": "Coventry x Chelsea",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "11h00",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Corinthians x União Corinthians",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "11h00",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Cruzeiro x Botafogo",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "11h00",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Osasco x Franca",
+        "canal": "Canal do NBB · TV SFB"
+       },
+       {
+        "hora": "11h30",
+        "esporte": "volei",
+        "competicao": "Italiano feminino",
+        "jogo": "Firenze x Scandicci",
+        "canal": "YouTube Lega Volley",
+        "gratis": true
+       },
+       {
+        "hora": "12h30",
+        "esporte": "futebol",
+        "competicao": "Campeonato Português",
+        "jogo": "Santa Clara x Estrela Amadora",
+        "canal": "YouTube ESPN Brasil",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 27/12 à 1h · Antenados na TV, O Povo, Lance, Brasileirão",
+      "cta": "Arraste →",
+      "alt": "Agenda de domingo, 27/12, parte 1 de 4, das 08h30 às 12h30, horário de Brasília: Modena x Palermo às 08h30, YouTube SportyNet (grátis); Hearts x Hibernian às 09h00, YouTube Canal GOL Brasil (grátis); Coventry x Chelsea às 11h00, ESPN · Disney+; Corinthians x União Corinthians às 11h00, ESPN 2; Cruzeiro x Botafogo às 11h00, sportv2; Osasco x Franca às 11h00, Canal do NBB · TV SFB; Firenze x Scandicci às 11h30, YouTube Lega Volley (grátis); Santa Clara x Estrela Amadora às 12h30, YouTube ESPN Brasil (grátis)"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "2/4",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Domingo, 27/12",
+      "linhas": [
+       {
+        "hora": "13h00",
+        "esporte": "futebol",
+        "competicao": "Champions da Ásia",
+        "jogo": "Al Nassr x Al Wasl",
+        "canal": "ESPN 4"
+       },
+       {
+        "hora": "13h30",
+        "esporte": "futebol",
+        "competicao": "Premier League",
+        "jogo": "Manchester United x N. Forest",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "14h00",
+        "esporte": "outros",
+        "competicao": "Futsal · Espanhol",
+        "jogo": "Barcelona x Inter",
+        "canal": "YouTube Canal GOL Brasil",
+        "gratis": true
+       },
+       {
+        "hora": "14h00",
+        "esporte": "volei",
+        "competicao": "Italiano feminino",
+        "jogo": "Chieri x Cuneo",
+        "canal": "YouTube Lega Volley",
+        "gratis": true
+       },
+       {
+        "hora": "15h00",
+        "esporte": "nfl",
+        "competicao": "Semana 16",
+        "jogo": "Ravens x Browns",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "15h00",
+        "esporte": "nfl",
+        "competicao": "Semana 16",
+        "jogo": "Steelers x Panthers",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "15h00",
+        "esporte": "nfl",
+        "competicao": "Semana 16",
+        "jogo": "Jets x Patriots",
+        "canal": "NFL Game Pass"
+       },
+       {
+        "hora": "16h00",
+        "esporte": "futebol",
+        "competicao": "Premier League",
+        "jogo": "Crystal Palace x Arsenal",
+        "canal": "Disney+"
+       }
+      ],
+      "fonte": "Conferido em 27/12 à 1h · Antenados na TV, O Povo, Lance, Brasileirão",
+      "cta": "Arraste →",
+      "alt": "Agenda de domingo, 27/12, parte 2 de 4, das 13h00 às 16h00, horário de Brasília: Al Nassr x Al Wasl às 13h00, ESPN 4; Manchester United x Nottingham Forest às 13h30, ESPN · Disney+; Barcelona x Inter às 14h00, YouTube Canal GOL Brasil (grátis); Chieri x Cuneo às 14h00, YouTube Lega Volley (grátis); Ravens x Browns às 15h00, ESPN 2; Steelers x Panthers às 15h00, sportv2; Jets x Patriots às 15h00, NFL Game Pass; Crystal Palace x Arsenal às 16h00, Disney+"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "3/4",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Domingo, 27/12",
+      "linhas": [
+       {
+        "hora": "17h00",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Minas x Flamengo",
+        "canal": "Xsports · YouTube Xsports",
+        "gratis": true
+       },
+       {
+        "hora": "17h00",
+        "esporte": "outros",
+        "competicao": "Hóquei no gelo · NHL",
+        "jogo": "Blackhawks x Flyers",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "17h30",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Rockets x Thunder",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "18h00",
+        "esporte": "futebol",
+        "competicao": "Jogo das Estrelas do Zico",
+        "jogo": "Jogo das Estrelas · Pacaembu",
+        "canal": "sportv · ge TV (YouTube)",
+        "gratis": true
+       },
+       {
+        "hora": "18h05",
+        "esporte": "nfl",
+        "competicao": "Semana 16",
+        "jogo": "Raiders x Titans",
+        "canal": "sportv2 · ge TV (YouTube)",
+        "gratis": true
+       },
+       {
+        "hora": "18h25",
+        "esporte": "nfl",
+        "competicao": "Semana 16",
+        "jogo": "Chiefs x 49ers",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "20h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Knicks x Nets",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "20h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Heat x Hornets",
+        "canal": "NBA League Pass"
+       }
+      ],
+      "fonte": "Conferido em 27/12 à 1h · Antenados na TV, O Povo, Lance, Brasileirão",
+      "cta": "Arraste →",
+      "alt": "Agenda de domingo, 27/12, parte 3 de 4, das 17h00 às 20h00, horário de Brasília: Minas x Flamengo às 17h00, Xsports · YouTube Xsports (grátis); Blackhawks x Flyers às 17h00, Disney+; Rockets x Thunder às 17h30, NBA League Pass; Jogo das Estrelas · Pacaembu às 18h00, sportv · ge TV (YouTube) (grátis); Raiders x Titans às 18h05, sportv2 · ge TV (YouTube) (grátis); Chiefs x 49ers às 18h25, ESPN 2; Knicks x Nets às 20h00, NBA League Pass; Heat x Hornets às 20h00, NBA League Pass"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "4/4",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Domingo, 27/12",
+      "linhas": [
+       {
+        "hora": "20h00",
+        "esporte": "outros",
+        "competicao": "Hóquei no gelo · NHL",
+        "jogo": "Blue Jackets x Oilers",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Spurs x Hawks",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "outros",
+        "competicao": "Hóquei no gelo · NHL",
+        "jogo": "Devils x Bruins",
+        "canal": "ESPN 3"
+       },
+       {
+        "hora": "22h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Nuggets x Pacers",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "22h20",
+        "esporte": "nfl",
+        "competicao": "Semana 16",
+        "jogo": "Cowboys x Jaguars",
+        "canal": "sportv2"
+       },
+       {
+        "hora": "22h30",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Warriors x Timberwolves",
+        "canal": "Prime Video"
+       },
+       {
+        "hora": "23h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Lakers x Grizzlies",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "23h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Clippers x 76ers",
+        "canal": "NBA League Pass"
+       }
+      ],
+      "fonte": "Conferido em 27/12 à 1h · Antenados na TV, O Povo, Lance, Brasileirão",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de domingo, 27/12, parte 4 de 4, das 20h00 às 23h00, horário de Brasília: Blue Jackets x Oilers às 20h00, Disney+; Spurs x Hawks às 21h00, NBA League Pass; Devils x Bruins às 21h00, ESPN 3; Nuggets x Pacers às 22h00, NBA League Pass; Cowboys x Jaguars às 22h20, sportv2; Warriors x Timberwolves às 22h30, Prime Video; Lakers x Grizzlies às 23h00, NBA League Pass; Clippers x 76ers às 23h00, NBA League Pass"
+     }
+    ]
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-12-27T07:30:00-03:00",
+    "redes": [
+     "tiktok"
+    ],
+    "alt": "Resultados do Boxing Day de ontem e jogos de hoje, domingo 27/12, com onde assistir",
+    "legenda": "⚽ O líder Arsenal joga hoje, às 16h, depois de o City vencer em Newcastle e encostar a 3 pontos\n\n🏁 Ontem, no Boxing Day (Premier League):\nNewcastle 1 x 2 Manchester City (Haaland e Doku)\nHull City 1 x 1 Liverpool\nFulham 0 x 4 Brighton\nAston Villa 2 x 0 Leeds · Everton 0 x 2 Sunderland\nTottenham 1 x 0 Bournemouth · Ipswich 0 x 0 Brentford\n\n📺 Hoje (horário de Brasília):\n★ 16h00 · Crystal Palace x Arsenal · Disney+\n🆓 09h00 · Hearts x Hibernian, clássico de Edimburgo · YouTube do Canal GOL Brasil\n11h00 · Coventry x Chelsea · ESPN e Disney+\n🆓 12h30 · Santa Clara x Estrela Amadora · YouTube da ESPN Brasil\n13h00 · Al Nassr x Al Wasl, Champions da Ásia · ESPN 4\n13h30 · Manchester United x Nottingham Forest · ESPN e Disney+\n\n📌 Salve para ver mais tarde\n📤 Mande para quem torce com você\n\nO Arsenal segura a liderança hoje? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: Itatiaia, El Observador, BioBioChile, Antenados na TV, O Povo e Brasileirão.\n\n#futebol #ondeassistir #premierleague #arsenal #mancity #chelsea #jogosnatela",
+    "cards": [
+     {
+      "tipo": "placar",
+      "pilula": "SÁB 26/12",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {
+        "competicao": "Premier League · Boxing Day",
+        "jogos": [
+         {
+          "casa": "Newcastle",
+          "gc": 1,
+          "fora": "Manchester City",
+          "gf": 2
+         },
+         {
+          "casa": "Hull City",
+          "gc": 1,
+          "fora": "Liverpool",
+          "gf": 1
+         },
+         {
+          "casa": "Fulham",
+          "gc": 0,
+          "fora": "Brighton",
+          "gf": 4
+         },
+         {
+          "casa": "Aston Villa",
+          "gc": 2,
+          "fora": "Leeds",
+          "gf": 0
+         },
+         {
+          "casa": "Everton",
+          "gc": 0,
+          "fora": "Sunderland",
+          "gf": 2
+         },
+         {
+          "casa": "Tottenham",
+          "gc": 1,
+          "fora": "Bournemouth",
+          "gf": 0
+         }
+        ]
+       }
+      ],
+      "destaque": "City vence e fica a 3 pontos do Arsenal",
+      "destaque_rotulo": "DESTAQUE DO DIA",
+      "fonte": "Conferido em 27/12 à 1h · Itatiaia, El Observador, BioBioChile",
+      "cta": "Arraste →",
+      "redes": [
+       "tiktok"
+      ],
+      "alt": "Resultados de sábado, 26/12, Boxing Day da Premier League: Newcastle 1 x 2 Manchester City, Hull City 1 x 1 Liverpool, Fulham 0 x 4 Brighton, Aston Villa 2 x 0 Leeds, Everton 0 x 2 Sunderland e Tottenham 1 x 0 Bournemouth. Destaque: o City venceu em Newcastle e ficou a 3 pontos do líder Arsenal"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "DOM 27/12",
+      "chamada": "JOGOS DE HOJE · HORÁRIO DE BRASÍLIA",
+      "titulo": "Onde assistir",
+      "itens": [
+       {
+        "data": "27/12",
+        "sub": "DOM · 16h00",
+        "titulo": "Crystal Palace x Arsenal",
+        "detalhe": "Premier League · Disney+",
+        "destaque": true
+       },
+       {
+        "data": "27/12",
+        "sub": "DOM · 09h00",
+        "titulo": "Hearts x Hibernian",
+        "detalhe": "Escocês · YouTube Canal GOL Brasil",
+        "gratis": true
+       },
+       {
+        "data": "27/12",
+        "sub": "DOM · 11h00",
+        "titulo": "Coventry x Chelsea",
+        "detalhe": "Premier League · ESPN · Disney+"
+       },
+       {
+        "data": "27/12",
+        "sub": "DOM · 12h30",
+        "titulo": "Santa Clara x Estrela Amadora",
+        "detalhe": "Português · YouTube ESPN Brasil",
+        "gratis": true
+       },
+       {
+        "data": "27/12",
+        "sub": "DOM · 13h00",
+        "titulo": "Al Nassr x Al Wasl",
+        "detalhe": "Champions da Ásia · ESPN 4"
+       },
+       {
+        "data": "27/12",
+        "sub": "DOM · 13h30",
+        "titulo": "Manchester United x N. Forest",
+        "detalhe": "Premier League · ESPN · Disney+"
+       }
+      ],
+      "fonte": "Conferido em 27/12 à 1h · Antenados na TV, O Povo, Brasileirão",
+      "cta": "Salve e compartilhe",
+      "redes": [
+       "tiktok"
+      ],
+      "alt": "Jogos de hoje, domingo 27/12, horário de Brasília: jogo do dia Crystal Palace x Arsenal às 16h, pela Premier League, no Disney+; Hearts x Hibernian às 9h, pelo Escocês, grátis no YouTube do Canal GOL Brasil; Coventry x Chelsea às 11h, na ESPN e no Disney+; Santa Clara x Estrela Amadora às 12h30, pelo Português, grátis no YouTube da ESPN Brasil; Al Nassr x Al Wasl às 13h, pela Champions da Ásia, na ESPN 4; Manchester United x Nottingham Forest às 13h30, na ESPN e no Disney+"
+     }
+    ]
+   }
+  ]
+ }
+}
