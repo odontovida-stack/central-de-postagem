@@ -1,0 +1,121 @@
+[
+ {
+  "tipo": "capa",
+  "titulo": "Unanimous.",
+  "sub": "Both chambers, on a bill about China's chips",
+  "px": 190,
+  "stamp": "FILE #038",
+  "stamp_top": 150,
+  "file": "038"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "Export Controls Modernization Act",
+  "itens": [
+   [
+    "SENATE",
+    "Passed",
+    "Unanimously"
+   ],
+   [
+    "HOUSE",
+    "Passed",
+    "Unanimously, a day later"
+   ]
+  ],
+  "px": 96,
+  "fonte": "ABC News; Al Jazeera, Dec. 24-25, 2026",
+  "file": "038"
+ },
+ {
+  "tipo": "lista",
+  "titulo": "What the bill does",
+  "itens": [
+   "No licenses for top A.I. chips to companies in China",
+   "Tracking for advanced chips shipped abroad",
+   "Older chips: 15 days' notice to Congress"
+  ],
+  "fonte": "ABC News; Al Jazeera, Dec. 2026",
+  "file": "038"
+ },
+ {
+  "tipo": "citacao",
+  "texto": "I think it's a bill that can cause lots of problems, but I'm going to sign it.",
+  "autor": "The president, to NBC News, Dec. 24, 2026",
+  "px": 60,
+  "file": "038"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "THE EARLY 1980s",
+  "titulo": "A machine that made submarines quieter.",
+  "file": "038"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "Who sold it",
+  "itens": [
+   [
+    "JAPAN",
+    "Toshiba Machine",
+    "A Toshiba subsidiary"
+   ],
+   [
+    "NORWAY",
+    "Kongsberg",
+    "State arms maker"
+   ]
+  ],
+  "px": 80,
+  "fonte": "Christian Science Monitor, July 2, 1987; King's College London",
+  "file": "038"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "SOLD TO THE SOVIET UNION",
+  "valor": "Propellers",
+  "px": 190,
+  "texto": "Computer-controlled milling machines cut quieter ones, harder to track",
+  "fonte": "Christian Science Monitor, July 2, 1987",
+  "file": "038"
+ },
+ {
+  "tipo": "linha",
+  "titulo": "How Washington answered",
+  "marcos": [
+   [
+    "1987",
+    "Senate votes import ban"
+   ],
+   [
+    "1988",
+    "Trade act sanctions"
+   ],
+   [
+    "DEC. 1988",
+    "3-year federal purchase ban"
+   ],
+   [
+    "2026",
+    "Chips"
+   ]
+  ],
+  "fonte": "CSM; Executive Order 12661 (National Archives)",
+  "file": "038"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "PROJECT AZORIAN · 1974",
+  "valor": "16,500 ft",
+  "px": 210,
+  "texto": "How deep the CIA went for a Soviet submarine",
+  "fonte": "CIA; The American File #028",
+  "file": "038"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "FULL FILE ON THE CHANNEL",
+  "titulo": "Why did a quiet submarine matter so much?",
+  "file": "038"
+ }
+]
