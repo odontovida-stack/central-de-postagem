@@ -1,0 +1,113 @@
+[
+ {
+  "tipo": "capa",
+  "titulo": "Nearly two weeks.",
+  "sub": "How long some Mainers waited for power in 1998",
+  "px": 160,
+  "stamp": "FILE #039",
+  "stamp_top": 150,
+  "file": "039"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "MAINE · CHRISTMAS EVENING, 2026",
+  "valor": "50,000+",
+  "px": 230,
+  "texto": "Customers still without power",
+  "fonte": "Electric Choice / Outage Pro, via Karmactive, Dec. 25, 2026",
+  "file": "039"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "CENTRAL MAINE POWER",
+  "valor": "185,000+",
+  "px": 230,
+  "texto": "Customers restored since the storm began",
+  "fonte": "Bangor Daily News, Dec. 26, 2026",
+  "file": "039"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "KENNEBEC RIVER · AUGUSTA",
+  "valor": "~8 ft",
+  "px": 260,
+  "texto": "Above flood stage on Dec. 26",
+  "fonte": "The Watchers, citing NWS gauge data",
+  "file": "039"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "JANUARY 1998",
+  "titulo": "The ice storm.",
+  "file": "039"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "MAINE · JANUARY 1998",
+  "valor": "500,000+",
+  "px": 230,
+  "texto": "People who lost power across the state",
+  "fonte": "Maine Public, Jan. 6, 2023",
+  "file": "039"
+ },
+ {
+  "tipo": "linha",
+  "titulo": "How long the dark lasted",
+  "marcos": [
+   [
+    "JAN. 5",
+    "Freezing rain begins"
+   ],
+   [
+    "JAN. 7",
+    "Maine at a standstill"
+   ],
+   [
+    "JAN. 19",
+    "Thousands still out"
+   ],
+   [
+    "13 DAYS",
+    "One family's wait"
+   ]
+  ],
+  "fonte": "AccuWeather; Maine Public",
+  "file": "039"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "Two storms",
+  "itens": [
+   [
+    "2026",
+    "Days",
+    "Utilities warned of a multiday restoration"
+   ],
+   [
+    "1998",
+    "Nearly 2 weeks",
+    "For some homes"
+   ]
+  ],
+  "px": 92,
+  "fonte": "Bangor Daily News; AccuWeather; Maine Public",
+  "file": "039"
+ },
+ {
+  "tipo": "lista",
+  "titulo": "Across the region in 1998",
+  "itens": [
+   "More than 4 million without power",
+   "Nearly three dozen deaths",
+   "Over $3 billion in damage"
+  ],
+  "fonte": "AccuWeather, citing NWS",
+  "file": "039"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "BACK TO THE START",
+  "titulo": "Nearly two weeks.",
+  "file": "039"
+ }
+]
