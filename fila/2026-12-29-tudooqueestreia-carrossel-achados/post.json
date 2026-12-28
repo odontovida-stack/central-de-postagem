@@ -1,0 +1,45 @@
+{
+  "conta": "tudooqueestreia",
+  "tipo": "carrossel",
+  "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+  ],
+  "quando": "2026-12-29T12:25:00-03:00",
+  "status": "aprovado",
+  "midias": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "textos_alternativos": [
+    "Capa: 4 achados para a semana de Sacrifício. Links na bio ou comente LINK",
+    "Os achados: Soundbar JBL: o vulcão de Sacrifício em alto som; Roku Express: Prime Video e Netflix em qualquer TV; Jogo Jumanji, para o esquenta antes do filme; Fone JBL Tune: filme à noite sem acordar ninguém",
+    "Como pegar o link: comente LINK que a gente manda no direct, ou toque no link da bio. Como Associado da Amazon, ganho com compras qualificadas.",
+    "Siga @tudooqueestreia e ative as notificações para não perder os próximos posts"
+  ],
+  "legenda": "🌋 Sacrifício chega na quarta ao Prime Video e Jumanji volta aos cinemas dia 07/01: 4 achados para a sessão em casa.\n🔔 Toda sexta sai a lista das estreias da semana. Siga para não ficar sem o que assistir.\n\n🔊 Soundbar JBL\n📺 Roku Express 4K\n🎲 Jogo de tabuleiro Jumanji\n🎧 Fone Bluetooth JBL Tune\n\n🔗 Comente LINK que a gente te manda no direct (ou toque no link da bio)\nComo Associado da Amazon, ganho com compras qualificadas.\n\nSiga @tudooqueestreia para os achados toda semana.\n\n#sacrificio #primevideo #jumanji #filmes #achadosamazon\n\n📷 Foto: Wolfmann · CC BY-SA 4.0, Wikimedia Commons",
+  "links": [
+    {
+      "titulo": "Soundbar JBL",
+      "url": "https://www.amazon.com.br/s?k=soundbar+jbl+cinema+sb190&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Roku Express 4K",
+      "url": "https://www.amazon.com.br/s?k=roku+express+4k&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Jogo de tabuleiro Jumanji",
+      "url": "https://www.amazon.com.br/s?k=jogo+tabuleiro+jumanji&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Fone Bluetooth JBL Tune",
+      "url": "https://www.amazon.com.br/s?k=fone+bluetooth+jbl+tune+520bt&tag=llshop0d-20"
+    }
+  ],
+  "fotos": [
+    "cinema-sala"
+  ]
+}

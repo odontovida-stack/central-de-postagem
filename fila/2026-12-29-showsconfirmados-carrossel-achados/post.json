@@ -1,0 +1,44 @@
+{
+  "conta": "showsconfirmados",
+  "tipo": "carrossel",
+  "redes": [
+    "instagram",
+    "facebook"
+  ],
+  "quando": "2026-12-29T12:35:00-03:00",
+  "status": "aprovado",
+  "midias": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "textos_alternativos": [
+    "Capa: 4 achados para curtir a virada no show. Links na bio ou comente LINK",
+    "Os achados: Vinil da Bethânia, antes do Festival de Verão; Protetor Alpine: abaixa o volume, não a música; Power bank Xiaomi: bateria para filmar os fogos; Pochete Adidas: celular e documento na frente",
+    "Como pegar o link: comente LINK que a gente manda no direct, ou toque no link da bio. Como Associado da Amazon, ganho com compras qualificadas.",
+    "Siga @showsconfirmados e ative as notificações para não perder os próximos posts"
+  ],
+  "legenda": "🎆 Ivete, Alok e Ana Castela de graça na virada, e Maria Bethânia em Salvador em janeiro: 4 achados para o show.\n🔔 A gente avisa na véspera e no dia em que abre a venda de ingressos. Siga e ative as notificações.\n\n💿 Vinil da Maria Bethânia\n👂 Protetor auricular Alpine PartyPlug\n🔋 Power bank Xiaomi\n👝 Pochete Adidas\n\n🔗 Comente LINK que a gente te manda no direct (ou toque no link da bio)\nComo Associado da Amazon, ganho com compras qualificadas.\n\nSiga @showsconfirmados para os achados toda semana.\n\n#reveillon #ivetesangalo #mariabethania #shows #achadosamazon\n\n📷 Foto: PinkBeachPlanet · CC BY-SA 4.0, Wikimedia Commons",
+  "links": [
+    {
+      "titulo": "Vinil da Maria Bethânia",
+      "url": "https://www.amazon.com.br/s?k=maria+bethania+vinil+lp&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Protetor auricular Alpine PartyPlug",
+      "url": "https://www.amazon.com.br/s?k=protetor+auricular+alpine+partyplug&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Power bank Xiaomi",
+      "url": "https://www.amazon.com.br/s?k=power+bank+xiaomi+10000mah&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Pochete Adidas",
+      "url": "https://www.amazon.com.br/s?k=pochete+adidas+essentials&tag=llshop0d-20"
+    }
+  ],
+  "fotos": [
+    "show-plateia"
+  ]
+}

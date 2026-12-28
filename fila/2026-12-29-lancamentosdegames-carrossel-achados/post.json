@@ -1,0 +1,44 @@
+{
+  "conta": "lancamentosdegames",
+  "tipo": "carrossel",
+  "redes": [
+    "instagram",
+    "facebook"
+  ],
+  "quando": "2026-12-29T12:30:00-03:00",
+  "status": "aprovado",
+  "midias": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "textos_alternativos": [
+    "Capa: 4 achados para a semana dos jogos grátis. Links na bio ou comente LINK",
+    "Os achados: Cartão PlayStation: créditos para a PS Store e PS Plus; Cartão Game Pass: Armatus e Stranger Than Heaven; Controle DualSense: o segundo controle do PS5; SSD 990 Pro: espaço no PS5 para os jogos grátis",
+    "Como pegar o link: comente LINK que a gente manda no direct, ou toque no link da bio. Como Associado da Amazon, ganho com compras qualificadas.",
+    "Siga @lancamentosdegames e ative as notificações para não perder os próximos posts"
+  ],
+  "legenda": "🎮 Semana da virada com 6 prazos de jogo grátis e Forza Horizon 6 chegando ao PS5 em janeiro: 4 achados para se preparar.\n🔔 Toda quinta a gente avisa os jogos grátis para resgatar. Siga para não perder o prazo.\n\n🎁 Cartão presente PlayStation Store\n🟩 Cartão Xbox Game Pass\n🎮 Controle DualSense do PS5\n💾 SSD Samsung 990 Pro com dissipador\n\n🔗 Comente LINK que a gente te manda no direct (ou toque no link da bio)\nComo Associado da Amazon, ganho com compras qualificadas.\n\nSiga @lancamentosdegames para os achados toda semana.\n\n#ps5 #xbox #gamepass #games #achadosamazon\n\n📷 Foto: Evan-Amos · PUBLIC DOMAIN, Wikimedia Commons",
+  "links": [
+    {
+      "titulo": "Cartão presente PlayStation Store",
+      "url": "https://www.amazon.com.br/s?k=cartao+presente+playstation+store&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Cartão Xbox Game Pass",
+      "url": "https://www.amazon.com.br/s?k=cartao+xbox+game+pass+ultimate&tag=llshop0d-20"
+    },
+    {
+      "titulo": "Controle DualSense do PS5",
+      "url": "https://www.amazon.com.br/s?k=controle+dualsense+ps5&tag=llshop0d-20"
+    },
+    {
+      "titulo": "SSD Samsung 990 Pro com dissipador",
+      "url": "https://www.amazon.com.br/s?k=ssd+samsung+990+pro+heatsink+2tb&tag=llshop0d-20"
+    }
+  ],
+  "fotos": [
+    "game-controle"
+  ]
+}
