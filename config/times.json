@@ -1335,5 +1335,13 @@
    "#000000"
   ],
   "texto": "#000000"
+ },
+ "Hearts": {
+  "sigla": "HEA",
+  "cores": [
+   "#7A263A",
+   "#FFFFFF"
+  ],
+  "texto": "#FFFFFF"
  }
 }
