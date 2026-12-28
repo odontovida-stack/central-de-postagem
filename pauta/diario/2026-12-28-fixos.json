@@ -1,0 +1,275 @@
+{
+ "dia": "28/12/2026",
+ "apurado_em": "2026-12-28",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-12-28T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de segunda-feira, 28/12, com 19 eventos: semifinais do Six Kings Slam com Alcaraz e Djokovic, Monday Night Football, NBA, NHL, NBB e Campeonato Português, em horário de Brasília e onde assistir",
+    "legenda": "📺 Agenda esportiva de segunda-feira, 28/12 (horário de Brasília)\n\n🎾 13h30 · Alcaraz x Musetti e, a partir das 15h, Djokovic x Zverev nas semifinais do Six Kings Slam · Netflix\n🏈 22h15 · Lions x Giants no Monday Night Football · ESPN 2\n🏀 22h00 · Celtics x Cavaliers na NBA · ESPN 4\n🏀 19h30 · Unifacisa x Basquete Cearense pelo NBB\n⚽ 17h45 · Porto x Nacional pelo Português · ESPN e Disney+\n\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste com você\n\nQual você vai assistir? 👇\nAmanhã às 7h tem a agenda de terça.\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Antenados na TV, Mantos do Futebol, SpaceMoney e OA Sport.\n\n#agendaesportiva #ondeassistir #esportesnatela #tenis #nfl #nba #nbb",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/2",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Segunda-feira, 28/12",
+      "linhas": [
+       {
+        "hora": "11h00",
+        "esporte": "futebol",
+        "competicao": "Marroquino feminino",
+        "jogo": "Union Touarga x ASFAR",
+        "canal": "DAZN"
+       },
+       {
+        "hora": "13h30",
+        "esporte": "tenis",
+        "competicao": "Six Kings Slam · semifinal",
+        "jogo": "Alcaraz x Musetti",
+        "canal": "Netflix"
+       },
+       {
+        "hora": "15h00",
+        "esporte": "futebol",
+        "competicao": "Campeonato Português",
+        "jogo": "Marítimo x Braga",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "15h00",
+        "esporte": "tenis",
+        "competicao": "Six Kings Slam · semifinal",
+        "jogo": "Djokovic x Zverev",
+        "canal": "Netflix"
+       },
+       {
+        "hora": "15h45",
+        "esporte": "futebol",
+        "competicao": "Campeonato Português",
+        "jogo": "Gil Vicente x Arouca",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "16h00",
+        "esporte": "outros",
+        "competicao": "Futebol americano · NCAA",
+        "jogo": "Army x Virginia Tech",
+        "canal": "ESPN 4"
+       },
+       {
+        "hora": "16h00",
+        "esporte": "outros",
+        "competicao": "Hóquei no gelo · NHL",
+        "jogo": "Wild x Golden Knights",
+        "canal": "ESPN 3"
+       },
+       {
+        "hora": "17h45",
+        "esporte": "futebol",
+        "competicao": "Campeonato Português",
+        "jogo": "Porto x Nacional",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "19h30",
+        "esporte": "basquete",
+        "competicao": "NBB",
+        "jogo": "Unifacisa x Basquete Cearense",
+        "canal": "NBB · Rede ITA"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "outros",
+        "competicao": "Hóquei no gelo · NHL",
+        "jogo": "Sabres x Red Wings",
+        "canal": "Disney+"
+       }
+      ],
+      "fonte": "Conferido em 28/12 à 1h · Antenados na TV, Mantos do Futebol, SpaceMoney, OA Sport",
+      "cta": "Arraste →",
+      "alt": "Agenda de segunda-feira, 28/12, parte 1 de 2, das 11h00 às 21h00, horário de Brasília: Union Touarga x ASFAR às 11h00, DAZN; Alcaraz x Musetti às 13h30, Netflix; Marítimo x Braga às 15h00, ESPN · Disney+; Djokovic x Zverev às 15h00, Netflix; Gil Vicente x Arouca às 15h45, a confirmar; Army x Virginia Tech às 16h00, ESPN 4; Wild x Golden Knights às 16h00, ESPN 3; Porto x Nacional às 17h45, ESPN · Disney+; Unifacisa x Basquete Cearense às 19h30, NBB · Rede ITA; Sabres x Red Wings às 21h00, Disney+"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "2/2",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Segunda-feira, 28/12",
+      "linhas": [
+       {
+        "hora": "21h00",
+        "esporte": "outros",
+        "competicao": "Hóquei no gelo · NHL",
+        "jogo": "Hurricanes x Lightning",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "outros",
+        "competicao": "Hóquei no gelo · NHL",
+        "jogo": "Panthers x Predators",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "outros",
+        "competicao": "Hóquei no gelo · NHL",
+        "jogo": "Capitals x Oilers",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "outros",
+        "competicao": "Hóquei no gelo · NHL",
+        "jogo": "Jets x Sharks",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "21h30",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Raptors x Pelicans",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "22h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Celtics x Cavaliers",
+        "canal": "ESPN 4"
+       },
+       {
+        "hora": "22h15",
+        "esporte": "nfl",
+        "competicao": "Monday Night Football",
+        "jogo": "Lions x Giants",
+        "canal": "ESPN 2"
+       },
+       {
+        "hora": "23h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Suns x Warriors",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "23h30",
+        "esporte": "outros",
+        "competicao": "Hóquei no gelo · NHL",
+        "jogo": "Canucks x Kings",
+        "canal": "Disney+"
+       }
+      ],
+      "fonte": "Conferido em 28/12 à 1h · Antenados na TV, Mantos do Futebol, SpaceMoney, OA Sport",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de segunda-feira, 28/12, parte 2 de 2, das 21h00 às 23h30, horário de Brasília: Hurricanes x Lightning às 21h00, Disney+; Panthers x Predators às 21h00, Disney+; Capitals x Oilers às 21h00, Disney+; Jets x Sharks às 21h00, Disney+; Raptors x Pelicans às 21h30, NBA League Pass; Celtics x Cavaliers às 22h00, ESPN 4; Lions x Giants às 22h15, ESPN 2; Suns x Warriors às 23h00, NBA League Pass; Canucks x Kings às 23h30, Disney+"
+     }
+    ]
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-12-28T07:30:00-03:00",
+    "redes": [
+     "tiktok"
+    ],
+    "alt": "Resultados de ontem e jogos de hoje, segunda 28/12, com onde assistir",
+    "legenda": "⚽ O Arsenal empatou com o Palace e agora tem só 4 pontos de vantagem sobre o City\n\n🏁 Ontem (domingo):\nCrystal Palace 1 x 1 Arsenal (Havertz e Disasi)\nCoventry 1 x 3 Chelsea (3 de João Pedro)\nManchester United 2 x 0 Nottingham Forest (Tielemans e Rashford)\nHearts 1 x 0 Hibernian, no clássico de Edimburgo\nSanta Clara 4 x 0 Estrela Amadora\n\n📺 Hoje (horário de Brasília), dia de Português:\n★ 17h45 · Porto x Nacional · ESPN e Disney+\n15h00 · Marítimo x Braga · ESPN e Disney+\n15h45 · Gil Vicente x Arouca · canal a confirmar\n\n📌 Salve para ver mais tarde\n📤 Mande para quem torce com você\n\nO Arsenal segura o City até o fim? 👇\nAmanhã às 7h30: o placar de hoje e Everton x Manchester City, às 17h15.\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: ESPN, theScore, AP, Sky Sports, TUDN, Antenados na TV, Mantos do Futebol e SpaceMoney.\n\n#futebol #ondeassistir #premierleague #arsenal #chelsea #porto #jogosnatela",
+    "cards": [
+     {
+      "tipo": "placar",
+      "pilula": "DOM 27/12",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {
+        "competicao": "Premier League",
+        "jogos": [
+         {
+          "casa": "Crystal Palace",
+          "gc": 1,
+          "fora": "Arsenal",
+          "gf": 1
+         },
+         {
+          "casa": "Coventry",
+          "gc": 1,
+          "fora": "Chelsea",
+          "gf": 3
+         },
+         {
+          "casa": "Manchester United",
+          "gc": 2,
+          "fora": "N. Forest",
+          "gf": 0
+         }
+        ]
+       },
+       {
+        "competicao": "Escocês e Português",
+        "jogos": [
+         {
+          "casa": "Hearts",
+          "gc": 1,
+          "fora": "Hibernian",
+          "gf": 0
+         },
+         {
+          "casa": "Santa Clara",
+          "gc": 4,
+          "fora": "Estrela Amadora",
+          "gf": 0
+         }
+        ]
+       }
+      ],
+      "destaque": "Arsenal empata e vê o City a 4 pontos",
+      "destaque_rotulo": "DESTAQUE DO DIA",
+      "fonte": "Conferido em 28/12 à 1h · ESPN, theScore, AP, Sky Sports, TUDN",
+      "cta": "Arraste →",
+      "redes": [
+       "tiktok"
+      ],
+      "alt": "Resultados de domingo, 27/12: Crystal Palace 1 x 1 Arsenal, Coventry 1 x 3 Chelsea e Manchester United 2 x 0 Nottingham Forest pela Premier League; Hearts 1 x 0 Hibernian pelo Escocês; Santa Clara 4 x 0 Estrela Amadora pelo Português. Destaque: o Arsenal empatou e viu o Manchester City ficar a 4 pontos"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "SEG 28/12",
+      "chamada": "JOGOS DE HOJE · HORÁRIO DE BRASÍLIA",
+      "titulo": "Onde assistir",
+      "itens": [
+       {
+        "data": "28/12",
+        "sub": "SEG · 17h45",
+        "titulo": "Porto x Nacional",
+        "detalhe": "Português · ESPN · Disney+",
+        "destaque": true
+       },
+       {
+        "data": "28/12",
+        "sub": "SEG · 15h00",
+        "titulo": "Marítimo x Braga",
+        "detalhe": "Português · ESPN · Disney+"
+       },
+       {
+        "data": "28/12",
+        "sub": "SEG · 15h45",
+        "titulo": "Gil Vicente x Arouca",
+        "detalhe": "Português · canal a confirmar"
+       }
+      ],
+      "fonte": "Conferido em 28/12 à 1h · Antenados na TV, Mantos do Futebol, SpaceMoney",
+      "cta": "Salve e compartilhe",
+      "redes": [
+       "tiktok"
+      ],
+      "alt": "Jogos de hoje, segunda 28/12, horário de Brasília: jogo do dia Porto x Nacional às 17h45, pelo Campeonato Português, na ESPN e no Disney+; Marítimo x Braga às 15h, na ESPN e no Disney+; e Gil Vicente x Arouca às 15h45, canal a confirmar"
+     }
+    ]
+   }
+  ]
+ }
+}
