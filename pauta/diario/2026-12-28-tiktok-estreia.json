@@ -1,0 +1,96 @@
+{
+  "dia": "28/12/2026",
+  "apurado_em": "2026-12-28",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-top10",
+        "redes": ["tiktok"],
+        "quando": "2026-12-28T19:00:00-03:00",
+        "alt": "Top 10 da Netflix no Brasil na semana de 14 a 20 de dezembro: a série brasileira Rauls segue em 1º nas séries e o suspense espanhol Em Nome de Outro sobe para 1º nos filmes, passando Dia Ruim, com Cameron Diaz",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "SEMANA DE 14 A 20/12",
+            "titulo": "Suspense espanhol tira Cameron Diaz do topo",
+            "caixas": [
+              ["Séries · Nº 1", "Rauls"],
+              ["Filmes · Nº 1", "Em Nome de Outro"]
+            ],
+            "nota": "Ranking oficial da Netflix, a semana mais recente divulgada. Sem spoiler.",
+            "fonte": "Conferido em 28/12 às 11h · Netflix Top 10 (Tudum)",
+            "cta": "Arraste →",
+            "alt": "Capa: top 10 da Netflix no Brasil, semana de 14 a 20/12. Um suspense espanhol tira Cameron Diaz do topo. Nº 1 das séries: Rauls. Nº 1 dos filmes: Em Nome de Outro"
+          },
+          {
+            "tipo": "agenda",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "SÉRIES · SEMANA DE 14 A 20/12",
+            "titulo": "Do 1º ao 5º",
+            "itens": [
+              {"data": "1º", "sub": "T1", "titulo": "Rauls", "detalhe": "Brasileira de golpes: 2ª semana seguida em 1º"},
+              {"data": "2º", "sub": "MINI", "titulo": "O Assassinato de JonBenét Ramsey", "detalhe": "Drama com Melissa McCarthy e Clive Owen"},
+              {"data": "3º", "sub": "T8", "titulo": "The Rookie", "detalhe": "Nathan Fillion na série policial: estreou no top"},
+              {"data": "4º", "sub": "MINI", "titulo": "Além do que os Olhos Veem", "detalhe": "Turca: jornalista investiga a morte de uma jovem"},
+              {"data": "5º", "sub": "T6", "titulo": "The Chosen", "detalhe": "A vida de Jesus: 2ª semana no top"}
+            ],
+            "fonte": "Conferido em 28/12 às 11h · Netflix Top 10 (Tudum), Tnh1, Salada de Cinema",
+            "cta": "Arraste →",
+            "alt": "Séries do 1º ao 5º: Rauls, série brasileira sobre golpes, na 2ª semana seguida em 1º; a minissérie O Assassinato de JonBenét Ramsey, com Melissa McCarthy e Clive Owen; The Rookie temporada 8, série policial com Nathan Fillion; a minissérie turca Além do que os Olhos Veem, em que uma jornalista investiga a morte de uma jovem; e The Chosen temporada 6, sobre a vida de Jesus"
+          },
+          {
+            "tipo": "agenda",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "SÉRIES · SEMANA DE 14 A 20/12",
+            "titulo": "Do 6º ao 10º",
+            "itens": [
+              {"data": "6º", "sub": "T1", "titulo": "Trinity", "detalhe": "Suspense político com Richard Madden"},
+              {"data": "7º", "sub": "MINI", "titulo": "Orgulho e Preconceito", "detalhe": "Jane Austen com Emma Corrin"},
+              {"data": "8º", "sub": "T2", "titulo": "Galinha Pintadinha", "detalhe": "O desenho brasileiro que as crianças amam"},
+              {"data": "9º", "sub": "T4", "titulo": "Ilhados com a Sogra", "detalhe": "Reality brasileiro: 4ª semana no top"},
+              {"data": "10º", "sub": "T1", "titulo": "O Corpo", "detalhe": "Terror teen: 6ª semana no top"}
+            ],
+            "fonte": "Conferido em 28/12 às 11h · Netflix Top 10 (Tudum)",
+            "cta": "Arraste →",
+            "alt": "Séries do 6º ao 10º: Trinity, suspense político com Richard Madden; a minissérie Orgulho e Preconceito, com Emma Corrin; Galinha Pintadinha temporada 2, desenho infantil brasileiro; o reality brasileiro Ilhados com a Sogra temporada 4, na 4ª semana no top; e O Corpo, terror teen na 6ª semana no top"
+          },
+          {
+            "tipo": "agenda",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "FILMES · SEMANA DE 14 A 20/12",
+            "titulo": "Do 1º ao 4º",
+            "itens": [
+              {"data": "1º", "sub": "SUSP", "titulo": "Em Nome de Outro", "detalhe": "Espanhol: uma confissão que esconde muito mais"},
+              {"data": "2º", "sub": "AÇÃO", "titulo": "Dia Ruim", "detalhe": "Cameron Diaz cai do 1º para o 2º"},
+              {"data": "3º", "sub": "DRAMA", "titulo": "Uma Pitada de Açúcar", "detalhe": "Taraji P. Henson, inspirado em história real"},
+              {"data": "4º", "sub": "COM", "titulo": "Os Crentes", "detalhe": "Comédia brasileira gravada com plateia"}
+            ],
+            "fonte": "Conferido em 28/12 às 11h · Netflix Top 10 (Tudum), Tnh1, Oficina da Net",
+            "cta": "Responda no próximo →",
+            "alt": "Filmes do 1º ao 4º: Em Nome de Outro, suspense espanhol sobre uma confissão que esconde muito mais; Dia Ruim, com Cameron Diaz, que caiu do 1º para o 2º; Uma Pitada de Açúcar, drama com Taraji P. Henson inspirado em história real; e Os Crentes, comédia brasileira gravada com plateia"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "TOP 10 DA NETFLIX NO BRASIL",
+            "chamada": "RESPONDA",
+            "titulo": "Qual desse top 10 você já viu?",
+            "opcoes": [
+              "Rauls",
+              "Em Nome de Outro",
+              "The Rookie",
+              "Nenhum (conta o que você vê!)"
+            ],
+            "fonte": "Conferido em 28/12 às 11h",
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual desse top 10 você já viu? A) Rauls, B) Em Nome de Outro, C) The Rookie, D) Nenhum"
+          }
+        ],
+        "legenda": "🇪🇸 Um suspense espanhol tirou Cameron Diaz do 1º lugar na Netflix 👇\n\n🔎 Filmes: Em Nome de Outro em 1º, Dia Ruim cai para 2º\n📱 Séries: Rauls segue em 1º pela 2ª semana\n🚓 The Rookie T8 chega direto em 3º\n🍿 Ranking oficial da Netflix, semana de 14 a 20/12\n📊 Amanhã às 19h: VALE A PENA?\n\nQual você já viu? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#filmes #series #netflix #top10 #oquever"
+      }
+    ]
+  }
+}
