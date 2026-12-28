@@ -1,0 +1,47 @@
+{
+ "dia": "28/12/2026",
+ "apurado_em": "2026-12-28",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-28T11:00:00-03:00",
+    "pilula": "SEG 28/12",
+    "chamada": "HOJE TEM",
+    "titulo": "Alcaraz, Djokovic e NFL",
+    "itens": [
+     {
+      "data": "28/12",
+      "sub": "SEG · 13h30",
+      "titulo": "Alcaraz x Musetti",
+      "detalhe": "Six Kings Slam · Netflix",
+      "destaque": true
+     },
+     {
+      "data": "28/12",
+      "sub": "SEG · 15h00",
+      "titulo": "Djokovic x Zverev",
+      "detalhe": "Six Kings Slam · Netflix"
+     },
+     {
+      "data": "28/12",
+      "sub": "SEG · 22h00",
+      "titulo": "Celtics x Cavaliers",
+      "detalhe": "NBA · ESPN 4"
+     },
+     {
+      "data": "28/12",
+      "sub": "SEG · 22h15",
+      "titulo": "Lions x Giants",
+      "detalhe": "NFL · ESPN 2"
+     }
+    ],
+    "fonte": "Conferido em 28/12 à 1h · OA Sport, Netflix, Tennis Majors, Antenados na TV",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Hoje tem, segunda 28/12: Alcaraz x Musetti às 13h30 e Djokovic x Zverev a partir das 15h, nas semifinais do Six Kings Slam, na Netflix; Celtics x Cavaliers às 22h, pela NBA, na ESPN 4; e Lions x Giants às 22h15, no Monday Night Football, na ESPN 2",
+    "legenda": "🎾 Alcaraz e Djokovic nas semifinais do Six Kings Slam, e a noite tem Monday Night Football\n\n🎾 13h30 · Alcaraz x Musetti · Six Kings Slam · Netflix\n🎾 A partir das 15h · Djokovic x Zverev · Six Kings Slam · Netflix\n🏀 22h00 · Celtics x Cavaliers · NBA · ESPN 4\n🏈 22h15 · Lions x Giants · Monday Night Football · ESPN 2\n\n📌 Salve para não perder a hora\n📤 Mande para quem vai ver com você\n\nFinal dos sonhos em Riad: Alcaraz x Djokovic? 👇\nQuarta, a partir das 15h: a final do Six Kings Slam.\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: OA Sport, Netflix Tudum, Tennis Majors e Antenados na TV.\n\n#tenis #alcaraz #djokovic #sixkingsslam #nfl #nba #esportesnatela"
+   }
+  ]
+ }
+}
