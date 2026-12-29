@@ -1,51 +1,51 @@
 [
  {
   "canal": "Brasil 23:59",
-  "publicados": 15,
-  "ultimos_7_dias": 0,
-  "na_fila": 0,
-  "falhas": 0
- },
- {
-  "canal": "Brazil on a Budget",
-  "publicados": 30,
-  "ultimos_7_dias": 4,
-  "na_fila": 11,
-  "falhas": 0
- },
- {
-  "canal": "@jogosnatela",
-  "publicados": 57,
-  "ultimos_7_dias": 22,
-  "na_fila": 6,
-  "falhas": 1
- },
- {
-  "canal": "@tudooqueestreia",
-  "publicados": 26,
+  "publicados": 55,
   "ultimos_7_dias": 6,
-  "na_fila": 2,
-  "falhas": 0
- },
- {
-  "canal": "@esportesnatela",
-  "publicados": 53,
-  "ultimos_7_dias": 15,
-  "na_fila": 6,
+  "na_fila": 0,
   "falhas": 2
  },
  {
-  "canal": "@lancamentosdegames",
-  "publicados": 25,
-  "ultimos_7_dias": 6,
+  "canal": "Brazil on a Budget",
+  "publicados": 77,
+  "ultimos_7_dias": 12,
+  "na_fila": 10,
+  "falhas": 8
+ },
+ {
+  "canal": "@jogosnatela",
+  "publicados": 195,
+  "ultimos_7_dias": 14,
+  "na_fila": 5,
+  "falhas": 3
+ },
+ {
+  "canal": "@tudooqueestreia",
+  "publicados": 137,
+  "ultimos_7_dias": 17,
   "na_fila": 3,
-  "falhas": 0
+  "falhas": 4
+ },
+ {
+  "canal": "@esportesnatela",
+  "publicados": 201,
+  "ultimos_7_dias": 18,
+  "na_fila": 4,
+  "falhas": 8
+ },
+ {
+  "canal": "@lancamentosdegames",
+  "publicados": 70,
+  "ultimos_7_dias": 2,
+  "na_fila": 1,
+  "falhas": 1
  },
  {
   "canal": "@showsconfirmados",
-  "publicados": 28,
-  "ultimos_7_dias": 8,
-  "na_fila": 5,
-  "falhas": 1
+  "publicados": 143,
+  "ultimos_7_dias": 3,
+  "na_fila": 2,
+  "falhas": 3
  }
 ]
