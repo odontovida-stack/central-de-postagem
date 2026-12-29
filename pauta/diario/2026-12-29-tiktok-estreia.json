@@ -1,0 +1,98 @@
+{
+  "dia": "29/12/2026",
+  "apurado_em": "2026-12-29",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-vale-a-pena",
+        "redes": ["tiktok"],
+        "quando": "2026-12-29T19:00:00-03:00",
+        "alt": "Vale a pena? A série de Harry Potter da HBO, que estreou em 25/12 na HBO Max: do que se trata sem spoiler, o que a crítica diz (79% da crítica e 81% do público no Rotten Tomatoes) e para quem é",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "VALE A PENA?",
+            "chamada": "NA HBO MAX DESDE 25/12",
+            "titulo": "A série de Harry Potter divide a crítica",
+            "caixas": [
+              ["Crítica · Rotten Tomatoes", "79%"],
+              ["Público · Rotten Tomatoes", "81%"]
+            ],
+            "nota": "Harry Potter e a Pedra Filosofal, a série. Vale a maratona? Arraste.",
+            "fonte": "Conferido em 29/12 às 11h · Rotten Tomatoes (via Yahoo), ScreenRant, Collider",
+            "cta": "Arraste →",
+            "alt": "Capa: vale a pena? A série de Harry Potter, na HBO Max desde 25/12, divide a crítica: 79% de aprovação da crítica e 81% do público no Rotten Tomatoes"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "VALE A PENA?",
+            "chamada": "DO QUE SE TRATA · SEM SPOILER",
+            "titulo": "O 1º livro, agora em 8 episódios",
+            "texto": "Harry, um órfão que mora com os tios, descobre que é bruxo e é chamado para estudar em Hogwarts, onde faz amizade com Rony e Hermione.",
+            "topicos": [
+              "Dominic McLaughlin, Arabella Stanton e Alastair Stout",
+              "John Lithgow é Dumbledore; Nick Frost é Hagrid",
+              "Episódios 1 e 2 já estão na HBO Max",
+              "Episódio 3 em 3/1, depois 1 por semana"
+            ],
+            "fonte": "Conferido em 29/12 às 11h · Yahoo, Collider, ScreenRant, CBR",
+            "cta": "A crítica no próximo →",
+            "alt": "Do que se trata, sem spoiler: Harry, um órfão que mora com os tios, descobre que é bruxo e vai estudar em Hogwarts, onde faz amizade com Rony e Hermione. O primeiro livro em 8 episódios, com Dominic McLaughlin, Arabella Stanton e Alastair Stout; John Lithgow é Dumbledore e Nick Frost é Hagrid. Os episódios 1 e 2 já estão na HBO Max; o 3 chega em 3/1, depois um por semana"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "VALE A PENA?",
+            "chamada": "O QUE A CRÍTICA DIZ",
+            "titulo": "Fiel ao livro, até demais",
+            "grande": "79%",
+            "texto": "De aprovação da crítica no Rotten Tomatoes, com mais de 80 críticas. O público deu 81%.",
+            "topicos": [
+              "Elogios: o trio de atores mirins e o capricho visual",
+              "Elogios: tempo para cenas que o filme cortou",
+              "Ressalva: copia o livro e arrisca pouco",
+              "Ressalva: ritmo lento para parte da crítica"
+            ],
+            "fonte": "Conferido em 29/12 às 11h · Rotten Tomatoes (via Yahoo), Dark Horizons, CBR",
+            "cta": "Para quem é →",
+            "alt": "O que a crítica diz: 79% de aprovação da crítica no Rotten Tomatoes, com mais de 80 críticas, e 81% do público. Elogios ao trio de atores mirins, ao capricho visual e ao tempo para cenas que o filme cortou; ressalvas à fidelidade que arrisca pouco e ao ritmo lento"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "VALE A PENA?",
+            "chamada": "PARA QUEM É",
+            "titulo": "Veredito: vale, para quem ama o livro",
+            "texto": "É a versão mais completa da história até hoje, sem pressa e sem grandes mudanças.",
+            "topicos": [
+              "Vai gostar: quem leu o livro e sentiu falta de cenas",
+              "Vai gostar: quem quer apresentar Hogwarts aos filhos",
+              "Talvez não: quem quer uma história nova",
+              "Talvez não: quem prefere maratonar tudo de uma vez"
+            ],
+            "fonte": "Conferido em 29/12 às 11h · Yahoo, ScreenRant · veredito é a visão da página",
+            "cta": "Responda no próximo →",
+            "alt": "Para quem é: a versão mais completa da história até hoje, sem pressa e sem grandes mudanças. Vai gostar quem leu o livro e sentiu falta de cenas, e quem quer apresentar Hogwarts aos filhos. Talvez não goste quem quer uma história nova ou quem prefere maratonar tudo de uma vez. Veredito da página: vale, para quem ama o livro"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "VALE A PENA?",
+            "chamada": "RESPONDA",
+            "titulo": "Você já viu a série de Harry Potter?",
+            "opcoes": [
+              "Já vi e amei",
+              "Vi e prefiro os filmes",
+              "Vou esperar acabar",
+              "Não curto Harry Potter"
+            ],
+            "fonte": "Conferido em 29/12 às 11h",
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: você já viu a série de Harry Potter? A) Já vi e amei, B) Vi e prefiro os filmes, C) Vou esperar acabar, D) Não curto Harry Potter"
+          }
+        ],
+        "legenda": "⚡ A série de Harry Potter quebrou recorde na HBO. Mas vale a pena? 👇\n\n🪄 O 1º livro em 8 episódios, tudo sem spoiler\n🍅 79% da crítica e 81% do público no Rotten Tomatoes\n📚 Fiel ao livro: para uns, qualidade; para outros, defeito\n📺 Episódios 1 e 2 na HBO Max; o 3 chega em 3/1\n\nVocê já viu? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#series #harrypotter #hbomax #oquever #filmes"
+      }
+    ]
+  }
+}
