@@ -1,0 +1,98 @@
+{
+ "dia": "30/12/2026",
+ "apurado_em": "2026-12-29",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "frente-a-frente-gibbs-smith-njigba",
+    "quando": "2026-12-30T19:30:00-03:00",
+    "cards": [
+     {
+      "tipo": "frente",
+      "pilula": "FRENTE A FRENTE",
+      "chamada": "NFL · O MVP SEM QUARTERBACK?",
+      "titulo": "Gibbs x Smith-Njigba",
+      "lados": [
+       {
+        "nome": "Gibbs",
+        "periodo": "running back · Lions · 14 jogos",
+        "cor": "#0076B6",
+        "grande": "2.135",
+        "grande_rotulo": "",
+        "chips_rotulo": "JARDAS NA TEMPORADA",
+        "chips": [
+         "1.564 correndo",
+         "571 recebendo"
+        ]
+       },
+       {
+        "nome": "Smith-Njigba",
+        "periodo": "wide receiver · Seahawks · 15 jogos",
+        "cor": "#69BE28",
+        "grande": "1.734",
+        "grande_rotulo": "",
+        "chips_rotulo": "JARDAS NA TEMPORADA",
+        "chips": [
+         "1.734 recebendo"
+        ]
+       }
+      ],
+      "linhas": [
+       [
+        "Jogos",
+        "14",
+        "15",
+        ""
+       ],
+       [
+        "Touchdowns",
+        "23",
+        "16",
+        "a"
+       ],
+       [
+        "Jardas por jogo",
+        "152,5",
+        "115,6",
+        "a"
+       ],
+       [
+        "Bolas nas mãos",
+        "373",
+        "109",
+        "a"
+       ],
+       [
+        "Jardas p/ o recorde",
+        "faltam 374",
+        "faltam 230",
+        "b"
+       ]
+      ],
+      "fonte": "Até 28/12/2026 (semana 16) · NFL.com, Pro-Football-Reference, Bleacher Report, DAZN",
+      "cta": "Arraste →",
+      "alt": "Frente a frente na NFL, a corrida pelo MVP sem quarterback: Jahmyr Gibbs, running back dos Lions, tem 2.135 jardas em 14 jogos (1.564 correndo e 571 recebendo) e 23 touchdowns, média de 152,5 jardas por jogo; faltam 374 jardas para o recorde de 2.509 de Chris Johnson, de 2009. Jaxon Smith-Njigba, wide receiver dos Seahawks, tem 1.734 jardas de recepção em 15 jogos, 109 recepções e 16 touchdowns, média de 115,6; faltam 230 jardas para o recorde de 1.964 de Calvin Johnson, de 2012."
+     },
+     {
+      "tipo": "pergunta",
+      "pilula": "SUA VEZ",
+      "chamada": "FRENTE A FRENTE",
+      "titulo": "Quem merece o MVP?",
+      "contexto": "Desde Adrian Peterson, em 2012, só quarterback ganhou o prêmio. Faltam 2 jogos na temporada.",
+      "opcoes": [
+       "Gibbs",
+       "Smith-Njigba",
+       "Um quarterback",
+       "Ainda é cedo"
+      ],
+      "fonte": "Até 28/12/2026",
+      "cta": "Responda A, B, C ou D",
+      "alt": "Pergunta: quem merece o MVP da NFL? A, Gibbs; B, Smith-Njigba; C, um quarterback; D, ainda é cedo"
+     }
+    ],
+    "legenda": "🏈 Desde 2012, só quarterback ganha o MVP da NFL. Estes dois podem quebrar a sequência.\n\n🔵 Jahmyr Gibbs (running back, Lions)\n2.135 jardas em 14 jogos: 1.564 correndo e 571 recebendo\n23 touchdowns (20 correndo e 3 recebendo)\n152,5 jardas por jogo\nFaltam 374 jardas para o recorde de Chris Johnson (2.509, em 2009)\n\n🟢 Jaxon Smith-Njigba (wide receiver, Seahawks)\n1.734 jardas de recepção em 15 jogos\n109 recepções e 16 touchdowns\n115,6 jardas por jogo\nFaltam 230 jardas para o recorde de Calvin Johnson (1.964, em 2012)\n\n⏳ Faltam 2 jogos na temporada regular. O último não quarterback eleito MVP foi Adrian Peterson, em 2012.\n\n📌 Salve para conferir no fim da temporada\n📤 Mande para quem acompanha a NFL com você\n\nQuem merece o MVP? Responda A, B, C ou D 👇\n\nNúmeros até a semana 16 (28/12/2026). Fontes: NFL.com, Pro-Football-Reference, Bleacher Report, DAZN e FanSided (NFL Spin Zone).\n\nToda quarta tem um novo Frente a Frente. Siga @esportesnatela.\n\n#nfl #mvp #lions #seahawks #futebolamericano #frenteafrente"
+   }
+  ]
+ }
+}
