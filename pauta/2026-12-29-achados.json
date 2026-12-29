@@ -1,0 +1,396 @@
+{
+  "semana": "29 de dezembro de 2026 · achados da Amazon",
+  "apurado_em": "2026-12-28",
+  "contas": {
+    "jogosnatela": [
+      {
+        "tipo": "carrossel",
+        "quando": "2026-12-29T12:15:00-03:00",
+        "sufixo": "achados",
+        "alt": "Achados da semana na Amazon: Camisa oficial do Corinthians, Chuteira society Nike, Bola society Penalty, Fire TV Stick 4K",
+        "legenda": "⚽ A Copinha abre no sábado, de graça na CazéTV, e o City joga duas vezes: 4 achados para a semana.\n\n👕 Camisa oficial do Corinthians\n👟 Chuteira society Nike\n⚽ Bola society Penalty\n📺 Fire TV Stick 4K\n\n🔗 Comente LINK que a gente te manda no direct (ou toque no link da bio)\nComo Associado da Amazon, ganho com compras qualificadas.\n\nSiga @jogosnatela para os achados toda semana.\n\n#copinha #corinthians #futebol #premierleague #achadosamazon",
+        "links": [
+          {
+            "titulo": "Camisa oficial do Corinthians",
+            "url": "https://www.amazon.com.br/s?k=camisa+corinthians+nike+torcedor+i&tag=llshop0d-20"
+          },
+          {
+            "titulo": "Chuteira society Nike",
+            "url": "https://www.amazon.com.br/s?k=chuteira+society+nike+phantom&tag=llshop0d-20"
+          },
+          {
+            "titulo": "Bola society Penalty",
+            "url": "https://www.amazon.com.br/s?k=bola+society+penalty+s11&tag=llshop0d-20"
+          },
+          {
+            "titulo": "Fire TV Stick 4K",
+            "url": "https://www.amazon.com.br/s?k=fire+tv+stick+4k+amazon&tag=llshop0d-20"
+          }
+        ],
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "estadio-maracana",
+            "pilula": "AMAZON",
+            "chamada": "ACHADOS DA SEMANA · AMAZON",
+            "titulo": "4 achados para a semana da Copinha",
+            "caixas": [
+              [
+                "Links",
+                "na bio"
+              ],
+              [
+                "Ou comente",
+                "LINK"
+              ]
+            ],
+            "fonte": "Seleção da página",
+            "cta": "Arraste →",
+            "alt": "Capa: 4 achados para a semana da Copinha. Links na bio ou comente LINK"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "ACHADOS",
+            "chamada": "OS ACHADOS DA SEMANA",
+            "titulo": "Para que serve cada um",
+            "topicos": [
+              "Camisa do Corinthians, em campo domingo na Copinha",
+              "Chuteira society Nike, para a pelada da virada",
+              "Bola society Penalty: aguenta a quadra sintética",
+              "Fire TV Stick: CazéTV e Disney+ em qualquer TV"
+            ],
+            "fonte": "Seleção da página",
+            "cta": "Arraste →",
+            "alt": "Os achados: Camisa do Corinthians, em campo domingo na Copinha; Chuteira society Nike, para a pelada da virada; Bola society Penalty: aguenta a quadra sintética; Fire TV Stick: CazéTV e Disney+ em qualquer TV"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "ACHADOS",
+            "chamada": "COMO PEGAR O LINK",
+            "titulo": "Quer algum?",
+            "topicos": [
+              "Comente LINK aqui que a gente te manda no direct",
+              "Ou toque no link da bio",
+              "Como Associado da Amazon, ganho com compras qualificadas."
+            ],
+            "fonte": "Links de associado Amazon",
+            "cta": "Comente LINK",
+            "alt": "Como pegar o link: comente LINK que a gente manda no direct, ou toque no link da bio. Como Associado da Amazon, ganho com compras qualificadas."
+          }
+        ]
+      }
+    ],
+    "esportesnatela": [
+      {
+        "tipo": "carrossel",
+        "quando": "2026-12-29T12:20:00-03:00",
+        "sufixo": "achados",
+        "alt": "Achados da semana na Amazon: Relógio de corrida Garmin Forerunner 55, Cinto de corrida para celular, Garrafa térmica Stanley, Bola de futebol americano Wilson NFL",
+        "legenda": "🏃 São Silvestre na quinta e penúltima rodada da NFL no domingo: 4 achados para quem também corre (e joga).\n\n⌚ Relógio de corrida Garmin Forerunner 55\n🎒 Cinto de corrida para celular\n🥤 Garrafa térmica Stanley\n🏈 Bola de futebol americano Wilson NFL\n\n🔗 Comente LINK que a gente te manda no direct (ou toque no link da bio)\nComo Associado da Amazon, ganho com compras qualificadas.\n\nSiga @esportesnatela para os achados toda semana.\n\n#saosilvestre #corrida #nfl #esportes #achadosamazon",
+        "links": [
+          {
+            "titulo": "Relógio Garmin Forerunner 55",
+            "url": "https://www.amazon.com.br/s?k=relogio+garmin+forerunner+55&tag=llshop0d-20"
+          },
+          {
+            "titulo": "Cinto de corrida para celular",
+            "url": "https://www.amazon.com.br/s?k=cinto+pochete+corrida+celular+porta+garrafa&tag=llshop0d-20"
+          },
+          {
+            "titulo": "Garrafa térmica Stanley",
+            "url": "https://www.amazon.com.br/s?k=garrafa+termica+stanley+go+quencher&tag=llshop0d-20"
+          },
+          {
+            "titulo": "Bola Wilson NFL",
+            "url": "https://www.amazon.com.br/s?k=bola+futebol+americano+wilson+nfl&tag=llshop0d-20"
+          }
+        ],
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "saopaulo-paulista",
+            "pilula": "AMAZON",
+            "chamada": "ACHADOS DA SEMANA · AMAZON",
+            "titulo": "4 achados para a semana da São Silvestre",
+            "caixas": [
+              [
+                "Links",
+                "na bio"
+              ],
+              [
+                "Ou comente",
+                "LINK"
+              ]
+            ],
+            "fonte": "Seleção da página",
+            "cta": "Arraste →",
+            "alt": "Capa: 4 achados para a semana da São Silvestre. Links na bio ou comente LINK"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "ACHADOS",
+            "chamada": "OS ACHADOS DA SEMANA",
+            "titulo": "Para que serve cada um",
+            "topicos": [
+              "Garmin Forerunner 55: ritmo e distância com GPS",
+              "Cinto de corrida: celular e chave presos na cintura",
+              "Garrafa térmica Stanley: água gelada no treino",
+              "Bola Wilson NFL, para o domingo de Lions x Bears"
+            ],
+            "fonte": "Seleção da página",
+            "cta": "Arraste →",
+            "alt": "Os achados: Garmin Forerunner 55: ritmo e distância com GPS; Cinto de corrida: celular e chave presos na cintura; Garrafa térmica Stanley: água gelada no treino; Bola Wilson NFL, para o domingo de Lions x Bears"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "ACHADOS",
+            "chamada": "COMO PEGAR O LINK",
+            "titulo": "Quer algum?",
+            "topicos": [
+              "Comente LINK aqui que a gente te manda no direct",
+              "Ou toque no link da bio",
+              "Como Associado da Amazon, ganho com compras qualificadas."
+            ],
+            "fonte": "Links de associado Amazon",
+            "cta": "Comente LINK",
+            "alt": "Como pegar o link: comente LINK que a gente manda no direct, ou toque no link da bio. Como Associado da Amazon, ganho com compras qualificadas."
+          }
+        ]
+      }
+    ],
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "quando": "2026-12-29T12:25:00-03:00",
+        "sufixo": "achados",
+        "alt": "Achados da semana na Amazon: Soundbar JBL, Roku Express 4K, Jogo de tabuleiro Jumanji, Fone Bluetooth JBL Tune",
+        "legenda": "🌋 Sacrifício chega na quarta ao Prime Video e Jumanji volta aos cinemas dia 07/01: 4 achados para a sessão em casa.\n\n🔊 Soundbar JBL\n📺 Roku Express 4K\n🎲 Jogo de tabuleiro Jumanji\n🎧 Fone Bluetooth JBL Tune\n\n🔗 Comente LINK que a gente te manda no direct (ou toque no link da bio)\nComo Associado da Amazon, ganho com compras qualificadas.\n\nSiga @tudooqueestreia para os achados toda semana.\n\n#sacrificio #primevideo #jumanji #filmes #achadosamazon",
+        "links": [
+          {
+            "titulo": "Soundbar JBL",
+            "url": "https://www.amazon.com.br/s?k=soundbar+jbl+cinema+sb190&tag=llshop0d-20"
+          },
+          {
+            "titulo": "Roku Express 4K",
+            "url": "https://www.amazon.com.br/s?k=roku+express+4k&tag=llshop0d-20"
+          },
+          {
+            "titulo": "Jogo de tabuleiro Jumanji",
+            "url": "https://www.amazon.com.br/s?k=jogo+tabuleiro+jumanji&tag=llshop0d-20"
+          },
+          {
+            "titulo": "Fone Bluetooth JBL Tune",
+            "url": "https://www.amazon.com.br/s?k=fone+bluetooth+jbl+tune+520bt&tag=llshop0d-20"
+          }
+        ],
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "tv-controle",
+            "pilula": "AMAZON",
+            "chamada": "ACHADOS DA SEMANA · AMAZON",
+            "titulo": "4 achados para a semana de Sacrifício",
+            "caixas": [
+              [
+                "Links",
+                "na bio"
+              ],
+              [
+                "Ou comente",
+                "LINK"
+              ]
+            ],
+            "fonte": "Seleção da página",
+            "cta": "Arraste →",
+            "alt": "Capa: 4 achados para a semana de Sacrifício. Links na bio ou comente LINK"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "ACHADOS",
+            "chamada": "OS ACHADOS DA SEMANA",
+            "titulo": "Para que serve cada um",
+            "topicos": [
+              "Soundbar JBL: o vulcão de Sacrifício em alto som",
+              "Roku Express: Prime Video e Netflix em qualquer TV",
+              "Jogo Jumanji, para o esquenta antes do filme",
+              "Fone JBL Tune: filme à noite sem acordar ninguém"
+            ],
+            "fonte": "Seleção da página",
+            "cta": "Arraste →",
+            "alt": "Os achados: Soundbar JBL: o vulcão de Sacrifício em alto som; Roku Express: Prime Video e Netflix em qualquer TV; Jogo Jumanji, para o esquenta antes do filme; Fone JBL Tune: filme à noite sem acordar ninguém"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "ACHADOS",
+            "chamada": "COMO PEGAR O LINK",
+            "titulo": "Quer algum?",
+            "topicos": [
+              "Comente LINK aqui que a gente te manda no direct",
+              "Ou toque no link da bio",
+              "Como Associado da Amazon, ganho com compras qualificadas."
+            ],
+            "fonte": "Links de associado Amazon",
+            "cta": "Comente LINK",
+            "alt": "Como pegar o link: comente LINK que a gente manda no direct, ou toque no link da bio. Como Associado da Amazon, ganho com compras qualificadas."
+          }
+        ]
+      }
+    ],
+    "lancamentosdegames": [
+      {
+        "tipo": "carrossel",
+        "quando": "2026-12-29T12:30:00-03:00",
+        "sufixo": "achados",
+        "alt": "Achados da semana na Amazon: Cartão presente PlayStation Store, Cartão Xbox Game Pass, Controle DualSense do PS5, SSD Samsung 990 Pro com dissipador",
+        "legenda": "🎮 Semana da virada com 6 prazos de jogo grátis e Forza Horizon 6 chegando ao PS5 em janeiro: 4 achados para se preparar.\n\n🎁 Cartão presente PlayStation Store\n🟩 Cartão Xbox Game Pass\n🎮 Controle DualSense do PS5\n💾 SSD Samsung 990 Pro com dissipador\n\n🔗 Comente LINK que a gente te manda no direct (ou toque no link da bio)\nComo Associado da Amazon, ganho com compras qualificadas.\n\nSiga @lancamentosdegames para os achados toda semana.\n\n#ps5 #xbox #gamepass #games #achadosamazon",
+        "links": [
+          {
+            "titulo": "Cartão presente PlayStation Store",
+            "url": "https://www.amazon.com.br/s?k=cartao+presente+playstation+store&tag=llshop0d-20"
+          },
+          {
+            "titulo": "Cartão Xbox Game Pass",
+            "url": "https://www.amazon.com.br/s?k=cartao+xbox+game+pass+ultimate&tag=llshop0d-20"
+          },
+          {
+            "titulo": "Controle DualSense do PS5",
+            "url": "https://www.amazon.com.br/s?k=controle+dualsense+ps5&tag=llshop0d-20"
+          },
+          {
+            "titulo": "SSD Samsung 990 Pro com dissipador",
+            "url": "https://www.amazon.com.br/s?k=ssd+samsung+990+pro+heatsink+2tb&tag=llshop0d-20"
+          }
+        ],
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "game-controle",
+            "pilula": "AMAZON",
+            "chamada": "ACHADOS DA SEMANA · AMAZON",
+            "titulo": "4 achados para a semana dos jogos grátis",
+            "caixas": [
+              [
+                "Links",
+                "na bio"
+              ],
+              [
+                "Ou comente",
+                "LINK"
+              ]
+            ],
+            "fonte": "Seleção da página",
+            "cta": "Arraste →",
+            "alt": "Capa: 4 achados para a semana dos jogos grátis. Links na bio ou comente LINK"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "ACHADOS",
+            "chamada": "OS ACHADOS DA SEMANA",
+            "titulo": "Para que serve cada um",
+            "topicos": [
+              "Cartão PlayStation: créditos para a PS Store e PS Plus",
+              "Cartão Game Pass: Armatus e Stranger Than Heaven",
+              "Controle DualSense: o segundo controle do PS5",
+              "SSD 990 Pro: espaço no PS5 para os jogos grátis"
+            ],
+            "fonte": "Seleção da página",
+            "cta": "Arraste →",
+            "alt": "Os achados: Cartão PlayStation: créditos para a PS Store e PS Plus; Cartão Game Pass: Armatus e Stranger Than Heaven; Controle DualSense: o segundo controle do PS5; SSD 990 Pro: espaço no PS5 para os jogos grátis"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "ACHADOS",
+            "chamada": "COMO PEGAR O LINK",
+            "titulo": "Quer algum?",
+            "topicos": [
+              "Comente LINK aqui que a gente te manda no direct",
+              "Ou toque no link da bio",
+              "Como Associado da Amazon, ganho com compras qualificadas."
+            ],
+            "fonte": "Links de associado Amazon",
+            "cta": "Comente LINK",
+            "alt": "Como pegar o link: comente LINK que a gente manda no direct, ou toque no link da bio. Como Associado da Amazon, ganho com compras qualificadas."
+          }
+        ]
+      }
+    ],
+    "showsconfirmados": [
+      {
+        "tipo": "carrossel",
+        "quando": "2026-12-29T12:35:00-03:00",
+        "sufixo": "achados",
+        "alt": "Achados da semana na Amazon: Vinil da Maria Bethânia, Protetor auricular Alpine PartyPlug, Power bank Xiaomi, Pochete Adidas",
+        "legenda": "🎆 Ivete, Alok e Ana Castela de graça na virada, e Maria Bethânia em Salvador em janeiro: 4 achados para o show.\n\n💿 Vinil da Maria Bethânia\n👂 Protetor auricular Alpine PartyPlug\n🔋 Power bank Xiaomi\n👝 Pochete Adidas\n\n🔗 Comente LINK que a gente te manda no direct (ou toque no link da bio)\nComo Associado da Amazon, ganho com compras qualificadas.\n\nSiga @showsconfirmados para os achados toda semana.\n\n#reveillon #ivetesangalo #mariabethania #shows #achadosamazon",
+        "links": [
+          {
+            "titulo": "Vinil da Maria Bethânia",
+            "url": "https://www.amazon.com.br/s?k=maria+bethania+vinil+lp&tag=llshop0d-20"
+          },
+          {
+            "titulo": "Protetor auricular Alpine PartyPlug",
+            "url": "https://www.amazon.com.br/s?k=protetor+auricular+alpine+partyplug&tag=llshop0d-20"
+          },
+          {
+            "titulo": "Power bank Xiaomi",
+            "url": "https://www.amazon.com.br/s?k=power+bank+xiaomi+10000mah&tag=llshop0d-20"
+          },
+          {
+            "titulo": "Pochete Adidas",
+            "url": "https://www.amazon.com.br/s?k=pochete+adidas+essentials&tag=llshop0d-20"
+          }
+        ],
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "show-plateia",
+            "pilula": "AMAZON",
+            "chamada": "ACHADOS DA SEMANA · AMAZON",
+            "titulo": "4 achados para curtir a virada no show",
+            "caixas": [
+              [
+                "Links",
+                "na bio"
+              ],
+              [
+                "Ou comente",
+                "LINK"
+              ]
+            ],
+            "fonte": "Seleção da página",
+            "cta": "Arraste →",
+            "alt": "Capa: 4 achados para curtir a virada no show. Links na bio ou comente LINK"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "ACHADOS",
+            "chamada": "OS ACHADOS DA SEMANA",
+            "titulo": "Para que serve cada um",
+            "topicos": [
+              "Vinil da Bethânia, antes do Festival de Verão",
+              "Protetor Alpine: abaixa o volume, não a música",
+              "Power bank Xiaomi: bateria para filmar os fogos",
+              "Pochete Adidas: celular e documento na frente"
+            ],
+            "fonte": "Seleção da página",
+            "cta": "Arraste →",
+            "alt": "Os achados: Vinil da Bethânia, antes do Festival de Verão; Protetor Alpine: abaixa o volume, não a música; Power bank Xiaomi: bateria para filmar os fogos; Pochete Adidas: celular e documento na frente"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "ACHADOS",
+            "chamada": "COMO PEGAR O LINK",
+            "titulo": "Quer algum?",
+            "topicos": [
+              "Comente LINK aqui que a gente te manda no direct",
+              "Ou toque no link da bio",
+              "Como Associado da Amazon, ganho com compras qualificadas."
+            ],
+            "fonte": "Links de associado Amazon",
+            "cta": "Comente LINK",
+            "alt": "Como pegar o link: comente LINK que a gente manda no direct, ou toque no link da bio. Como Associado da Amazon, ganho com compras qualificadas."
+          }
+        ]
+      }
+    ]
+  }
+}
