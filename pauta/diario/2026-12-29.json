@@ -1,0 +1,70 @@
+{
+ "dia": "29/12/2026",
+ "apurado_em": "2026-12-29",
+ "contas": {
+  "jogosnatela": [
+   {
+    "tipo": "destaque",
+    "sufixo": "jogo-do-dia",
+    "quando": "2026-12-29T14:45:00-03:00",
+    "redes": [
+     "tiktok"
+    ],
+    "foto": "futebol-gramado",
+    "pilula": "TER 29/12",
+    "chamada": "JOGO DO DIA",
+    "grande": "17h45",
+    "titulo": "Benfica x Sporting",
+    "caixas": [
+     [
+      "📺 Onde assistir",
+      "ESPN 3 e Disney+"
+     ],
+     [
+      "🏆 Competição",
+      "Campeonato Português · dérbi de Lisboa"
+     ]
+    ],
+    "nota": "O Porto lidera com 46 pontos, o Benfica tem 40 e o Sporting, 33",
+    "fonte": "Conferido em 29/12 à 1h · Antenados na TV, A Bola, Golo FM",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Jogo do dia: Benfica x Sporting, o dérbi de Lisboa pelo Campeonato Português, hoje, terça 29/12, às 17h45 de Brasília, na ESPN 3 e no Disney+. O Porto lidera com 46 pontos, o Benfica tem 40 e o Sporting, 33",
+    "legenda": "🔥 Hoje tem dérbi de Lisboa: Benfica x Sporting, às 17h45, no Estádio da Luz\n\n📺 ESPN 3 e Disney+\n⏰ 17h45 de Brasília\n📊 O Porto lidera com 46 pontos; o Benfica tem 40 e o Sporting, 33\n\n📌 Salve para não perder a hora\n📤 Mande para quem vai ver com você\n\nQuem leva o dérbi? 👇\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: Antenados na TV, A Bola e Golo FM.\n\n#benfica #sporting #derbi #ligaportugal #futebol #ondeassistir #jogosnatela"
+   }
+  ],
+  "tudooqueestreia": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-29T12:00:00-03:00",
+    "pilula": "TER 29/12",
+    "chamada": "ESTREIA HOJE",
+    "titulo": "O que chega hoje",
+    "itens": [
+     {
+      "data": "29/12",
+      "sub": "TER",
+      "titulo": "Sob Influência: A Coreia das Drogas",
+      "detalhe": "Série documental · Netflix"
+     },
+     {
+      "data": "29/12",
+      "sub": "TER",
+      "titulo": "A Origem do Medo",
+      "detalhe": "Filme de terror · Netflix"
+     },
+     {
+      "data": "29/12",
+      "sub": "TER · 22h40",
+      "titulo": "O Maior Encontro do Samba",
+      "detalhe": "Especial de fim de ano · Globo"
+     }
+    ],
+    "fonte": "Conferido em 29/12 à 1h · Oficina da Net, TrecoBox, O Universo da TV",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Estreia hoje, terça 29/12: a série documental Sob Influência: A Coreia das Drogas e o filme de terror A Origem do Medo, na Netflix, e o especial O Maior Encontro do Samba, na Globo, às 22h40 de Brasília",
+    "legenda": "🎬 Terça de estreias na Netflix e especial de samba na Globo\n\n💊 Sob Influência: A Coreia das Drogas · série documental · Netflix · 7 episódios sobre o crime ligado às drogas na Coreia do Sul\n😱 A Origem do Medo · filme de terror · Netflix\n🥁 O Maior Encontro do Samba · especial de fim de ano · Globo · 22h40 (Brasília)\n📅 Amanhã chegam Tá Dando Onda 2 e Enforcados 4, na Netflix\n\n📌 Salve para montar a sessão de hoje\n📤 Mande para quem vai assistir com você\n\nQual você vê primeiro? 👇\nSiga @tudooqueestreia para saber tudo o que estreia, toda semana.\n\nFontes: Oficina da Net, TrecoBox e O Universo da TV.\n\n#estreias #netflix #globo #documentario #terror #series #tudooqueestreia"
+   }
+  ]
+ }
+}
