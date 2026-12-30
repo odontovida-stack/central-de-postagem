@@ -1,6 +1,16 @@
 {
  "The American File": [
   {
+   "id": "g6Oov97r15c",
+   "titulo": "Your Birthday Is Your Number: How a U.S. Draft Would Actually Work",
+   "publicado": "2026-12-29",
+   "status": "public",
+   "agendado": "",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "id": "83MdoDnZBPE",
    "titulo": "Draft registration is now automatic. Here's what would decide who goes first. #shorts",
    "publicado": "2026-12-28",
@@ -47,16 +57,6 @@
    "status": "public",
    "agendado": "",
    "views": 5,
-   "likes": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "g6Oov97r15c",
-   "titulo": "Your Birthday Is Your Number: How a U.S. Draft Would Actually Work",
-   "publicado": "2026-12-25",
-   "status": "private",
-   "agendado": "2026-12-29T19:00",
-   "views": 0,
    "likes": 0,
    "comentarios": 0
   },
@@ -256,7 +256,7 @@
    "publicado": "2026-11-27",
    "status": "public",
    "agendado": "",
-   "views": 48,
+   "views": 49,
    "likes": 1,
    "comentarios": 0
   },
@@ -276,7 +276,7 @@
    "publicado": "2026-11-27",
    "status": "public",
    "agendado": "",
-   "views": 775,
+   "views": 776,
    "likes": 12,
    "comentarios": 2
   },
