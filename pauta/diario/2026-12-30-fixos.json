@@ -1,0 +1,392 @@
+{
+ "dia": "30/12/2026",
+ "apurado_em": "2026-12-30",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "agenda-completa",
+    "quando": "2026-12-30T07:00:00-03:00",
+    "alt": "Agenda esportiva completa de quarta-feira, 30/12, com 31 eventos: final do Six Kings Slam, rodada da Premier League, Euroliga, bowls do futebol americano universitário, NBA, NHL, dardos e ciclocross, em horário de Brasília e onde assistir",
+    "legenda": "📺 Agenda esportiva de quarta-feira, 30/12 (horário de Brasília)\n\n🎾 15h00 · Djokovic x Musetti, a final do Six Kings Slam · Netflix\n⚽ 17h15 · Aston Villa x Liverpool pela Premier League · ESPN e Disney+\n⚽ 16h30 · Crystal Palace x Bournemouth · YouTube da ESPN 🆓\n🏈 21h30 · Miami x Utah, quartas do playoff do futebol americano universitário\n🏀 22h00 · Bulls x Celtics na NBA · NBA League Pass\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste com você\n\nQual você vai assistir? 👇\nAmanhã às 7h tem a agenda de quinta, com a São Silvestre e a NFL.\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: O Povo, Netflix, MagentaSport, Superprestige, NCAA, NBA, NHL e PDC.\n\n#agendaesportiva #ondeassistir #esportesnatela #nba #premierleague #djokovic #euroliga",
+    "cards": [
+     {
+      "tipo": "grade",
+      "pilula": "1/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Quarta-feira, 30/12",
+      "linhas": [
+       {
+        "hora": "09h30",
+        "esporte": "outros",
+        "competicao": "Dardos · Mundial PDC",
+        "jogo": "4ª rodada · sessão da tarde",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "13h30",
+        "esporte": "tenis",
+        "competicao": "Six Kings Slam · exibição",
+        "jogo": "Alcaraz x Zverev · 3º lugar",
+        "canal": "Netflix"
+       },
+       {
+        "hora": "13h30",
+        "esporte": "outros",
+        "competicao": "Futebol americano · Gator Bowl",
+        "jogo": "Louisville x Auburn",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "14h15",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Anadolu Efes x Barcelona",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "14h30",
+        "esporte": "outros",
+        "competicao": "Ciclocross · Superprestige",
+        "jogo": "Diegem · elite feminina",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "15h00",
+        "esporte": "tenis",
+        "competicao": "Six Kings Slam · final",
+        "jogo": "Djokovic x Musetti",
+        "canal": "Netflix"
+       },
+       {
+        "hora": "15h45",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "ASVEL x Olympiacos",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "15h45",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Bayern x Besiktas",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "16h00",
+        "esporte": "outros",
+        "competicao": "Dardos · Mundial PDC",
+        "jogo": "4ª rodada · sessão da noite",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "16h00",
+        "esporte": "outros",
+        "competicao": "Ciclocross · Superprestige",
+        "jogo": "Diegem · elite masculina",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "16h30",
+        "esporte": "basquete",
+        "competicao": "Euroliga",
+        "jogo": "Paris x Estrela Vermelha",
+        "canal": "a confirmar"
+       }
+      ],
+      "fonte": "Conferido em 30/12 à 1h · O Povo, Netflix, MagentaSport, Superprestige, NCAA, NBA, NHL, Football Web Pages, PDC",
+      "cta": "Arraste →",
+      "alt": "Agenda de quarta-feira, 30/12, parte 1 de 3, das 09h30 às 16h30, horário de Brasília: 4ª rodada · sessão da tarde às 09h30, a confirmar; Alcaraz x Zverev · 3º lugar às 13h30, Netflix; Louisville x Auburn às 13h30, a confirmar; Anadolu Efes x Barcelona às 14h15, a confirmar; Diegem · elite feminina às 14h30, a confirmar; Djokovic x Musetti às 15h00, Netflix; ASVEL x Olympiacos às 15h45, a confirmar; Bayern x Besiktas às 15h45, a confirmar; 4ª rodada · sessão da noite às 16h00, a confirmar; Diegem · elite masculina às 16h00, a confirmar; Paris x Estrela Vermelha às 16h30, a confirmar"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "2/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Quarta-feira, 30/12",
+      "linhas": [
+       {
+        "hora": "16h30",
+        "esporte": "futebol",
+        "competicao": "Premier League",
+        "jogo": "Fulham x Arsenal",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "16h30",
+        "esporte": "futebol",
+        "competicao": "Premier League",
+        "jogo": "Manchester United x Sunderland",
+        "canal": "ESPN 2 · Disney+"
+       },
+       {
+        "hora": "16h30",
+        "esporte": "futebol",
+        "competicao": "Premier League",
+        "jogo": "Crystal Palace x Bournemouth",
+        "canal": "YouTube ESPN · Disney+",
+        "gratis": true
+       },
+       {
+        "hora": "16h30",
+        "esporte": "futebol",
+        "competicao": "Premier League",
+        "jogo": "Newcastle x Nottingham Forest",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "16h30",
+        "esporte": "futebol",
+        "competicao": "Premier League",
+        "jogo": "Coventry x Brentford",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "16h30",
+        "esporte": "outros",
+        "competicao": "Futsal · Liga Espanhola",
+        "jogo": "Santa Coloma x Barcelona",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "16h45",
+        "esporte": "futebol",
+        "competicao": "Campeonato Escocês",
+        "jogo": "Dundee United x Celtic",
+        "canal": "Canal GOL · YouTube",
+        "gratis": true
+       },
+       {
+        "hora": "17h00",
+        "esporte": "outros",
+        "competicao": "Futebol americano · Music City Bowl",
+        "jogo": "Penn State x Kentucky",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "17h15",
+        "esporte": "futebol",
+        "competicao": "Premier League",
+        "jogo": "Aston Villa x Liverpool",
+        "canal": "ESPN · Disney+"
+       },
+       {
+        "hora": "17h15",
+        "esporte": "futebol",
+        "competicao": "Premier League",
+        "jogo": "Ipswich x Chelsea",
+        "canal": "Disney+"
+       }
+      ],
+      "fonte": "Conferido em 30/12 à 1h · O Povo, Netflix, MagentaSport, Superprestige, NCAA, NBA, NHL, Football Web Pages, PDC",
+      "cta": "Arraste →",
+      "alt": "Agenda de quarta-feira, 30/12, parte 2 de 3, das 16h30 às 17h15, horário de Brasília: Fulham x Arsenal às 16h30, ESPN · Disney+; Manchester United x Sunderland às 16h30, ESPN 2 · Disney+; Crystal Palace x Bournemouth às 16h30, YouTube ESPN · Disney+; Newcastle x Nottingham Forest às 16h30, Disney+; Coventry x Brentford às 16h30, Disney+; Santa Coloma x Barcelona às 16h30, a confirmar; Dundee United x Celtic às 16h45, Canal GOL · YouTube; Penn State x Kentucky às 17h00, a confirmar; Aston Villa x Liverpool às 17h15, ESPN · Disney+; Ipswich x Chelsea às 17h15, Disney+"
+     },
+     {
+      "tipo": "grade",
+      "pilula": "3/3",
+      "chamada": "AGENDA ESPORTIVA · HORÁRIO DE BRASÍLIA",
+      "titulo": "Quarta-feira, 30/12",
+      "linhas": [
+       {
+        "hora": "18h00",
+        "esporte": "outros",
+        "competicao": "Hóquei no gelo · NHL",
+        "jogo": "Islanders x Capitals",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Pistons x Pelicans",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "21h00",
+        "esporte": "outros",
+        "competicao": "Hóquei no gelo · NHL",
+        "jogo": "Panthers x Sabres",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "21h30",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Raptors x Wizards",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "21h30",
+        "esporte": "outros",
+        "competicao": "Hóquei no gelo · NHL",
+        "jogo": "Bruins x Oilers",
+        "canal": "Disney+"
+       },
+       {
+        "hora": "21h30",
+        "esporte": "outros",
+        "competicao": "Futebol americano · Playoff NCAA",
+        "jogo": "Miami x Utah · Fiesta Bowl",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "22h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Bulls x Celtics",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "23h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Suns x 76ers",
+        "canal": "a confirmar"
+       },
+       {
+        "hora": "23h00",
+        "esporte": "basquete",
+        "competicao": "NBA",
+        "jogo": "Jazz x Knicks",
+        "canal": "NBA League Pass"
+       },
+       {
+        "hora": "23h30",
+        "esporte": "outros",
+        "competicao": "Hóquei no gelo · NHL",
+        "jogo": "Canucks x Kraken",
+        "canal": "Disney+"
+       }
+      ],
+      "fonte": "Conferido em 30/12 à 1h · O Povo, Netflix, MagentaSport, Superprestige, NCAA, NBA, NHL, Football Web Pages, PDC",
+      "cta": "Salve e compartilhe",
+      "alt": "Agenda de quarta-feira, 30/12, parte 3 de 3, das 18h00 às 23h30, horário de Brasília: Islanders x Capitals às 18h00, Disney+; Pistons x Pelicans às 21h00, NBA League Pass; Panthers x Sabres às 21h00, Disney+; Raptors x Wizards às 21h30, NBA League Pass; Bruins x Oilers às 21h30, Disney+; Miami x Utah · Fiesta Bowl às 21h30, a confirmar; Bulls x Celtics às 22h00, NBA League Pass; Suns x 76ers às 23h00, a confirmar; Jazz x Knicks às 23h00, NBA League Pass; Canucks x Kraken às 23h30, Disney+"
+     }
+    ]
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "hoje",
+    "quando": "2026-12-30T07:30:00-03:00",
+    "redes": [
+     "tiktok"
+    ],
+    "alt": "Resultados de ontem e jogos de hoje, quarta 30/12, com onde assistir",
+    "legenda": "⚽ O Benfica virou o dérbi: 3 x 1 no Sporting e 9 vitórias seguidas\n\n🏁 Ontem (terça):\nBenfica 3 x 1 Sporting (Pavlidis, Prestianni e Lukebakio)\nCasa Pia 2 x 2 Famalicão\nEverton 0 x 0 Manchester City\nTottenham 1 x 1 Brighton\nHull 0 x 5 Leeds\nWrexham 0 x 1 Blackburn\nSouthampton 0 x 3 West Ham\n\n📺 Hoje (horário de Brasília):\n★ 17h15 · Aston Villa x Liverpool · ESPN e Disney+\n16h30 · Fulham x Arsenal · ESPN e Disney+\n16h30 · Manchester United x Sunderland · ESPN 2 e Disney+\n17h15 · Ipswich x Chelsea · Disney+\n16h30 · Crystal Palace x Bournemouth · YouTube da ESPN 🆓\n16h45 · Dundee United x Celtic · Canal GOL no YouTube 🆓\n\n📌 Salve para ver mais tarde\n📤 Mande para quem torce com você\n\nO Arsenal segura a liderança hoje? 👇\nAmanhã às 7h30: o placar de hoje e os jogos do último dia do ano.\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: Diário de Coimbra, Manchester City, ESPN, Flashscore, Sky Sports e O Povo.\n\n#futebol #ondeassistir #benfica #premierleague #liverpool #arsenal #jogosnatela",
+    "cards": [
+     {
+      "tipo": "placar",
+      "pilula": "TER 29/12",
+      "chamada": "RESULTADOS DE ONTEM",
+      "titulo": "Placar final",
+      "grupos": [
+       {
+        "competicao": "Campeonato Português",
+        "jogos": [
+         {
+          "casa": "Benfica",
+          "gc": 3,
+          "fora": "Sporting",
+          "gf": 1
+         },
+         {
+          "casa": "Casa Pia",
+          "gc": 2,
+          "fora": "Famalicão",
+          "gf": 2
+         }
+        ]
+       },
+       {
+        "competicao": "Premier League",
+        "jogos": [
+         {
+          "casa": "Everton",
+          "gc": 0,
+          "fora": "Manchester City",
+          "gf": 0
+         },
+         {
+          "casa": "Tottenham",
+          "gc": 1,
+          "fora": "Brighton",
+          "gf": 1
+         },
+         {
+          "casa": "Hull",
+          "gc": 0,
+          "fora": "Leeds",
+          "gf": 5
+         }
+        ]
+       }
+      ],
+      "destaque": "Benfica vira o dérbi e encosta no Porto",
+      "destaque_rotulo": "DESTAQUE DO DIA",
+      "fonte": "Conferido em 30/12 à 1h · Diário de Coimbra, Man City, ESPN, Flashscore",
+      "cta": "Arraste →",
+      "redes": [
+       "tiktok"
+      ],
+      "alt": "Resultados de terça, 29/12. Campeonato Português: Benfica 3 x 1 Sporting e Casa Pia 2 x 2 Famalicão. Premier League: Everton 0 x 0 Manchester City, Tottenham 1 x 1 Brighton e Hull 0 x 5 Leeds. Destaque: o Benfica virou o dérbi e ficou a 3 pontos do líder Porto"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "QUA 30/12",
+      "chamada": "JOGOS DE HOJE · HORÁRIO DE BRASÍLIA",
+      "titulo": "Onde assistir",
+      "itens": [
+       {
+        "data": "30/12",
+        "sub": "QUA · 17h15",
+        "titulo": "Aston Villa x Liverpool",
+        "detalhe": "Premier League · ESPN · Disney+",
+        "destaque": true
+       },
+       {
+        "data": "30/12",
+        "sub": "QUA · 16h30",
+        "titulo": "Fulham x Arsenal",
+        "detalhe": "Premier League · ESPN · Disney+"
+       },
+       {
+        "data": "30/12",
+        "sub": "QUA · 16h30",
+        "titulo": "Manchester United x Sunderland",
+        "detalhe": "Premier League · ESPN 2 · Disney+"
+       },
+       {
+        "data": "30/12",
+        "sub": "QUA · 17h15",
+        "titulo": "Ipswich x Chelsea",
+        "detalhe": "Premier League · Disney+"
+       },
+       {
+        "data": "30/12",
+        "sub": "QUA · 16h30",
+        "titulo": "Crystal Palace x Bournemouth",
+        "detalhe": "Premier League · YouTube ESPN",
+        "gratis": true
+       },
+       {
+        "data": "30/12",
+        "sub": "QUA · 16h45",
+        "titulo": "Dundee United x Celtic",
+        "detalhe": "Escocês · Canal GOL · YouTube",
+        "gratis": true
+       }
+      ],
+      "fonte": "Conferido em 30/12 à 1h · O Povo, Gazeta Esportiva, Football Web Pages",
+      "cta": "Salve e compartilhe",
+      "redes": [
+       "tiktok"
+      ],
+      "alt": "Jogos de hoje, quarta 30/12, horário de Brasília: jogo do dia Aston Villa x Liverpool às 17h15, na ESPN e no Disney+; Fulham x Arsenal às 16h30, na ESPN e no Disney+; Manchester United x Sunderland às 16h30, na ESPN 2 e no Disney+; Ipswich x Chelsea às 17h15, no Disney+; Crystal Palace x Bournemouth às 16h30, grátis no YouTube da ESPN; e Dundee United x Celtic às 16h45, grátis no Canal GOL no YouTube"
+     }
+    ]
+   }
+  ]
+ }
+}
