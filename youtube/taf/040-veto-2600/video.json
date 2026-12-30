@@ -1,6 +1,6 @@
 {
   "canal": "taf",
-  "status": "aprovado",
+  "status": "agendado",
   "titulo": "Presidents Have Vetoed 2,600 Bills. Congress Has Struck Back 113 Times.",
   "quando": "2027-01-05T16:00:00-03:00",
   "short_antes_horas": 24,
@@ -78,5 +78,9 @@
     38,
     39
   ],
-  "_como_aprovar": "Vídeo longo semanal montado pelo Craudio em 30/12/2026. Aprofunda o Short 034 (derrubada de veto 98 a 1). Ao fazer merge, o robô narra, monta e agenda para 'quando' (Short de chamada 24 h antes)."
+  "_como_aprovar": "Vídeo longo semanal montado pelo Craudio em 30/12/2026. Aprofunda o Short 034 (derrubada de veto 98 a 1). Ao fazer merge, o robô narra, monta e agenda para 'quando' (Short de chamada 24 h antes).",
+  "video_id": "T96cQjw00FY",
+  "thumbnail": true,
+  "short_id": "f5yGWoM6zHQ",
+  "meta_hash": "5bcd2b29acf25db0"
 }
