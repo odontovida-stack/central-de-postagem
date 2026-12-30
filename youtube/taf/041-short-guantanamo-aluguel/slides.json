@@ -1,0 +1,92 @@
+[
+ {
+  "tipo": "capa",
+  "titulo": "$4,085 a year.",
+  "sub": "What America pays Cuba for Guantánamo Bay",
+  "px": 180,
+  "stamp": "FILE #041",
+  "stamp_top": 150,
+  "file": "041"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "PORT OF HAVANA · DEC. 28, 2026",
+  "valor": "STRIKE",
+  "px": 260,
+  "texto": "U.S. jets hit a naval shipyard and military warehouses",
+  "fonte": "ABC News · CBS News, Dec. 28–29, 2026",
+  "file": "041"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "What was said",
+  "itens": [
+   [
+    "THE PRESIDENT",
+    "Precision",
+    "strike on drones and missiles"
+   ],
+   [
+    "CUBA",
+    "Unprovoked",
+    "military aggression"
+   ],
+   [
+    "DEMOCRATIC SENATORS",
+    "Congress",
+    "should have approved it first"
+   ]
+  ],
+  "px": 84,
+  "fonte": "ABC News · The Intercept, Dec. 29, 2026",
+  "file": "041"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "FEBRUARY 1903",
+  "titulo": "Cuba leases Guantánamo Bay.",
+  "foto": "yt-taf020-archives",
+  "file": "041"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "THE 1903 LEASE · PER YEAR",
+  "valor": "$2,000",
+  "px": 280,
+  "texto": "paid in gold coin",
+  "fonte": "Cuban–American lease, 1903",
+  "file": "041"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "THE RENT CHECK SINCE 1934",
+  "valor": "$4,085",
+  "px": 280,
+  "texto": "written each year by the U.S. Treasury (2014 report)",
+  "fonte": "Star Tribune (2014)",
+  "file": "041"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "CHECKS CUBA CASHED AFTER 1959",
+  "valor": "1",
+  "px": 320,
+  "texto": "by mistake, according to Fidel Castro",
+  "fonte": "Reuters (2007), via Wikipedia",
+  "file": "041"
+ },
+ {
+  "tipo": "citacao",
+  "texto": "So long as the United States of America shall not abandon the said naval station of Guantánamo…",
+  "autor": "Treaty of Relations, U.S. and Cuba, May 29, 1934, Art. III",
+  "px": 62,
+  "file": "041"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "FULL FILE ON THE CHANNEL",
+  "titulo": "Who decides when America strikes?",
+  "foto": "yt-taf020-capitol-dome",
+  "file": "041"
+ }
+]
