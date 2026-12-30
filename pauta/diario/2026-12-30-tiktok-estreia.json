@@ -1,0 +1,97 @@
+{
+  "dia": "30/12/2026",
+  "apurado_em": "2026-12-30",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-chega-amanha",
+        "redes": ["tiktok"],
+        "quando": "2026-12-30T19:00:00-03:00",
+        "alt": "Chega amanhã nos cinemas: as 3 estreias de quinta, 31/12, nos cinemas do Brasil: Angry Birds 3: O Filme, Covarde, de Lukas Dhont, e o chileno Uivo de Inverno",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "grupo:estreia",
+            "pilula": "CHEGA AMANHÃ NOS CINEMAS",
+            "chamada": "QUINTA, 31/12 · VÉSPERA DO ANO-NOVO",
+            "titulo": "3 filmes estreiam no último dia do ano",
+            "caixas": [
+              ["Estreias", "3"],
+              ["Classificação", "6 a 16 anos"]
+            ],
+            "nota": "Uma animação, um drama de guerra e um documentário. Qual combina com a sua virada? Arraste.",
+            "fonte": "Conferido em 30/12 às 11h · Ingresso.com, AdoroCinema, Oficina da Net, Live Hoje",
+            "cta": "Arraste →",
+            "alt": "Capa: chega amanhã nos cinemas. Na quinta, 31/12, véspera do Ano-Novo, 3 filmes estreiam no Brasil, com classificação de 6 a 16 anos: uma animação, um drama de guerra e um documentário"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "CHEGA AMANHÃ NOS CINEMAS",
+            "chamada": "1/3 · ANIMAÇÃO · 6 ANOS",
+            "titulo": "Angry Birds 3: O Filme",
+            "texto": "Red agora é pai e precisa equilibrar a vida em família com mais uma missão para salvar a ilha.",
+            "topicos": [
+              "Animação, aventura e comédia · 98 min",
+              "Direção de John Rice",
+              "Dublagem com Marcelo Adnet e Fábio Porchat",
+              "Programa para levar a família"
+            ],
+            "fonte": "Conferido em 30/12 às 11h · Ingresso.com, AdoroCinema, Live Hoje",
+            "cta": "O drama no próximo →",
+            "alt": "1 de 3: Angry Birds 3: O Filme, animação de 98 minutos, classificação 6 anos, direção de John Rice, com dublagem de Marcelo Adnet e Fábio Porchat. Red agora é pai e precisa equilibrar a vida em família com mais uma missão"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "CHEGA AMANHÃ NOS CINEMAS",
+            "chamada": "2/3 · DRAMA · 16 ANOS",
+            "titulo": "Covarde, de Lukas Dhont",
+            "texto": "Em 1916, na Primeira Guerra, um soldado belga entra numa companhia de teatro perto da linha de frente para não perder a cabeça.",
+            "topicos": [
+              "Do mesmo diretor de Close",
+              "Drama histórico · 127 min",
+              "Teve sessões antecipadas desde 17/12",
+              "Para quem gosta de cinema de autor"
+            ],
+            "fonte": "Conferido em 30/12 às 11h · AdoroCinema, Ingresso.com, Live Hoje",
+            "cta": "O documentário no próximo →",
+            "alt": "2 de 3: Covarde, drama histórico de Lukas Dhont, o mesmo diretor de Close, com 127 minutos e classificação 16 anos. Em 1916, na Primeira Guerra, um soldado belga entra numa companhia de teatro perto da linha de frente. Teve sessões antecipadas desde 17/12"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "CHEGA AMANHÃ NOS CINEMAS",
+            "chamada": "3/3 · DOCUMENTÁRIO · 12 ANOS",
+            "titulo": "Uivo de Inverno",
+            "texto": "Dois sobreviventes da Colônia Dignidad vivem isolados na Patagônia chilena e tentam não deixar o passado ser esquecido.",
+            "topicos": [
+              "Do Chile, direção de Matías Rojas Valencia",
+              "Mistura depoimentos reais e ficção",
+              "Documentário · 85 min",
+              "Para quem gosta de história real"
+            ],
+            "fonte": "Conferido em 30/12 às 11h · AdoroCinema, Ingresso.com, Live Hoje",
+            "cta": "Responda no próximo →",
+            "alt": "3 de 3: Uivo de Inverno, documentário chileno de Matías Rojas Valencia, com 85 minutos e classificação 12 anos. Dois sobreviventes da Colônia Dignidad vivem isolados na Patagônia chilena; o filme mistura depoimentos reais e ficção"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "grupo:estreia",
+            "pilula": "CHEGA AMANHÃ NOS CINEMAS",
+            "chamada": "RESPONDA",
+            "titulo": "Qual você vê primeiro?",
+            "opcoes": [
+              "Angry Birds 3",
+              "Covarde",
+              "Uivo de Inverno",
+              "Na virada eu fico em casa"
+            ],
+            "fonte": "Conferido em 30/12 às 11h",
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual você vê primeiro? A) Angry Birds 3, B) Covarde, C) Uivo de Inverno, D) Na virada eu fico em casa"
+          }
+        ],
+        "legenda": "🎬 Cinema na véspera do Ano-Novo? 3 filmes chegam amanhã 👇\n\n🐦 Angry Birds 3: Red agora é pai · animação · 6 anos\n🎭 Covarde: drama na 1ª Guerra, do diretor de Close · 16 anos\n🏔️ Uivo de Inverno: documentário chileno · 12 anos\n📅 Estreiam quinta, 31/12, nos cinemas do Brasil\n📊 Amanhã às 19h: ESTREOU HOJE\n\nQual você vê primeiro? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#filmes #cinema #estreias #angrybirds #oquever"
+      }
+    ]
+  }
+}
