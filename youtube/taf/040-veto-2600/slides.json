@@ -1,0 +1,504 @@
+[
+ {
+  "tipo": "capa",
+  "foto": "yt-taf020-capitol-dome",
+  "titulo": "2,600 Vetoes. 113 Overrides.",
+  "sub": "How presidents say no, and the rare times Congress says no back.",
+  "px": 124,
+  "stamp": "FILE #040",
+  "file": "040"
+ },
+ {
+  "tipo": "numero",
+  "foto": "yt-taf020-senate-chamber",
+  "rotulo": "PRESIDENTIAL VETOES SINCE 1789",
+  "valor": "2,600",
+  "px": 300,
+  "texto": "bills sent back by presidents, from Washington to today",
+  "fonte": "U.S. Senate, Vetoes 1789 to Present (Dec. 2026)",
+  "file": "040"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "VETOES OVERRIDDEN BY CONGRESS",
+  "valor": "113",
+  "px": 320,
+  "texto": "about 1 in 23. When a president says no, the no almost always stands.",
+  "fonte": "U.S. Senate, Vetoes 1789 to Present (Dec. 2026)",
+  "file": "040"
+ },
+ {
+  "tipo": "lista",
+  "titulo": "The veto file, in six documents",
+  "itens": [
+   "1792 · The first no",
+   "1832 · The political no",
+   "1845 · The first override",
+   "1866 · The law Congress forced",
+   "1947 · Three days",
+   "1996 · The veto that lasted two years"
+  ],
+  "file": "040"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "DOCUMENT 1 · APRIL 5, 1792",
+  "titulo": "The first no",
+  "foto": "yt-taf028-printing-press",
+  "file": "040",
+  "parte": "PART 1"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "Article I, Section 7",
+  "itens": [
+   [
+    "THE CLOCK",
+    "10 days",
+    "Sundays excepted"
+   ],
+   [
+    "THE ANSWER",
+    "Objections",
+    "in writing, back to Congress"
+   ],
+   [
+    "THE OVERRIDE",
+    "2/3",
+    "of each chamber"
+   ]
+  ],
+  "px": 90,
+  "fonte": "U.S. Constitution, Art. I, Sec. 7 · CRS RS22188",
+  "file": "040",
+  "parte": "PART 1"
+ },
+ {
+  "tipo": "citacao",
+  "foto": "yt-taf020-archives",
+  "texto": "There is no one proportion or divisor which, applied to the respective numbers of the States, will yield the number and allotment of Representatives proposed by the bill.",
+  "autor": "George Washington, veto message, April 5, 1792",
+  "px": 54,
+  "file": "040",
+  "parte": "PART 1"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "THE FIX · APRIL 10, 1792",
+  "valor": "1 PER 33,000",
+  "px": 220,
+  "texto": "Congress dropped the vetoed bill and chose a new ratio for the House.",
+  "fonte": "Founders Online, National Archives (Papers of George Washington)",
+  "file": "040",
+  "parte": "PART 1"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "DOCUMENT 2 · JULY 10, 1832",
+  "titulo": "The political no",
+  "foto": "yt-taf024-treasury",
+  "file": "040",
+  "parte": "PART 2"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "THE SECOND BANK OF THE UNITED STATES",
+  "valor": "1832",
+  "px": 300,
+  "texto": "Congress voted to renew the Bank's charter. The Supreme Court had upheld the Bank in 1819.",
+  "fonte": "Avalon Project, Yale Law School",
+  "file": "040",
+  "parte": "PART 2"
+ },
+ {
+  "tipo": "citacao",
+  "texto": "It is to be regretted that the rich and powerful too often bend the acts of government to their selfish purposes.",
+  "autor": "Andrew Jackson, Bank veto message, July 10, 1832",
+  "px": 64,
+  "file": "040",
+  "parte": "PART 2"
+ },
+ {
+  "tipo": "citacao",
+  "texto": "The Congress, the Executive, and the Court must each for itself be guided by its own opinion of the Constitution.",
+  "autor": "Andrew Jackson, Bank veto message, July 10, 1832",
+  "px": 64,
+  "file": "040",
+  "parte": "PART 2"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "Andrew Jackson's vetoes",
+  "itens": [
+   [
+    "VETOED",
+    "12",
+    "bills, 1829–1837"
+   ],
+   [
+    "OVERRIDDEN",
+    "0",
+    "not one"
+   ],
+   [
+    "POCKET VETOES",
+    "7",
+    "no override possible"
+   ]
+  ],
+  "px": 110,
+  "fonte": "U.S. Senate, Vetoes 1789 to Present (Dec. 2026)",
+  "file": "040",
+  "parte": "PART 2"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "DOCUMENT 3 · MARCH 3, 1845",
+  "titulo": "The first override",
+  "foto": "yt-taf020-senate-chamber",
+  "file": "040",
+  "parte": "PART 3"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "1789 TO 1845",
+  "valor": "56 YEARS",
+  "px": 260,
+  "texto": "without a single override. Then John Tyler vetoed a bill on revenue cutters, the Treasury's armed ships.",
+  "fonte": "U.S. Senate, vetoes of John Tyler",
+  "file": "040",
+  "parte": "PART 3"
+ },
+ {
+  "tipo": "broll",
+  "commons": "File:Time Lapse of Capitol Rotunda Preparations for Capitol Dome Project.webm",
+  "inicio": 2,
+  "duracao": 10,
+  "legenda": "Two-thirds, in both chambers",
+  "file": "040",
+  "parte": "PART 3"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "The first override, March 3, 1845",
+  "itens": [
+   [
+    "VETOED",
+    "Feb. 20",
+    "1845"
+   ],
+   [
+    "HOUSE",
+    "127–30",
+    "to override"
+   ],
+   [
+    "SENATE",
+    "41–1",
+    "to override"
+   ]
+  ],
+  "px": 100,
+  "fonte": "U.S. Senate, vetoes of John Tyler (S. Jour. · H. Jour.)",
+  "file": "040",
+  "parte": "PART 3"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "DOCUMENT 4 · MARCH 27, 1866",
+  "titulo": "The law Congress forced",
+  "foto": "yt-taf002-capitol",
+  "file": "040",
+  "parte": "PART 4"
+ },
+ {
+  "tipo": "numero",
+  "foto": "yt-taf020-archives",
+  "rotulo": "CIVIL RIGHTS ACT OF 1866",
+  "valor": "CITIZENS",
+  "px": 240,
+  "texto": "People born in the U.S. declared citizens, with the same right to make contracts, sue and own property.",
+  "fonte": "National Constitution Center, Historic Document Library",
+  "file": "040",
+  "parte": "PART 4"
+ },
+ {
+  "tipo": "citacao",
+  "texto": "It is another step, or rather stride, toward centralization and the concentration of all legislative powers in the National Government.",
+  "autor": "Andrew Johnson, veto message, March 27, 1866",
+  "px": 60,
+  "file": "040",
+  "parte": "PART 4"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "The override, April 1866",
+  "itens": [
+   [
+    "SENATE · APRIL 6",
+    "33–15",
+    "to override"
+   ],
+   [
+    "HOUSE · APRIL 9",
+    "122–41",
+    "to override"
+   ],
+   [
+    "RESULT",
+    "Law",
+    "first major law passed over a veto"
+   ]
+  ],
+  "px": 100,
+  "fonte": "House Divided (Dickinson College) · U.S. Capitol Visitor Center",
+  "file": "040",
+  "parte": "PART 4"
+ },
+ {
+  "tipo": "barras",
+  "titulo": "Vetoes overridden, selected presidents",
+  "barras": [
+   [
+    "A. Johnson",
+    15,
+    "15"
+   ],
+   [
+    "Truman",
+    12,
+    "12"
+   ],
+   [
+    "F. D. Roosevelt",
+    9,
+    "9"
+   ],
+   [
+    "Reagan",
+    9,
+    "9"
+   ],
+   [
+    "Nixon",
+    7,
+    "7"
+   ],
+   [
+    "Obama",
+    1,
+    "1"
+   ]
+  ],
+  "fonte": "U.S. Senate, Vetoes 1789 to Present (Dec. 2026)",
+  "file": "040",
+  "parte": "PART 4"
+ },
+ {
+  "tipo": "numero",
+  "foto": "yt-taf028-file-cabinet",
+  "rotulo": "COMING UP",
+  "valor": "?",
+  "px": 320,
+  "texto": "A new veto, used 83 times, then taken away. And the veto Congress can never answer.",
+  "file": "040",
+  "parte": "PART 4"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "THE DRAWER",
+  "titulo": "The silent veto",
+  "foto": "yt-taf028-file-cabinet",
+  "file": "040",
+  "parte": "PART 5"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "THE POCKET VETO",
+  "valor": "10 DAYS",
+  "px": 300,
+  "texto": "If Congress adjourns and the bill can't be returned, the president does nothing. The bill dies. No override vote.",
+  "fonte": "U.S. Constitution, Art. I, Sec. 7 · CRS RS22188",
+  "file": "040",
+  "parte": "PART 5"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "Every veto since 1789, by type",
+  "itens": [
+   [
+    "REGULAR",
+    "1,534",
+    "can be overridden"
+   ],
+   [
+    "POCKET",
+    "1,066",
+    "about 41%: no override"
+   ],
+   [
+    "OVERRIDDEN",
+    "113",
+    "all of them regular"
+   ]
+  ],
+  "px": 100,
+  "fonte": "U.S. Senate, Vetoes 1789 to Present (Dec. 2026)",
+  "file": "040",
+  "parte": "PART 5"
+ },
+ {
+  "tipo": "broll",
+  "commons": "File:Washington Monument flags 2022-03-28 18-48-12 1.webm",
+  "inicio": 0,
+  "duracao": 10,
+  "legenda": "Record: 635 vetoes, F. D. Roosevelt, 1933–1945",
+  "file": "040",
+  "parte": "PART 5"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "MOST VETOES BEFORE 1961",
+  "valor": "1 PERSON",
+  "px": 260,
+  "texto": "were of private bills: laws written for a single person, such as one claim or one pension.",
+  "fonte": "Congressional Research Service, RS22188",
+  "file": "040",
+  "parte": "PART 5"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "DOCUMENT 5 · JUNE 20, 1947",
+  "titulo": "Three days",
+  "foto": "yt-taf001-white-house",
+  "file": "040",
+  "parte": "PART 6"
+ },
+ {
+  "tipo": "citacao",
+  "texto": "I have concluded that this bill would prove to be unworkable.",
+  "autor": "Harry S. Truman, veto of the Taft-Hartley bill, June 20, 1947",
+  "px": 72,
+  "file": "040",
+  "parte": "PART 6"
+ },
+ {
+  "tipo": "linha",
+  "titulo": "Taft-Hartley, June 1947",
+  "marcos": [
+   [
+    "JUNE 20",
+    "Truman vetoes the bill"
+   ],
+   [
+    "JUNE 20",
+    "House overrides, 331–83"
+   ],
+   [
+    "JUNE 23",
+    "Senate overrides, 68–25"
+   ],
+   [
+    "JUNE 23",
+    "Law, without his signature"
+   ]
+  ],
+  "fonte": "Truman Library · NPR · U.S. Capitol Visitor Center",
+  "file": "040",
+  "parte": "PART 6"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "DOCUMENT 6 · APRIL 9, 1996",
+  "titulo": "The veto that lasted two years",
+  "foto": "yt-taf016-law-library",
+  "file": "040",
+  "parte": "PART 7"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "LINE ITEM VETO ACT · ITEMS CANCELED",
+  "valor": "83",
+  "px": 320,
+  "texto": "used by President Clinton on 11 spending bills",
+  "fonte": "EBSCO Research Starters, Supreme Court Strikes Down Line-Item Veto",
+  "file": "040",
+  "parte": "PART 7"
+ },
+ {
+  "tipo": "numero",
+  "foto": "yt-taf016-supreme-court",
+  "rotulo": "CLINTON v. CITY OF NEW YORK · JUNE 25, 1998",
+  "valor": "6–3",
+  "px": 320,
+  "texto": "Struck down: the Constitution gives a president no power to amend or repeal part of a law.",
+  "fonte": "Clinton v. City of New York, 524 U.S. 417 (1998)",
+  "file": "040",
+  "parte": "PART 7"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "THE ANSWER",
+  "titulo": "Forty-one to one, again",
+  "foto": "yt-taf002-house-chamber",
+  "file": "040",
+  "parte": "PART 8"
+ },
+ {
+  "tipo": "duplo",
+  "titulo": "Three near-unanimous Senate overrides",
+  "itens": [
+   [
+    "MARCH 3, 1845",
+    "41–1",
+    "revenue cutters"
+   ],
+   [
+    "SEPT. 28, 2016",
+    "97–1",
+    "9/11 lawsuits (JASTA)"
+   ],
+   [
+    "DEC. 17, 2026",
+    "98–1",
+    "Epstein files enforcement"
+   ]
+  ],
+  "px": 100,
+  "fonte": "U.S. Senate roll call votes · AP · NPR",
+  "file": "040",
+  "parte": "PART 8"
+ },
+ {
+  "tipo": "numero",
+  "rotulo": "ONE-THIRD OF THE SENATE, PLUS ONE",
+  "valor": "34 VOTES",
+  "px": 260,
+  "texto": "enough to sustain a veto when all 100 senators vote",
+  "fonte": "U.S. Constitution, Art. I, Sec. 7 · CRS RS22188",
+  "file": "040",
+  "parte": "PART 8"
+ },
+ {
+  "tipo": "lista",
+  "titulo": "The veto file",
+  "itens": [
+   "1792 · A check, then a fix",
+   "1832 · A political weapon",
+   "1845 · Congress strikes back, 41–1",
+   "1866 · A civil rights law forced through",
+   "1998 · The line-item veto struck down",
+   "2026 · 98–1"
+  ],
+  "file": "040",
+  "parte": "PART 9"
+ },
+ {
+  "tipo": "capitulo",
+  "numero": "A president can veto a bill.",
+  "titulo": "He can't veto an interest rate.",
+  "foto": "yt-taf032-white-house-library",
+  "file": "040",
+  "parte": "PART 9"
+ }
+]
