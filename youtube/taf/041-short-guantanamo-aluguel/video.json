@@ -1,7 +1,7 @@
 {
   "canal": "taf",
   "formato": "short",
-  "status": "aprovado",
+  "status": "agendado",
   "titulo": "The U.S. just struck Cuba. Its base in Cuba still has a $4,085 lease. #shorts",
   "quando": "2027-01-01T12:00:00-03:00",
   "tags": [
@@ -26,5 +26,8 @@
     "similarity_boost": 0.8,
     "style": 0.2
   },
-  "_como_aprovar": "Short pedido pelo Luiz em 30/12/2026 (crise EUA x Cuba), montado pelo Craudio. Alimenta o longo 020-war-powers-1973. Ao fazer merge, o robô narra, monta e agenda para 'quando'."
+  "_como_aprovar": "Short pedido pelo Luiz em 30/12/2026 (crise EUA x Cuba), montado pelo Craudio. Alimenta o longo 020-war-powers-1973. Ao fazer merge, o robô narra, monta e agenda para 'quando'.",
+  "video_id": "JJGwAYoJq0A",
+  "short_id": "JJGwAYoJq0A",
+  "meta_hash": "a1c2ef181b905ba7"
 }
