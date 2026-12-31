@@ -1,4 +1,125 @@
 {
+ "ig:18153496492588699": {
+  "rede": "instagram",
+  "id": "18153496492588699",
+  "conta": "brasil2359",
+  "pasta": "2026-12-29-brasil2359-relogio-video",
+  "tipo": "reels",
+  "publicado_em": "2026-12-31T16:01:06+00:00",
+  "dia_semana": "Thu",
+  "hora": 13,
+  "idioma": "pt",
+  "assunto": "relogio-video",
+  "titulo": "⏱️ Em 29/12, o relógio atrasou 20 s e foi a 23:50:55"
+ },
+ "fb:1156986513764797": {
+  "rede": "facebook",
+  "id": "1156986513764797",
+  "conta": "brasil2359",
+  "pasta": "2026-12-29-brasil2359-relogio-video",
+  "tipo": "reels",
+  "publicado_em": "2026-12-31T16:01:06+00:00",
+  "dia_semana": "Thu",
+  "hora": 13,
+  "idioma": "pt",
+  "assunto": "relogio-video",
+  "titulo": "⏱️ Em 29/12, o relógio atrasou 20 s e foi a 23:50:55"
+ },
+ "ig:18040897757899880": {
+  "rede": "instagram",
+  "id": "18040897757899880",
+  "conta": "brasil2359",
+  "pasta": "2026-12-29-brasil2359-desemprego",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-31T15:02:12+00:00",
+  "dia_semana": "Thu",
+  "hora": 12,
+  "idioma": "pt",
+  "assunto": "desemprego",
+  "titulo": "Desemprego cai a 5,0%, a menor taxa desde o início da série, em 2012."
+ },
+ "fb:122120428929521412": {
+  "rede": "facebook",
+  "id": "122120428929521412",
+  "conta": "brasil2359",
+  "pasta": "2026-12-29-brasil2359-desemprego",
+  "tipo": "imagem",
+  "publicado_em": "2026-12-31T15:02:12+00:00",
+  "dia_semana": "Thu",
+  "hora": 12,
+  "idioma": "pt",
+  "assunto": "desemprego",
+  "titulo": "Desemprego cai a 5,0%, a menor taxa desde o início da série, em 2012."
+ },
+ "yo:8kSlDWrPQTw": {
+  "rede": "youtube",
+  "id": "8kSlDWrPQTw",
+  "conta": "The American File",
+  "tipo": "video",
+  "publicado_em": "2026-12-31T12:00:00+00:00",
+  "dia_semana": "Thu",
+  "hora": null,
+  "titulo": "Congress agreed unanimously on AI chips for China. In 1987, it was submarine parts. #shorts",
+  "idioma": "en",
+  "ultimo": {
+   "visualizacoes": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "em": "2026-12-31T17:26:41+00:00"
+  }
+ },
+ "ig:18137510551833325": {
+  "rede": "instagram",
+  "id": "18137510551833325",
+  "conta": "jogosnatela",
+  "pasta": "2026-12-31-jogosnatela-reel-hoje",
+  "tipo": "reels",
+  "publicado_em": "2026-12-31T10:38:42+00:00",
+  "dia_semana": "Thu",
+  "hora": 7,
+  "idioma": "pt",
+  "assunto": "reel-hoje",
+  "titulo": "⚽ O Liverpool perdia por 2 x 0 e virou para 5 x 2 no Aston Villa"
+ },
+ "fb:1185862030499788": {
+  "rede": "facebook",
+  "id": "1185862030499788",
+  "conta": "jogosnatela",
+  "pasta": "2026-12-31-jogosnatela-reel-hoje",
+  "tipo": "reels",
+  "publicado_em": "2026-12-31T10:38:42+00:00",
+  "dia_semana": "Thu",
+  "hora": 7,
+  "idioma": "pt",
+  "assunto": "reel-hoje",
+  "titulo": "⚽ O Liverpool perdia por 2 x 0 e virou para 5 x 2 no Aston Villa"
+ },
+ "ig:18178466092473280": {
+  "rede": "instagram",
+  "id": "18178466092473280",
+  "conta": "esportesnatela",
+  "pasta": "2026-12-31-esportesnatela-carrossel-agenda-completa",
+  "tipo": "carrossel",
+  "publicado_em": "2026-12-31T10:00:21+00:00",
+  "dia_semana": "Thu",
+  "hora": 7,
+  "idioma": "pt",
+  "assunto": "carrossel-agenda-completa",
+  "titulo": "📺 Agenda esportiva de quinta-feira, 31/12 (horário de Brasília)"
+ },
+ "fb:1208306652358113_122132570865372104": {
+  "rede": "facebook",
+  "id": "1208306652358113_122132570865372104",
+  "conta": "esportesnatela",
+  "pasta": "2026-12-31-esportesnatela-carrossel-agenda-completa",
+  "tipo": "carrossel",
+  "publicado_em": "2026-12-31T10:00:21+00:00",
+  "dia_semana": "Thu",
+  "hora": 7,
+  "idioma": "pt",
+  "assunto": "carrossel-agenda-completa",
+  "titulo": "📺 Agenda esportiva de quinta-feira, 31/12 (horário de Brasília)"
+ },
  "ig:18032557388928123": {
   "rede": "instagram",
   "id": "18032557388928123",
@@ -36,7 +157,19 @@
   "hora": 20,
   "idioma": "pt",
   "assunto": "carrossel-estreias-mais-esperadas",
-  "titulo": "🌋 3 pessoas para sacrificar a um vulcão. Sacrifício chega hoje ao Prime Video, e Jumanji volta aos cinemas na semana que"
+  "titulo": "🌋 3 pessoas para sacrificar a um vulcão. Sacrifício chega hoje ao Prime Video, e Jumanji volta aos cinemas na semana que",
+  "ultimo": {
+   "alcance": 1,
+   "visualizacoes": 3,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "seguidores_ganhos": 0,
+   "visitas_perfil": 0,
+   "em": "2026-12-31T17:24:39+00:00"
+  }
  },
  "fb:1126954220509063_122150187873378589": {
   "rede": "facebook",
@@ -62,7 +195,19 @@
   "hora": 19,
   "idioma": "pt",
   "assunto": "carrossel-frente-a-frente-gibbs-smith-njigba",
-  "titulo": "🏈 Desde 2012, só quarterback ganha o MVP da NFL. Estes dois podem quebrar a sequência."
+  "titulo": "🏈 Desde 2012, só quarterback ganha o MVP da NFL. Estes dois podem quebrar a sequência.",
+  "ultimo": {
+   "alcance": 0,
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "compartilhamentos": 0,
+   "salvamentos": 0,
+   "interacoes": 0,
+   "seguidores_ganhos": 0,
+   "visitas_perfil": 0,
+   "em": "2026-12-31T17:24:39+00:00"
+  }
  },
  "fb:1208306652358113_122132524191372104": {
   "rede": "facebook",
@@ -98,7 +243,7 @@
    "salvamentos": 0,
    "interacoes": 0,
    "tempo_medio_ms": 0,
-   "em": "2026-12-31T09:44:14+00:00"
+   "em": "2026-12-31T17:24:42+00:00"
   }
  },
  "fb:2072674693650261": {
@@ -116,7 +261,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:44:47+00:00"
+   "em": "2026-12-31T17:25:11+00:00"
   }
  },
  "ig:18106079210414481": {
@@ -141,7 +286,7 @@
    "interacoes": 0,
    "seguidores_ganhos": 0,
    "visitas_perfil": 0,
-   "em": "2026-12-31T09:44:15+00:00"
+   "em": "2026-12-31T17:24:42+00:00"
   }
  },
  "fb:122132516769372104": {
@@ -159,7 +304,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:44:49+00:00"
+   "em": "2026-12-31T17:25:12+00:00"
   }
  },
  "ig:17913484251333175": {
@@ -184,7 +329,7 @@
    "interacoes": 0,
    "seguidores_ganhos": 0,
    "visitas_perfil": 0,
-   "em": "2026-12-31T09:44:15+00:00"
+   "em": "2026-12-31T17:24:43+00:00"
   }
  },
  "fb:122133441231365966": {
@@ -202,7 +347,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:44:51+00:00"
+   "em": "2026-12-31T17:25:13+00:00"
   }
  },
  "ig:18163373515474237": {
@@ -226,7 +371,20 @@
    "salvamentos": 0,
    "interacoes": 0,
    "tempo_medio_ms": 426,
-   "em": "2026-12-31T09:44:19+00:00"
+   "em": "2026-12-31T17:24:45+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 2,
+    "visualizacoes": 2,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "tempo_medio_ms": 426,
+    "em": "2026-12-31T17:24:45+00:00"
+   }
   }
  },
  "fb:2132405820801517": {
@@ -244,7 +402,14 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:44:53+00:00"
+   "em": "2026-12-31T17:25:14+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-31T17:25:14+00:00"
+   }
   }
  },
  "ig:18129447910937777": {
@@ -269,7 +434,21 @@
    "interacoes": 0,
    "seguidores_ganhos": 0,
    "visitas_perfil": 0,
-   "em": "2026-12-31T09:44:20+00:00"
+   "em": "2026-12-31T17:24:46+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "seguidores_ganhos": 0,
+    "visitas_perfil": 0,
+    "em": "2026-12-31T17:24:46+00:00"
+   }
   }
  },
  "fb:122120296683521412": {
@@ -287,7 +466,14 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:44:54+00:00"
+   "em": "2026-12-31T17:25:15+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-31T17:25:15+00:00"
+   }
   }
  },
  "ig:18110389232454649": {
@@ -303,8 +489,8 @@
   "assunto": "destaque-hoje",
   "titulo": "🎬 Chris Evans e Anya Taylor-Joy juntos num suspense: Sacrifício chega hoje ao Prime Video",
   "ultimo": {
-   "alcance": 0,
-   "visualizacoes": 0,
+   "alcance": 1,
+   "visualizacoes": 1,
    "curtidas": 0,
    "comentarios": 0,
    "compartilhamentos": 0,
@@ -312,7 +498,21 @@
    "interacoes": 0,
    "seguidores_ganhos": 0,
    "visitas_perfil": 0,
-   "em": "2026-12-31T09:44:20+00:00"
+   "em": "2026-12-31T17:24:46+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 1,
+    "visualizacoes": 1,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "seguidores_ganhos": 0,
+    "visitas_perfil": 0,
+    "em": "2026-12-31T17:24:46+00:00"
+   }
   }
  },
  "fb:122150114655378589": {
@@ -330,7 +530,14 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:44:55+00:00"
+   "em": "2026-12-31T17:25:15+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-31T17:25:15+00:00"
+   }
   }
  },
  "yo:-xeai_RJVwk": {
@@ -347,7 +554,15 @@
    "visualizacoes": 19,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "visualizacoes": 19,
+    "curtidas": 1,
+    "comentarios": 0,
+    "em": "2026-12-31T17:26:41+00:00"
+   }
   }
  },
  "ig:17984236809172033": {
@@ -371,7 +586,20 @@
    "salvamentos": 0,
    "interacoes": 0,
    "tempo_medio_ms": 0,
-   "em": "2026-12-31T09:44:24+00:00"
+   "em": "2026-12-31T17:24:49+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "tempo_medio_ms": 0,
+    "em": "2026-12-31T17:24:49+00:00"
+   }
   }
  },
  "fb:1197271376177004": {
@@ -389,7 +617,14 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:44:57+00:00"
+   "em": "2026-12-31T17:25:16+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-31T17:25:16+00:00"
+   }
   }
  },
  "ig:18113236448623224": {
@@ -413,7 +648,20 @@
    "salvamentos": 0,
    "interacoes": 0,
    "tempo_medio_ms": 821,
-   "em": "2026-12-31T09:44:29+00:00"
+   "em": "2026-12-31T17:24:51+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 2,
+    "visualizacoes": 4,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "tempo_medio_ms": 821,
+    "em": "2026-12-31T17:24:51+00:00"
+   }
   }
  },
  "fb:2697799590657562": {
@@ -431,7 +679,14 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:44:58+00:00"
+   "em": "2026-12-31T17:25:17+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-31T17:25:17+00:00"
+   }
   }
  },
  "ig:17965696503272782": {
@@ -456,7 +711,21 @@
    "interacoes": 0,
    "seguidores_ganhos": 0,
    "visitas_perfil": 0,
-   "em": "2026-12-31T09:44:29+00:00"
+   "em": "2026-12-31T17:24:52+00:00"
+  },
+  "fotos": {
+   "d1": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "seguidores_ganhos": 0,
+    "visitas_perfil": 0,
+    "em": "2026-12-31T17:24:52+00:00"
+   }
   }
  },
  "fb:1208306652358113_122132450013372104": {
@@ -986,7 +1255,7 @@
    "visualizacoes": 1,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -1323,7 +1592,7 @@
    "interacoes": 0,
    "seguidores_ganhos": 0,
    "visitas_perfil": 0,
-   "em": "2026-12-29T17:27:20+00:00"
+   "em": "2026-12-31T17:24:52+00:00"
   },
   "fotos": {
    "d1": {
@@ -1337,6 +1606,18 @@
     "seguidores_ganhos": 0,
     "visitas_perfil": 0,
     "em": "2026-12-29T17:27:20+00:00"
+   },
+   "d3": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "seguidores_ganhos": 0,
+    "visitas_perfil": 0,
+    "em": "2026-12-31T17:24:52+00:00"
    }
   }
  },
@@ -1355,13 +1636,18 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-29T17:28:06+00:00"
+   "em": "2026-12-31T17:25:23+00:00"
   },
   "fotos": {
    "d1": {
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-29T17:28:06+00:00"
+   },
+   "d3": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-31T17:25:23+00:00"
    }
   }
  },
@@ -1386,7 +1672,7 @@
    "salvamentos": 0,
    "interacoes": 0,
    "tempo_medio_ms": 0,
-   "em": "2026-12-29T17:27:23+00:00"
+   "em": "2026-12-31T17:24:54+00:00"
   },
   "fotos": {
    "d1": {
@@ -1399,6 +1685,17 @@
     "interacoes": 0,
     "tempo_medio_ms": 0,
     "em": "2026-12-29T17:27:23+00:00"
+   },
+   "d3": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "tempo_medio_ms": 0,
+    "em": "2026-12-31T17:24:54+00:00"
    }
   }
  },
@@ -1417,13 +1714,18 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-29T17:28:08+00:00"
+   "em": "2026-12-31T17:25:24+00:00"
   },
   "fotos": {
    "d1": {
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-29T17:28:08+00:00"
+   },
+   "d3": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-31T17:25:24+00:00"
    }
   }
  },
@@ -1441,7 +1743,7 @@
    "visualizacoes": 8,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -1449,6 +1751,12 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-29T17:30:29+00:00"
+   },
+   "d3": {
+    "visualizacoes": 8,
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-31T17:26:41+00:00"
    }
   }
  },
@@ -1473,7 +1781,7 @@
    "salvamentos": 0,
    "interacoes": 0,
    "tempo_medio_ms": 0,
-   "em": "2026-12-29T17:27:27+00:00"
+   "em": "2026-12-31T17:24:57+00:00"
   },
   "fotos": {
    "d1": {
@@ -1486,6 +1794,17 @@
     "interacoes": 0,
     "tempo_medio_ms": 0,
     "em": "2026-12-29T17:27:27+00:00"
+   },
+   "d3": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "tempo_medio_ms": 0,
+    "em": "2026-12-31T17:24:57+00:00"
    }
   }
  },
@@ -1504,13 +1823,18 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-29T17:28:09+00:00"
+   "em": "2026-12-31T17:25:24+00:00"
   },
   "fotos": {
    "d1": {
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-29T17:28:09+00:00"
+   },
+   "d3": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-31T17:25:24+00:00"
    }
   }
  },
@@ -1535,7 +1859,7 @@
    "salvamentos": 0,
    "interacoes": 0,
    "tempo_medio_ms": 1471,
-   "em": "2026-12-29T17:27:31+00:00"
+   "em": "2026-12-31T17:24:59+00:00"
   },
   "fotos": {
    "d1": {
@@ -1548,6 +1872,17 @@
     "interacoes": 0,
     "tempo_medio_ms": 1471,
     "em": "2026-12-29T17:27:31+00:00"
+   },
+   "d3": {
+    "alcance": 0,
+    "visualizacoes": 1,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "tempo_medio_ms": 1471,
+    "em": "2026-12-31T17:24:59+00:00"
    }
   }
  },
@@ -1566,13 +1901,18 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-29T17:28:10+00:00"
+   "em": "2026-12-31T17:25:25+00:00"
   },
   "fotos": {
    "d1": {
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-29T17:28:10+00:00"
+   },
+   "d3": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-31T17:25:25+00:00"
    }
   }
  },
@@ -1598,7 +1938,7 @@
    "interacoes": 0,
    "seguidores_ganhos": 0,
    "visitas_perfil": 0,
-   "em": "2026-12-29T17:27:31+00:00"
+   "em": "2026-12-31T17:25:00+00:00"
   },
   "fotos": {
    "d1": {
@@ -1612,6 +1952,18 @@
     "seguidores_ganhos": 0,
     "visitas_perfil": 0,
     "em": "2026-12-29T17:27:31+00:00"
+   },
+   "d3": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "seguidores_ganhos": 0,
+    "visitas_perfil": 0,
+    "em": "2026-12-31T17:25:00+00:00"
    }
   }
  },
@@ -2690,7 +3042,7 @@
    "visualizacoes": 5,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -3631,7 +3983,7 @@
    "interacoes": 0,
    "seguidores_ganhos": 0,
    "visitas_perfil": 0,
-   "em": "2026-12-28T09:43:44+00:00"
+   "em": "2026-12-31T17:25:00+00:00"
   },
   "fotos": {
    "d1": {
@@ -3655,6 +4007,18 @@
     "seguidores_ganhos": 0,
     "visitas_perfil": 0,
     "em": "2026-12-28T09:43:44+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "seguidores_ganhos": 0,
+    "visitas_perfil": 0,
+    "em": "2026-12-31T17:25:00+00:00"
    }
   }
  },
@@ -3692,7 +4056,7 @@
    "salvamentos": 0,
    "interacoes": 0,
    "tempo_medio_ms": 945,
-   "em": "2026-12-27T16:25:21+00:00"
+   "em": "2026-12-31T17:25:03+00:00"
   },
   "fotos": {
    "d1": {
@@ -3716,6 +4080,17 @@
     "interacoes": 0,
     "tempo_medio_ms": 945,
     "em": "2026-12-27T16:25:21+00:00"
+   },
+   "d7": {
+    "alcance": 2,
+    "visualizacoes": 2,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "tempo_medio_ms": 945,
+    "em": "2026-12-31T17:25:03+00:00"
    }
   }
  },
@@ -3734,7 +4109,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-27T16:25:54+00:00"
+   "em": "2026-12-31T17:25:31+00:00"
   },
   "fotos": {
    "d1": {
@@ -3746,6 +4121,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-27T16:25:54+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-31T17:25:31+00:00"
    }
   }
  },
@@ -3771,7 +4151,7 @@
    "interacoes": 0,
    "seguidores_ganhos": 0,
    "visitas_perfil": 0,
-   "em": "2026-12-27T16:25:21+00:00"
+   "em": "2026-12-31T17:25:03+00:00"
   },
   "fotos": {
    "d1": {
@@ -3795,6 +4175,18 @@
     "seguidores_ganhos": 0,
     "visitas_perfil": 0,
     "em": "2026-12-27T16:25:21+00:00"
+   },
+   "d7": {
+    "alcance": 1,
+    "visualizacoes": 1,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "seguidores_ganhos": 0,
+    "visitas_perfil": 0,
+    "em": "2026-12-31T17:25:03+00:00"
    }
   }
  },
@@ -3813,7 +4205,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-27T16:25:55+00:00"
+   "em": "2026-12-31T17:25:31+00:00"
   },
   "fotos": {
    "d1": {
@@ -3825,6 +4217,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-27T16:25:55+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-31T17:25:31+00:00"
    }
   }
  },
@@ -3850,7 +4247,7 @@
    "interacoes": 0,
    "seguidores_ganhos": 0,
    "visitas_perfil": 0,
-   "em": "2026-12-27T16:25:22+00:00"
+   "em": "2026-12-31T17:25:04+00:00"
   },
   "fotos": {
    "d1": {
@@ -3874,6 +4271,18 @@
     "seguidores_ganhos": 0,
     "visitas_perfil": 0,
     "em": "2026-12-27T16:25:22+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "seguidores_ganhos": 0,
+    "visitas_perfil": 0,
+    "em": "2026-12-31T17:25:04+00:00"
    }
   }
  },
@@ -3892,7 +4301,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-27T16:25:56+00:00"
+   "em": "2026-12-31T17:25:32+00:00"
   },
   "fotos": {
    "d1": {
@@ -3904,6 +4313,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-27T16:25:56+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-31T17:25:32+00:00"
    }
   }
  },
@@ -3921,7 +4335,7 @@
    "visualizacoes": 45,
    "curtidas": 2,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -3935,6 +4349,12 @@
     "curtidas": 2,
     "comentarios": 0,
     "em": "2026-12-27T16:27:45+00:00"
+   },
+   "d7": {
+    "visualizacoes": 45,
+    "curtidas": 2,
+    "comentarios": 0,
+    "em": "2026-12-31T17:26:41+00:00"
    }
   }
  },
@@ -3959,7 +4379,7 @@
    "salvamentos": 0,
    "interacoes": 0,
    "tempo_medio_ms": 0,
-   "em": "2026-12-27T16:25:25+00:00"
+   "em": "2026-12-31T17:25:06+00:00"
   },
   "fotos": {
    "d1": {
@@ -3983,6 +4403,17 @@
     "interacoes": 0,
     "tempo_medio_ms": 0,
     "em": "2026-12-27T16:25:25+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "tempo_medio_ms": 0,
+    "em": "2026-12-31T17:25:06+00:00"
    }
   }
  },
@@ -4001,7 +4432,7 @@
   "ultimo": {
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-27T16:25:57+00:00"
+   "em": "2026-12-31T17:25:32+00:00"
   },
   "fotos": {
    "d1": {
@@ -4013,6 +4444,11 @@
     "curtidas": 0,
     "comentarios": 0,
     "em": "2026-12-27T16:25:57+00:00"
+   },
+   "d7": {
+    "curtidas": 0,
+    "comentarios": 0,
+    "em": "2026-12-31T17:25:32+00:00"
    }
   }
  },
@@ -4038,7 +4474,7 @@
    "interacoes": 0,
    "seguidores_ganhos": 0,
    "visitas_perfil": 0,
-   "em": "2026-12-27T16:25:26+00:00"
+   "em": "2026-12-31T17:25:07+00:00"
   },
   "fotos": {
    "d1": {
@@ -4062,6 +4498,18 @@
     "seguidores_ganhos": 0,
     "visitas_perfil": 0,
     "em": "2026-12-27T16:25:26+00:00"
+   },
+   "d7": {
+    "alcance": 0,
+    "visualizacoes": 0,
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "salvamentos": 0,
+    "interacoes": 0,
+    "seguidores_ganhos": 0,
+    "visitas_perfil": 0,
+    "em": "2026-12-31T17:25:07+00:00"
    }
   }
  },
@@ -4908,7 +5356,7 @@
    "visualizacoes": 5,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -6487,7 +6935,7 @@
    "visualizacoes": 1,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -7536,7 +7984,7 @@
    "visualizacoes": 17,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -10761,7 +11209,7 @@
    "visualizacoes": 6,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -12054,7 +12502,7 @@
    "visualizacoes": 163,
    "curtidas": 2,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -13207,7 +13655,7 @@
    "visualizacoes": 10,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -14524,7 +14972,7 @@
    "visualizacoes": 3,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -15939,7 +16387,7 @@
    "visualizacoes": 5,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -19002,7 +19450,7 @@
    "visualizacoes": 37,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -20167,7 +20615,7 @@
    "visualizacoes": 4,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -21534,7 +21982,7 @@
    "visualizacoes": 81,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -23267,7 +23715,7 @@
    "visualizacoes": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -24656,7 +25104,7 @@
    "visualizacoes": 22,
    "curtidas": 1,
    "comentarios": 1,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -28033,7 +28481,7 @@
    "visualizacoes": 3,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -29334,7 +29782,7 @@
    "visualizacoes": 56,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -30679,7 +31127,7 @@
    "visualizacoes": 23,
    "curtidas": 0,
    "comentarios": 1,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -32346,7 +32794,7 @@
    "visualizacoes": 3,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -33803,7 +34251,7 @@
    "visualizacoes": 20,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -36996,7 +37444,7 @@
    "visualizacoes": 49,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -37033,7 +37481,7 @@
    "visualizacoes": 35,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -37070,7 +37518,7 @@
    "visualizacoes": 776,
    "curtidas": 12,
    "comentarios": 2,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -37987,7 +38435,7 @@
    "visualizacoes": 4,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -39038,7 +39486,7 @@
    "visualizacoes": 3,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -39823,7 +40271,7 @@
    "visualizacoes": 3,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -41076,7 +41524,7 @@
    "visualizacoes": 4,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -43235,7 +43683,7 @@
    "visualizacoes": 8,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -44990,7 +45438,7 @@
    "visualizacoes": 2,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -45027,7 +45475,7 @@
    "visualizacoes": 64,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -46240,7 +46688,7 @@
    "visualizacoes": 17,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d1": {
@@ -46976,7 +47424,7 @@
    "visualizacoes": 15,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d3": {
@@ -47007,7 +47455,7 @@
    "visualizacoes": 63,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d3": {
@@ -47965,7 +48413,7 @@
    "visualizacoes": 14,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d3": {
@@ -47996,7 +48444,7 @@
    "visualizacoes": 46,
    "curtidas": 2,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d3": {
@@ -48518,7 +48966,7 @@
    "visualizacoes": 414,
    "curtidas": 7,
    "comentarios": 2,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d3": {
@@ -49251,7 +49699,7 @@
    "visualizacoes": 39,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d3": {
@@ -49952,7 +50400,7 @@
    "visualizacoes": 16,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d7": {
@@ -50349,7 +50797,7 @@
    "visualizacoes": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d7": {
@@ -50374,7 +50822,7 @@
    "visualizacoes": 4,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d7": {
@@ -50831,7 +51279,7 @@
    "visualizacoes": 74,
    "curtidas": 5,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d7": {
@@ -50856,7 +51304,7 @@
    "visualizacoes": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d7": {
@@ -51493,7 +51941,7 @@
    "visualizacoes": 10,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d7": {
@@ -51518,7 +51966,7 @@
    "visualizacoes": 43,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d7": {
@@ -52287,7 +52735,7 @@
    "visualizacoes": 5,
    "curtidas": 1,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d7": {
@@ -52312,7 +52760,7 @@
    "visualizacoes": 40,
    "curtidas": 1,
    "comentarios": 1,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d7": {
@@ -54007,7 +54455,7 @@
    "visualizacoes": 298,
    "curtidas": 10,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d7": {
@@ -54994,7 +55442,7 @@
    "visualizacoes": 11,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d7": {
@@ -55571,7 +56019,7 @@
    "visualizacoes": 0,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d7": {
@@ -55884,7 +56332,7 @@
    "visualizacoes": 10,
    "curtidas": 0,
    "comentarios": 0,
-   "em": "2026-12-31T09:47:18+00:00"
+   "em": "2026-12-31T17:26:41+00:00"
   },
   "fotos": {
    "d7": {
