@@ -1,0 +1,42 @@
+{
+ "dia": "31/12/2026",
+ "apurado_em": "2026-12-31",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2026-12-31T05:00:00-03:00",
+    "pilula": "QUI 31/12",
+    "chamada": "HOJE TEM · HORÁRIO DE BRASÍLIA",
+    "titulo": "Quinta-feira, 31/12",
+    "itens": [
+     {
+      "data": "31/12",
+      "sub": "QUI · 06h00",
+      "titulo": "São Silvestre · mais cedo",
+      "detalhe": "Elite fem. 6h · masc. 6h10 · Globo · TV Gazeta",
+      "gratis": true
+     },
+     {
+      "data": "31/12",
+      "sub": "QUI · 18h00",
+      "titulo": "Timberwolves x Nuggets",
+      "detalhe": "NBA · Prime Video"
+     },
+     {
+      "data": "31/12",
+      "sub": "QUI · 22h15",
+      "titulo": "Bengals x Ravens",
+      "detalhe": "NFL · sportv · ge tv (YouTube)",
+      "gratis": true
+     }
+    ],
+    "fonte": "Conferido em 31/12 à 1h · Gazeta Esportiva, Perfil, Stadium Rant, ondeassistir.net.br",
+    "cta": "Salve e compartilhe",
+    "alt": "Hoje tem, quinta 31/12, horário de Brasília: São Silvestre com largada antecipada por causa do calor, elite feminina às 6h00 e masculina às 6h10, na Globo e na TV Gazeta; Timberwolves x Nuggets na NBA às 18h00, no Prime Video; Bengals x Ravens na NFL às 22h15, no sportv e na ge tv no YouTube",
+    "legenda": "🏃 A São Silvestre largou mais cedo por causa do calor: elite feminina às 6h00 e masculina às 6h10\n\n⏰ Horários novos (Brasília): cadeirantes 5h50 · elite feminina 6h00 · elite masculina 6h10 · pelotão geral em ondas de 6h15 a 7h25\n📺 São Silvestre na Globo e na TV Gazeta (TV aberta) e no Globoplay 🆓\n🏈 22h15 · Bengals x Ravens na NFL · sportv e ge tv no YouTube 🆓\n🏀 18h00 · Timberwolves x Nuggets na NBA · Prime Video\n\n📌 Salve para não perder\n📤 Mande para quem vai correr ou assistir\n\nVai acordar cedo para ver a largada? 👇\nSiga @esportesnatela para a agenda de todos os esportes.\n\nFontes: Gazeta Esportiva, Perfil Brasil, Stadium Rant e ondeassistir.net.br.\n\n#saosilvestre #corrida #atletismo #nfl #nba #esportesnatela"
+   }
+  ]
+ }
+}
