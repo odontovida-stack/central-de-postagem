@@ -1,0 +1,109 @@
+{
+  "dia": "01/01/2027",
+  "apurado_em": "2027-01-01",
+  "contas": {
+    "tudooqueestreia": [
+      {
+        "tipo": "carrossel",
+        "sufixo": "tiktok-maratona",
+        "redes": ["tiktok"],
+        "quando": "2027-01-01T19:00:00-03:00",
+        "alt": "Maratona do fim de semana: 4 títulos que chegaram ao streaming em dezembro para ver no feriadão: Orgulho e Preconceito (Netflix), As Novas Desventuras de Cliff Booth (Netflix), Percy Jackson 3ª temporada (Disney+) e Maxton Hall 3ª temporada (Prime Video)",
+        "cards": [
+          {
+            "tipo": "destaque",
+            "foto": "streaming-sofa",
+            "pilula": "MARATONA DO FIM DE SEMANA",
+            "chamada": "FERIADÃO · 01 A 03/01",
+            "titulo": "4 maratonas completas para o 1º fim de semana do ano",
+            "caixas": [
+              ["Títulos", "4"],
+              ["Plataformas", "3"]
+            ],
+            "nota": "Tudo já está inteiro no catálogo: dá para ver do começo ao fim. Arraste.",
+            "fonte": "Conferido em 01/01 às 11h · Omelete, AdoroCinema, Oficina da Net",
+            "cta": "Arraste →",
+            "alt": "Capa: maratona do fim de semana, de 01 a 03/01: 4 títulos completos em 3 plataformas para ver do começo ao fim"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "MARATONA DO FIM DE SEMANA",
+            "chamada": "1/4 · MINISSÉRIE · NETFLIX",
+            "titulo": "Orgulho e Preconceito",
+            "texto": "Nova versão do clássico de Jane Austen, com Emma Corrin e Jack Lowden. Estreou em 03/12.",
+            "topicos": [
+              "6 episódios: cabe num sábado",
+              "Com Olivia Colman no elenco",
+              "Para quem ama romance de época"
+            ],
+            "fonte": "Conferido em 01/01 às 11h · Omelete, Critical Hits",
+            "cta": "O filme no próximo →",
+            "alt": "1 de 4: Orgulho e Preconceito, minissérie da Netflix de 6 episódios baseada em Jane Austen, com Emma Corrin, Jack Lowden e Olivia Colman; estreou em 03/12"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "MARATONA DO FIM DE SEMANA",
+            "chamada": "2/4 · FILME · NETFLIX",
+            "titulo": "As Novas Desventuras de Cliff Booth",
+            "texto": "Brad Pitt volta como Cliff Booth, com direção de David Fincher e roteiro de Tarantino.",
+            "topicos": [
+              "Na Netflix desde 23/12",
+              "2h21 de filme",
+              "78% da crítica no Rotten Tomatoes"
+            ],
+            "fonte": "Conferido em 01/01 às 11h · AdoroCinema, Rolling Stone Brasil",
+            "cta": "A fantasia no próximo →",
+            "alt": "2 de 4: As Novas Desventuras de Cliff Booth, filme da Netflix com Brad Pitt, direção de David Fincher e roteiro de Quentin Tarantino; 2h21, na Netflix desde 23/12, 78% da crítica no Rotten Tomatoes"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "MARATONA DO FIM DE SEMANA",
+            "chamada": "3/4 · SÉRIE · DISNEY+",
+            "titulo": "Percy Jackson e os Olimpianos, 3ª temporada",
+            "texto": "A temporada adapta A Maldição do Titã, 3º livro de Rick Riordan. O final saiu em 11/12.",
+            "topicos": [
+              "Temporada completa no Disney+",
+              "Aventura com deuses gregos",
+              "Boa para ver em família"
+            ],
+            "fonte": "Conferido em 01/01 às 11h · Observatório do Cinema, Sortiraparis",
+            "cta": "O romance no próximo →",
+            "alt": "3 de 4: Percy Jackson e os Olimpianos, 3ª temporada, completa no Disney+ desde 11/12; adapta A Maldição do Titã, 3º livro de Rick Riordan; boa para ver em família"
+          },
+          {
+            "tipo": "texto",
+            "pilula": "MARATONA DO FIM DE SEMANA",
+            "chamada": "4/4 · SÉRIE · PRIME VIDEO",
+            "titulo": "Maxton Hall, 3ª e última temporada",
+            "texto": "O drama romântico juvenil chegou ao fim: os episódios finais saíram em 23/12.",
+            "topicos": [
+              "Temporada final completa",
+              "Para quem curte romance adolescente",
+              "Dá para rever tudo do início"
+            ],
+            "fonte": "Conferido em 01/01 às 11h · Oficina da Net",
+            "cta": "Responda no próximo →",
+            "alt": "4 de 4: Maxton Hall: O Mundo Entre Nós, 3ª e última temporada, completa no Prime Video desde 23/12; drama romântico juvenil"
+          },
+          {
+            "tipo": "pergunta",
+            "foto": "tv-controle",
+            "pilula": "MARATONA DO FIM DE SEMANA",
+            "chamada": "RESPONDA",
+            "titulo": "Qual vai ser a sua maratona do feriadão?",
+            "opcoes": [
+              "Orgulho e Preconceito",
+              "Cliff Booth",
+              "Percy Jackson",
+              "Maxton Hall"
+            ],
+            "fonte": "Conferido em 01/01 às 11h",
+            "cta": "Responda A, B, C ou D",
+            "alt": "Responda: qual vai ser a sua maratona do feriadão? A) Orgulho e Preconceito, B) Cliff Booth, C) Percy Jackson, D) Maxton Hall"
+          }
+        ],
+        "legenda": "🛋️ Feriadão sem saber o que ver? 4 maratonas COMPLETAS 👇\n\n💌 Orgulho e Preconceito · Netflix · 6 episódios\n🎬 As Novas Desventuras de Cliff Booth · Netflix · Brad Pitt\n⚡ Percy Jackson, 3ª temporada · Disney+\n🏫 Maxton Hall, temporada final · Prime Video\n\nQual vai ser a sua? Responda A, B, C ou D 👇\nSiga @tudooqueestreia para não perder nenhuma estreia\n\n#filmes #series #netflix #maratona #oquever"
+      }
+    ]
+  }
+}
