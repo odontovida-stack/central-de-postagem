@@ -1,0 +1,1104 @@
+{
+ "semana": "04/01 a 10/01/2027 (estreias: 01/01 a 07/01)",
+ "apurado_em": "2026-12-31",
+ "ajustes": "Reunião de 14/12: @jogosnatela só no TikTok nos estáticos (Reel derivado do Jogo da Semana no IG/FB); agenda da semana do @esportesnatela parada (Reel derivado do Evento da Semana); Lançamentos da semana do @lancamentosdegames só como Reel (o card estático é gerado, mas não entra no PR), e Reel derivado do Game da Semana. Vendas da semana: nenhuma venda confirmada de 04 a 10/01. Grátis da semana: jogo da Epic de 07/01 ainda não anunciado.",
+ "contas": {
+  "tudooqueestreia": [
+   {
+    "tipo": "carrossel",
+    "quando": "2027-01-01T09:00:00-03:00",
+    "sufixo": "estreias-da-semana",
+    "alt": "Estreias da semana de 01 a 07 de janeiro: 25 estreias, 10 filmes, 13 séries, 1 doc e 1 especial, por plataforma",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "grupo:estreia",
+      "pilula": "01/01–07/01",
+      "chamada": "ESTREIAS DA SEMANA · 01 a 07/01",
+      "grande": "25",
+      "titulo": "estreias esta semana",
+      "caixas": [
+       [
+        "Filmes",
+        "10"
+       ],
+       [
+        "Séries",
+        "13"
+       ]
+      ],
+      "nota": "E mais 1 doc e 1 especial. The Pitt e Jumanji chegam na quinta. Arraste.",
+      "fonte": "Fontes: Omelete · Olhar Digital · Ingresso.com · Oficina da Net",
+      "cta": "Arraste →",
+      "alt": "Capa: 25 estreias esta semana, de 01 a 07 de janeiro: 10 filmes, 13 séries, 1 documentário e 1 especial; The Pitt e Jumanji chegam na quinta"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "01/01–07/01",
+      "chamada": "OS 4 DESTAQUES",
+      "titulo": "Plantão, selva e suspense",
+      "itens": [
+       {
+        "data": "01/01",
+        "sub": "SEX",
+        "titulo": "O Gêmeo",
+        "detalhe": "Netflix · suspense com Jamie Dornan"
+       },
+       {
+        "data": "06/01",
+        "sub": "QUA",
+        "titulo": "Enfim Sós",
+        "detalhe": "Netflix · comédia brasileira em Paraty"
+       },
+       {
+        "data": "07/01",
+        "sub": "QUI · 23H",
+        "titulo": "The Pitt T3",
+        "detalhe": "HBO Max · o plantão em tempo real volta"
+       },
+       {
+        "data": "07/01",
+        "sub": "QUI",
+        "titulo": "Jumanji: Mundo Real",
+        "detalhe": "Cinema · o jogo invade o mundo real"
+       }
+      ],
+      "fonte": "Fontes: Netflix Tudum · Omelete · Ingresso.com",
+      "cta": "Arraste →",
+      "alt": "Os 4 destaques: O Gêmeo, suspense com Jamie Dornan (Netflix, 01/01); Enfim Sós, comédia brasileira passada em Paraty (Netflix, 06/01); a 3ª temporada de The Pitt (HBO Max, 07/01, 23h); e Jumanji: Mundo Real nos cinemas (07/01)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "01/01–07/01",
+      "chamada": "NETFLIX",
+      "titulo": "Na Netflix",
+      "itens": [
+       {
+        "data": "01/01",
+        "sub": "SEX",
+        "titulo": "O Gêmeo",
+        "detalhe": "série · minissérie em 6 episódios"
+       },
+       {
+        "data": "01/01",
+        "sub": "SEX",
+        "titulo": "Frankenstein: Versão Estendida",
+        "detalhe": "filme · de Guillermo del Toro"
+       },
+       {
+        "data": "01/01",
+        "sub": "SEX",
+        "titulo": "Animal T2",
+        "detalhe": "série · comédia espanhola"
+       },
+       {
+        "data": "01/01",
+        "sub": "SEX",
+        "titulo": "Como Perder Tudo",
+        "detalhe": "série · colombiana"
+       },
+       {
+        "data": "01/01",
+        "sub": "SEX",
+        "titulo": "Mark Rober: Escola de Inventores",
+        "detalhe": "série · ciência para crianças"
+       },
+       {
+        "data": "06/01",
+        "sub": "QUA",
+        "titulo": "Enfim Sós",
+        "detalhe": "série · brasileira, 8 episódios"
+       }
+      ],
+      "fonte": "Fontes: Netflix Tudum · Olhar Digital · Omelete",
+      "cta": "Arraste →",
+      "alt": "Netflix: a minissérie O Gêmeo, a versão estendida de Frankenstein, de Guillermo del Toro, a 2ª temporada da comédia espanhola Animal, a série colombiana Como Perder Tudo e Mark Rober: Escola de Inventores (01/01); e a série brasileira Enfim Sós (06/01)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "01/01–07/01",
+      "chamada": "PRIME VIDEO",
+      "titulo": "No Prime Video",
+      "itens": [
+       {
+        "data": "01/01",
+        "sub": "SEX",
+        "titulo": "The Five Star Weekend",
+        "detalhe": "série · 1ª temporada"
+       },
+       {
+        "data": "02/01",
+        "sub": "SÁB",
+        "titulo": "Frankie e os Monstros",
+        "detalhe": "filme"
+       },
+       {
+        "data": "03/01",
+        "sub": "DOM",
+        "titulo": "Grand Prix a Toda Velocidade",
+        "detalhe": "filme"
+       },
+       {
+        "data": "05/01",
+        "sub": "TER",
+        "titulo": "Hellboy e o Homem Torto",
+        "detalhe": "filme"
+       },
+       {
+        "data": "06/01",
+        "sub": "QUA",
+        "titulo": "You Deserve Each Other",
+        "detalhe": "filme"
+       },
+       {
+        "data": "07/01",
+        "sub": "QUI",
+        "titulo": "Baywatch",
+        "detalhe": "série · a nova S.O.S. Malibu"
+       }
+      ],
+      "fonte": "Fontes: Omelete · Oficina da Net",
+      "cta": "Arraste →",
+      "alt": "Prime Video: a série The Five Star Weekend (01/01); os filmes Frankie e os Monstros (02/01), Grand Prix a Toda Velocidade (03/01), Hellboy e o Homem Torto (05/01) e You Deserve Each Other (06/01); e a série Baywatch, a nova S.O.S. Malibu (07/01)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "01/01–07/01",
+      "chamada": "DISNEY+ · HBO MAX",
+      "titulo": "Disney+ e HBO Max",
+      "itens": [
+       {
+        "data": "03/01",
+        "sub": "DOM · 21H",
+        "titulo": "Critics Choice Awards",
+        "detalhe": "HBO Max · especial ao vivo"
+       },
+       {
+        "data": "06/01",
+        "sub": "QUA",
+        "titulo": "Ilusão",
+        "detalhe": "Disney+ · série · k-drama de vampiros"
+       },
+       {
+        "data": "07/01",
+        "sub": "QUI · 23H",
+        "titulo": "The Pitt T3",
+        "detalhe": "HBO Max · série · 1 episódio por semana"
+       }
+      ],
+      "fonte": "Fontes: Olhar Digital · Folha PE · Omelete",
+      "cta": "Arraste →",
+      "alt": "HBO Max: a premiação Critics Choice Awards ao vivo (03/01, 21h) e a 3ª temporada de The Pitt (07/01, 23h); Disney+: o k-drama Ilusão, com Suzy e Kim Seon-ho (06/01)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "01/01–07/01",
+      "chamada": "GLOBOPLAY · APPLE TV · PARAMOUNT+",
+      "titulo": "Globoplay, Apple e Paramount+",
+      "itens": [
+       {
+        "data": "01/01",
+        "sub": "SEX",
+        "titulo": "Matlock T2",
+        "detalhe": "Globoplay · série · com Kathy Bates"
+       },
+       {
+        "data": "04/01",
+        "sub": "SEG",
+        "titulo": "Gülcemal: Amor Proibido",
+        "detalhe": "Globoplay · série · novela turca"
+       },
+       {
+        "data": "06/01",
+        "sub": "QUA",
+        "titulo": "Um Homem em Fuga",
+        "detalhe": "Apple TV · série · com Hugh Laurie"
+       },
+       {
+        "data": "07/01",
+        "sub": "QUI",
+        "titulo": "Canadá Shore T2",
+        "detalhe": "Paramount+ · série · reality"
+       }
+      ],
+      "fonte": "Fontes: Folha PE · Oficina da Net · Omelete · Mundo Conectado",
+      "cta": "Arraste →",
+      "alt": "Globoplay: Matlock, 2ª temporada, com Kathy Bates (01/01), e a novela turca Gülcemal: Amor Proibido (04/01); Apple TV: a série Um Homem em Fuga, com Hugh Laurie e Thandiwe Newton (06/01); Paramount+: o reality Canadá Shore, 2ª temporada (07/01)"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "01/01–07/01",
+      "chamada": "CINEMA",
+      "titulo": "Nos cinemas na quinta",
+      "itens": [
+       {
+        "data": "07/01",
+        "sub": "QUI",
+        "titulo": "Jumanji: Mundo Real",
+        "detalhe": "filme · aventura"
+       },
+       {
+        "data": "07/01",
+        "sub": "QUI",
+        "titulo": "As Provadoras de Hitler",
+        "detalhe": "filme · drama"
+       },
+       {
+        "data": "07/01",
+        "sub": "QUI",
+        "titulo": "Tigre de Papel",
+        "detalhe": "filme · suspense"
+       },
+       {
+        "data": "07/01",
+        "sub": "QUI",
+        "titulo": "A Margem do Rio",
+        "detalhe": "filme · brasileiro, em Recife"
+       },
+       {
+        "data": "07/01",
+        "sub": "QUI",
+        "titulo": "Buffalo Kids",
+        "detalhe": "filme · animação"
+       },
+       {
+        "data": "07/01",
+        "sub": "QUI",
+        "titulo": "O Homem do Fraque Verde",
+        "detalhe": "doc · o Homem da Meia-Noite"
+       }
+      ],
+      "fonte": "Fonte: Ingresso.com",
+      "cta": "Arraste →",
+      "alt": "Nos cinemas em 07/01: Jumanji: Mundo Real, As Provadoras de Hitler, Tigre de Papel, o brasileiro A Margem do Rio, a animação Buffalo Kids e o documentário O Homem do Fraque Verde, sobre o Homem da Meia-Noite de Olinda"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "01/01–07/01",
+      "chamada": "TOP 10 DA SEMANA",
+      "titulo": "Top 10 séries Netflix Brasil",
+      "texto": "1 Grifters · 2 Emily em Paris T6 · 3 Além do que os Olhos Veem · 4 La dalia nunca se marchita · 5 The Rookie T8 · 6 A Jaula T2 · 7 The Chosen T6 · 8 Galinha Pintadinha · 9 Trinity · 10 O Assassinato de JonBenét Ramsey",
+      "fonte": "Fonte: Netflix Top 10 (semana de 21 a 27/12)",
+      "cta": "Salve a lista",
+      "alt": "Top 10 de séries da Netflix no Brasil na semana de 21 a 27/12: 1 Grifters, 2 Emily em Paris (6ª temporada), 3 Além do que os Olhos Veem, 4 La dalia nunca se marchita, 5 The Rookie (8ª temporada), 6 A Jaula (2ª temporada), 7 The Chosen (6ª temporada), 8 Galinha Pintadinha, 9 Trinity e 10 O Assassinato de JonBenét Ramsey"
+     }
+    ],
+    "legenda": "🎬 25 estreias esta semana (01 a 07/01): 10 filmes e 13 séries, mais 1 doc e 1 especial. A quinta é o dia grande: The Pitt e Jumanji\n\n🕵️ Sex 01/01 · O Gêmeo · Netflix · suspense com Jamie Dornan\n🧟 Sex 01/01 · Frankenstein: Versão Estendida · Netflix\n🏆 Dom 03/01, 21h · Critics Choice Awards · HBO Max\n🏡 Qua 06/01 · Enfim Sós · Netflix · Andrea Beltrão e Fabio Assunção\n🧛 Qua 06/01 · Ilusão · Disney+ · k-drama\n🏃 Qua 06/01 · Um Homem em Fuga · Apple TV · Hugh Laurie\n🏥 Qui 07/01, 23h · The Pitt T3 · HBO Max\n🏖️ Qui 07/01 · Baywatch · Prime Video\n🎲 Qui 07/01 · Jumanji: Mundo Real · cinema\n\n📊 No último slide, o Top 10 de séries da Netflix no Brasil (21 a 27/12)\n\n📌 Salve para montar a sua semana\n📤 Mande para quem maratona com você\n\nQual você vê primeiro: A) The Pitt, B) Jumanji, C) O Gêmeo ou D) Enfim Sós? 👇\nQuarta às 20h: as estreias mais esperadas, sem spoiler.\nSiga @tudooqueestreia para saber tudo o que estreia.\n\nFontes: Netflix Tudum, Omelete, Olhar Digital, Oficina da Net, Folha PE, Mundo Conectado e Ingresso.com.\n\n#estreias #netflix #primevideo #hbomax #disneyplus #thepitt #jumanji #filmes"
+   },
+   {
+    "tipo": "destaque",
+    "quando": "2027-01-01T15:30:00-03:00",
+    "sufixo": "quinzenal",
+    "foto": "grupo:estreia",
+    "pilula": "01/01 A 15/01",
+    "chamada": "AS ESTREIAS DA QUINZENA",
+    "titulo": "4 estreias para não perder",
+    "linhas": [
+     [
+      "06/01",
+      "Enfim Sós",
+      "Netflix · comédia brasileira"
+     ],
+     [
+      "07/01",
+      "The Pitt T3",
+      "HBO Max · 1 episódio por quinta"
+     ],
+     [
+      "07/01",
+      "Jumanji: Mundo Real",
+      "Cinema · com The Rock e Jack Black"
+     ],
+     [
+      "14/01",
+      "O Problema dos 3 Corpos T2",
+      "Netflix · a volta da ficção científica"
+     ]
+    ],
+    "fonte": "Fontes: Omelete · Ingresso.com · Critical Hits",
+    "cta": "Salve para lembrar",
+    "alt": "As estreias da quinzena: Enfim Sós (Netflix, 06/01), a 3ª temporada de The Pitt (HBO Max, 07/01), Jumanji: Mundo Real (cinema, 07/01) e a 2ª temporada de O Problema dos 3 Corpos (Netflix, 14/01)",
+    "legenda": "🗓️ Em 13 dias, O Problema dos 3 Corpos volta. A sua primeira quinzena de 2027 já está montada:\n\n🏡 Qua 06/01 · Enfim Sós · Netflix · Andrea Beltrão, Fabio Assunção, Cláudia Abreu e Marco Ricca\n🏥 Qui 07/01, 23h · The Pitt T3 · HBO Max · 15 episódios, 1 por quinta, até 15/04\n🎲 Qui 07/01 · Jumanji: Mundo Real · cinema · com Dwayne Johnson, Jack Black e Kevin Hart\n🪐 Qui 14/01 · O Problema dos 3 Corpos T2 · Netflix\n\n📌 Salve para lembrar\n📤 Mande para quem maratona com você\n\nQual você espera mais: A, B, C ou D? 👇\nHoje às 19h30: o mais esperado de janeiro.\nSiga @tudooqueestreia para saber tudo o que estreia.\n\nFontes: Omelete, visu, Ingresso.com e Critical Hits.\n\n#estreias #netflix #hbomax #thepitt #oproblemados3corpos #jumanji"
+   },
+   {
+    "tipo": "destaque",
+    "quando": "2027-01-01T19:30:00-03:00",
+    "sufixo": "mensal",
+    "foto": "grupo:estreia",
+    "pilula": "O MAIS ESPERADO DE JANEIRO",
+    "chamada": "SÉRIE NOVA NO STREAMING",
+    "grande": "20/01",
+    "titulo": "Ahsoka · 2ª temporada",
+    "caixas": [
+     [
+      "Onde",
+      "Disney+"
+     ],
+     [
+      "Episódios",
+      "8"
+     ]
+    ],
+    "nota": "Também em janeiro: O Problema dos 3 Corpos T2 (Netflix, 14/01).",
+    "fonte": "Fonte: Critical Hits",
+    "cta": "Salve a data",
+    "alt": "A 2ª temporada de Ahsoka estreia em 20 de janeiro no Disney+, com 8 episódios; também em janeiro, a 2ª temporada de O Problema dos 3 Corpos chega à Netflix em 14/01",
+    "legenda": "⭐ A série mais esperada de janeiro já tem data: Ahsoka volta dia 20!\n\n📺 Ahsoka, 2ª temporada\n📅 Quarta, 20/01, no Disney+\n🎬 8 episódios\n➕ Também em janeiro: O Problema dos 3 Corpos T2, na Netflix, em 14/01\n\n📌 Salve para não esquecer a data\n📤 Mande para quem é fã de Star Wars\n\nVai assistir no dia? Sim ou não 👇\nSegunda a sexta: as estreias do dia. Sexta que vem às 9h: as estreias da semana.\nSiga @tudooqueestreia para saber tudo o que estreia.\n\nFonte: Critical Hits.\n\n#ahsoka #starwars #disneyplus #series #estreias"
+   },
+   {
+    "tipo": "carrossel",
+    "quando": "2027-01-06T20:00:00-03:00",
+    "sufixo": "estreias-mais-esperadas",
+    "alt": "As estreias mais esperadas da semana: The Pitt, 3ª temporada, na HBO Max, e Jumanji: Mundo Real, nos cinemas, as duas na quinta, 07/01",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "grupo:estreia",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "QUINTA, 07/01 · STREAMING E CINEMA",
+      "grande": "2",
+      "titulo": "gigantes no mesmo dia: The Pitt volta e Jumanji chega",
+      "caixas": [
+       [
+        "HBO Max",
+        "The Pitt T3"
+       ],
+       [
+        "Cinema",
+        "Jumanji"
+       ]
+      ],
+      "nota": "Sem spoiler. Arraste.",
+      "fonte": "Fontes: Omelete · Ingresso.com",
+      "cta": "Arraste →",
+      "alt": "Capa: duas estreias grandes no mesmo dia, quinta, 07/01: a 3ª temporada de The Pitt, na HBO Max, e Jumanji: Mundo Real, nos cinemas"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "1 · O ESSENCIAL",
+      "titulo": "Onde e quando",
+      "topicos": [
+       "The Pitt T3: qui 07/01, 23h, na HBO Max",
+       "15 episódios, 1 por quinta, até 15/04",
+       "Jumanji: Mundo Real: qui 07/01, só nos cinemas",
+       "Sem spoiler nos próximos slides"
+      ],
+      "fonte": "Fontes: visu · Omelete · Ingresso.com",
+      "alt": "The Pitt, 3ª temporada, estreia na quinta, 07/01, às 23h, na HBO Max, com 15 episódios, um por quinta, até 15/04; Jumanji: Mundo Real estreia na quinta, 07/01, só nos cinemas"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "2 · THE PITT",
+      "titulo": "O plantão em tempo real",
+      "texto": "Cada episódio é uma hora de um plantão de 15 horas num pronto-socorro de Pittsburgh. A temporada começa cerca de quatro meses depois da anterior, com o Dr. Robby de volta. Noah Wyle lidera o elenco.",
+      "fonte": "Fontes: visu · Omelete · Claro",
+      "alt": "The Pitt: cada episódio é uma hora de um plantão de 15 horas num pronto-socorro de Pittsburgh; a temporada começa cerca de quatro meses depois da anterior, com o Dr. Robby de volta; Noah Wyle lidera o elenco"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "3 · JUMANJI",
+      "titulo": "O jogo saiu do console",
+      "texto": "O poder de Jumanji escapa e espalha criaturas e desafios por cidades do mundo real. Voltam Dwayne Johnson, Jack Black, Kevin Hart e Karen Gillan, com direção de Jake Kasdan.",
+      "fonte": "Fontes: AdoroCinema · Ingresso.com",
+      "alt": "Jumanji: Mundo Real: o poder do jogo escapa e espalha criaturas e desafios por cidades do mundo real; voltam Dwayne Johnson, Jack Black, Kevin Hart e Karen Gillan, com direção de Jake Kasdan"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "4 · VALE A PENA?",
+      "titulo": "Os números",
+      "topicos": [
+       "The Pitt venceu o Emmy de melhor série de drama",
+       "Jumanji: maior estreia de Natal da história nos EUA",
+       "Jumanji: 41% da crítica e 78% do público (RT)",
+       "Na visão da página: The Pitt é a aposta certa"
+      ],
+      "fonte": "Fontes: Ingresso.com · Rotten Tomatoes · opinião da página",
+      "alt": "The Pitt venceu o Emmy de melhor série de drama; Jumanji: Mundo Real fez a maior estreia de Dia de Natal da história nos EUA e tem 41% de aprovação da crítica e 78% do público no Rotten Tomatoes; na visão da página, The Pitt é a aposta certa"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "5 · PARA QUEM É",
+      "titulo": "Classificação indicativa",
+      "topicos": [
+       "The Pitt: 18 anos (temporadas anteriores)",
+       "Jumanji: não recomendado para menores de 12",
+       "Jumanji tem cerca de 2 horas",
+       "The Pitt: episódios de cerca de 50 minutos"
+      ],
+      "fonte": "Fontes: Claro · AdoroCinema",
+      "alt": "Classificação indicativa: The Pitt, 18 anos nas temporadas anteriores, com episódios de cerca de 50 minutos; Jumanji: Mundo Real, não recomendado para menores de 12 anos, com cerca de 2 horas"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "grupo:estreia",
+      "pilula": "AS ESTREIAS MAIS ESPERADAS",
+      "chamada": "SUA ESCOLHA",
+      "titulo": "Qual você vai ver primeiro?",
+      "opcoes": [
+       "The Pitt",
+       "Jumanji: Mundo Real",
+       "Os dois no mesmo dia",
+       "Nenhum"
+      ],
+      "cta": "Responda A, B, C ou D",
+      "alt": "Pergunta: qual você vai ver primeiro? A) The Pitt, B) Jumanji: Mundo Real, C) os dois no mesmo dia, D) nenhum"
+     }
+    ],
+    "legenda": "🎬 Quinta tem 2 gigantes no mesmo dia: The Pitt volta na HBO Max e Jumanji chega aos cinemas\n\n🏥 The Pitt T3 · qui 07/01, 23h · HBO Max · 15 episódios, 1 por quinta, até 15/04\n⏱️ Cada episódio é uma hora de um plantão de 15 horas, com Noah Wyle\n🎲 Jumanji: Mundo Real · qui 07/01 · só nos cinemas\n🦏 Dwayne Johnson, Jack Black, Kevin Hart e Karen Gillan de volta\n🍅 Jumanji: 41% da crítica e 78% do público no Rotten Tomatoes\n🔞 The Pitt: 18 anos · Jumanji: não recomendado para menores de 12\n\nA análise nos slides é a visão da página. Sem spoiler.\n\n📌 Salve para não esquecer\n📤 Mande para quem vai ver com você\n\nA, B, C ou D? 👇\nSexta às 9h: as estreias da semana.\nSiga @tudooqueestreia para saber tudo o que estreia.\n\nFontes: Omelete, visu, Claro, AdoroCinema, Ingresso.com e Rotten Tomatoes.\n\n#thepitt #jumanji #hbomax #cinema #estreias #series"
+   }
+  ],
+  "lancamentosdegames": [
+   {
+    "tipo": "carrossel",
+    "quando": "2027-01-04T09:00:00-03:00",
+    "sufixo": "semana",
+    "alt": "Lançamentos da semana de 04 a 10/01: Armatus em 07/01 no Game Pass, os jogos de janeiro do PS Plus e o fim dos grátis misteriosos da Epic",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "grupo:games",
+      "pilula": "04/01–10/01",
+      "chamada": "LANÇAMENTOS DA SEMANA",
+      "grande": "07/01",
+      "titulo": "Armatus sai já no Game Pass",
+      "caixas": [
+       [
+        "Também em 07/01",
+        "BrokenLore"
+       ],
+       [
+        "PS Plus",
+        "novos em 05/01"
+       ]
+      ],
+      "nota": "Semana fraca de lançamentos. Os 6 que valem:",
+      "fonte": "Fontes: Gematsu · PlayStation Blog",
+      "cta": "Veja a lista →",
+      "alt": "Capa: em 07/01 sai Armatus, já no Game Pass, e BrokenLore: Ascend; os jogos de janeiro do PS Plus entram em 05/01"
+     },
+     {
+      "tipo": "agenda",
+      "pilula": "04/01–10/01",
+      "chamada": "LANÇAMENTOS DA SEMANA",
+      "titulo": "Os 6 que valem",
+      "itens": [
+       {
+        "data": "05/01",
+        "sub": "TER",
+        "titulo": "PS Plus de janeiro",
+        "detalhe": "Ghost of Yōtei Legends, Kena e mais 2"
+       },
+       {
+        "data": "07/01",
+        "sub": "QUI",
+        "titulo": "Armatus",
+        "detalhe": "PS5, Xbox, Switch 2 e PC · Game Pass"
+       },
+       {
+        "data": "07/01",
+        "sub": "QUI",
+        "titulo": "BrokenLore: Ascend",
+        "detalhe": "PC e PS5 · terror na Tokyo Tower"
+       },
+       {
+        "data": "07/01",
+        "sub": "QUI · 13H",
+        "titulo": "Epic: fim dos grátis misteriosos",
+        "detalhe": "o último vale até 13h",
+        "gratis": true
+       },
+       {
+        "data": "14/01",
+        "sub": "QUI",
+        "titulo": "Danganronpa 2x2",
+        "detalhe": "semana que vem · R$ 339,90 na PS Store"
+       },
+       {
+        "data": "15/01",
+        "sub": "SEX",
+        "titulo": "Stranger Than Heaven",
+        "detalhe": "semana que vem · R$ 299,90 na PS Store"
+       }
+      ],
+      "fonte": "Fontes: PlayStation Blog · Gematsu · gg.deals · PS Store",
+      "cta": "Salve a lista",
+      "alt": "Lançamentos de 04 a 10/01: os jogos de janeiro do PS Plus Essential, com Ghost of Yōtei Legends e Kena, em 05/01; Armatus para PS5, Xbox, Switch 2 e PC, no Game Pass, e BrokenLore: Ascend para PC e PS5 em 07/01; o fim dos jogos grátis misteriosos da Epic às 13h de 07/01; e, na semana seguinte, Danganronpa 2x2 (14/01, R$ 339,90 na PS Store) e Stranger Than Heaven (15/01, R$ 299,90 na PS Store)"
+     }
+    ],
+    "legenda": "🎮 Semana fraca de lançamento, mas 07/01 tem jogo novo no Game Pass e 05/01 tem PS Plus novo. Os 6 que valem (04 a 10/01)\n\n🎁 Ter 05/01 · PS Plus Essential de janeiro · Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals e Tails of Iron 2 · até 01/02\n⚔️ Qui 07/01 · Armatus · PS5, Xbox Series, Switch 2 e PC · no Game Pass desde o lançamento\n🗼 Qui 07/01 · BrokenLore: Ascend · PC e PS5 · terror de altura na Tokyo Tower\n🆓 Qui 07/01, 13h · fim dos jogos grátis misteriosos da Epic\n🔜 Qui 14/01 · Danganronpa 2x2 · R$ 339,90 na PS Store (preço em 31/12)\n🔜 Sex 15/01 · Stranger Than Heaven · R$ 299,90 na PS Store (preço em 31/12)\n\n📌 Salve para não perder os prazos\n📤 Mande para quem joga com você\n\nQual você vai jogar: A) PS Plus, B) Armatus ou C) esperar Stranger Than Heaven? 👇\nTerça às 19h: o game da semana.\nSiga @lancamentosdegames para os lançamentos e preços toda semana.\n\nFontes: PlayStation Blog, PS Store, Gematsu e gg.deals.\n\n#games #lancamentos #psplus #gamepass #armatus #strangerthanheaven"
+   },
+   {
+    "tipo": "carrossel",
+    "quando": "2027-01-05T19:00:00-03:00",
+    "sufixo": "game-da-semana",
+    "alt": "O game da semana: Stranger Than Heaven, da RGG Studio, sai em 15/01 para PS5, Xbox Series e PC, por R$ 299,90 na PS Store",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "grupo:games",
+      "pilula": "O GAME DA SEMANA",
+      "chamada": "SAI EM 15/01 · DEMO JÁ DISPONÍVEL",
+      "grande": "50",
+      "titulo": "anos de história no novo jogo dos criadores de Yakuza",
+      "caixas": [
+       [
+        "PS Store",
+        "R$ 299,90"
+       ],
+       [
+        "Game Pass",
+        "no dia 1"
+       ]
+      ],
+      "nota": "Stranger Than Heaven. Preço em 31/12. Arraste.",
+      "fonte": "Fontes: PlayStation · Gematsu",
+      "cta": "Arraste →",
+      "alt": "Capa: Stranger Than Heaven, o novo jogo da RGG Studio, dos criadores de Yakuza, conta 50 anos de história; sai em 15/01, custa R$ 299,90 na PS Store (preço em 31/12) e entra no Game Pass no lançamento"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O GAME DA SEMANA",
+      "chamada": "1 · O ESSENCIAL",
+      "titulo": "Stranger Than Heaven",
+      "topicos": [
+       "Lançamento: sexta, 15/01",
+       "PS5, Xbox Series e PC",
+       "No Game Pass Ultimate e PC desde o dia 1",
+       "Demo já saiu no PS5 e no Xbox"
+      ],
+      "fonte": "Fontes: PlayStation · Gematsu · Critical Hits",
+      "alt": "Stranger Than Heaven sai na sexta, 15/01, para PS5, Xbox Series e PC; entra no Game Pass Ultimate e no PC Game Pass no lançamento; a demo já saiu no PS5 e no Xbox"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O GAME DA SEMANA",
+      "chamada": "2 · O QUE É",
+      "titulo": "Antes de Yakuza",
+      "texto": "É ação e aventura da RGG Studio, a mesma de Yakuza e Like a Dragon. A história atravessa 50 anos em 5 cidades do Japão, com o protagonista Makoto Daito, e mostra a origem do Clã Tojo.",
+      "fonte": "Fontes: PlayStation · Critical Hits",
+      "alt": "Stranger Than Heaven é um jogo de ação e aventura da RGG Studio, de Yakuza e Like a Dragon; a história atravessa 50 anos em 5 cidades do Japão, com o protagonista Makoto Daito, e mostra a origem do Clã Tojo"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O GAME DA SEMANA",
+      "chamada": "3 · O PREÇO",
+      "titulo": "R$ 299,90 na PS Store",
+      "topicos": [
+       "Standard: R$ 299,90",
+       "Deluxe: R$ 379,90",
+       "Preço na PS Store em 31/12",
+       "Xbox e Steam: preço em real a confirmar"
+      ],
+      "fonte": "Fonte: PlayStation Store Brasil",
+      "alt": "Preço na PS Store Brasil em 31/12: edição Standard por R$ 299,90 e Deluxe por R$ 379,90; o preço em real no Xbox e na Steam está a confirmar"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O GAME DA SEMANA",
+      "chamada": "4 · TAMANHO E NOTAS",
+      "titulo": "Cerca de 50 horas",
+      "topicos": [
+       "História principal: cerca de 50h",
+       "Tudo: até cerca de 100h",
+       "Notas de review: ainda não saíram",
+       "Na visão da página: teste a demo antes"
+      ],
+      "fonte": "Fontes: Critical Hits · OpenCritic · opinião da página",
+      "alt": "Stranger Than Heaven tem cerca de 50 horas na história principal e até cerca de 100 horas com tudo; as notas de review ainda não saíram; na visão da página, vale testar a demo antes de comprar"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "grupo:games",
+      "pilula": "O GAME DA SEMANA",
+      "chamada": "SUA ESCOLHA",
+      "titulo": "Vai comprar?",
+      "opcoes": [
+       "Sim, na pré-venda",
+       "Vou jogar no Game Pass",
+       "Vou esperar as notas",
+       "Não é para mim"
+      ],
+      "cta": "Responda A, B, C ou D",
+      "alt": "Pergunta: vai comprar Stranger Than Heaven? A) sim, na pré-venda, B) vou jogar no Game Pass, C) vou esperar as notas, D) não é para mim"
+     }
+    ],
+    "legenda": "🎮 50 anos, 5 cidades do Japão: o novo jogo dos criadores de Yakuza sai em 10 dias, e a demo já está no ar\n\n📅 Stranger Than Heaven · sexta, 15/01\n🕹️ PS5, Xbox Series e PC\n🆓 No Game Pass Ultimate e PC Game Pass desde o lançamento\n💰 PS Store: R$ 299,90 (Standard) e R$ 379,90 (Deluxe), preço em 31/12\n🏯 A origem do Clã Tojo, décadas antes de Yakuza\n⏱️ Cerca de 50h na história principal\n⭐ Notas de review: ainda não saíram\n\nA opinião nos slides é a visão da página.\n\n📌 Salve para lembrar do lançamento\n📤 Mande para quem joga Yakuza com você\n\nVai comprar: A, B, C ou D? 👇\nSegunda às 9h: os lançamentos da semana.\nSiga @lancamentosdegames para os lançamentos e preços toda semana.\n\nFontes: PlayStation, PS Store, Gematsu e Critical Hits.\n\n#strangerthanheaven #yakuza #likeadragon #ps5 #xbox #gamepass #games"
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "agenda",
+    "quando": "2027-01-04T12:00:00-03:00",
+    "sufixo": "semana",
+    "redes": [
+     "tiktok"
+    ],
+    "pilula": "04/01–10/01",
+    "chamada": "JOGOS DA SEMANA · HORÁRIO DE BRASÍLIA",
+    "titulo": "Paulistão e FA Cup",
+    "itens": [
+     {
+      "data": "08/01",
+      "sub": "SEX · 21h",
+      "titulo": "Palmeiras x Cascavel-PR",
+      "detalhe": "Copinha · Record",
+      "gratis": true
+     },
+     {
+      "data": "09/01",
+      "sub": "SÁB · 16h",
+      "titulo": "Corinthians x Novorizontino",
+      "detalhe": "Paulistão · TNT · HBO Max"
+     },
+     {
+      "data": "09/01",
+      "sub": "SÁB · 20h30",
+      "titulo": "Capivariano x Palmeiras",
+      "detalhe": "Paulistão · Record · CazéTV",
+      "gratis": true
+     },
+     {
+      "data": "10/01",
+      "sub": "DOM · 13h30",
+      "titulo": "Chelsea x Manchester United",
+      "detalhe": "FA Cup · ESPN/Disney+",
+      "destaque": true
+     },
+     {
+      "data": "10/01",
+      "sub": "DOM · 17h",
+      "titulo": "Osasuna x Barcelona",
+      "detalhe": "LaLiga · CazéTV"
+     },
+     {
+      "data": "10/01",
+      "sub": "DOM · 20h30",
+      "titulo": "São Paulo x Mirassol",
+      "detalhe": "Paulistão · Record · CazéTV",
+      "gratis": true
+     }
+    ],
+    "fonte": "Fontes: CNN Brasil · Lance · Chelsea FC · LaLiga",
+    "cta": "Salve a agenda",
+    "alt": "Jogos de 04 a 10/01, horário de Brasília: Palmeiras x Cascavel-PR pela Copinha (08/01, 21h, grátis na Record); Corinthians x Novorizontino pelo Paulistão (09/01, 16h, TNT e HBO Max); Capivariano x Palmeiras pelo Paulistão (09/01, 20h30, grátis na Record e na CazéTV); Chelsea x Manchester United pela FA Cup (10/01, 13h30, ESPN/Disney+); Osasuna x Barcelona pela LaLiga (10/01, 17h, CazéTV); e São Paulo x Mirassol pelo Paulistão (10/01, 20h30, grátis na Record e na CazéTV)",
+    "legenda": "⚽ O Paulistão começa no sábado, e 2 dos 3 grandes jogos da 1ª rodada são de graça. A semana (horário de Brasília)\n\n🆓 Sex 08/01, 21h · Palmeiras x Cascavel-PR · Copinha · Record\n⚪ Sáb 09/01, 16h · Corinthians x Novorizontino · Paulistão · TNT e HBO Max\n🆓 Sáb 09/01, 20h30 · Capivariano x Palmeiras · Paulistão · Record e CazéTV\n⭐ Dom 10/01, 13h30 · Chelsea x Manchester United · FA Cup · ESPN/Disney+ (canal exato a confirmar)\n🔵 Dom 10/01, 17h · Osasuna x Barcelona · LaLiga · CazéTV\n🆓 Dom 10/01, 20h30 · São Paulo x Mirassol · Paulistão · Record e CazéTV\n\n📺 A HBO Max tem todos os jogos da 1ª fase do Paulistão. Toda a Copinha é grátis.\n\n📌 Salve para não perder o horário\n📤 Mande para quem torce com você\n\nQual você não perde: A) Paulistão, B) FA Cup ou C) LaLiga? 👇\nSexta às 19h: o jogo da semana.\nSiga @jogosnatela para a agenda de futebol toda semana.\n\nFontes: FPF/CNN Brasil, Lance, ESPN, Chelsea FC e LaLiga.\n\n#futebol #paulistao #copinha #facup #palmeiras #corinthians #saopaulo"
+   },
+   {
+    "tipo": "carrossel",
+    "quando": "2027-01-08T19:00:00-03:00",
+    "sufixo": "jogo-da-semana",
+    "redes": [
+     "tiktok"
+    ],
+    "alt": "O jogo da semana: Chelsea x Manchester United, domingo, 10/01, às 13h30 de Brasília, em Stamford Bridge, pela 3ª fase da FA Cup",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "futebol-gramado",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "DOMINGO, 10/01 · 13H30 DE BRASÍLIA",
+      "grande": "2",
+      "titulo": "vitórias do United nos últimos 3. Agora é mata-mata",
+      "caixas": [
+       [
+        "FA Cup",
+        "3ª fase"
+       ],
+       [
+        "Onde ver",
+        "ESPN/Disney+"
+       ]
+      ],
+      "nota": "Chelsea x Manchester United, em Stamford Bridge. Arraste.",
+      "fonte": "Fontes: Chelsea FC · 11v11",
+      "cta": "Arraste →",
+      "alt": "Capa: o Manchester United venceu 2 dos últimos 3 jogos contra o Chelsea; no domingo, 10/01, às 13h30 de Brasília, os dois se enfrentam em Stamford Bridge pela 3ª fase da FA Cup, na ESPN/Disney+"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "1 · O ESSENCIAL",
+      "titulo": "Chelsea x Manchester United",
+      "topicos": [
+       "Domingo, 10/01, às 13h30 de Brasília",
+       "Stamford Bridge, em Londres",
+       "FA Cup, 3ª fase: quem perde, está fora",
+       "ESPN/Disney+ (canal exato a confirmar)"
+      ],
+      "fonte": "Fontes: Chelsea FC · Máquina do Esporte",
+      "alt": "Chelsea x Manchester United, domingo, 10/01, às 13h30 de Brasília, em Stamford Bridge, Londres, pela 3ª fase da FA Cup: quem perde está fora; transmissão da ESPN/Disney+, canal exato a confirmar"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "2 · A TABELA",
+      "titulo": "Meio contra fundo",
+      "topicos": [
+       "Chelsea: 7º, 29 pontos (9V 2E 7D)",
+       "United: 15º, 17 pontos (4V 5E 9D)",
+       "United a 1 ponto do Z-3",
+       "Premier League, tabela de 30/12"
+      ],
+      "fonte": "Fonte: Football Web Pages",
+      "alt": "Tabela da Premier League em 30/12, depois de 18 rodadas: Chelsea em 7º, com 29 pontos, 9 vitórias, 2 empates e 7 derrotas; Manchester United em 15º, com 17 pontos, 4 vitórias, 5 empates e 9 derrotas, 1 ponto acima da zona de rebaixamento"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "3 · OS TÉCNICOS",
+      "titulo": "Xabi Alonso x Pochettino",
+      "texto": "Xabi Alonso comanda o Chelsea. Mauricio Pochettino assumiu o United em 13/11, depois da saída de Michael Carrick. Na visão da página, a copa é a chance de Pochettino ganhar tempo.",
+      "fonte": "Fontes: Chelsea FC · beIN Sports · opinião da página",
+      "alt": "Xabi Alonso comanda o Chelsea; Mauricio Pochettino assumiu o Manchester United em 13/11, depois da saída de Michael Carrick; na visão da página, a copa é a chance de Pochettino ganhar tempo"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "4 · DE OLHO EM",
+      "titulo": "3 nomes para o domingo",
+      "topicos": [
+       "Bruno Fernandes (United): 7 gols e 5 assistências",
+       "Morgan Rogers (Chelsea): gol no 2 x 0 de outubro",
+       "João Pedro (Chelsea): gol no 4 x 0 de 30/12",
+       "Números de Bruno na Premier, até 27/12"
+      ],
+      "fonte": "Fontes: Sports Mole · 11v11 · Fox Sports",
+      "alt": "Jogadores para ficar de olho: Bruno Fernandes, do United, com 7 gols e 5 assistências na Premier League até 27/12; Morgan Rogers, do Chelsea, que marcou no 2 x 0 sobre o United em outubro; e João Pedro, do Chelsea, que marcou no 4 x 0 sobre o Ipswich em 30/12"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "5 · O RETROSPECTO",
+      "titulo": "O United ganhou 2 dos últimos 3",
+      "topicos": [
+       "31/10/2026: Chelsea 2 x 0 United",
+       "18/04/2026: Chelsea 0 x 1 United",
+       "20/09/2025: United 2 x 1 Chelsea",
+       "Na visão da página: Chelsea favorito em casa"
+      ],
+      "fonte": "Fontes: 11v11 · Manchester United · opinião da página",
+      "alt": "Retrospecto pela Premier League: Chelsea 2 x 0 United em 31/10/2026; Chelsea 0 x 1 United em 18/04/2026; United 2 x 1 Chelsea em 20/09/2025; na visão da página, o Chelsea é favorito em casa"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "futebol-gramado",
+      "pilula": "O JOGO DA SEMANA",
+      "chamada": "SEU PALPITE",
+      "titulo": "Quem passa na FA Cup?",
+      "opcoes": [
+       "Chelsea",
+       "Manchester United"
+      ],
+      "cta": "Responda A ou B",
+      "alt": "Pergunta: quem passa na FA Cup? A) Chelsea, B) Manchester United"
+     }
+    ],
+    "legenda": "⚽ O United venceu 2 dos últimos 3 contra o Chelsea. Domingo é mata-mata em Stamford Bridge\n\n📅 Dom 10/01, 13h30 (Brasília) · Stamford Bridge, Londres · FA Cup, 3ª fase\n📺 ESPN/Disney+ (canal exato a confirmar)\n📊 Em 30/12: Chelsea 7º com 29 pontos; United 15º com 17, a 1 do Z-3\n🧑‍💼 Xabi Alonso x Pochettino\n🎯 Bruno Fernandes: 7 gols e 5 assistências na Premier\n🔁 Últimos 3: Chelsea 2 x 0, Chelsea 0 x 1 e United 2 x 1\n\nA análise nos slides é a visão da página.\n\n📌 Salve para não perder o horário\n📤 Mande para quem torce com você\n\nQuem passa: A ou B? 👇\nSegunda às 12h: a agenda da semana.\nSiga @jogosnatela para a agenda de futebol toda semana.\n\nFontes: Chelsea FC, Football Web Pages, beIN Sports, Sports Mole, 11v11, Fox Sports e Manchester United.\n\n#facup #chelsea #manchesterunited #premierleague #futebol #jogodasemana"
+   }
+  ],
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "quando": "2027-01-09T10:00:00-03:00",
+    "sufixo": "evento-da-semana",
+    "alt": "O evento da semana: o Rally Dakar 2027 começa em 09/01 em Portugal e termina em 23/01 no Marrocos, com 12 brasileiros",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "RALLY DAKAR · 09 A 23/01",
+      "grande": "12",
+      "titulo": "brasileiros no Dakar, que larga hoje em Portugal",
+      "caixas": [
+       [
+        "Etapas",
+        "prólogo + 12"
+       ],
+       [
+        "Cronometrados",
+        "4.341 km"
+       ]
+      ],
+      "nota": "Lucas Moraes estreia pela Aston Martin. Arraste.",
+      "fonte": "Fontes: Grande Prêmio · Portal IN",
+      "cta": "Arraste →",
+      "alt": "Capa: 12 brasileiros correm o Rally Dakar 2027, que larga no sábado, 09/01, em Portugal; são um prólogo e 12 etapas, com 4.341 km cronometrados; Lucas Moraes estreia pela Aston Martin"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "1 · O ESSENCIAL",
+      "titulo": "De Portugal ao Marrocos",
+      "topicos": [
+       "Sáb 09/01: prólogo em Portimão, Portugal",
+       "Chegada em 23/01, em Marrakech",
+       "Mais de 390 inscritos de 49 países",
+       "Dia de descanso em 17/01, em Agadir"
+      ],
+      "fonte": "Fontes: Grande Prêmio · La Nación",
+      "alt": "O Dakar 2027 começa no sábado, 09/01, com o prólogo em Portimão, Portugal, e termina em 23/01 em Marrakech, no Marrocos; são mais de 390 inscritos de 49 países, com dia de descanso em 17/01 em Agadir"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "2 · O NOME DO BRASIL",
+      "titulo": "Lucas Moraes de Aston Martin",
+      "texto": "Campeão mundial de rally-raid em 2025, ele estreia pela Aston Martin na categoria principal, com o espanhol Pablo Moreno de navegador. Em 2023 foi 3º, o primeiro brasileiro no pódio dos carros.",
+      "fonte": "Fontes: Portal IN · IstoÉ",
+      "alt": "Lucas Moraes, campeão mundial de rally-raid em 2025, estreia pela Aston Martin na categoria principal do Dakar, com o espanhol Pablo Moreno de navegador; em 2023 foi 3º, o primeiro brasileiro no pódio dos carros"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "3 · OS RIVAIS DE EQUIPE",
+      "titulo": "Alonso e Loeb no mesmo time",
+      "texto": "A Aston Martin estreia no Dakar com 3 carros: Lucas Moraes, Fernando Alonso, navegado por Marc Coma, e Sébastien Loeb. Na visão da página, o duelo dentro da equipe vai ser o assunto da prova.",
+      "fonte": "Fontes: Portal IN · Motor16 · opinião da página",
+      "alt": "A Aston Martin estreia no Dakar com 3 carros: Lucas Moraes, Fernando Alonso, navegado por Marc Coma, e Sébastien Loeb; na visão da página, o duelo dentro da equipe vai ser o assunto da prova"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "4 · OS OUTROS BRASILEIROS",
+      "titulo": "Tem Brasil em toda categoria",
+      "topicos": [
+       "Motos: Bruno Crivilin (Honda) e Richard Fliter (KTM)",
+       "Carros: Cadu Sachs navega uma Toyota",
+       "SSV: Bruno Varela, Maykel Justo, Gugelmin e MacDowell",
+       "Caminhões: Reinaldo Varela (MAN)"
+      ],
+      "fonte": "Fonte: Grande Prêmio",
+      "alt": "Outros brasileiros no Dakar: nas motos, Bruno Crivilin, na Honda, e Richard Fliter, na KTM; nos carros, Cadu Sachs, navegador de uma Toyota; nos SSV, Bruno Varela, Maykel Justo, Gustavo Gugelmin e Pedro MacDowell; nos caminhões, Reinaldo Varela, de MAN"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "5 · ONDE ACOMPANHAR",
+      "titulo": "Grátis e na TV",
+      "topicos": [
+       "ESPN e Disney+: boletins (grade a confirmar)",
+       "Grátis: resumos no YouTube oficial do Dakar",
+       "Grátis: tempos ao vivo em dakar.com e no app",
+       "As etapas largam de madrugada no Brasil"
+      ],
+      "fonte": "Fonte: Grande Prêmio",
+      "alt": "Onde acompanhar o Dakar: ESPN e Disney+ com boletins, grade a confirmar; grátis, resumos no YouTube oficial do Dakar e tempos ao vivo em dakar.com e no app; as etapas largam de madrugada no horário de Brasília"
+     },
+     {
+      "tipo": "pergunta",
+      "pilula": "O EVENTO DA SEMANA",
+      "chamada": "SEU PALPITE",
+      "titulo": "Quem leva nos carros?",
+      "opcoes": [
+       "Lucas Moraes",
+       "Fernando Alonso",
+       "Sébastien Loeb",
+       "Outro piloto"
+      ],
+      "cta": "Responda A, B, C ou D",
+      "alt": "Pergunta: quem leva o Dakar nos carros? A) Lucas Moraes, B) Fernando Alonso, C) Sébastien Loeb, D) outro piloto"
+     }
+    ],
+    "legenda": "🏁 12 brasileiros no Dakar 2027, que larga hoje em Portugal. E o Lucas Moraes divide a Aston Martin com Alonso e Loeb\n\n📅 Sáb 09/01: prólogo em Portimão · chegada em 23/01, em Marrakech\n🛣️ Prólogo + 12 etapas · 4.341 km cronometrados\n🇧🇷 Lucas Moraes: campeão mundial de rally-raid em 2025, 3º no Dakar 2023\n🏎️ Aston Martin estreia com Moraes, Alonso e Loeb\n🏍️ Motos: Bruno Crivilin (Honda) e Richard Fliter (KTM)\n🚛 Caminhões: Reinaldo Varela\n📺 ESPN e Disney+ (grade a confirmar) · grátis: YouTube e app do Dakar\n\nA análise nos slides é a visão da página.\n\n📌 Salve para acompanhar as etapas\n📤 Mande para quem é fã de rali\n\nQuem leva: A, B, C ou D? 👇\nTodo dia às 7h: a agenda completa de todos os esportes.\nSiga @esportesnatela para não perder nenhum evento.\n\nFontes: Grande Prêmio, Portal IN, Motor16, IstoÉ e La Nación.\n\n#dakar #dakar2027 #rally #lucasmoraes #automobilismo #esportes"
+   }
+  ],
+  "showsconfirmados": [
+   {
+    "tipo": "agenda",
+    "quando": "2027-01-04T19:00:00-03:00",
+    "sufixo": "mes",
+    "pilula": "JANEIRO",
+    "chamada": "SHOWS DO MÊS",
+    "titulo": "O janeiro dos shows",
+    "itens": [
+     {
+      "data": "06/01",
+      "sub": "QUA",
+      "titulo": "Shakira",
+      "detalhe": "Fonte Nova, Salvador · Fever"
+     },
+     {
+      "data": "09/01",
+      "sub": "SÁB",
+      "titulo": "Shakira",
+      "detalhe": "Castelão, Fortaleza · Fever"
+     },
+     {
+      "data": "15/01",
+      "sub": "SEX",
+      "titulo": "System of a Down + Faith No More",
+      "detalhe": "Maracanã, Rio · Eventim"
+     },
+     {
+      "data": "16/01",
+      "sub": "SÁB",
+      "titulo": "Lauryn Hill e Wyclef Jean",
+      "detalhe": "Nubank Parque, SP · Ticketmaster"
+     },
+     {
+      "data": "22–30",
+      "sub": "JAN",
+      "titulo": "Rush",
+      "detalhe": "Curitiba, SP e Rio · SP 24/01 esgotado"
+     },
+     {
+      "data": "23–24",
+      "sub": "JAN",
+      "titulo": "Festival de Verão",
+      "detalhe": "Salvador · Sympla"
+     }
+    ],
+    "fonte": "Fontes: Fever · Diário do Nordeste · Omelete · Rolling Stone",
+    "cta": "Marque quem vai",
+    "alt": "Shows de janeiro: Shakira na Arena Fonte Nova, em Salvador (06/01), e na Arena Castelão, em Fortaleza (09/01), na Fever; System of a Down e Faith No More no Maracanã (15/01, Eventim); Lauryn Hill e Wyclef Jean no Nubank Parque, em São Paulo (16/01, Ticketmaster); Rush em Curitiba (22/01), São Paulo (24/01 esgotado e 26/01) e Rio (30/01); e o Festival de Verão Salvador (23 e 24/01, Sympla)",
+    "legenda": "🎤 Shakira de volta, System of a Down no Maracanã e Rush em 3 cidades: o janeiro dos shows\n\n💃 Qua 06/01 · Shakira · Arena Fonte Nova, Salvador · Fever\n💃 Sáb 09/01 · Shakira · Arena Castelão, Fortaleza · Fever\n🤘 Sex 15/01 · System of a Down + Faith No More · Maracanã · Eventim\n🎶 Sáb 16/01 · Lauryn Hill e Wyclef Jean · Nubank Parque, SP · Ticketmaster\n🥁 Rush · Curitiba 22/01 · SP 24/01 (esgotado) e 26/01 · Rio 30/01 · Eventim\n☀️ Sáb 23 e dom 24/01 · Festival de Verão Salvador · Sympla\n➕ E mais: Ney Matogrosso (30/01) e Pitbull (31/01) no Nubank Parque, SP\n\n✅ Shakira: a venda foi suspensa em dezembro e voltou com a nova produtora. Os dois shows seguem confirmados.\n⚠️ Cuidado com golpe: só compre no site oficial\n\n📌 Salve para não esquecer\n📤 Mande para quem vai ao show com você\n\nQual você não perde? 👇\nQuinta às 19h: o show da semana.\nSiga @showsconfirmados para saber dos shows antes de esgotar.\n\nFontes: Fever, Diário do Nordeste, Correio, Itaú, Omelete, Rolling Stone Brasil, Billboard Brasil e Ticketmaster.\n\n#shows #shakira #systemofadown #rush #festivaldeverao #showsnobrasil"
+   },
+   {
+    "tipo": "destaque",
+    "quando": "2027-01-06T18:00:00-03:00",
+    "sufixo": "nordeste",
+    "foto": "grupo:shows",
+    "pilula": "NORDESTE",
+    "chamada": "SHOWS CONFIRMADOS NO NORDESTE",
+    "titulo": "4 shows até abril",
+    "linhas": [
+     [
+      "23/01",
+      "Festival de Verão",
+      "Salvador · 23 e 24/01 · Sympla"
+     ],
+     [
+      "06/03",
+      "Jão",
+      "CFO, Fortaleza · Eventim"
+     ],
+     [
+      "17/04",
+      "Ney Matogrosso",
+      "Classic Hall (PE) · Eventim"
+     ],
+     [
+      "24/04",
+      "Thiaguinho",
+      "Classic Hall (PE) · Ticketmaster"
+     ]
+    ],
+    "fonte": "Fontes: Omelete · Diário do Nordeste · Billboard",
+    "cta": "Marque quem vai",
+    "alt": "Shows grandes confirmados no Nordeste até abril: Festival de Verão em Salvador (23 e 24/01, Sympla); Jão no CFO, em Fortaleza (06/03, Eventim); Ney Matogrosso no Classic Hall, em Pernambuco (17/04, Eventim); e Thiaguinho no Classic Hall (24/04, Ticketmaster)",
+    "legenda": "📍 Ney Matogrosso e Thiaguinho entram no calendário: os 4 shows grandes confirmados no Nordeste até abril\n\n☀️ Sáb 23 e dom 24/01 · Festival de Verão Salvador · Maria Bethânia, Gilsons, Jão, Marina Sena e João Gomes · Sympla\n🎤 Sáb 06/03 · Jão, Memórias Póstumas · CFO, Fortaleza · de R$ 110 a R$ 990 · Eventim\n🦚 Sáb 17/04 · Ney Matogrosso, 85 Anos de Ousadia · Classic Hall (PE) · Eventim\n🎶 Sáb 24/04, 20h · Thiaguinho, 25 anos · Classic Hall (PE) · a partir de R$ 120 · Ticketmaster\n💃 E Shakira: hoje em Salvador e sábado em Fortaleza\n\n⚠️ Só compre no site oficial\n\n📌 Salve para não esquecer\n📤 Mande para quem vai com você\n\nQual você não perde? 👇\nAmanhã às 19h: o show da semana.\nSiga @showsconfirmados para saber dos shows antes de esgotar.\n\nFontes: Omelete, Diário do Nordeste, Billboard Brasil e Recife Mais.\n\n#shows #nordeste #salvador #fortaleza #recife #jao #neymatogrosso"
+   },
+   {
+    "tipo": "carrossel",
+    "quando": "2027-01-07T19:00:00-03:00",
+    "sufixo": "show-da-semana",
+    "alt": "O show da semana: Shakira na Arena Castelão, em Fortaleza, sábado, 09/01, às 21h, o último show da turnê no Brasil",
+    "cards": [
+     {
+      "tipo": "destaque",
+      "foto": "show-estadio-noite",
+      "pilula": "O SHOW DA SEMANA",
+      "chamada": "SÁBADO, 09/01 · ARENA CASTELÃO",
+      "grande": "2",
+      "titulo": "shows da Shakira no Brasil: o último é sábado, em Fortaleza",
+      "caixas": [
+       [
+        "Show",
+        "21h"
+       ],
+       [
+        "Ingresso",
+        "ainda tem"
+       ]
+      ],
+      "nota": "A venda parou e voltou. O que mudou: arraste.",
+      "fonte": "Fontes: Fever · Diário do Nordeste",
+      "cta": "Arraste →",
+      "alt": "Capa: a Shakira faz 2 shows no Brasil, e o último é no sábado, 09/01, às 21h, na Arena Castelão, em Fortaleza; ainda há ingresso"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O SHOW DA SEMANA",
+      "chamada": "1 · O ESSENCIAL",
+      "titulo": "Shakira em Fortaleza",
+      "topicos": [
+       "Sábado, 09/01: portões 16h, show 21h",
+       "Arena Castelão, Fortaleza",
+       "Turnê Las Mujeres Ya No Lloran",
+       "Venda oficial: Fever"
+      ],
+      "fonte": "Fontes: Fever · Diário do Nordeste",
+      "alt": "Shakira em Fortaleza: sábado, 09/01, portões às 16h e show às 21h, na Arena Castelão, com a turnê Las Mujeres Ya No Lloran; venda oficial pela Fever"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O SHOW DA SEMANA",
+      "chamada": "2 · A CONFUSÃO",
+      "titulo": "A venda parou e voltou",
+      "texto": "A venda foi suspensa em 16/12, numa disputa entre produtoras. A Arte Produções assumiu, confirmou a data e reabriu a venda em 19/12. Os ingressos foram reemitidos: quem comprou presencialmente deve pedir o novo à Fever.",
+      "fonte": "Fontes: Diário do Nordeste · Urbnews",
+      "alt": "A venda foi suspensa em 16/12, numa disputa entre produtoras; a Arte Produções assumiu, confirmou a data e reabriu a venda em 19/12; os ingressos foram reemitidos e quem comprou presencialmente deve pedir o novo à Fever"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O SHOW DA SEMANA",
+      "chamada": "3 · O SETLIST",
+      "titulo": "O que ela tem cantado",
+      "topicos": [
+       "Abre com La fuerte e Girl Like Me",
+       "Tem Hips Don't Lie, La tortura e Loca",
+       "Fecha com Waka Waka",
+       "Bis: Loba e a Bzrp Music Session #53"
+      ],
+      "fonte": "Fonte: setlist.fm (média da turnê)",
+      "alt": "O setlist médio da turnê no setlist.fm: abre com La fuerte e Girl Like Me, tem Hips Don't Lie, La tortura e Loca, fecha com Waka Waka e tem Loba e a Bzrp Music Session #53 no bis"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O SHOW DA SEMANA",
+      "chamada": "4 · OS SETORES",
+      "titulo": "Preços da abertura",
+      "topicos": [
+       "Lounge Premium R$ 2.500 · Pit R$ 1.800",
+       "Pista Premium R$ 1.200 · Arq. Inferior R$ 900",
+       "Pista/Arq. Especial R$ 600 · Arq. Superior R$ 500",
+       "Inteira + taxa, na abertura (26/11)"
+      ],
+      "fonte": "Fonte: Opinião CE (tabela de 26/11)",
+      "alt": "Preços de inteira na abertura da venda, em 26/11, mais taxa: Lounge Premium R$ 2.500, Pit R$ 1.800, Pista Premium R$ 1.200, Arquibancada Inferior R$ 900, Pista e Arquibancada Especial R$ 600 e Arquibancada Superior R$ 500; confira o valor atual na Fever"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "O SHOW DA SEMANA",
+      "chamada": "5 · CUIDADO COM GOLPE",
+      "titulo": "Só no site oficial",
+      "texto": "Compre só pela Fever, a venda oficial. Ingresso de revenda em rede social pode ser falso ou ter sido cancelado na reemissão. Na visão da página: preço bom demais é golpe.",
+      "fonte": "Fontes: Fever · opinião da página",
+      "alt": "Cuidado com golpe: compre só pela Fever, a venda oficial; ingresso de revenda em rede social pode ser falso ou ter sido cancelado na reemissão; na visão da página, preço bom demais é golpe"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "show-plateia",
+      "pilula": "O SHOW DA SEMANA",
+      "chamada": "SUA RESPOSTA",
+      "titulo": "Você vai?",
+      "opcoes": [
+       "Vou em Fortaleza",
+       "Fui em Salvador",
+       "Queria, mas não vou",
+       "Só pelos vídeos"
+      ],
+      "cta": "Responda A, B, C ou D",
+      "alt": "Pergunta: você vai ao show da Shakira? A) vou em Fortaleza, B) fui em Salvador, C) queria, mas não vou, D) só pelos vídeos"
+     }
+    ],
+    "legenda": "💃 São só 2 shows da Shakira no Brasil, e o último é sábado, em Fortaleza. Ainda tem ingresso\n\n📅 Sáb 09/01 · portões 16h, show 21h · Arena Castelão, Fortaleza\n🎤 Turnê Las Mujeres Ya No Lloran\n🔄 A venda parou em 16/12 e voltou em 19/12 com a Arte Produções; os ingressos foram reemitidos\n🎶 No setlist: La fuerte, Hips Don't Lie, La tortura, Loca e Waka Waka\n💰 Na abertura (26/11): de R$ 500 (Arq. Superior) a R$ 2.500 (Lounge Premium), inteira + taxa. Confira o valor atual na Fever\n\n⚠️ Cuidado com golpe: só compre no site oficial (Fever)\n\n📌 Salve para não esquecer\n📤 Mande para quem vai ao show com você\n\nVocê vai: A, B, C ou D? 👇\nSegunda às 19h: os shows da semana.\nSiga @showsconfirmados para saber dos shows antes de esgotar.\n\nFontes: Fever, Diário do Nordeste, Urbnews, Opinião CE e setlist.fm.\n\n#shakira #shakirafortaleza #fortaleza #shows #lasmujeresyanolloran"
+   }
+  ]
+ }
+}
