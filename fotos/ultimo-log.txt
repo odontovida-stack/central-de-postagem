@@ -20,3 +20,15 @@ NADA para esqui-pista (alpine ski slope slalom gates)
 Openverse falhou para deserto-dunas: HTTP Error 429: Too Many Requests
 Wikimedia falhou para deserto-dunas: HTTP Error 429: Too Many Requests
 NADA para deserto-dunas (Sahara desert sand dunes Morocco)
+Openverse falhou para arraial-do-cabo: HTTP Error 429: Too Many Requests
+Wikimedia falhou para arraial-do-cabo: HTTP Error 429: Too Many Requests
+NADA para arraial-do-cabo (Arraial do Cabo Prainhas do Pontal do Atalaia)
+Openverse falhou para arraial-do-cabo-2: HTTP Error 429: Too Many Requests
+Wikimedia falhou para arraial-do-cabo-2: HTTP Error 429: Too Many Requests
+NADA para arraial-do-cabo-2 (Arraial do Cabo beach Rio de Janeiro)
+Openverse falhou para salvador-rio-vermelho: HTTP Error 429: Too Many Requests
+Wikimedia falhou para salvador-rio-vermelho: HTTP Error 429: Too Many Requests
+NADA para salvador-rio-vermelho (Rio Vermelho Salvador Bahia)
+Openverse falhou para salvador-farol-barra: HTTP Error 429: Too Many Requests
+Wikimedia falhou para salvador-farol-barra: HTTP Error 429: Too Many Requests
+NADA para salvador-farol-barra (Farol da Barra Salvador)
