@@ -6,7 +6,7 @@
     "facebook"
   ],
   "quando": "2027-01-01T07:00:00-03:00",
-  "status": "aprovado",
+  "status": "erro",
   "midias": [
     "01.jpg",
     "02.jpg",
@@ -19,5 +19,8 @@
     "Agenda de sexta-feira, 01/01, parte 3 de 3, das 21h30 às 23h30, horário de Brasília: Raptors x Clippers às 21h30, NBA League Pass; Wake Forest x Texas às 22h00, ESPN 3; Bucks x 76ers às 22h00, NBA League Pass; Rockets x Mavericks às 22h30, NBA League Pass; Itália x Dinamarca às 23h00, ESPN 2; Jazz x Celtics às 23h30, NBA League Pass",
     "Siga @esportesnatela e ative as notificações para não perder os próximos posts"
   ],
-  "legenda": "📺 Agenda esportiva de sexta-feira, 01/01 (horário de Brasília)\n🔔 Todo dia às 7h sai a agenda esportiva completa, com os jogos grátis marcados. Siga para não perder.\n\n⚽ 13h30 · Al Nassr x Al Hilal, o clássico de Riade que vale a liderança · Band e Canal GOAT 🆓\n🏈 14h00, 18h00 e 22h00 · as 3 quartas de final do College Football Playoff, com o Rose Bowl à noite · ESPN 2 e ESPN 3\n⚽ 17h00 · Leeds x Everton, o único jogo da Premier League no Ano-Novo · ESPN e Disney+\n🏀 19h00 · Wizards x Spurs na NBA · NBA Brasil no YouTube 🆓\n🎾 23h00 · Itália x Dinamarca abre a United Cup, o 1º torneio de tênis de 2027 · ESPN 2\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste com você\n\nQual você vai assistir no 1º dia do ano? 👇\nAmanhã às 7h: a agenda completa de sábado.\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Antenados na TV, ChannelTonight, FBSchedules, Premier League e ran.de.\n📲 Quer a agenda no WhatsApp? Comente AGENDA que a gente te manda o link.\n\n#agendaesportiva #ondeassistir #esportesnatela #nba #collegefootball #rosebowl #nhl #unitedcup"
+  "legenda": "📺 Agenda esportiva de sexta-feira, 01/01 (horário de Brasília)\n🔔 Todo dia às 7h sai a agenda esportiva completa, com os jogos grátis marcados. Siga para não perder.\n\n⚽ 13h30 · Al Nassr x Al Hilal, o clássico de Riade que vale a liderança · Band e Canal GOAT 🆓\n🏈 14h00, 18h00 e 22h00 · as 3 quartas de final do College Football Playoff, com o Rose Bowl à noite · ESPN 2 e ESPN 3\n⚽ 17h00 · Leeds x Everton, o único jogo da Premier League no Ano-Novo · ESPN e Disney+\n🏀 19h00 · Wizards x Spurs na NBA · NBA Brasil no YouTube 🆓\n🎾 23h00 · Itália x Dinamarca abre a United Cup, o 1º torneio de tênis de 2027 · ESPN 2\n\n🆓 = transmissão grátis\n📌 Salve para consultar durante o dia\n📤 Mande para quem assiste com você\n\nQual você vai assistir no 1º dia do ano? 👇\nAmanhã às 7h: a agenda completa de sábado.\nSiga @esportesnatela para a agenda de todos os esportes, todo dia.\n\nFontes: Antenados na TV, ChannelTonight, FBSchedules, Premier League e ran.de.\n📲 Quer a agenda no WhatsApp? Comente AGENDA que a gente te manda o link.\n\n#agendaesportiva #ondeassistir #esportesnatela #nba #collegefootball #rosebowl #nhl #unitedcup",
+  "resultado": {},
+  "erro": "POST 17841434766378429/media_publish: Media ID is not available (código 9007)",
+  "tentativas": 1
 }
