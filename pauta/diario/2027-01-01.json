@@ -1,0 +1,154 @@
+{
+ "dia": "01/01/2027",
+ "apurado_em": "2027-01-01",
+ "contas": {
+  "esportesnatela": [
+   {
+    "tipo": "carrossel",
+    "sufixo": "campeao",
+    "quando": "2027-01-01T09:00:00-03:00",
+    "alt": "Campeão: o queniano Samwel Nyamai Mailu vence a 101ª São Silvestre em 44min22s; a queniana Sheila Chepkirui vence a prova feminina e a brasileira Núbia de Oliveira é 3ª",
+    "cards": [
+     {
+      "tipo": "campeao",
+      "pilula": "CAMPEÃO",
+      "chamada": "SÃO SILVESTRE 2026",
+      "time": "Samwel Mailu",
+      "sigla": "KEN",
+      "cores": [
+       "#006600",
+       "#BB0000"
+      ],
+      "titulo": "Queniano vence a 101ª",
+      "numero": "44:22",
+      "numero_rotulo": "minutos",
+      "decisao": "31/12, nas ruas de São Paulo",
+      "caixas": [
+       [
+        "🥈 2º lugar",
+        "Valentín Soca, Uruguai"
+       ],
+       [
+        "🏃‍♀️ Feminino",
+        "Sheila Chepkirui, Quênia"
+       ],
+       [
+        "🇧🇷 Brasileira",
+        "Núbia de Oliveira, 3ª"
+       ],
+       [
+        "🇧🇷 Brasileiro",
+        "Wendell Jerônimo, 6º"
+       ]
+      ],
+      "fonte": "Conferido em 01/01 à 1h · Agência Brasil, IstoÉ, Gazeta do Paraná, Diário do Pará",
+      "cta": "Arraste →",
+      "alt": "O queniano Samwel Nyamai Mailu é campeão da 101ª São Silvestre, em 31/12, com 44 minutos e 22 segundos. O uruguaio Valentín Soca foi 2º, com 45min05s. No feminino venceu a queniana Sheila Chepkirui; a brasileira Núbia de Oliveira foi 3ª. O melhor brasileiro foi Wendell Jerônimo, 6º"
+     },
+     {
+      "tipo": "texto",
+      "pilula": "CAMPEÃO",
+      "chamada": "COMO FOI A CORRIDA",
+      "titulo": "Domínio do Quênia",
+      "topicos": [
+       "A largada foi antecipada por causa do calor previsto para São Paulo",
+       "Mailu venceu com 43 segundos de vantagem sobre o uruguaio Soca",
+       "Núbia de Oliveira levou o Brasil ao pódio no feminino, em 3º",
+       "O Brasil não vence no masculino desde 2010, com Marílson dos Santos"
+      ],
+      "fonte": "Conferido em 01/01 à 1h · Agência Brasil, IstoÉ, Diário do Pará",
+      "cta": "Arraste →",
+      "alt": "Como foi a corrida: a largada foi antecipada por causa do calor; Mailu venceu com 43 segundos de vantagem sobre o uruguaio Valentín Soca; Núbia de Oliveira foi 3ª no feminino; o Brasil não vence a prova masculina desde 2010, com Marílson dos Santos"
+     },
+     {
+      "tipo": "pergunta",
+      "foto": "pista-atletismo",
+      "pilula": "SUA VEZ",
+      "chamada": "SÃO SILVESTRE 2026",
+      "titulo": "Quem foi o destaque?",
+      "contexto": "Quênia venceu as duas provas e Núbia foi ao pódio",
+      "opcoes": [
+       "Samwel Mailu",
+       "Sheila Chepkirui",
+       "Núbia de Oliveira"
+      ],
+      "fonte": "Responda nos comentários",
+      "cta": "Responda A, B ou C",
+      "alt": "Pergunta: quem foi o destaque da São Silvestre 2026? A: Samwel Mailu. B: Sheila Chepkirui. C: Núbia de Oliveira"
+     }
+    ],
+    "legenda": "🏆 O QUENIANO SAMWEL NYAMAI MAILU É CAMPEÃO DA 101ª SÃO SILVESTRE!\n\n⏱️ 44min22s, 43 segundos à frente do uruguaio Valentín Soca (45min05s)\n🏃‍♀️ No feminino, vitória da queniana Sheila Chepkirui\n🇧🇷 Núbia de Oliveira foi 3ª no feminino; Wendell Jerônimo, 6º no masculino\n🌡️ A largada foi antecipada por causa do calor\n📊 O Brasil não vence no masculino desde 2010, com Marílson dos Santos\n\n💬 Comente 🏆 se você correu ou assistiu\n📤 Mande para quem corre com você\n\nQuem foi o destaque? A, B ou C 👇\nAmanhã às 7h: a agenda esportiva completa de sábado.\nSiga @esportesnatela para todos os esportes, todo dia.\n\nFontes: Agência Brasil, IstoÉ, Gazeta do Paraná e Diário do Pará.\n\n#saosilvestre #corrida #atletismo #corridaderua #esportesnatela"
+   }
+  ],
+  "jogosnatela": [
+   {
+    "tipo": "destaque",
+    "sufixo": "jogo-do-dia",
+    "quando": "2027-01-01T09:30:00-03:00",
+    "redes": [
+     "tiktok"
+    ],
+    "foto": "futebol-gramado",
+    "pilula": "SEX 01/01",
+    "chamada": "JOGO DO DIA",
+    "grande": "13h30",
+    "titulo": "Al Nassr x Al Hilal",
+    "caixas": [
+     [
+      "📺 Onde assistir",
+      "Band e Canal GOAT (grátis)"
+     ],
+     [
+      "🏆 Competição",
+      "Campeonato Saudita · 17ª rodada"
+     ]
+    ],
+    "nota": "O Al Hilal lidera com 43 pontos; o Al Nassr tem 40",
+    "fonte": "Conferido em 01/01 à 1h · Canal GOAT, Terra, Antenados na TV",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Jogo do dia: Al Nassr x Al Hilal, clássico de Riade pelo Campeonato Saudita, hoje, sexta 01/01, às 13h30 de Brasília, na Band e no Canal GOAT, de graça. O Al Hilal lidera com 43 pontos e o Al Nassr tem 40",
+    "legenda": "🔥 O 1º clássico de 2027 vale a liderança: Al Nassr x Al Hilal, às 13h30, de graça\n\n📺 Band (TV aberta) e Canal GOAT no YouTube 🆓\n⏰ 13h30 de Brasília, no Al-Awwal Park, em Riade\n📊 O Al Hilal lidera com 43 pontos; o Al Nassr tem 40 e, se vencer, empata na ponta\n⚽ Cristiano Ronaldo tem 12 gols no campeonato, segundo o Canal GOAT e o Terra\n\n📌 Salve para não perder a hora\n📤 Mande para quem vai ver com você\n\nQuem leva o clássico? 👇\nAmanhã às 7h30: o placar e os jogos de sábado.\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: Canal GOAT, Terra e Antenados na TV.\n\n#alnassr #alhilal #classico #ligasaudita #futebol #ondeassistir #jogosnatela"
+   }
+  ],
+  "tudooqueestreia": [
+   {
+    "tipo": "agenda",
+    "sufixo": "hoje",
+    "quando": "2027-01-01T12:00:00-03:00",
+    "pilula": "SEX 01/01",
+    "chamada": "ESTREIA HOJE",
+    "titulo": "Para ver no feriado",
+    "itens": [
+     {
+      "data": "01/01",
+      "sub": "SEX · HOJE",
+      "titulo": "O Gêmeo",
+      "detalhe": "Netflix · minissérie com Jamie Dornan"
+     },
+     {
+      "data": "01/01",
+      "sub": "SEX · HOJE",
+      "titulo": "Como Perder Tudo",
+      "detalhe": "Netflix · minissérie"
+     },
+     {
+      "data": "01/01",
+      "sub": "SEX · HOJE",
+      "titulo": "Frankenstein: Renascimento",
+      "detalhe": "Netflix · versão estendida do filme"
+     },
+     {
+      "data": "01/01",
+      "sub": "SEX · HOJE",
+      "titulo": "Mark Rober: Escola de Inventores",
+      "detalhe": "Netflix · série para a família"
+     }
+    ],
+    "fonte": "Conferido em 01/01 à 1h · O Tempo, What's on Netflix",
+    "cta": "Mande para quem vê com você",
+    "alt": "Estreia hoje, sexta 01/01, na Netflix: a minissérie O Gêmeo, com Jamie Dornan; a minissérie Como Perder Tudo; Frankenstein: Renascimento, versão estendida do filme; e a série Mark Rober: Escola de Inventores",
+    "legenda": "🍿 O 1º dia do ano chega com 4 estreias na Netflix para maratonar no feriado\n\n🎭 O Gêmeo · minissérie com Jamie Dornan\n💸 Como Perder Tudo · minissérie\n🧟 Frankenstein: Renascimento · versão estendida do filme\n🔧 Mark Rober: Escola de Inventores · série para ver em família\n⏰ A Netflix não divulgou o horário de liberação\n\n📌 Salve para escolher o que ver hoje\n📤 Mande para quem vai maratonar com você\n\nQual você vai ver primeiro? 👇\nSiga @tudooqueestreia para saber tudo o que estreia, toda semana.\n\nFontes: O Tempo e What's on Netflix.\n\n#netflix #estreias #ogemeo #frankenstein #maratona #feriado #tudooqueestreia"
+   }
+  ]
+ }
+}
