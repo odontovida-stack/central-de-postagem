@@ -1,0 +1,36 @@
+{
+ "dia": "02/01/2027",
+ "apurado_em": "2027-01-02",
+ "contas": {
+  "jogosnatela": [
+   {
+    "tipo": "destaque",
+    "sufixo": "jogo-do-dia",
+    "quando": "2027-01-02T13:00:00-03:00",
+    "redes": [
+     "tiktok"
+    ],
+    "foto": "futebol-gramado",
+    "pilula": "SÁB 02/01",
+    "chamada": "JOGO DO DIA",
+    "grande": "17h00",
+    "titulo": "Espanyol x Barcelona",
+    "caixas": [
+     [
+      "📺 Onde assistir",
+      "CazéTV no YouTube (grátis)"
+     ],
+     [
+      "🏆 Competição",
+      "LaLiga"
+     ]
+    ],
+    "nota": "O dérbi da cidade de Barcelona",
+    "fonte": "Conferido em 02/01 à 1h · Mantos do Futebol, Onde Assistir, A Folha Hoje",
+    "cta": "Mande para quem vai ver com você",
+    "alt": "Jogo do dia: Espanyol x Barcelona, o dérbi de Barcelona pela LaLiga, hoje, sábado 02/01, às 17h00 de Brasília, de graça na CazéTV no YouTube",
+    "legenda": "🔥 Tem dérbi de Barcelona hoje: Espanyol x Barcelona, às 17h, de graça\n\n📺 CazéTV no YouTube 🆓\n⏰ 17h00 de Brasília\n🏆 LaLiga, o clássico da cidade de Barcelona\n\n📌 Salve para não perder a hora\n📤 Mande para quem vai ver com você\n\nQuem leva o dérbi? 👇\nAmanhã às 7h30: o placar e os jogos de domingo.\nSiga @jogosnatela para não perder nenhum jogo grande.\n\nFontes: Mantos do Futebol, Onde Assistir e A Folha Hoje.\n\n#espanyol #barcelona #laliga #derbi #futebol #ondeassistir #jogosnatela"
+   }
+  ]
+ }
+}
